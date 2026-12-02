@@ -5,10 +5,12 @@ import type {
   FillQuestion,
   GameId,
   Question,
+  QuestionTypeFilter,
   Quiz,
   TestDifficulty,
   TrueFalseQuestion,
 } from "./types";
+import { normalizeUzbekCompare } from "../utils/uzbekScript";
 
 export function shuffle<T>(arr: readonly T[]): T[] {
   const a = arr.slice();
@@ -40,7 +42,11 @@ export function formatTimerHMS(totalSeconds: number): string {
 export function isFillCorrect(q: FillQuestion, input: string): boolean {
   const answers = Array.isArray(q.answer) ? q.answer : [q.answer];
   const n = normalize(input);
-  return n.length > 0 && answers.some((a) => normalize(a) === n);
+  const nCross = normalizeUzbekCompare(input);
+  return (
+    n.length > 0 &&
+    answers.some((a) => normalize(a) === n || (nCross.length > 0 && normalizeUzbekCompare(a) === nCross))
+  );
 }
 
 export function correctAnswerText(q: Question, uz = true): string {
@@ -143,17 +149,44 @@ export function summarizeQuizDifficulties(questions: readonly Question[]): {
   return { easy, medium, hard };
 }
 
-/** Tanlangan son va daraja asosida test savollarini saralab tayyorlaydi */
+export function summarizeQuestionTypes(questions: readonly Question[]): {
+  total: number;
+  choice: number;
+  truefalse: number;
+  fill: number;
+} {
+  let choice = 0;
+  let truefalse = 0;
+  let fill = 0;
+  for (const q of questions) {
+    if (q.type === "choice") choice++;
+    else if (q.type === "truefalse") truefalse++;
+    else if (q.type === "fill") fill++;
+  }
+  return { total: questions.length, choice, truefalse, fill };
+}
+
+export function filterQuestionsByType(
+  questions: readonly Question[],
+  questionType: QuestionTypeFilter = "all",
+): Question[] {
+  if (questionType === "all") return questions.slice();
+  return questions.filter((q) => q.type === questionType);
+}
+
+/** Tanlangan tur, son va daraja asosida test savollarini saralab tayyorlaydi */
 export function prepareQuizQuestions(
   questions: readonly Question[],
   limit: number | "all",
   difficulty?: TestDifficulty,
+  questionType: QuestionTypeFilter = "all",
 ): Question[] {
-  const total = questions.length;
+  const pool = filterQuestionsByType(questions, questionType);
+  const total = pool.length;
   if (total === 0) return [];
   const targetCount = limit === "all" ? total : Math.max(1, Math.min(limit, total));
 
-  const tagged = questions.map((raw, idx) => {
+  const tagged = pool.map((raw, idx) => {
     const score = scoreQuestionDifficulty(raw, idx, total);
     const level = classifyQuestionDifficulty(raw, idx, total);
     const prepared: Question = raw.type === "choice" ? { ...shuffleOptions(raw), difficulty: level } : { ...raw, difficulty: level };

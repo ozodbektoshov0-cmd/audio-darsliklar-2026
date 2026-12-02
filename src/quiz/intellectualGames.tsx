@@ -22,6 +22,8 @@ import {
 import type { IntellectualGameId, PlayMode, Quiz } from "./types";
 import { buildExplanation, correctAnswerText, isFillCorrect, normalize, shuffle } from "./util";
 import { GENERAL_INTELLECTUAL_QUIZ } from "./generalGamesPack";
+import { useLanguage } from "../context/LanguageContext";
+import { normalizeUzbekCompare } from "../utils/uzbekScript";
 import {
   applyTugStep,
   buildCrosswordGrid,
@@ -717,7 +719,11 @@ export function JeopardyGame({ quiz, relatedQuizzes, uz, playMode, onFinish, onR
 
 /* ============ 5. ANAGRAM ============ */
 export function AnagramGame({ quiz, uz, onFinish, onRestart }: IntellectualGameProps) {
-  const words = useMemo(() => shuffle(extractWordPuzzles(quiz, GENERAL_INTELLECTUAL_QUIZ)).slice(0, 10), [quiz]);
+  const { uzScript } = useLanguage();
+  const words = useMemo(
+    () => shuffle(extractWordPuzzles(quiz, GENERAL_INTELLECTUAL_QUIZ, 6, uzScript)).slice(0, 10),
+    [quiz, uzScript],
+  );
   const [idx, setIdx] = useState(0);
   const [tiles, setTiles] = useState(() => (words[0] ? scrambleWordTiles(words[0].word) : []));
   const [pickedIds, setPickedIds] = useState<number[]>([]);
@@ -725,6 +731,16 @@ export function AnagramGame({ quiz, uz, onFinish, onRestart }: IntellectualGameP
   const [score, setScore] = useState(0);
   const [done, setDone] = useState(false);
   const reported = useRef(false);
+
+  useEffect(() => {
+    setIdx(0);
+    setTiles(words[0] ? scrambleWordTiles(words[0].word) : []);
+    setPickedIds([]);
+    setChecked(null);
+    setScore(0);
+    setDone(false);
+    reported.current = false;
+  }, [words]);
 
   const current = words[idx];
 
@@ -806,7 +822,10 @@ export function AnagramGame({ quiz, uz, onFinish, onRestart }: IntellectualGameP
       <h3 className="text-lg font-bold text-slate-900 dark:text-white mb-5">{current.hint}</h3>
 
       {/* Javob katakchalari */}
-      <div className="flex flex-wrap gap-2 mb-5 min-h-[52px] p-3 rounded-2xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 justify-center">
+      <div
+        data-script-ignore="true"
+        className="flex flex-wrap gap-2 mb-5 min-h-[52px] p-3 rounded-2xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 justify-center"
+      >
         {current.word.split("").map((_, slotIdx) => {
           const id = pickedIds[slotIdx];
           const tile = id !== undefined ? tiles.find((t) => t.id === id) : undefined;
@@ -829,7 +848,7 @@ export function AnagramGame({ quiz, uz, onFinish, onRestart }: IntellectualGameP
       </div>
 
       {/* Aralashtirilgan harflar */}
-      <div className="flex flex-wrap gap-2 justify-center mb-6">
+      <div data-script-ignore="true" className="flex flex-wrap gap-2 justify-center mb-6">
         {tiles.map((t) => {
           const used = pickedIds.includes(t.id);
           return (
@@ -898,15 +917,23 @@ export function AnagramGame({ quiz, uz, onFinish, onRestart }: IntellectualGameP
 
 /* ============ 6. SO'Z QIDIRISH (WORD SEARCH) ============ */
 export function WordSearchGame({ quiz, uz, onFinish, onRestart }: IntellectualGameProps) {
+  const { uzScript } = useLanguage();
   const puzzle = useMemo(() => {
-    const words = extractWordPuzzles(quiz, GENERAL_INTELLECTUAL_QUIZ, 8);
-    return generateWordSearch(words, 10);
-  }, [quiz]);
+    const words = extractWordPuzzles(quiz, GENERAL_INTELLECTUAL_QUIZ, 8, uzScript);
+    return generateWordSearch(words, 10, uzScript);
+  }, [quiz, uzScript]);
 
   const [startCell, setStartCell] = useState<GridCoord | null>(null);
   const [foundWords, setFoundWords] = useState<Set<string>>(() => new Set());
   const [hintCell, setHintCell] = useState<GridCoord | null>(null);
   const reported = useRef(false);
+
+  useEffect(() => {
+    setStartCell(null);
+    setFoundWords(new Set());
+    setHintCell(null);
+    reported.current = false;
+  }, [puzzle]);
 
   const done = puzzle.placements.length > 0 && foundWords.size === puzzle.placements.length;
 
@@ -992,6 +1019,7 @@ export function WordSearchGame({ quiz, uz, onFinish, onRestart }: IntellectualGa
       <div className="grid lg:grid-cols-[auto_1fr] gap-6 items-start">
         <div className="overflow-x-auto pb-1">
           <div
+            data-script-ignore="true"
             className="grid gap-1 select-none"
             style={{ gridTemplateColumns: `repeat(${puzzle.size}, minmax(34px, 40px))` }}
           >
@@ -1052,13 +1080,26 @@ export function WordSearchGame({ quiz, uz, onFinish, onRestart }: IntellectualGa
 
 /* ============ 7. GAP TUZISH (SENTENCE BUILDER) ============ */
 export function SentenceBuilderGame({ quiz, uz, onFinish, onRestart }: IntellectualGameProps) {
-  const puzzles = useMemo(() => extractSentencePuzzles(quiz, GENERAL_INTELLECTUAL_QUIZ, 10), [quiz]);
+  const { uzScript } = useLanguage();
+  const puzzles = useMemo(
+    () => extractSentencePuzzles(quiz, GENERAL_INTELLECTUAL_QUIZ, 10, uzScript),
+    [quiz, uzScript],
+  );
   const [idx, setIdx] = useState(0);
   const [pickedIds, setPickedIds] = useState<number[]>([]);
   const [checked, setChecked] = useState<null | boolean>(null);
   const [score, setScore] = useState(0);
   const [done, setDone] = useState(false);
   const reported = useRef(false);
+
+  useEffect(() => {
+    setIdx(0);
+    setPickedIds([]);
+    setChecked(null);
+    setScore(0);
+    setDone(false);
+    reported.current = false;
+  }, [puzzles]);
 
   const item = puzzles[idx];
 
@@ -1218,13 +1259,26 @@ export function SentenceBuilderGame({ quiz, uz, onFinish, onRestart }: Intellect
 
 /* ============ 8. BO'SH JOYNI TO'LDIRISH (FILL IN THE BLANK) ============ */
 export function FillBlankGame({ quiz, uz, onFinish, onRestart }: IntellectualGameProps) {
-  const items = useMemo(() => extractClozePuzzles(quiz, GENERAL_INTELLECTUAL_QUIZ, 12), [quiz]);
+  const { uzScript } = useLanguage();
+  const items = useMemo(
+    () => extractClozePuzzles(quiz, GENERAL_INTELLECTUAL_QUIZ, 12, uzScript),
+    [quiz, uzScript],
+  );
   const [idx, setIdx] = useState(0);
   const [value, setValue] = useState("");
   const [checked, setChecked] = useState<null | boolean>(null);
   const [score, setScore] = useState(0);
   const [done, setDone] = useState(false);
   const reported = useRef(false);
+
+  useEffect(() => {
+    setIdx(0);
+    setValue("");
+    setChecked(null);
+    setScore(0);
+    setDone(false);
+    reported.current = false;
+  }, [items]);
 
   const item = items[idx];
 
@@ -1776,15 +1830,25 @@ export function MathDuelGame({ quiz, uz, playMode, onFinish, onRestart }: Intell
 
 /* ============ 13. KROSSVORD (CROSSWORD) ============ */
 export function CrosswordGame({ quiz, uz, onFinish, onRestart }: IntellectualGameProps) {
+  const { uzScript } = useLanguage();
   const cw = useMemo(() => {
-    const words = extractWordPuzzles(quiz, GENERAL_INTELLECTUAL_QUIZ, 8);
+    const words = extractWordPuzzles(quiz, GENERAL_INTELLECTUAL_QUIZ, 8, uzScript);
     return buildCrosswordGrid(words, 6);
-  }, [quiz]);
+  }, [quiz, uzScript]);
 
   const [inputs, setInputs] = useState<Record<string, string>>({});
+  const [focusedCell, setFocusedCell] = useState<string | null>(null);
   const [checked, setChecked] = useState(false);
   const [done, setDone] = useState(false);
   const reported = useRef(false);
+
+  useEffect(() => {
+    setInputs({});
+    setFocusedCell(null);
+    setChecked(false);
+    setDone(false);
+    reported.current = false;
+  }, [cw]);
 
   const totalCells = useMemo(() => {
     let count = 0;
@@ -1854,8 +1918,31 @@ export function CrosswordGame({ quiz, uz, onFinish, onRestart }: IntellectualGam
       </div>
 
       <div className="grid lg:grid-cols-[auto_1fr] gap-6 items-start">
-        <div className="overflow-x-auto pb-2">
+        <div className="overflow-x-auto pb-2 space-y-3">
+          {uzScript !== "latn" && (
+            <div data-script-ignore="true" className="flex flex-wrap items-center gap-1.5">
+              <span className="text-[11px] font-bold text-slate-500 dark:text-slate-400 mr-1">
+                {uz ? "Maxsus harflar:" : "Спецбуквы:"}
+              </span>
+              {(uzScript === "latn2026" ? ["Ş", "Ç", "Ö", "Ğ"] : ["Ў", "Қ", "Ғ", "Ҳ"]).map((ch) => (
+                <button
+                  key={ch}
+                  type="button"
+                  onMouseDown={(e) => e.preventDefault()}
+                  onClick={() => {
+                    if (!focusedCell) return;
+                    setChecked(false);
+                    setInputs((prev) => ({ ...prev, [focusedCell]: ch }));
+                  }}
+                  className="px-2.5 py-1 rounded-lg bg-slate-100 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-xs font-black text-slate-900 dark:text-white hover:border-brand-primary"
+                >
+                  {ch}
+                </button>
+              ))}
+            </div>
+          )}
           <div
+            data-script-ignore="true"
             className="inline-grid gap-1 p-2 rounded-2xl bg-slate-100 dark:bg-slate-800/80 border border-slate-200 dark:border-slate-700"
             style={{ gridTemplateColumns: `repeat(${cw.cols}, minmax(34px, 40px))` }}
           >
@@ -1880,6 +1967,7 @@ export function CrosswordGame({ quiz, uz, onFinish, onRestart }: IntellectualGam
                       maxLength={1}
                       aria-label={`Katak ${r + 1}-${c + 1}`}
                       value={val}
+                      onFocus={() => setFocusedCell(key)}
                       onChange={(e) => {
                         setChecked(false);
                         setInputs((prev) => ({
@@ -2044,16 +2132,25 @@ export function MemoryCardsGame({ quiz, uz, onFinish, onRestart }: IntellectualG
 
 /* ============ 15. SO'Z ZANJIRI (WORD CHAIN) ============ */
 export function WordChainGame({ quiz, uz, onFinish, onRestart }: IntellectualGameProps) {
+  const { uzScript } = useLanguage();
   const links = useMemo(() => {
-    const words = extractWordPuzzles(quiz, GENERAL_INTELLECTUAL_QUIZ, 8);
+    const words = extractWordPuzzles(quiz, GENERAL_INTELLECTUAL_QUIZ, 8, uzScript);
     return buildWordChain(words, 8);
-  }, [quiz]);
+  }, [quiz, uzScript]);
 
   const [idx, setIdx] = useState(0);
   const [pickedOpt, setPickedOpt] = useState<string | null>(null);
   const [score, setScore] = useState(0);
   const [done, setDone] = useState(false);
   const reported = useRef(false);
+
+  useEffect(() => {
+    setIdx(0);
+    setPickedOpt(null);
+    setScore(0);
+    setDone(false);
+    reported.current = false;
+  }, [links]);
 
   useEffect(() => {
     if (done && !reported.current && links.length > 0) {
@@ -2086,7 +2183,7 @@ export function WordChainGame({ quiz, uz, onFinish, onRestart }: IntellectualGam
   const pickOption = (opt: string) => {
     if (pickedOpt !== null) return;
     setPickedOpt(opt);
-    if (normalize(opt) === normalize(current.displayWord)) {
+    if (normalizeUzbekCompare(opt) === normalizeUzbekCompare(current.displayWord)) {
       setScore((s) => s + 1);
     }
   };
@@ -2116,6 +2213,7 @@ export function WordChainGame({ quiz, uz, onFinish, onRestart }: IntellectualGam
         {links.map((l, i) => (
           <div key={l.step} className="flex items-center gap-2">
             <span
+              data-script-ignore={i < idx ? undefined : "true"}
               className={`px-3 py-1 rounded-lg text-xs font-bold border ${
                 i < idx
                   ? "bg-emerald-50 dark:bg-emerald-950/40 border-emerald-400 text-emerald-700 dark:text-emerald-300"
@@ -2132,13 +2230,21 @@ export function WordChainGame({ quiz, uz, onFinish, onRestart }: IntellectualGam
       </div>
 
       <p className="text-xs font-bold text-brand-primary dark:text-blue-300 mb-1">
-        {uz ? `Bosh harfi «${current.firstLetter}», ${current.word.length} harf` : `Первая буква «${current.firstLetter}»`}
+        {uz ? (
+          <>
+            Bosh harfi «<span data-script-ignore="true">{current.firstLetter}</span>», {current.word.length} harf
+          </>
+        ) : (
+          <>
+            Первая буква «<span data-script-ignore="true">{current.firstLetter}</span>»
+          </>
+        )}
       </p>
       <h3 className="text-lg font-bold text-slate-900 dark:text-white mb-5">{current.hint}</h3>
 
       <div className="grid sm:grid-cols-2 gap-3">
         {current.options.map((opt) => {
-          const isOk = normalize(opt) === normalize(current.displayWord);
+          const isOk = normalizeUzbekCompare(opt) === normalizeUzbekCompare(current.displayWord);
           const isPicked = pickedOpt === opt;
           let cls =
             "border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 text-slate-900 dark:text-white hover:border-brand-primary";

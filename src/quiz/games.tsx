@@ -5,6 +5,7 @@ import type {
   DifficultyLevel,
   FillQuestion,
   Question,
+  QuestionTypeFilter,
   Quiz,
   QuizAnswerReview,
   TestDifficulty,
@@ -13,6 +14,7 @@ import type {
 import {
   buildExplanation,
   correctAnswerText,
+  filterQuestionsByType,
   formatTimerHMS,
   getCards,
   isChoiceLike,
@@ -29,6 +31,8 @@ export interface GameProps {
   initialLimit?: number | "all";
   /** Tanlangan qiyinlik darajasi */
   initialDifficulty?: TestDifficulty;
+  /** Tanlangan savol turi (variantli / to'g'ri-noto'g'ri / yozma / aralash) */
+  initialQuestionType?: QuestionTypeFilter;
   /** O'yin tugaganda natija va sarflangan vaqt (soniyada) bilan chaqiriladi */
   onFinish: (score: number, elapsedSeconds?: number) => void;
   onRestart: () => void;
@@ -108,7 +112,10 @@ export function ChoiceBlock({
             className={optionClass(state)}
           >
             <span className="inline-flex items-center gap-3">
-              <span className="w-6 h-6 shrink-0 rounded-lg bg-slate-100 dark:bg-slate-800 text-[11px] font-black flex items-center justify-center text-slate-500">
+              <span
+                data-script-ignore="true"
+                className="w-6 h-6 shrink-0 rounded-lg bg-slate-100 dark:bg-slate-800 text-[11px] font-black flex items-center justify-center text-slate-500"
+              >
                 {q.type === "choice" ? String.fromCharCode(65 + i) : i === 0 ? "✓" : "✗"}
               </span>
               <span data-tts-option="true">{opt}</span>
@@ -127,11 +134,23 @@ function difficultyLabelUzRu(level: DifficultyLevel, uz: boolean): string {
 }
 
 /* ============ 1) VIKTORINA (TO'LIQ TEST REJIMI: VAQT + IZOH + TAHLIL) ============ */
-export function QuizGame({ quiz, uz, initialLimit = "all", initialDifficulty, onFinish, onRestart }: GameProps) {
+export function QuizGame({
+  quiz,
+  uz,
+  initialLimit = "all",
+  initialDifficulty,
+  initialQuestionType = "all",
+  onFinish,
+  onRestart,
+}: GameProps) {
   const [limit, setLimit] = useState<number | "all">(initialLimit);
+  const poolCount = useMemo(
+    () => filterQuestionsByType(quiz.questions, initialQuestionType).length,
+    [quiz.questions, initialQuestionType],
+  );
   const questions = useMemo<Question[]>(() => {
-    return prepareQuizQuestions(quiz.questions, limit, initialDifficulty);
-  }, [quiz, limit, initialDifficulty]);
+    return prepareQuizQuestions(quiz.questions, limit, initialDifficulty, initialQuestionType);
+  }, [quiz, limit, initialDifficulty, initialQuestionType]);
 
   const [i, setI] = useState(0);
   const [picked, setPicked] = useState<number | null>(null);
@@ -381,7 +400,7 @@ export function QuizGame({ quiz, uz, initialLimit = "all", initialDifficulty, on
 
   return (
     <div className={card}>
-      {quiz.questions.length > 20 && i === 0 && !answered && initialLimit === "all" && (
+      {poolCount > 20 && i === 0 && !answered && initialLimit === "all" && (
         <div className="flex flex-wrap items-center justify-between gap-2 pb-4 mb-4 border-b border-slate-100 dark:border-slate-800">
           <span className="text-xs font-bold text-slate-500 dark:text-slate-400">
             {uz ? "Savollar soni:" : "Количество вопросов:"}
@@ -400,8 +419,8 @@ export function QuizGame({ quiz, uz, initialLimit = "all", initialDifficulty, on
               >
                 {opt === "all"
                   ? uz
-                    ? `Barchasi (${quiz.questions.length})`
-                    : `Все (${quiz.questions.length})`
+                    ? `Barchasi (${poolCount})`
+                    : `Все (${poolCount})`
                   : `${opt} ${uz ? "ta" : "шт."}`}
               </button>
             ))}
@@ -471,6 +490,7 @@ export function QuizGame({ quiz, uz, initialLimit = "all", initialDifficulty, on
           className="flex flex-col sm:flex-row gap-2"
         >
           <input
+            type="text"
             value={fillValue}
             onChange={(e) => setFillValue(e.target.value)}
             disabled={fillChecked !== null}

@@ -1,5 +1,6 @@
 import type { ChoiceQuestion, FillQuestion, Question, Quiz } from "./types";
 import { correctAnswerText, getCards, isChoiceLike, normalize, shuffle, shuffleOptions } from "./util";
+import { convertUzbekScript, normalizeUzbekCompare, type UzbekScript } from "../utils/uzbekScript";
 
 /* ================== 1. UMUMIY SAVOL KONVERTORI ================== */
 
@@ -66,19 +67,29 @@ export function sanitizeLettersOnly(raw: string): string {
   return raw
     .toUpperCase()
     .replace(/[ʻʼ’‘`´'\-\s.,!?;:«»"()]/g, "")
-    .replace(/[^A-ZА-ЯЁЎҚҒҲ]/g, "");
+    .replace(/[^A-ZА-ЯЁЎҚҒҲŞÇÖĞ]/g, "");
 }
 
-export function extractWordPuzzles(quiz: Quiz, fallback?: Quiz, minCount = 6): WordPuzzleItem[] {
+export function extractWordPuzzles(
+  quiz: Quiz,
+  fallback?: Quiz,
+  minCount = 6,
+  uzScript: UzbekScript = "latn",
+): WordPuzzleItem[] {
   const seen = new Set<string>();
   const items: WordPuzzleItem[] = [];
 
-  const tryAdd = (rawWord: string, hint: string) => {
-    const clean = sanitizeLettersOnly(rawWord);
+  const toTarget = (text: string, srcLang?: string) =>
+    uzScript !== "latn" && srcLang !== "ru" ? convertUzbekScript(text, uzScript) : text;
+
+  const tryAdd = (rawWord: string, hint: string, srcLang?: string) => {
+    const convertedWord = toTarget(rawWord, srcLang);
+    const convertedHint = toTarget(hint, srcLang);
+    const clean = sanitizeLettersOnly(convertedWord);
     if (clean.length < 4 || clean.length > 11) return;
     if (seen.has(clean)) return;
     seen.add(clean);
-    items.push({ word: clean, displayWord: rawWord.trim(), hint: hint.trim() });
+    items.push({ word: clean, displayWord: convertedWord.trim(), hint: convertedHint.trim() });
   };
 
   const absorbQuiz = (source: Quiz) => {
@@ -88,7 +99,7 @@ export function extractWordPuzzles(quiz: Quiz, fallback?: Quiz, minCount = 6): W
       if (items.length >= 60) break;
       const words = front.trim().split(/\s+/);
       if (words.length <= 2) {
-        tryAdd(front, back);
+        tryAdd(front, back, source.lang);
       }
     }
     const sampledQs = source.questions.length > 250 ? shuffle(source.questions).slice(0, 250) : source.questions;
@@ -97,12 +108,12 @@ export function extractWordPuzzles(quiz: Quiz, fallback?: Quiz, minCount = 6): W
       if (q.type === "fill") {
         const ans = Array.isArray(q.answer) ? q.answer[0] : q.answer;
         if (ans.trim().split(/\s+/).length <= 2) {
-          tryAdd(ans, q.q);
+          tryAdd(ans, q.q, source.lang);
         }
       } else if (q.type === "choice") {
         const ans = q.options[q.answer];
         if (ans && ans.trim().split(/\s+/).length === 1) {
-          tryAdd(ans, q.q);
+          tryAdd(ans, q.q, source.lang);
         }
       }
     }
@@ -157,9 +168,14 @@ export interface WordSearchPuzzle {
 }
 
 const LATIN_FILL = "ABDEFGHIJKLMNOPQRSTUVXYZ";
-const CYRILLIC_FILL = "АБВГДЕЖЗИЙКЛМНОПРСТУФХЦЧШЩЭЮЯ";
+const LATIN_2026_FILL = "ABDEFGHIJKLMNOPQRSTUVXYZŞÇÖĞ";
+const CYRILLIC_FILL = "АБВГДЕЖЗИЙКЛМНОПРСТУФХЦЧШЭЮЯЎҚҒҲ";
 
-export function generateWordSearch(words: WordPuzzleItem[], size = 10): WordSearchPuzzle {
+export function generateWordSearch(
+  words: WordPuzzleItem[],
+  size = 10,
+  uzScript?: UzbekScript,
+): WordSearchPuzzle {
   const candidates = shuffle(words.filter((w) => w.word.length <= size)).slice(0, 8);
   const grid: (string | null)[][] = Array.from({ length: size }, () => Array<string | null>(size).fill(null));
   const placements: WordPlacement[] = [];
@@ -218,8 +234,9 @@ export function generateWordSearch(words: WordPuzzleItem[], size = 10): WordSear
     }
   }
 
-  const hasCyrillic = placements.some((p) => /[А-ЯЁЎҚҒҲ]/.test(p.word));
-  const alphabet = hasCyrillic ? CYRILLIC_FILL : LATIN_FILL;
+  const hasCyrillic = placements.some((p) => /[А-ЯЁЎҚҒҲ]/.test(p.word)) || uzScript === "cyrl";
+  const has2026 = placements.some((p) => /[ŞÇÖĞ]/.test(p.word)) || uzScript === "latn2026";
+  const alphabet = hasCyrillic ? CYRILLIC_FILL : has2026 ? LATIN_2026_FILL : LATIN_FILL;
 
   const finalGrid: string[][] = grid.map((row) =>
     row.map((cell) => cell ?? alphabet[Math.floor(Math.random() * alphabet.length)]),
@@ -277,12 +294,22 @@ export interface SentencePuzzle {
   hint: string;
 }
 
-export function extractSentencePuzzles(quiz: Quiz, fallback?: Quiz, maxItems = 12): SentencePuzzle[] {
+export function extractSentencePuzzles(
+  quiz: Quiz,
+  fallback?: Quiz,
+  maxItems = 12,
+  uzScript: UzbekScript = "latn",
+): SentencePuzzle[] {
   const out: SentencePuzzle[] = [];
   const seen = new Set<string>();
 
-  const tryAddSentence = (rawSentence: string, hint: string) => {
-    const cleaned = rawSentence.replace(/\s+/g, " ").trim().replace(/[;:]$/, ".");
+  const toTarget = (text: string, srcLang?: string) =>
+    uzScript !== "latn" && srcLang !== "ru" ? convertUzbekScript(text, uzScript) : text;
+
+  const tryAddSentence = (rawSentence: string, hint: string, srcLang?: string) => {
+    const convertedSentence = toTarget(rawSentence, srcLang);
+    const convertedHint = toTarget(hint, srcLang);
+    const cleaned = convertedSentence.replace(/\s+/g, " ").trim().replace(/[;:]$/, ".");
     const tokens = cleaned.split(" ").filter(Boolean);
     if (tokens.length < 4 || tokens.length > 10) return;
     const key = normalize(cleaned);
@@ -301,7 +328,7 @@ export function extractSentencePuzzles(quiz: Quiz, fallback?: Quiz, maxItems = 1
       targetSentence: tokens.join(" "),
       words: tokens,
       shuffledTokens: mixed,
-      hint,
+      hint: convertedHint,
     });
   };
 
@@ -312,17 +339,17 @@ export function extractSentencePuzzles(quiz: Quiz, fallback?: Quiz, maxItems = 1
       if (out.length >= cap) break;
       if (q.explain) {
         const firstPart = q.explain.split(/(?<=[.!?])\s+/)[0] ?? q.explain;
-        tryAddSentence(firstPart, q.q);
+        tryAddSentence(firstPart, q.q, src.lang);
       }
       if (q.type === "truefalse" && q.answer === true) {
-        tryAddSentence(q.q, "Darslik faktidan to'g'ri gap tuzing");
+        tryAddSentence(q.q, "Darslik faktidan to'g'ri gap tuzing", src.lang);
       }
     }
     const rawCards = getCards(src);
     const sampledCards = rawCards.length > 120 ? shuffle(rawCards).slice(0, 120) : rawCards;
     for (const [front, back] of sampledCards) {
       if (out.length >= cap) break;
-      tryAddSentence(back, `Atama: ${front}`);
+      tryAddSentence(back, `Atama: ${front}`, src.lang);
     }
   };
 
@@ -334,7 +361,9 @@ export function extractSentencePuzzles(quiz: Quiz, fallback?: Quiz, maxItems = 1
 
 export function isSentenceSolved(pickedWords: string[], targetWords: string[]): boolean {
   if (pickedWords.length !== targetWords.length) return false;
-  return normalize(pickedWords.join(" ")) === normalize(targetWords.join(" "));
+  const a = pickedWords.join(" ");
+  const b = targetWords.join(" ");
+  return normalize(a) === normalize(b) || normalizeUzbekCompare(a) === normalizeUzbekCompare(b);
 }
 
 /* ================== 5. BO'SH JOYNI TO'LDIRISH (CLOZE) ================== */
@@ -346,10 +375,18 @@ export interface ClozeItem {
   suggestions: string[];
 }
 
-export function extractClozePuzzles(quiz: Quiz, fallback?: Quiz, maxItems = 15): ClozeItem[] {
+export function extractClozePuzzles(
+  quiz: Quiz,
+  fallback?: Quiz,
+  maxItems = 15,
+  uzScript: UzbekScript = "latn",
+): ClozeItem[] {
   const out: ClozeItem[] = [];
   const seen = new Set<string>();
   const allWordCandidates: string[] = [];
+
+  const toTarget = (text: string, srcLang?: string) =>
+    uzScript !== "latn" && srcLang !== "ru" ? convertUzbekScript(text, uzScript) : text;
 
   const quizSample = quiz.questions.length > 250 ? shuffle(quiz.questions).slice(0, 250) : quiz.questions;
   const fbSample = fallback
@@ -358,36 +395,48 @@ export function extractClozePuzzles(quiz: Quiz, fallback?: Quiz, maxItems = 15):
       : fallback.questions
     : [];
 
-  for (const q of [...quizSample, ...fbSample]) {
+  for (const q of quizSample) {
     if (q.type === "fill") {
       const a = Array.isArray(q.answer) ? q.answer[0] : q.answer;
-      allWordCandidates.push(a);
+      allWordCandidates.push(toTarget(a, quiz.lang));
     } else if (q.type === "choice") {
-      allWordCandidates.push(q.options[q.answer]);
+      allWordCandidates.push(toTarget(q.options[q.answer], quiz.lang));
+    }
+  }
+  if (fallback) {
+    for (const q of fbSample) {
+      if (q.type === "fill") {
+        const a = Array.isArray(q.answer) ? q.answer[0] : q.answer;
+        allWordCandidates.push(toTarget(a, fallback.lang));
+      } else if (q.type === "choice") {
+        allWordCandidates.push(toTarget(q.options[q.answer], fallback.lang));
+      }
     }
   }
 
   const makeSuggestions = (correct: string, extra?: string[]): string[] => {
     const pool = [...(extra ?? []), ...allWordCandidates].filter(
-      (w) => normalize(w) !== normalize(correct) && w.trim().length > 0 && w.length <= 36,
+      (w) => normalizeUzbekCompare(w) !== normalizeUzbekCompare(correct) && w.trim().length > 0 && w.length <= 36,
     );
     const distractors = shuffle(Array.from(new Set(pool))).slice(0, 3);
     return shuffle([correct, ...distractors]);
   };
 
-  const absorb = (qs: Question[]) => {
+  const absorb = (qs: Question[], srcLang?: string) => {
     const cap = maxItems * 2;
     for (const q of qs) {
       if (out.length >= cap) break;
       if (q.type === "fill") {
-        const ansArr = Array.isArray(q.answer) ? q.answer : [q.answer];
-        const key = normalize(q.q);
+        const ansArr = (Array.isArray(q.answer) ? q.answer : [q.answer]).map((a) => toTarget(a, srcLang));
+        const qText = toTarget(q.q, srcLang);
+        const expText = toTarget(q.explain ?? `To'g'ri javob: ${ansArr[0]}`, srcLang);
+        const key = normalize(qText);
         if (!seen.has(key)) {
           seen.add(key);
           out.push({
-            q: q.q.includes("___") ? q.q : `${q.q} (___)`,
+            q: qText.includes("___") ? qText : `${qText} (___)`,
             answer: ansArr,
-            explain: q.explain ?? `To'g'ri javob: ${ansArr[0]}`,
+            explain: expText,
             suggestions: makeSuggestions(ansArr[0]),
           });
         }
@@ -396,26 +445,27 @@ export function extractClozePuzzles(quiz: Quiz, fallback?: Quiz, maxItems = 15):
     for (const q of qs) {
       if (out.length >= cap) break;
       if (q.type === "choice") {
-        const correct = q.options[q.answer];
+        const correct = toTarget(q.options[q.answer], srcLang);
         if (!correct || correct.length > 35) continue;
-        const key = normalize(q.q);
+        const qText = toTarget(q.q, srcLang);
+        const key = normalize(qText);
         if (seen.has(key)) continue;
         seen.add(key);
-        const prompt = q.q.endsWith("?")
-          ? `${q.q.slice(0, -1)} → ___`
-          : `${q.q} — ___`;
+        const prompt = qText.endsWith("?")
+          ? `${qText.slice(0, -1)} → ___`
+          : `${qText} — ___`;
         out.push({
           q: prompt,
           answer: [correct],
-          explain: q.explain ?? `To'g'ri javob: ${correct}`,
-          suggestions: shuffle(q.options),
+          explain: toTarget(q.explain ?? `To'g'ri javob: ${correct}`, srcLang),
+          suggestions: shuffle(q.options.map((o) => toTarget(o, srcLang))),
         });
       }
     }
   };
 
-  absorb(quizSample);
-  if (out.length < 5 && fbSample.length > 0) absorb(fbSample);
+  absorb(quizSample, quiz.lang);
+  if (out.length < 5 && fbSample.length > 0) absorb(fbSample, fallback?.lang);
 
   return shuffle(out).slice(0, maxItems);
 }

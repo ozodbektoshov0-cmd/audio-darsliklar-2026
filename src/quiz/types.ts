@@ -2,6 +2,7 @@ import type { GradeNumber, Language } from "../data/types";
 
 export type DifficultyLevel = "easy" | "medium" | "hard";
 export type TestDifficulty = DifficultyLevel | "progressive";
+export type QuestionTypeFilter = "all" | "choice" | "truefalse" | "fill";
 
 export interface ChoiceQuestion {
   type: "choice";

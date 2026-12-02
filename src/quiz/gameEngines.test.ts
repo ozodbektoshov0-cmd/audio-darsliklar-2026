@@ -171,3 +171,24 @@ test("New 6 intellectual game engines produce valid deterministic outputs", () =
   }
 });
 
+test("Word engines support Yangi 2026 (Ş, Ç, Ö, Ğ) and Kirill (Ў, Қ, Ғ, Ҳ) scripts", () => {
+  assert.equal(sanitizeLettersOnly("Şahar çoy Özbegim ğalaba"), "ŞAHARÇOYÖZBEGIMĞALABA");
+  assert.equal(sanitizeLettersOnly("Ўзбекистон Ғалаба"), "ЎЗБЕКИСТОНҒАЛАБА");
+
+  const words2026 = extractWordPuzzles(GENERAL_INTELLECTUAL_QUIZ, GENERAL_INTELLECTUAL_QUIZ, 6, "latn2026");
+  assert.ok(words2026.length >= 6);
+  const ws2026 = generateWordSearch(words2026, 10, "latn2026");
+  assert.ok(ws2026.placements.length >= 3);
+  const cw2026 = buildCrosswordGrid(words2026, 6);
+  assert.ok(cw2026.entries.length >= 2);
+
+  const wordsCyrl = extractWordPuzzles(GENERAL_INTELLECTUAL_QUIZ, GENERAL_INTELLECTUAL_QUIZ, 6, "cyrl");
+  assert.ok(wordsCyrl.length >= 6);
+  assert.ok(wordsCyrl.every((w) => /[А-ЯЁЎҚҒҲ]/.test(w.word)));
+  const wsCyrl = generateWordSearch(wordsCyrl, 10, "cyrl");
+  assert.ok(wsCyrl.placements.length >= 3);
+  assert.ok(wsCyrl.grid.flat().every((ch) => /[А-ЯЁЎҚҒҲ]/.test(ch)));
+  const cwCyrl = buildCrosswordGrid(wordsCyrl, 6);
+  assert.ok(cwCyrl.entries.length >= 2);
+});
+

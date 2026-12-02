@@ -828,7 +828,7 @@ export default function TugOfWar3D({ quiz, uz, playMode, onFinish, onRestart }: 
                       onClick={() => handleSideAnswer(1, idx)}
                       className={`px-3 py-2.5 rounded-xl border text-left text-xs sm:text-sm font-semibold transition-colors ${cls}`}
                     >
-                      <span className="font-black mr-1.5">{String.fromCharCode(65 + idx)})</span>
+                      <span data-script-ignore="true" className="font-black mr-1.5">{String.fromCharCode(65 + idx)})</span>
                       {opt}
                     </button>
                   );
@@ -905,7 +905,7 @@ export default function TugOfWar3D({ quiz, uz, playMode, onFinish, onRestart }: 
                       onClick={() => handleSideAnswer(2, idx)}
                       className={`px-3 py-2.5 rounded-xl border text-left text-xs sm:text-sm font-semibold transition-colors ${cls}`}
                     >
-                      <span className="font-black mr-1.5">{String.fromCharCode(65 + idx)})</span>
+                      <span data-script-ignore="true" className="font-black mr-1.5">{String.fromCharCode(65 + idx)})</span>
                       {opt}
                     </button>
                   );
