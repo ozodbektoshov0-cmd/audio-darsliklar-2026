@@ -1,0 +1,2332 @@
+{
+  "id": "g9-uz-fizika-14-erish-va-qotish-kristallanish",
+  "subjectId": "g9-uz-fizika",
+  "grade": "9",
+  "lang": "uz",
+  "subjectName": "Fizika",
+  "topicTitle": "38–39-§. Qattiq jismlarning erishi va kristallanishi, solishtirma erish issiqligi",
+  "title": "38–39-§. Qattiq jismlarning erishi va kristallanishi, solishtirma erish issiqligi",
+  "source": "Fizika 9-sinf (2019), IV bob, 38–39-§, 111–115-betlar",
+  "questions": [
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Erish jarayoni» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Moddaning qattiq holatdan suyuq holatga o'tishi; kristall jismlar qat'iy o'zgarmas erish temperaturasida t_e issiqlik yutib eriydi",
+        "Erish jarayonida tashqariga issiqlik ajralib chiqadi",
+        "Erish vaqtida moddaning temperaturasi uzluksiz ko'tarilib boradi",
+        "Modda suyuq holatdan gaz holatga o'tishi erish deyiladi"
+      ],
+      "answer": 0,
+      "explain": "Erish moddaning qattiq holatdan suyuq holatga o'tishi bo'lib, kristallar uchun qat'iy erish temperaturasida yuz beradi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Moddaning qattiq holatdan suyuq holatga o'tishi; kristall jismlar qat'iy o'zgarmas erish temperaturasida t_e issiqlik yutib eriydi»?",
+      "options": [
+        "Gaz -> suyuq",
+        "Qattiq -> suyuq",
+        "Suyuq -> qattiq",
+        "Suyuq -> gaz"
+      ],
+      "answer": 1,
+      "explain": "Erish moddaning qattiq holatdan suyuq holatga o'tishi bo'lib, kristallar uchun qat'iy erish temperaturasida yuz beradi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Erish moddaning qattiq holatdan suyuq holatga o'tishi bo'lib, kristallar uchun qat'iy erish temperaturasida yuz beradi.",
+      "answer": true,
+      "explain": "Erish moddaning qattiq holatdan suyuq holatga o'tishi bo'lib, kristallar uchun qat'iy erish temperaturasida yuz beradi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Kristall jism eriyotgan vaqtda uning temperaturasi tinimsiz ko'tariladi.",
+      "answer": false,
+      "explain": "Noto'g'ri: butun kristall to'liq erib bo'lmaguncha temperatura t_e da o'zgarmas turadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Moddaning qattiq holatdan suyuq holatga o'tishi; kristall jismlar qat'iy o'zgarmas erish temperaturasida t_e issiqlik yutib eriydi — bu ____.",
+      "answer": "Qattiq -> suyuq",
+      "explain": "Erish moddaning qattiq holatdan suyuq holatga o'tishi bo'lib, kristallar uchun qat'iy erish temperaturasida yuz beradi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Qotish (kristallanish) jarayoni» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Suyuqlik qotayotganda atrof-muhitdan katta issiqlik yutadi",
+        "Qotish paytida kristall panjara butunlay yemiriladi",
+        "Qotish temperaturasi erish temperaturasidan 2 marta yuqori",
+        "Moddaning suyuq holatdan qattiq holatga o'tishi; har bir kristall modda aynan erish temperaturasida Q = λm issiqlik chiqarib qotadi"
+      ],
+      "answer": 3,
+      "explain": "Kristallanish suyuq moddaning erish temperaturasida issiqlik chiqarib qattiq holatga o'tishidir.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Moddaning suyuq holatdan qattiq holatga o'tishi; har bir kristall modda aynan erish temperaturasida Q = λm issiqlik chiqarib qotadi»?",
+      "options": [
+        "Qattiq -> suyuq",
+        "Suyuq -> bug'",
+        "Suyuq -> qattiq",
+        "Qattiq -> gaz"
+      ],
+      "answer": 2,
+      "explain": "Kristallanish suyuq moddaning erish temperaturasida issiqlik chiqarib qattiq holatga o'tishidir.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Kristallanish suyuq moddaning erish temperaturasida issiqlik chiqarib qattiq holatga o'tishidir.",
+      "answer": true,
+      "explain": "Kristallanish suyuq moddaning erish temperaturasida issiqlik chiqarib qattiq holatga o'tishidir.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Suv muzlayotganda atrof-muhitdan issiqlik yutadi.",
+      "answer": false,
+      "explain": "Noto'g'ri: muzlash (qotish) vaqtida modda atrof-muhitga issiqlik ajratib chiqaradi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Moddaning suyuq holatdan qattiq holatga o'tishi; har bir kristall modda aynan erish temperaturasida Q = λm issiqlik chiqarib qotadi — bu ____.",
+      "answer": "Suyuq -> qattiq",
+      "explain": "Kristallanish suyuq moddaning erish temperaturasida issiqlik chiqarib qattiq holatga o'tishidir.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Erishda energiya sarfi va temperatura doimiyligi» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Erish paytida molekulalar orasidagi masofa nolga tushadi",
+        "Erishda berilgan issiqlik molekulalar tezligini oshirgani uchun temperatura o'zgarmaydi",
+        "Erish jarayonida moddaning ichki energiyasi kamayadi",
+        "Erish paytida berilgan issiqlik molekulalar tezligini emas, balki kristall panjarani buzishga (zarralar potensial energiyasini oshirishga) sarflanadi"
+      ],
+      "answer": 3,
+      "explain": "Erishda berilgan issiqlik kristall panjarani buzib zarralar potensial energiyasini oshirishga ketadi, shuning uchun T o'zgarmaydi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Erish paytida berilgan issiqlik molekulalar tezligini emas, balki kristall panjarani buzishga (zarralar potensial energiyasini oshirishga) sarflanadi»?",
+      "options": [
+        "Panjarani buzishga ketadi",
+        "Tezlikni oshiradi",
+        "Potensial energiyani nol qiladi",
+        "Massani kamaytiradi"
+      ],
+      "answer": 0,
+      "explain": "Erishda berilgan issiqlik kristall panjarani buzib zarralar potensial energiyasini oshirishga ketadi, shuning uchun T o'zgarmaydi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "Erishda berilgan issiqlik kristall panjarani buzib zarralar potensial energiyasini oshirishga ketadi, shuning uchun T o'zgarmaydi.",
+      "answer": true,
+      "explain": "Erishda berilgan issiqlik kristall panjarani buzib zarralar potensial energiyasini oshirishga ketadi, shuning uchun T o'zgarmaydi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Erish temperaturasidagi suyuqlik va qattiq jismning ichki energiyasi teng.",
+      "answer": false,
+      "explain": "Noto'g'ri: suyuqlik ichki energiyasi qattiq holatdagidan Q = λm miqdorga katta bo'ladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Erish paytida berilgan issiqlik molekulalar tezligini emas, balki kristall panjarani buzishga (zarralar potensial energiyasini oshirishga) sarflanadi — bu ____.",
+      "answer": "Panjarani buzishga ketadi",
+      "explain": "Erishda berilgan issiqlik kristall panjarani buzib zarralar potensial energiyasini oshirishga ketadi, shuning uchun T o'zgarmaydi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Qo'rg'oshinning qizish va erish grafigi» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Isitish va sovish grafiklari bir-biridan 100 °C farq qiladi",
+        "0,1 kg qo'rg'oshin 27 °C dan 327 °C (600 K) gacha qizib (3,9 kJ), keyin o'zgarmas 327 °C da to'liq eriydi (3,9 -> 6,4 kJ, A–B gorizontal qism); sovishda grafik ustma-ust tushadi",
+        "A–B erish qismi T o'qiga nisbatan tik ko'tariladi",
+        "Qo'rg'oshin soviyotganda 200 °C da qotadi"
+      ],
+      "answer": 1,
+      "explain": "0,1 kg qo'rg'oshin 327 °C da eriganda Q = 3,9 kJ dan 6,4 kJ gacha ortib, temperatura o'zgarmaydi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «0,1 kg qo'rg'oshin 27 °C dan 327 °C (600 K) gacha qizib (3,9 kJ), keyin o'zgarmas 327 °C da to'liq eriydi (3,9 -> 6,4 kJ, A–B gorizontal qism); sovishda grafik ustma-ust tushadi»?",
+      "options": [
+        "0 °C giperbola",
+        "500 °C sinusoida",
+        "327 °C gorizontal qism",
+        "100 °C tik chiziq"
+      ],
+      "answer": 2,
+      "explain": "0,1 kg qo'rg'oshin 327 °C da eriganda Q = 3,9 kJ dan 6,4 kJ gacha ortib, temperatura o'zgarmaydi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "0,1 kg qo'rg'oshin 327 °C da eriganda Q = 3,9 kJ dan 6,4 kJ gacha ortib, temperatura o'zgarmaydi.",
+      "answer": true,
+      "explain": "0,1 kg qo'rg'oshin 327 °C da eriganda Q = 3,9 kJ dan 6,4 kJ gacha ortib, temperatura o'zgarmaydi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Qo'rg'oshinning erish temperaturasi 327 °C bo'lsa, qotish temperaturasi 227 °C ga teng.",
+      "answer": false,
+      "explain": "Noto'g'ri: har bir kristall modda uchun erish va qotish temperaturalari bir xil (qo'rg'oshinda 327 °C).",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: 0,1 kg qo'rg'oshin 27 °C dan 327 °C (600 K) gacha qizib (3,9 kJ), keyin o'zgarmas 327 °C da to'liq eriydi (3,9 -> 6,4 kJ, A–B gorizontal qism); sovishda grafik ustma-ust tushadi — bu ____.",
+      "answer": "327 °C gorizontal qism",
+      "explain": "0,1 kg qo'rg'oshin 327 °C da eriganda Q = 3,9 kJ dan 6,4 kJ gacha ortib, temperatura o'zgarmaydi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Amorf jismning erish grafigi (54-rasm)» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Amorf jismlar grafigida aniq gorizontal erish qismi mavjud",
+        "Amorf jism qotayotganda keskin kristall panjara hosil qiladi",
+        "Amorf jismlar umuman erimaydi",
+        "Amorf jismlarda gorizontal temperatura maydonchasi yo'q: isitilganda yumshash harorat oralig'ida temperatura uzluksiz ko'tarilib suyuqlanadi"
+      ],
+      "answer": 3,
+      "explain": "Amorf jismlar erish grafigida gorizontal maydoncha bo'lmaydi, balki ma'lum yumshash oralig'ida yumshab boradi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Amorf jismlarda gorizontal temperatura maydonchasi yo'q: isitilganda yumshash harorat oralig'ida temperatura uzluksiz ko'tarilib suyuqlanadi»?",
+      "options": [
+        "T = const chiziq",
+        "Gorizontal qism",
+        "Yumshash oralig'i",
+        "Qat'iy erish nuqtasi"
+      ],
+      "answer": 2,
+      "explain": "Amorf jismlar erish grafigida gorizontal maydoncha bo'lmaydi, balki ma'lum yumshash oralig'ida yumshab boradi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "Amorf jismlar erish grafigida gorizontal maydoncha bo'lmaydi, balki ma'lum yumshash oralig'ida yumshab boradi.",
+      "answer": true,
+      "explain": "Amorf jismlar erish grafigida gorizontal maydoncha bo'lmaydi, balki ma'lum yumshash oralig'ida yumshab boradi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Smola va shisha erish grafigida muz kabi aniq gorizontal tekislik hosil qiladi.",
+      "answer": false,
+      "explain": "Noto'g'ri: 54-rasmda ko'rsatilganidek amorf jismlarning T(Q) grafigida gorizontal qism bo'lmaydi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Amorf jismlarda gorizontal temperatura maydonchasi yo'q: isitilganda yumshash harorat oralig'ida temperatura uzluksiz ko'tarilib suyuqlanadi — bu ____.",
+      "answer": "Yumshash oralig'i",
+      "explain": "Amorf jismlar erish grafigida gorizontal maydoncha bo'lmaydi, balki ma'lum yumshash oralig'ida yumshab boradi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Solishtirma erish issiqligi (λ)» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Erish temperaturasida olingan 1 kg kristall moddani suyuq holatga o'tkazish uchun zarur bo'lgan issiqlik miqdori: λ = Q_e / m, SI birligi J/kg",
+        "Solishtirma erish issiqligi birligi J/(kg·K) ga teng",
+        "Q_e = λ / m formula bilan hisoblanadi",
+        "λ istalgan temperaturadagi 1 kg muzni qaynashgacha isitish issiqligi"
+      ],
+      "answer": 0,
+      "explain": "Solishtirma erish issiqligi λ = Q_e/m erish temperaturasidagi 1 kg kristallni suyuqlantirish issiqligi bo'lib, J/kg da o'lchanadi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Erish temperaturasida olingan 1 kg kristall moddani suyuq holatga o'tkazish uchun zarur bo'lgan issiqlik miqdori: λ = Q_e / m, SI birligi J/kg»?",
+      "options": [
+        "λ = Q_e · m",
+        "λ = Q_e / m",
+        "λ = Q / Δt",
+        "λ = c / m"
+      ],
+      "answer": 1,
+      "explain": "Solishtirma erish issiqligi λ = Q_e/m erish temperaturasidagi 1 kg kristallni suyuqlantirish issiqligi bo'lib, J/kg da o'lchanadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Solishtirma erish issiqligi λ = Q_e/m erish temperaturasidagi 1 kg kristallni suyuqlantirish issiqligi bo'lib, J/kg da o'lchanadi.",
+      "answer": true,
+      "explain": "Solishtirma erish issiqligi λ = Q_e/m erish temperaturasidagi 1 kg kristallni suyuqlantirish issiqligi bo'lib, J/kg da o'lchanadi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Solishtirma erish issiqligining SI birligi J/(kg·K) hisoblanadi.",
+      "answer": false,
+      "explain": "Noto'g'ri: erish vaqtida ΔT = 0 bo'lgani uchun λ ning birligi J/kg ga teng.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Erish temperaturasida olingan 1 kg kristall moddani suyuq holatga o'tkazish uchun zarur bo'lgan issiqlik miqdori: λ = Q_e / m, SI birligi J/kg — bu ____.",
+      "answer": "λ = Q_e / m",
+      "explain": "Solishtirma erish issiqligi λ = Q_e/m erish temperaturasidagi 1 kg kristallni suyuqlantirish issiqligi bo'lib, J/kg da o'lchanadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Erish va qotishdagi issiqlik miqdori formulasi» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Qotishda ham modda Q = +λm issiqlik yutadi",
+        "Erish temperaturasidagi m massali modda eriganda Q = λm issiqlik yutadi, qotganda esa Q = -λm issiqlik ajratadi",
+        "Erish issiqligi modda massasiga teskari proporsional",
+        "Muz 0 °C dan pastda ham Q = λm formula bilan eriydi"
+      ],
+      "answer": 1,
+      "explain": "Erish temperaturasida m massali jismni eritish uchun Q = λm issiqlik beriladi, qotganda shuncha issiqlik ajraladi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Erish temperaturasidagi m massali modda eriganda Q = λm issiqlik yutadi, qotganda esa Q = -λm issiqlik ajratadi»?",
+      "options": [
+        "Q = c · λ",
+        "Q = m / λ",
+        "Q = λ · m",
+        "Q = λ / m"
+      ],
+      "answer": 2,
+      "explain": "Erish temperaturasida m massali jismni eritish uchun Q = λm issiqlik beriladi, qotganda shuncha issiqlik ajraladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Erish temperaturasida m massali jismni eritish uchun Q = λm issiqlik beriladi, qotganda shuncha issiqlik ajraladi.",
+      "answer": true,
+      "explain": "Erish temperaturasida m massali jismni eritish uchun Q = λm issiqlik beriladi, qotganda shuncha issiqlik ajraladi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "-20 °C li muzga issiqlik berilganda u avval isimasdan darhol eriy boshlaydi.",
+      "answer": false,
+      "explain": "Noto'g'ri: avval muzni 0 °C gacha isitish (Q_1 = cmΔt), so'ng eritish (Q_2 = λm) kerak.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Erish temperaturasidagi m massali modda eriganda Q = λm issiqlik yutadi, qotganda esa Q = -λm issiqlik ajratadi — bu ____.",
+      "answer": "Q = λ · m",
+      "explain": "Erish temperaturasida m massali jismni eritish uchun Q = λm issiqlik beriladi, qotganda shuncha issiqlik ajraladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Muzdan po'lat idishda metall eritish sharti» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Qo'rg'oshin idishda temirni bemalol eritib olsa bo'ladi",
+        "Alyuminiy idishda oltin eritish mumkin",
+        "Volfram 327 °C da eriydi",
+        "Po'lat idishda volframdan (3410 °C) tashqari qalay, qo'rg'oshin va alyuminiyni eritish mumkin, ammo po'lat (1539 °C) idishda volfram erimaydi, chunki idishning o'zi oldin erib ketadi"
+      ],
+      "answer": 3,
+      "explain": "Biror metallni eritish uchun tigel (idish) materialining erish temperaturasi undan yuqori bo'lishi shart.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Po'lat idishda volframdan (3410 °C) tashqari qalay, qo'rg'oshin va alyuminiyni eritish mumkin, ammo po'lat (1539 °C) idishda volfram erimaydi, chunki idishning o'zi oldin erib ketadi»?",
+      "options": [
+        "Idish t_e katta bo'lishi kerak",
+        "Volfram tez eriydi",
+        "Po'lat 327 °C da eriydi",
+        "Idish t_e kichik bo'lishi"
+      ],
+      "answer": 0,
+      "explain": "Biror metallni eritish uchun tigel (idish) materialining erish temperaturasi undan yuqori bo'lishi shart.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Biror metallni eritish uchun tigel (idish) materialining erish temperaturasi undan yuqori bo'lishi shart.",
+      "answer": true,
+      "explain": "Biror metallni eritish uchun tigel (idish) materialining erish temperaturasi undan yuqori bo'lishi shart.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Alyuminiydan yasalgan idishda misni (1083 °C) eritish mumkin.",
+      "answer": false,
+      "explain": "Noto'g'ri: alyuminiy 660 °C da erib ketadi, mis esa 1083 °C da eriydi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Po'lat idishda volframdan (3410 °C) tashqari qalay, qo'rg'oshin va alyuminiyni eritish mumkin, ammo po'lat (1539 °C) idishda volfram erimaydi, chunki idishning o'zi oldin erib ketadi — bu ____.",
+      "answer": "Idish t_e katta bo'lishi kerak",
+      "explain": "Biror metallni eritish uchun tigel (idish) materialining erish temperaturasi undan yuqori bo'lishi shart.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Cho'g'lanma lampa tolasi uchun volfram tanlanishi» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Cho'g'lanma elektr lampasining qizdirish tolasi eng qiyin eriydigan metall — volframdan (t_e = 3410 °C) tayyorlanadi",
+        "Cho'g'lanma lampa tolasi qo'rg'oshindan tayyorlanadi",
+        "Volframning erish temperaturasi 660 °C ga teng",
+        "Lampa tolasi qalaydan (232 °C) yasaladi"
+      ],
+      "answer": 0,
+      "explain": "Cho'g'lanma lampalarda juda yuqori haroratda erimasligi uchun volfram (3410 °C) tolasidan foydalaniladi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Cho'g'lanma elektr lampasining qizdirish tolasi eng qiyin eriydigan metall — volframdan (t_e = 3410 °C) tayyorlanadi»?",
+      "options": [
+        "Qalay (232 °C)",
+        "Qo'rg'oshin (327 °C)",
+        "Volfram (3410 °C)",
+        "Simob (-39 °C)"
+      ],
+      "answer": 2,
+      "explain": "Cho'g'lanma lampalarda juda yuqori haroratda erimasligi uchun volfram (3410 °C) tolasidan foydalaniladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Cho'g'lanma lampalarda juda yuqori haroratda erimasligi uchun volfram (3410 °C) tolasidan foydalaniladi.",
+      "answer": true,
+      "explain": "Cho'g'lanma lampalarda juda yuqori haroratda erimasligi uchun volfram (3410 °C) tolasidan foydalaniladi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Volframning erish temperaturasi temirnikidan (1539 °C) pastroq.",
+      "answer": false,
+      "explain": "Noto'g'ri: volfram 3410 °C da erib, darslik jadvalidagi eng qiyin eriydigan metalldir.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Cho'g'lanma elektr lampasining qizdirish tolasi eng qiyin eriydigan metall — volframdan (t_e = 3410 °C) tayyorlanadi — bu ____.",
+      "answer": "Volfram (3410 °C)",
+      "explain": "Cho'g'lanma lampalarda juda yuqori haroratda erimasligi uchun volfram (3410 °C) tolasidan foydalaniladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Erishda jismni avval qizdirish va keyin eritish» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Har qanday jismni eritish uchun faqat Q = λ m formula yetarli",
+        "Erish temperaturasidan past (t < t_e) qattiq jismni eritish uchun jami Q = c m (t_e - t) + λ m issiqlik sarflanadi",
+        "Jism eriguncha Q = c m t formula bilan topiladi",
+        "Avval erish, keyin isitish ro'y beradi"
+      ],
+      "answer": 1,
+      "explain": "Erish temperaturasidan sovuqroq jismni to'liq eritish uchun jami Q = cm(t_e - t) + λm issiqlik beriladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Erish temperaturasidan past (t < t_e) qattiq jismni eritish uchun jami Q = c m (t_e - t) + λ m issiqlik sarflanadi»?",
+      "options": [
+        "Q = cmΔt doimo",
+        "Q = λm doimo",
+        "Q = (c + λ)m",
+        "Q = cm(t_e - t) + λm"
+      ],
+      "answer": 3,
+      "explain": "Erish temperaturasidan sovuqroq jismni to'liq eritish uchun jami Q = cm(t_e - t) + λm issiqlik beriladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "Erish temperaturasidan sovuqroq jismni to'liq eritish uchun jami Q = cm(t_e - t) + λm issiqlik beriladi.",
+      "answer": true,
+      "explain": "Erish temperaturasidan sovuqroq jismni to'liq eritish uchun jami Q = cm(t_e - t) + λm issiqlik beriladi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "-10 °C li muzni to'liq 0 °C suvga aylantirish uchun faqat Q = λm issiqlik sarflanadi.",
+      "answer": false,
+      "explain": "Noto'g'ri: muzni avval -10 °C dan 0 °C gacha qizdirish (cmΔt), so'ng 0 °C da eritish (λm) kerak.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Erish temperaturasidan past (t < t_e) qattiq jismni eritish uchun jami Q = c m (t_e - t) + λ m issiqlik sarflanadi — bu ____.",
+      "answer": "Q = cm(t_e - t) + λm",
+      "explain": "Erish temperaturasidan sovuqroq jismni to'liq eritish uchun jami Q = cm(t_e - t) + λm issiqlik beriladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Qishloq xo'jaligida muzlashdan himoyalanish» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Suvning qotish issiqligi nolga teng",
+        "Muzlash vaqtida harorat -50 °C ga tushib ketadi",
+        "Kuzgi sovuqlarda meva bog'larini sug'orish yoki suv purkashda suv muzlaganda atrofga Q = λm issiqlik ajratib, daraxtlarni qattiq sovib ketishdan saqlaydi",
+        "Suv muzlaganda atrofda issiqlikni yutib daraxtlarni sovitadi"
+      ],
+      "answer": 2,
+      "explain": "Suv muzlayotganda katta solishtirma issiqlik (334 kJ/kg) ajratgani uchun bog'larni sovuq urishidan saqlashda qo'llaniladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Kuzgi sovuqlarda meva bog'larini sug'orish yoki suv purkashda suv muzlaganda atrofga Q = λm issiqlik ajratib, daraxtlarni qattiq sovib ketishdan saqlaydi»?",
+      "options": [
+        "λ nolga teng",
+        "Muzlashda issiqlik ajraladi",
+        "Bog' sovib ketadi",
+        "Muzlashda issiqlik yutiladi"
+      ],
+      "answer": 1,
+      "explain": "Suv muzlayotganda katta solishtirma issiqlik (334 kJ/kg) ajratgani uchun bog'larni sovuq urishidan saqlashda qo'llaniladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "Suv muzlayotganda katta solishtirma issiqlik (334 kJ/kg) ajratgani uchun bog'larni sovuq urishidan saqlashda qo'llaniladi.",
+      "answer": true,
+      "explain": "Suv muzlayotganda katta solishtirma issiqlik (334 kJ/kg) ajratgani uchun bog'larni sovuq urishidan saqlashda qo'llaniladi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Suv muzlaganda atrof-muhitdan 334 kJ/kg issiqlik yutadi.",
+      "answer": false,
+      "explain": "Noto'g'ri: suv muzga aylanganda (kristallanganda) aksincha 334 kJ/kg issiqlik chiqaradi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Kuzgi sovuqlarda meva bog'larini sug'orish yoki suv purkashda suv muzlaganda atrofga Q = λm issiqlik ajratib, daraxtlarni qattiq sovib ketishdan saqlaydi — bu ____.",
+      "answer": "Muzlashda issiqlik ajraladi",
+      "explain": "Suv muzlayotganda katta solishtirma issiqlik (334 kJ/kg) ajratgani uchun bog'larni sovuq urishidan saqlashda qo'llaniladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Sovuq o'lkalarda termometr suyuqligi» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Simob 0 °C da qotib qoladi",
+        "Simob -200 °C gacha suyuq holatda qoladi",
+        "Spirt simobdan oldinroq (-10 °C da) muzlaydi",
+        "Simob -39 °C da qotib qolgani uchun juda sovuq Arktika va Antarktida sharoitida spirtli (qotishi -114 °C) termometrlardan foydalaniladi"
+      ],
+      "answer": 3,
+      "explain": "Simob -39 °C da qotishi sababli o'ta sovuq hududlarda spirtli termometrlar qo'llaniladi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Simob -39 °C da qotib qolgani uchun juda sovuq Arktika va Antarktida sharoitida spirtli (qotishi -114 °C) termometrlardan foydalaniladi»?",
+      "options": [
+        "Spirtli termometr",
+        "Suvli (0 °C)",
+        "Simobli (-39 °C)",
+        "Qalayli (232 °C)"
+      ],
+      "answer": 0,
+      "explain": "Simob -39 °C da qotishi sababli o'ta sovuq hududlarda spirtli termometrlar qo'llaniladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Simob -39 °C da qotishi sababli o'ta sovuq hududlarda spirtli termometrlar qo'llaniladi.",
+      "answer": true,
+      "explain": "Simob -39 °C da qotishi sababli o'ta sovuq hududlarda spirtli termometrlar qo'llaniladi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Simobli termometr bilan -60 °C sovuq havoni o'lchash mumkin.",
+      "answer": false,
+      "explain": "Noto'g'ri: -39 °C dan past haroratda simob qattiq holatga o'tadi va termometr ishlamaydi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Simob -39 °C da qotib qolgani uchun juda sovuq Arktika va Antarktida sharoitida spirtli (qotishi -114 °C) termometrlardan foydalaniladi — bu ____.",
+      "answer": "Spirtli termometr",
+      "explain": "Simob -39 °C da qotishi sababli o'ta sovuq hududlarda spirtli termometrlar qo'llaniladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Suv va muzning zichlik xususiyati (qotishda)» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Muzning zichligi suvnikidan katta bo'lgani uchun cho'kadi",
+        "Suv havzalari doimo tubidan boshlab yuzasigacha yaxlit muzlaydi",
+        "Ko'pchilik metallar qotganda hajmi kichrayadi, ammo suv (va cho'yan, vismut) muzlaganda hajmi kengayadi — shu bois muz suvda suzadi",
+        "Suv muzlaganda hajmi ikki barobar kamayadi"
+      ],
+      "answer": 2,
+      "explain": "Suv muzga aylanganda kristall panjarasi tufayli hajmi kengayadi va zichligi suvnikidan kamroq (900 kg/m^3) bo'ladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Ko'pchilik metallar qotganda hajmi kichrayadi, ammo suv (va cho'yan, vismut) muzlaganda hajmi kengayadi — shu bois muz suvda suzadi»?",
+      "options": [
+        "Muzlaganda hajmi kengayadi",
+        "Muz cho'kib ketadi",
+        "Hajmi kichrayadi",
+        "Zichligi ortadi"
+      ],
+      "answer": 0,
+      "explain": "Suv muzga aylanganda kristall panjarasi tufayli hajmi kengayadi va zichligi suvnikidan kamroq (900 kg/m^3) bo'ladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "Suv muzga aylanganda kristall panjarasi tufayli hajmi kengayadi va zichligi suvnikidan kamroq (900 kg/m^3) bo'ladi.",
+      "answer": true,
+      "explain": "Suv muzga aylanganda kristall panjarasi tufayli hajmi kengayadi va zichligi suvnikidan kamroq (900 kg/m^3) bo'ladi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Muzning zichligi suv zichligidan katta bo'lgani uchun ko'llar tubidan muzlaydi.",
+      "answer": false,
+      "explain": "Noto'g'ri: muz yengilroq bo'lgani uchun sirtda qolib, suv ostidagi tirik organizmlarni saqlaydi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Ko'pchilik metallar qotganda hajmi kichrayadi, ammo suv (va cho'yan, vismut) muzlaganda hajmi kengayadi — shu bois muz suvda suzadi — bu ____.",
+      "answer": "Muzlaganda hajmi kengayadi",
+      "explain": "Suv muzga aylanganda kristall panjarasi tufayli hajmi kengayadi va zichligi suvnikidan kamroq (900 kg/m^3) bo'ladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Amorf jismlar va smolaning sovishi» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Smola 0 °C da birdan qotib kristall panjara hosil qiladi",
+        "Shisha uchun λ = 334 kJ/kg aniq solishtirma erish issiqligi mavjud",
+        "Amorf jismlar erish vaqtida temperaturasi qat'iy o'zgarmas qoladi",
+        "Amorf moddalar (smola, shisha, plastmassa) qizdirilganda sekin-asta yumshab suyuqlanadi va soviganda ham ma'lum temperatura oralig'ida asta-sekin qotadi"
+      ],
+      "answer": 3,
+      "explain": "Amorf jismlarning erish va qotish jarayonlari aniq bitta temperaturada emas, balki yumshash oralig'ida sodir bo'ladi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Amorf moddalar (smola, shisha, plastmassa) qizdirilganda sekin-asta yumshab suyuqlanadi va soviganda ham ma'lum temperatura oralig'ida asta-sekin qotadi»?",
+      "options": [
+        "Qat'iy erish nuqtasi",
+        "Asta-sekin yumshash va qotish",
+        "Anizotrop panjara",
+        "Gorizontal maydoncha"
+      ],
+      "answer": 1,
+      "explain": "Amorf jismlarning erish va qotish jarayonlari aniq bitta temperaturada emas, balki yumshash oralig'ida sodir bo'ladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Amorf jismlarning erish va qotish jarayonlari aniq bitta temperaturada emas, balki yumshash oralig'ida sodir bo'ladi.",
+      "answer": true,
+      "explain": "Amorf jismlarning erish va qotish jarayonlari aniq bitta temperaturada emas, balki yumshash oralig'ida sodir bo'ladi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Plastmassa va shisha qattiq kristall panjaraga ega bo'lgani uchun 327 °C da birdan eriydi.",
+      "answer": false,
+      "explain": "Noto'g'ri: plastmassa va shisha amorf jismlar bo'lib, tartibli panjara hamda aniq erish nuqtasiga ega emas.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Amorf moddalar (smola, shisha, plastmassa) qizdirilganda sekin-asta yumshab suyuqlanadi va soviganda ham ma'lum temperatura oralig'ida asta-sekin qotadi — bu ____.",
+      "answer": "Asta-sekin yumshash va qotish",
+      "explain": "Amorf jismlarning erish va qotish jarayonlari aniq bitta temperaturada emas, balki yumshash oralig'ida sodir bo'ladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Erish jarayoni» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Kristall jism eriyotgan vaqtda uning temperaturasi tinimsiz ko'tariladi.",
+        "Erishda berilgan issiqlik kristall panjarani buzib zarralar potensial energiyasini oshirishga ketadi, shuning uchun T o'zgarmaydi.",
+        "0,1 kg qo'rg'oshin 327 °C da eriganda Q = 3,9 kJ dan 6,4 kJ gacha ortib, temperatura o'zgarmaydi.",
+        "Kristallanish suyuq moddaning erish temperaturasida issiqlik chiqarib qattiq holatga o'tishidir."
+      ],
+      "answer": 0,
+      "explain": "Noto'g'ri: butun kristall to'liq erib bo'lmaguncha temperatura t_e da o'zgarmas turadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Erish jarayoni» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Kristall jism eriyotgan vaqtda uning temperaturasi tinimsiz ko'tariladi.",
+        "Erish temperaturasidagi suyuqlik va qattiq jismning ichki energiyasi teng.",
+        "Suv muzlayotganda atrof-muhitdan issiqlik yutadi.",
+        "Erish moddaning qattiq holatdan suyuq holatga o'tishi bo'lib, kristallar uchun qat'iy erish temperaturasida yuz beradi."
+      ],
+      "answer": 3,
+      "explain": "Erish moddaning qattiq holatdan suyuq holatga o'tishi bo'lib, kristallar uchun qat'iy erish temperaturasida yuz beradi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Qotish (kristallanish) jarayoni» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Amorf jismlar erish grafigida gorizontal maydoncha bo'lmaydi, balki ma'lum yumshash oralig'ida yumshab boradi.",
+        "Erishda berilgan issiqlik kristall panjarani buzib zarralar potensial energiyasini oshirishga ketadi, shuning uchun T o'zgarmaydi.",
+        "Suv muzlayotganda atrof-muhitdan issiqlik yutadi.",
+        "0,1 kg qo'rg'oshin 327 °C da eriganda Q = 3,9 kJ dan 6,4 kJ gacha ortib, temperatura o'zgarmaydi."
+      ],
+      "answer": 2,
+      "explain": "Noto'g'ri: muzlash (qotish) vaqtida modda atrof-muhitga issiqlik ajratib chiqaradi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Qotish (kristallanish) jarayoni» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Suv muzlayotganda atrof-muhitdan issiqlik yutadi.",
+        "Kristallanish suyuq moddaning erish temperaturasida issiqlik chiqarib qattiq holatga o'tishidir.",
+        "Qo'rg'oshinning erish temperaturasi 327 °C bo'lsa, qotish temperaturasi 227 °C ga teng.",
+        "Erish temperaturasidagi suyuqlik va qattiq jismning ichki energiyasi teng."
+      ],
+      "answer": 1,
+      "explain": "Kristallanish suyuq moddaning erish temperaturasida issiqlik chiqarib qattiq holatga o'tishidir.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Erishda energiya sarfi va temperatura doimiyligi» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Amorf jismlar erish grafigida gorizontal maydoncha bo'lmaydi, balki ma'lum yumshash oralig'ida yumshab boradi.",
+        "0,1 kg qo'rg'oshin 327 °C da eriganda Q = 3,9 kJ dan 6,4 kJ gacha ortib, temperatura o'zgarmaydi.",
+        "Solishtirma erish issiqligi λ = Q_e/m erish temperaturasidagi 1 kg kristallni suyuqlantirish issiqligi bo'lib, J/kg da o'lchanadi.",
+        "Erish temperaturasidagi suyuqlik va qattiq jismning ichki energiyasi teng."
+      ],
+      "answer": 3,
+      "explain": "Noto'g'ri: suyuqlik ichki energiyasi qattiq holatdagidan Q = λm miqdorga katta bo'ladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Erishda energiya sarfi va temperatura doimiyligi» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Erishda berilgan issiqlik kristall panjarani buzib zarralar potensial energiyasini oshirishga ketadi, shuning uchun T o'zgarmaydi.",
+        "Qo'rg'oshinning erish temperaturasi 327 °C bo'lsa, qotish temperaturasi 227 °C ga teng.",
+        "Erish temperaturasidagi suyuqlik va qattiq jismning ichki energiyasi teng.",
+        "Smola va shisha erish grafigida muz kabi aniq gorizontal tekislik hosil qiladi."
+      ],
+      "answer": 0,
+      "explain": "Erishda berilgan issiqlik kristall panjarani buzib zarralar potensial energiyasini oshirishga ketadi, shuning uchun T o'zgarmaydi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Qo'rg'oshinning qizish va erish grafigi» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Erish temperaturasida m massali jismni eritish uchun Q = λm issiqlik beriladi, qotganda shuncha issiqlik ajraladi.",
+        "Qo'rg'oshinning erish temperaturasi 327 °C bo'lsa, qotish temperaturasi 227 °C ga teng.",
+        "Amorf jismlar erish grafigida gorizontal maydoncha bo'lmaydi, balki ma'lum yumshash oralig'ida yumshab boradi.",
+        "Solishtirma erish issiqligi λ = Q_e/m erish temperaturasidagi 1 kg kristallni suyuqlantirish issiqligi bo'lib, J/kg da o'lchanadi."
+      ],
+      "answer": 1,
+      "explain": "Noto'g'ri: har bir kristall modda uchun erish va qotish temperaturalari bir xil (qo'rg'oshinda 327 °C).",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Qo'rg'oshinning qizish va erish grafigi» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Qo'rg'oshinning erish temperaturasi 327 °C bo'lsa, qotish temperaturasi 227 °C ga teng.",
+        "Smola va shisha erish grafigida muz kabi aniq gorizontal tekislik hosil qiladi.",
+        "0,1 kg qo'rg'oshin 327 °C da eriganda Q = 3,9 kJ dan 6,4 kJ gacha ortib, temperatura o'zgarmaydi.",
+        "Solishtirma erish issiqligining SI birligi J/(kg·K) hisoblanadi."
+      ],
+      "answer": 2,
+      "explain": "0,1 kg qo'rg'oshin 327 °C da eriganda Q = 3,9 kJ dan 6,4 kJ gacha ortib, temperatura o'zgarmaydi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Amorf jismning erish grafigi (54-rasm)» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Biror metallni eritish uchun tigel (idish) materialining erish temperaturasi undan yuqori bo'lishi shart.",
+        "Smola va shisha erish grafigida muz kabi aniq gorizontal tekislik hosil qiladi.",
+        "Solishtirma erish issiqligi λ = Q_e/m erish temperaturasidagi 1 kg kristallni suyuqlantirish issiqligi bo'lib, J/kg da o'lchanadi.",
+        "Erish temperaturasida m massali jismni eritish uchun Q = λm issiqlik beriladi, qotganda shuncha issiqlik ajraladi."
+      ],
+      "answer": 1,
+      "explain": "Noto'g'ri: 54-rasmda ko'rsatilganidek amorf jismlarning T(Q) grafigida gorizontal qism bo'lmaydi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Amorf jismning erish grafigi (54-rasm)» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Amorf jismlar erish grafigida gorizontal maydoncha bo'lmaydi, balki ma'lum yumshash oralig'ida yumshab boradi.",
+        "Solishtirma erish issiqligining SI birligi J/(kg·K) hisoblanadi.",
+        "-20 °C li muzga issiqlik berilganda u avval isimasdan darhol eriy boshlaydi.",
+        "Smola va shisha erish grafigida muz kabi aniq gorizontal tekislik hosil qiladi."
+      ],
+      "answer": 0,
+      "explain": "Amorf jismlar erish grafigida gorizontal maydoncha bo'lmaydi, balki ma'lum yumshash oralig'ida yumshab boradi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Solishtirma erish issiqligi (λ)» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Biror metallni eritish uchun tigel (idish) materialining erish temperaturasi undan yuqori bo'lishi shart.",
+        "Cho'g'lanma lampalarda juda yuqori haroratda erimasligi uchun volfram (3410 °C) tolasidan foydalaniladi.",
+        "Solishtirma erish issiqligining SI birligi J/(kg·K) hisoblanadi.",
+        "Erish temperaturasida m massali jismni eritish uchun Q = λm issiqlik beriladi, qotganda shuncha issiqlik ajraladi."
+      ],
+      "answer": 2,
+      "explain": "Noto'g'ri: erish vaqtida ΔT = 0 bo'lgani uchun λ ning birligi J/kg ga teng.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Solishtirma erish issiqligi (λ)» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Alyuminiydan yasalgan idishda misni (1083 °C) eritish mumkin.",
+        "-20 °C li muzga issiqlik berilganda u avval isimasdan darhol eriy boshlaydi.",
+        "Solishtirma erish issiqligining SI birligi J/(kg·K) hisoblanadi.",
+        "Solishtirma erish issiqligi λ = Q_e/m erish temperaturasidagi 1 kg kristallni suyuqlantirish issiqligi bo'lib, J/kg da o'lchanadi."
+      ],
+      "answer": 3,
+      "explain": "Solishtirma erish issiqligi λ = Q_e/m erish temperaturasidagi 1 kg kristallni suyuqlantirish issiqligi bo'lib, J/kg da o'lchanadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Erish va qotishdagi issiqlik miqdori formulasi» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Cho'g'lanma lampalarda juda yuqori haroratda erimasligi uchun volfram (3410 °C) tolasidan foydalaniladi.",
+        "Biror metallni eritish uchun tigel (idish) materialining erish temperaturasi undan yuqori bo'lishi shart.",
+        "Erish temperaturasidan sovuqroq jismni to'liq eritish uchun jami Q = cm(t_e - t) + λm issiqlik beriladi.",
+        "-20 °C li muzga issiqlik berilganda u avval isimasdan darhol eriy boshlaydi."
+      ],
+      "answer": 3,
+      "explain": "Noto'g'ri: avval muzni 0 °C gacha isitish (Q_1 = cmΔt), so'ng eritish (Q_2 = λm) kerak.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Erish va qotishdagi issiqlik miqdori formulasi» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "-20 °C li muzga issiqlik berilganda u avval isimasdan darhol eriy boshlaydi.",
+        "Alyuminiydan yasalgan idishda misni (1083 °C) eritish mumkin.",
+        "Erish temperaturasida m massali jismni eritish uchun Q = λm issiqlik beriladi, qotganda shuncha issiqlik ajraladi.",
+        "Volframning erish temperaturasi temirnikidan (1539 °C) pastroq."
+      ],
+      "answer": 2,
+      "explain": "Erish temperaturasida m massali jismni eritish uchun Q = λm issiqlik beriladi, qotganda shuncha issiqlik ajraladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Muzdan po'lat idishda metall eritish sharti» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Erish temperaturasidan sovuqroq jismni to'liq eritish uchun jami Q = cm(t_e - t) + λm issiqlik beriladi.",
+        "Alyuminiydan yasalgan idishda misni (1083 °C) eritish mumkin.",
+        "Cho'g'lanma lampalarda juda yuqori haroratda erimasligi uchun volfram (3410 °C) tolasidan foydalaniladi.",
+        "Suv muzlayotganda katta solishtirma issiqlik (334 kJ/kg) ajratgani uchun bog'larni sovuq urishidan saqlashda qo'llaniladi."
+      ],
+      "answer": 1,
+      "explain": "Noto'g'ri: alyuminiy 660 °C da erib ketadi, mis esa 1083 °C da eriydi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Muzdan po'lat idishda metall eritish sharti» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Biror metallni eritish uchun tigel (idish) materialining erish temperaturasi undan yuqori bo'lishi shart.",
+        "Volframning erish temperaturasi temirnikidan (1539 °C) pastroq.",
+        "-10 °C li muzni to'liq 0 °C suvga aylantirish uchun faqat Q = λm issiqlik sarflanadi.",
+        "Alyuminiydan yasalgan idishda misni (1083 °C) eritish mumkin."
+      ],
+      "answer": 0,
+      "explain": "Biror metallni eritish uchun tigel (idish) materialining erish temperaturasi undan yuqori bo'lishi shart.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Cho'g'lanma lampa tolasi uchun volfram tanlanishi» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Simob -39 °C da qotishi sababli o'ta sovuq hududlarda spirtli termometrlar qo'llaniladi.",
+        "Suv muzlayotganda katta solishtirma issiqlik (334 kJ/kg) ajratgani uchun bog'larni sovuq urishidan saqlashda qo'llaniladi.",
+        "Erish temperaturasidan sovuqroq jismni to'liq eritish uchun jami Q = cm(t_e - t) + λm issiqlik beriladi.",
+        "Volframning erish temperaturasi temirnikidan (1539 °C) pastroq."
+      ],
+      "answer": 3,
+      "explain": "Noto'g'ri: volfram 3410 °C da erib, darslik jadvalidagi eng qiyin eriydigan metalldir.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Cho'g'lanma lampa tolasi uchun volfram tanlanishi» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Cho'g'lanma lampalarda juda yuqori haroratda erimasligi uchun volfram (3410 °C) tolasidan foydalaniladi.",
+        "Suv muzlaganda atrof-muhitdan 334 kJ/kg issiqlik yutadi.",
+        "-10 °C li muzni to'liq 0 °C suvga aylantirish uchun faqat Q = λm issiqlik sarflanadi.",
+        "Volframning erish temperaturasi temirnikidan (1539 °C) pastroq."
+      ],
+      "answer": 0,
+      "explain": "Cho'g'lanma lampalarda juda yuqori haroratda erimasligi uchun volfram (3410 °C) tolasidan foydalaniladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Erishda jismni avval qizdirish va keyin eritish» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Simob -39 °C da qotishi sababli o'ta sovuq hududlarda spirtli termometrlar qo'llaniladi.",
+        "Suv muzlayotganda katta solishtirma issiqlik (334 kJ/kg) ajratgani uchun bog'larni sovuq urishidan saqlashda qo'llaniladi.",
+        "-10 °C li muzni to'liq 0 °C suvga aylantirish uchun faqat Q = λm issiqlik sarflanadi.",
+        "Suv muzga aylanganda kristall panjarasi tufayli hajmi kengayadi va zichligi suvnikidan kamroq (900 kg/m^3) bo'ladi."
+      ],
+      "answer": 2,
+      "explain": "Noto'g'ri: muzni avval -10 °C dan 0 °C gacha qizdirish (cmΔt), so'ng 0 °C da eritish (λm) kerak.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Erishda jismni avval qizdirish va keyin eritish» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Suv muzlaganda atrof-muhitdan 334 kJ/kg issiqlik yutadi.",
+        "Erish temperaturasidan sovuqroq jismni to'liq eritish uchun jami Q = cm(t_e - t) + λm issiqlik beriladi.",
+        "Simobli termometr bilan -60 °C sovuq havoni o'lchash mumkin.",
+        "-10 °C li muzni to'liq 0 °C suvga aylantirish uchun faqat Q = λm issiqlik sarflanadi."
+      ],
+      "answer": 1,
+      "explain": "Erish temperaturasidan sovuqroq jismni to'liq eritish uchun jami Q = cm(t_e - t) + λm issiqlik beriladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Qishloq xo'jaligida muzlashdan himoyalanish» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Simob -39 °C da qotishi sababli o'ta sovuq hududlarda spirtli termometrlar qo'llaniladi.",
+        "Amorf jismlarning erish va qotish jarayonlari aniq bitta temperaturada emas, balki yumshash oralig'ida sodir bo'ladi.",
+        "Suv muzlaganda atrof-muhitdan 334 kJ/kg issiqlik yutadi.",
+        "Suv muzga aylanganda kristall panjarasi tufayli hajmi kengayadi va zichligi suvnikidan kamroq (900 kg/m^3) bo'ladi."
+      ],
+      "answer": 2,
+      "explain": "Noto'g'ri: suv muzga aylanganda (kristallanganda) aksincha 334 kJ/kg issiqlik chiqaradi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Qishloq xo'jaligida muzlashdan himoyalanish» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Muzning zichligi suv zichligidan katta bo'lgani uchun ko'llar tubidan muzlaydi.",
+        "Suv muzlaganda atrof-muhitdan 334 kJ/kg issiqlik yutadi.",
+        "Simobli termometr bilan -60 °C sovuq havoni o'lchash mumkin.",
+        "Suv muzlayotganda katta solishtirma issiqlik (334 kJ/kg) ajratgani uchun bog'larni sovuq urishidan saqlashda qo'llaniladi."
+      ],
+      "answer": 3,
+      "explain": "Suv muzlayotganda katta solishtirma issiqlik (334 kJ/kg) ajratgani uchun bog'larni sovuq urishidan saqlashda qo'llaniladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Sovuq o'lkalarda termometr suyuqligi» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Simobli termometr bilan -60 °C sovuq havoni o'lchash mumkin.",
+        "Erish moddaning qattiq holatdan suyuq holatga o'tishi bo'lib, kristallar uchun qat'iy erish temperaturasida yuz beradi.",
+        "Suv muzga aylanganda kristall panjarasi tufayli hajmi kengayadi va zichligi suvnikidan kamroq (900 kg/m^3) bo'ladi.",
+        "Amorf jismlarning erish va qotish jarayonlari aniq bitta temperaturada emas, balki yumshash oralig'ida sodir bo'ladi."
+      ],
+      "answer": 0,
+      "explain": "Noto'g'ri: -39 °C dan past haroratda simob qattiq holatga o'tadi va termometr ishlamaydi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Sovuq o'lkalarda termometr suyuqligi» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Muzning zichligi suv zichligidan katta bo'lgani uchun ko'llar tubidan muzlaydi.",
+        "Simob -39 °C da qotishi sababli o'ta sovuq hududlarda spirtli termometrlar qo'llaniladi.",
+        "Plastmassa va shisha qattiq kristall panjaraga ega bo'lgani uchun 327 °C da birdan eriydi.",
+        "Simobli termometr bilan -60 °C sovuq havoni o'lchash mumkin."
+      ],
+      "answer": 1,
+      "explain": "Simob -39 °C da qotishi sababli o'ta sovuq hududlarda spirtli termometrlar qo'llaniladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Suv va muzning zichlik xususiyati (qotishda)» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Muzning zichligi suv zichligidan katta bo'lgani uchun ko'llar tubidan muzlaydi.",
+        "Erish moddaning qattiq holatdan suyuq holatga o'tishi bo'lib, kristallar uchun qat'iy erish temperaturasida yuz beradi.",
+        "Amorf jismlarning erish va qotish jarayonlari aniq bitta temperaturada emas, balki yumshash oralig'ida sodir bo'ladi.",
+        "Kristallanish suyuq moddaning erish temperaturasida issiqlik chiqarib qattiq holatga o'tishidir."
+      ],
+      "answer": 0,
+      "explain": "Noto'g'ri: muz yengilroq bo'lgani uchun sirtda qolib, suv ostidagi tirik organizmlarni saqlaydi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Suv va muzning zichlik xususiyati (qotishda)» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Muzning zichligi suv zichligidan katta bo'lgani uchun ko'llar tubidan muzlaydi.",
+        "Plastmassa va shisha qattiq kristall panjaraga ega bo'lgani uchun 327 °C da birdan eriydi.",
+        "Kristall jism eriyotgan vaqtda uning temperaturasi tinimsiz ko'tariladi.",
+        "Suv muzga aylanganda kristall panjarasi tufayli hajmi kengayadi va zichligi suvnikidan kamroq (900 kg/m^3) bo'ladi."
+      ],
+      "answer": 3,
+      "explain": "Suv muzga aylanganda kristall panjarasi tufayli hajmi kengayadi va zichligi suvnikidan kamroq (900 kg/m^3) bo'ladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Amorf jismlar va smolaning sovishi» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Erishda berilgan issiqlik kristall panjarani buzib zarralar potensial energiyasini oshirishga ketadi, shuning uchun T o'zgarmaydi.",
+        "Kristallanish suyuq moddaning erish temperaturasida issiqlik chiqarib qattiq holatga o'tishidir.",
+        "Plastmassa va shisha qattiq kristall panjaraga ega bo'lgani uchun 327 °C da birdan eriydi.",
+        "Erish moddaning qattiq holatdan suyuq holatga o'tishi bo'lib, kristallar uchun qat'iy erish temperaturasida yuz beradi."
+      ],
+      "answer": 2,
+      "explain": "Noto'g'ri: plastmassa va shisha amorf jismlar bo'lib, tartibli panjara hamda aniq erish nuqtasiga ega emas.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Amorf jismlar va smolaning sovishi» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Suv muzlayotganda atrof-muhitdan issiqlik yutadi.",
+        "Amorf jismlarning erish va qotish jarayonlari aniq bitta temperaturada emas, balki yumshash oralig'ida sodir bo'ladi.",
+        "Kristall jism eriyotgan vaqtda uning temperaturasi tinimsiz ko'tariladi.",
+        "Plastmassa va shisha qattiq kristall panjaraga ega bo'lgani uchun 327 °C da birdan eriydi."
+      ],
+      "answer": 1,
+      "explain": "Amorf jismlarning erish va qotish jarayonlari aniq bitta temperaturada emas, balki yumshash oralig'ida sodir bo'ladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Darslik ma'lumotiga ko'ra, Simob, muz, qalay, qo'rg'oshin erish temperaturalarining 113-bet jadval qiymatlari (°C) nechaga teng?",
+      "options": [
+        "Simob -78, Muz 0, Qalay 660, Qo'rg'oshin 420 °C",
+        "Simob -39, Muz 0, Qalay 232, Qo'rg'oshin 327 °C",
+        "Simob 0, Muz -39, Qalay 327, Qo'rg'oshin 232 °C",
+        "Simob -10, Muz 4, Qalay 100, Qo'rg'oshin 1083 °C"
+      ],
+      "answer": 1,
+      "explain": "113-bet jadvaliga ko'ra erish temperaturalari: simob -39 °C, muz 0 °C, qalay 232 °C, qo'rg'oshin 327 °C.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill",
+      "q": "Simob, muz, qalay, qo'rg'oshin erish temperaturalari uchun 113-bet jadval qiymatlari (°C) — ____.",
+      "answer": [
+        "Simob -39, Muz 0, Qalay 232, Qo'rg'oshin 327 °C",
+        "-39, 0, 232, 327"
+      ],
+      "explain": "113-bet jadvaliga ko'ra erish temperaturalari: simob -39 °C, muz 0 °C, qalay 232 °C, qo'rg'oshin 327 °C.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "113-bet jadvaliga ko'ra erish temperaturalari: simob -39 °C, muz 0 °C, qalay 232 °C, qo'rg'oshin 327 °C.",
+      "answer": true,
+      "explain": "113-bet jadvaliga ko'ra erish temperaturalari: simob -39 °C, muz 0 °C, qalay 232 °C, qo'rg'oshin 327 °C.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Simob -39 °C da emas, balki 0 °C da eriydi.",
+      "answer": false,
+      "explain": "Noto'g'ri: 0 °C da muz eriydi; simob esa -39 °C da eriydi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Simob, muz, qalay, qo'rg'oshin erish temperaturalari» ko'rsatkichiga oid NOTO'G'RI sonli ma'lumotni aniqlang:",
+      "options": [
+        "Erishda berilgan issiqlik kristall panjarani buzib zarralar potensial energiyasini oshirishga ketadi, shuning uchun T o'zgarmaydi.",
+        "Erish moddaning qattiq holatdan suyuq holatga o'tishi bo'lib, kristallar uchun qat'iy erish temperaturasida yuz beradi.",
+        "Simob -39 °C da emas, balki 0 °C da eriydi.",
+        "Kristallanish suyuq moddaning erish temperaturasida issiqlik chiqarib qattiq holatga o'tishidir."
+      ],
+      "answer": 2,
+      "explain": "Noto'g'ri: 0 °C da muz eriydi; simob esa -39 °C da eriydi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslik ma'lumotiga ko'ra, Alyuminiy, mis, temir va volfram erish temperaturalarining 113-bet jadval qiymatlari (°C) nechaga teng?",
+      "options": [
+        "Alyuminiy 1064, Mis 1220, Temir 1769, Volfram 2500 °C",
+        "Alyuminiy 327, Mis 660, Temir 1083, Volfram 1539 °C",
+        "Alyuminiy 420, Mis 960, Temir 1200, Volfram 1800 °C",
+        "Alyuminiy 660, Mis 1083, Temir 1539, Volfram 3410 °C"
+      ],
+      "answer": 3,
+      "explain": "113-bet jadvalida erish temperaturalari: alyuminiy 660 °C, mis 1083 °C, temir 1539 °C, volfram 3410 °C.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Alyuminiy, mis, temir va volfram erish temperaturalari uchun 113-bet jadval qiymatlari (°C) — ____.",
+      "answer": [
+        "Alyuminiy 660, Mis 1083, Temir 1539, Volfram 3410 °C",
+        "660, 1083, 1539, 3410"
+      ],
+      "explain": "113-bet jadvalida erish temperaturalari: alyuminiy 660 °C, mis 1083 °C, temir 1539 °C, volfram 3410 °C.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "113-bet jadvalida erish temperaturalari: alyuminiy 660 °C, mis 1083 °C, temir 1539 °C, volfram 3410 °C.",
+      "answer": true,
+      "explain": "113-bet jadvalida erish temperaturalari: alyuminiy 660 °C, mis 1083 °C, temir 1539 °C, volfram 3410 °C.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Mis alyuminiyga qaraganda pastroq temperaturada eriydi.",
+      "answer": false,
+      "explain": "Noto'g'ri: alyuminiy 660 °C da, mis esa 1083 °C da eriydi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Alyuminiy, mis, temir va volfram erish temperaturalari» ko'rsatkichiga oid NOTO'G'RI sonli ma'lumotni aniqlang:",
+      "options": [
+        "Mis alyuminiyga qaraganda pastroq temperaturada eriydi.",
+        "Kristallanish suyuq moddaning erish temperaturasida issiqlik chiqarib qattiq holatga o'tishidir.",
+        "0,1 kg qo'rg'oshin 327 °C da eriganda Q = 3,9 kJ dan 6,4 kJ gacha ortib, temperatura o'zgarmaydi.",
+        "Erishda berilgan issiqlik kristall panjarani buzib zarralar potensial energiyasini oshirishga ketadi, shuning uchun T o'zgarmaydi."
+      ],
+      "answer": 0,
+      "explain": "Noto'g'ri: alyuminiy 660 °C da, mis esa 1083 °C da eriydi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslik ma'lumotiga ko'ra, Rux, oltin, cho'yan, platina erish temperaturalarining 113-bet jadval qiymatlari (°C) nechaga teng?",
+      "options": [
+        "Rux 420, Oltin 1064, Cho'yan 1220, Platina 1769 °C",
+        "Rux 660, Oltin 1539, Cho'yan 1769, Platina 1064 °C",
+        "Rux 232, Oltin 660, Cho'yan 1083, Platina 3410 °C",
+        "Rux 327, Oltin 1220, Cho'yan 900, Platina 1539 °C"
+      ],
+      "answer": 0,
+      "explain": "113-bet jadvaliga ko'ra rux 420 °C, oltin 1064 °C, cho'yan 1220 °C, platina 1769 °C da eriydi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Rux, oltin, cho'yan, platina erish temperaturalari uchun 113-bet jadval qiymatlari (°C) — ____.",
+      "answer": [
+        "Rux 420, Oltin 1064, Cho'yan 1220, Platina 1769 °C",
+        "420, 1064, 1220, 1769"
+      ],
+      "explain": "113-bet jadvaliga ko'ra rux 420 °C, oltin 1064 °C, cho'yan 1220 °C, platina 1769 °C da eriydi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "113-bet jadvaliga ko'ra rux 420 °C, oltin 1064 °C, cho'yan 1220 °C, platina 1769 °C da eriydi.",
+      "answer": true,
+      "explain": "113-bet jadvaliga ko'ra rux 420 °C, oltin 1064 °C, cho'yan 1220 °C, platina 1769 °C da eriydi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Oltin temirdan yuqoriroq temperaturada eriydi.",
+      "answer": false,
+      "explain": "Noto'g'ri: oltin 1064 °C da, temir esa 1539 °C da eriydi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Rux, oltin, cho'yan, platina erish temperaturalari» ko'rsatkichiga oid NOTO'G'RI sonli ma'lumotni aniqlang:",
+      "options": [
+        "Erishda berilgan issiqlik kristall panjarani buzib zarralar potensial energiyasini oshirishga ketadi, shuning uchun T o'zgarmaydi.",
+        "Amorf jismlar erish grafigida gorizontal maydoncha bo'lmaydi, balki ma'lum yumshash oralig'ida yumshab boradi.",
+        "Oltin temirdan yuqoriroq temperaturada eriydi.",
+        "0,1 kg qo'rg'oshin 327 °C da eriganda Q = 3,9 kJ dan 6,4 kJ gacha ortib, temperatura o'zgarmaydi."
+      ],
+      "answer": 2,
+      "explain": "Noto'g'ri: oltin 1064 °C da, temir esa 1539 °C da eriydi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslik ma'lumotiga ko'ra, Muz, alyuminiy, mis va temirning λ qiymatlarining solishtirma erish issiqligi (kJ/kg) nechaga teng?",
+      "options": [
+        "Muz 25, Alyuminiy 105, Mis 64, Temir 12 kJ/kg",
+        "Muz 334, Alyuminiy 385, Mis 205, Temir 266 kJ/kg",
+        "Muz 420, Alyuminiy 890, Mis 390, Temir 460 kJ/kg",
+        "Muz 84, Alyuminiy 205, Mis 385, Temir 60 kJ/kg"
+      ],
+      "answer": 1,
+      "explain": "114-bet jadvaliga ko'ra solishtirma erish issiqligi λ: muz 334, alyuminiy 385, mis 205, temir 266 kJ/kg.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Muz, alyuminiy, mis va temirning λ qiymatlari uchun solishtirma erish issiqligi (kJ/kg) — ____.",
+      "answer": [
+        "Muz 334, Alyuminiy 385, Mis 205, Temir 266 kJ/kg",
+        "334, 385, 205, 266"
+      ],
+      "explain": "114-bet jadvaliga ko'ra solishtirma erish issiqligi λ: muz 334, alyuminiy 385, mis 205, temir 266 kJ/kg.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "114-bet jadvaliga ko'ra solishtirma erish issiqligi λ: muz 334, alyuminiy 385, mis 205, temir 266 kJ/kg.",
+      "answer": true,
+      "explain": "114-bet jadvaliga ko'ra solishtirma erish issiqligi λ: muz 334, alyuminiy 385, mis 205, temir 266 kJ/kg.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Muzning solishtirma erish issiqligi 33,4 kJ/kg ga teng.",
+      "answer": false,
+      "explain": "Noto'g'ri: muzning solishtirma erish issiqligi 334 kJ/kg (3,34·10^5 J/kg).",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Muz, alyuminiy, mis va temirning λ qiymatlari» ko'rsatkichiga oid NOTO'G'RI sonli ma'lumotni aniqlang:",
+      "options": [
+        "0,1 kg qo'rg'oshin 327 °C da eriganda Q = 3,9 kJ dan 6,4 kJ gacha ortib, temperatura o'zgarmaydi.",
+        "Amorf jismlar erish grafigida gorizontal maydoncha bo'lmaydi, balki ma'lum yumshash oralig'ida yumshab boradi.",
+        "Solishtirma erish issiqligi λ = Q_e/m erish temperaturasidagi 1 kg kristallni suyuqlantirish issiqligi bo'lib, J/kg da o'lchanadi.",
+        "Muzning solishtirma erish issiqligi 33,4 kJ/kg ga teng."
+      ],
+      "answer": 3,
+      "explain": "Noto'g'ri: muzning solishtirma erish issiqligi 334 kJ/kg (3,34·10^5 J/kg).",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslik ma'lumotiga ko'ra, Simob, qo'rg'oshin, qalay, oltin, po'lat, kumushning λ qiymatlarining solishtirma erish issiqligi (kJ/kg) nechaga teng?",
+      "options": [
+        "Simob 12, Qo'rg'oshin 25, Qalay 60, Oltin 64, Po'lat 84, Kumush 105 kJ/kg",
+        "Simob 130, Qo'rg'oshin 230, Qalay 390, Oltin 460, Po'lat 830, Kumush 890 kJ/kg",
+        "Simob 25, Qo'rg'oshin 105, Qalay 84, Oltin 205, Po'lat 12, Kumush 60 kJ/kg",
+        "Simob 60, Qo'rg'oshin 84, Qalay 25, Oltin 12, Po'lat 334, Kumush 205 kJ/kg"
+      ],
+      "answer": 0,
+      "explain": "114-bet jadvalida λ: simob 12, qo'rg'oshin 25, qalay 60, oltin 64, po'lat 84, kumush 105 kJ/kg berilgan.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Simob, qo'rg'oshin, qalay, oltin, po'lat, kumushning λ qiymatlari uchun solishtirma erish issiqligi (kJ/kg) — ____.",
+      "answer": [
+        "Simob 12, Qo'rg'oshin 25, Qalay 60, Oltin 64, Po'lat 84, Kumush 105 kJ/kg",
+        "12, 25, 60, 64, 84, 105"
+      ],
+      "explain": "114-bet jadvalida λ: simob 12, qo'rg'oshin 25, qalay 60, oltin 64, po'lat 84, kumush 105 kJ/kg berilgan.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "114-bet jadvalida λ: simob 12, qo'rg'oshin 25, qalay 60, oltin 64, po'lat 84, kumush 105 kJ/kg berilgan.",
+      "answer": true,
+      "explain": "114-bet jadvalida λ: simob 12, qo'rg'oshin 25, qalay 60, oltin 64, po'lat 84, kumush 105 kJ/kg berilgan.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Qo'rg'oshinning solishtirma erish issiqligi po'latnikidan katta.",
+      "answer": false,
+      "explain": "Noto'g'ri: qo'rg'oshin λ = 25 kJ/kg, po'latniki esa 84 kJ/kg.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Simob, qo'rg'oshin, qalay, oltin, po'lat, kumushning λ qiymatlari» ko'rsatkichiga oid NOTO'G'RI sonli ma'lumotni aniqlang:",
+      "options": [
+        "Erish temperaturasida m massali jismni eritish uchun Q = λm issiqlik beriladi, qotganda shuncha issiqlik ajraladi.",
+        "Qo'rg'oshinning solishtirma erish issiqligi po'latnikidan katta.",
+        "Amorf jismlar erish grafigida gorizontal maydoncha bo'lmaydi, balki ma'lum yumshash oralig'ida yumshab boradi.",
+        "Solishtirma erish issiqligi λ = Q_e/m erish temperaturasidagi 1 kg kristallni suyuqlantirish issiqligi bo'lib, J/kg da o'lchanadi."
+      ],
+      "answer": 1,
+      "explain": "Noto'g'ri: qo'rg'oshin λ = 25 kJ/kg, po'latniki esa 84 kJ/kg.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Erish va Qotish (kristallanish) o'rtasidagi umumiy belgi qaysi?",
+      "options": [
+        "Har ikkisida ham temperatura uzluksiz ko'tariladi",
+        "Har ikkisida ham issiqlik yutiladi",
+        "Har ikkisida ham gaz hosil bo'ladi",
+        "Har ikkisi ham moddaning bir xil o'zgarmas erish temperaturasida t_e sodir bo'ladi va λ kattaligi teng"
+      ],
+      "answer": 3,
+      "explain": "Erish va Qotish (kristallanish) uchun umumiy xususiyat: har ikkisi ham moddaning bir xil o'zgarmas erish temperaturasida t_e sodir bo'ladi va λ kattaligi teng.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagilardan qaysi belgi Qotish (kristallanish)dan farqli ravishda aynan Erishga xos?",
+      "options": [
+        "Solishtirma issiqlik sig'imiga bog'liq emas",
+        "Faqat amorf jismlarda kuzatiladi",
+        "Qattiq holatdan suyuq holatga o'tish bo'lib, Q = λm issiqlik yutiladi",
+        "Suyuq holatdan qattiq holatga o'tish bo'lib, Q = λm issiqlik ajralib chiqadi"
+      ],
+      "answer": 2,
+      "explain": "Erishga xos xususiyat: qattiq holatdan suyuq holatga o'tish bo'lib, Q = λm issiqlik yutiladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagilardan qaysi xususiyat Erishdan farqli ravishda Qotish (kristallanish)ga xos?",
+      "options": [
+        "Suyuq holatdan qattiq holatga o'tish bo'lib, Q = λm issiqlik ajralib chiqadi",
+        "Qattiq holatdan suyuq holatga o'tish bo'lib, Q = λm issiqlik yutiladi",
+        "Faqat amorf jismlarda kuzatiladi",
+        "Solishtirma issiqlik sig'imiga bog'liq emas"
+      ],
+      "answer": 0,
+      "explain": "Qotish (kristallanish)ga xos xususiyat: suyuq holatdan qattiq holatga o'tish bo'lib, Q = λm issiqlik ajralib chiqadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Erish» va «Qotish (kristallanish)» juftligiga TEGISHLI BO'LMAGAN fikr qaysi?",
+      "options": [
+        "Erish: qattiq holatdan suyuq holatga o'tish bo'lib, Q = λm issiqlik yutiladi",
+        "Har ikkisida ham temperatura uzluksiz ko'tariladi",
+        "Har ikkisi ham moddaning bir xil o'zgarmas erish temperaturasida t_e sodir bo'ladi va λ kattaligi teng",
+        "Qotish (kristallanish): suyuq holatdan qattiq holatga o'tish bo'lib, Q = λm issiqlik ajralib chiqadi"
+      ],
+      "answer": 1,
+      "explain": "Noto'g'ri fikr: «Har ikkisida ham temperatura uzluksiz ko'tariladi» ularning hech biriga mos emas.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "Erish uchun xos xususiyat: qattiq holatdan suyuq holatga o'tish bo'lib, Q = λm issiqlik yutiladi.",
+      "answer": true,
+      "explain": "Erish — qattiq holatdan suyuq holatga o'tish bo'lib, Q = λm issiqlik yutiladi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Qotish (kristallanish) uchun xos xususiyat: suyuq holatdan qattiq holatga o'tish bo'lib, Q = λm issiqlik ajralib chiqadi.",
+      "answer": true,
+      "explain": "Qotish (kristallanish) — suyuq holatdan qattiq holatga o'tish bo'lib, Q = λm issiqlik ajralib chiqadi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Qotish (kristallanish) uchun xos belgi aynan «qattiq holatdan suyuq holatga o'tish bo'lib, Q = λm issiqlik yutiladi» hisoblanadi.",
+      "answer": false,
+      "explain": "Noto'g'ri: bu xususiyat Erishga xos, Qotish (kristallanish)ga esa «suyuq holatdan qattiq holatga o'tish bo'lib, Q = λm issiqlik ajralib chiqadi» xos.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "115-bet namuna. 20 °C li 4 kg suvga 0 °C li qancha muz solinsa, barcha muz erigach suv harorati 0 °C bo'lib qoladi (c = 4200, λ = 336 kJ/kg)?",
+      "options": [
+        "0,5 kg",
+        "4 kg",
+        "1 kg",
+        "2 kg"
+      ],
+      "answer": 2,
+      "explain": "c m_1 Δt = λ m_2 => 4200·4·20 = 336000 · m_2 => m_2 = 1 kg (115-bet namuna).",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "22-mashq (1). 0 °C dagi 3 kg muzni to'liq eritish uchun qancha issiqlik kerak (λ = 336 kJ/kg)?",
+      "options": [
+        "504 kJ",
+        "2016 kJ",
+        "336 kJ",
+        "1008 kJ"
+      ],
+      "answer": 3,
+      "explain": "Q = λ m = 336 · 3 = 1008 kJ (22-mashq, 1-masala, 169-bet).",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "22-mashq (2). 56 kJ issiqlik berilganda 0 °C dagi necha kilogramm muz eriydi?",
+      "options": [
+        "≈ 0,85 kg",
+        "≈ 1,7 kg",
+        "≈ 0,5 kg",
+        "≈ 0,17 kg"
+      ],
+      "answer": 3,
+      "explain": "m = Q/λ = 56 / 334 ≈ 0,17 kg (22-mashq, 2-masala).",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "22-mashq (3). 0 °C dagi 0,5 kg muzni eritish uchun qancha issiqlik sarflanadi (λ = 334 kJ/kg)?",
+      "options": [
+        "83,5 kJ",
+        "167 kJ",
+        "500 kJ",
+        "334 kJ"
+      ],
+      "answer": 1,
+      "explain": "Q = λm = 334 · 0,5 = 167 kJ (22-mashq, 3-masala, 169-bet).",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "22-mashq (4). Erish temperaturasida 5 kg massali detalni eritish uchun 420 kJ issiqlik sarflandi. Detal qaysi moddadan yasalgan?",
+      "options": [
+        "Po'latdan (λ = 84 kJ/kg)",
+        "Alyuminiydan (385 kJ/kg)",
+        "Qo'rg'oshindan (25 kJ/kg)",
+        "Misdan (205 kJ/kg)"
+      ],
+      "answer": 0,
+      "explain": "λ = 420 / 5 = 84 kJ/kg — po'latga mos keladi (22-mashq, 4-masala).",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "22-mashq (5). 22-mashq 5-masala javobiga ko'ra erigan muz massasi nechaga teng?",
+      "options": [
+        "0,5 kg",
+        "5 kg",
+        "1,25 kg",
+        "2,5 kg"
+      ],
+      "answer": 2,
+      "explain": "Darslik 169-bet 22-mashq 5-masala javobi: m = 1,25 kg.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "22-mashq (6). 200 kg temir parchasini 39 °C dan erish temperaturasigacha qizdirib to'liq eritish uchun qancha issiqlik kerak?",
+      "options": [
+        "≈ 150 MJ",
+        "≈ 75 MJ",
+        "≈ 53 MJ",
+        "≈ 15 MJ"
+      ],
+      "answer": 1,
+      "explain": "Darslik 169-bet 22-mashq 6-masala javobi: Q ≈ 75 MJ.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "IV bob test (11). Kristall jism erish jarayonida uning temperaturasi qanday o'zgaradi?",
+      "options": [
+        "kamayadi",
+        "ortadi",
+        "o'zgarmaydi",
+        "avval kamayib keyin ortadi"
+      ],
+      "answer": 2,
+      "explain": "Kristall erib tugagunicha t_e o'zgarmaydi (IV bob 11-test, C).",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "IV bob test (12). Qattiq jism erish jarayonida issiqlik qanday ta'sirlanadi?",
+      "options": [
+        "ajraladi",
+        "o'zgarmaydi",
+        "nolga tushadi",
+        "yutiladi"
+      ],
+      "answer": 3,
+      "explain": "Erish vaqtida kristall panjarani buzish uchun issiqlik yutiladi (IV bob 12-test, A).",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "IV bob test (13). Suyuqlik qotish (kristallanish) jarayonida issiqlik...",
+      "options": [
+        "ajraladi",
+        "yutiladi",
+        "nolga teng bo'ladi",
+        "issiqlik almashmaydi"
+      ],
+      "answer": 0,
+      "explain": "Qotishda modda atrof-muhitga λm miqdorda issiqlik ajratadi (IV bob 13-test, B).",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "IV bob test (14). Muz 0 °C da erib 0 °C li suvga aylanganda uning ichki energiyasi qanday o'zgaradi?",
+      "options": [
+        "nolga teng bo'ladi",
+        "o'zgarmaydi",
+        "kamayadi",
+        "ortadi"
+      ],
+      "answer": 3,
+      "explain": "Eriyotgan muz issiqlik yutgani uchun suvning ichki energiyasi λm ga ortadi (IV bob 14-test, B).",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "IV bob test (15). Solishtirma erish issiqligi λ ning SI birligi qaysi?",
+      "options": [
+        "J/K",
+        "N/m",
+        "J/kg",
+        "J/(kg·K)"
+      ],
+      "answer": 2,
+      "explain": "λ = Q/m => J/kg (IV bob 15-test, A).",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "IV bob test (16). 170-betdagi IV bob 16-test javobi nechaga teng?",
+      "options": [
+        "39 kJ",
+        "78 kJ",
+        "38,5 kJ",
+        "19,5 kJ"
+      ],
+      "answer": 0,
+      "explain": "Darslik 170-bet IV bob 16-test javobi: A = 39 kJ.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «Erish» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "Eng qiyin eriydigan metall (3410 °C)",
+        "Qattiq jismning suyuq holatga o'tishi",
+        "Suyuqlikning issiqlik chiqarib kristallanishi",
+        "Eng past erish nuqtali metall (-39 °C)"
+      ],
+      "answer": 1,
+      "explain": "Erish — qattiq jismning suyuq holatga o'tishi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«Qattiq jismning suyuq holatga o'tishi» izohi qaysi fizik atama yoki kattalikka tegishli?",
+      "options": [
+        "Volfram",
+        "Simob",
+        "Erish",
+        "Qotish"
+      ],
+      "answer": 2,
+      "explain": "Erish — qattiq jismning suyuq holatga o'tishi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Erish» — qattiq jismning suyuq holatga o'tishi.",
+      "answer": true,
+      "explain": "Erish — qattiq jismning suyuq holatga o'tishi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «Qotish» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "Eng past erish nuqtali metall (-39 °C)",
+        "Qattiq jismning suyuq holatga o'tishi",
+        "Eng qiyin eriydigan metall (3410 °C)",
+        "Suyuqlikning issiqlik chiqarib kristallanishi"
+      ],
+      "answer": 3,
+      "explain": "Qotish — suyuqlikning issiqlik chiqarib kristallanishi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«Suyuqlikning issiqlik chiqarib kristallanishi» izohi qaysi fizik atama yoki kattalikka tegishli?",
+      "options": [
+        "Qotish",
+        "Simob",
+        "Volfram",
+        "Erish"
+      ],
+      "answer": 0,
+      "explain": "Qotish — suyuqlikning issiqlik chiqarib kristallanishi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Qotish» — suyuqlikning issiqlik chiqarib kristallanishi.",
+      "answer": true,
+      "explain": "Qotish — suyuqlikning issiqlik chiqarib kristallanishi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «Volfram» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "Suyuqlikning issiqlik chiqarib kristallanishi",
+        "Eng qiyin eriydigan metall (3410 °C)",
+        "Eng past erish nuqtali metall (-39 °C)",
+        "Qattiq jismning suyuq holatga o'tishi"
+      ],
+      "answer": 1,
+      "explain": "Volfram — eng qiyin eriydigan metall (3410 °C).",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«Eng qiyin eriydigan metall (3410 °C)» izohi qaysi fizik atama yoki kattalikka tegishli?",
+      "options": [
+        "Qotish",
+        "Simob",
+        "Erish",
+        "Volfram"
+      ],
+      "answer": 3,
+      "explain": "Volfram — eng qiyin eriydigan metall (3410 °C).",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Volfram» — eng qiyin eriydigan metall (3410 °C).",
+      "answer": true,
+      "explain": "Volfram — eng qiyin eriydigan metall (3410 °C).",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«Eng past erish nuqtali metall (-39 °C)» izohi qaysi fizik atama yoki kattalikka tegishli?",
+      "options": [
+        "Qotish",
+        "Simob",
+        "Volfram",
+        "Erish"
+      ],
+      "answer": 1,
+      "explain": "Simob — eng past erish nuqtali metall (-39 °C).",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Simob» — eng past erish nuqtali metall (-39 °C).",
+      "answer": true,
+      "explain": "Simob — eng past erish nuqtali metall (-39 °C).",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «Qalay» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "Suyuqlikning issiqlik chiqarib kristallanishi",
+        "Eng qiyin eriydigan metall (3410 °C)",
+        "232 °C da eriydigan yumshoq metall",
+        "Qattiq jismning suyuq holatga o'tishi"
+      ],
+      "answer": 2,
+      "explain": "Qalay — 232 °C da eriydigan yumshoq metall.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«232 °C da eriydigan yumshoq metall» izohi qaysi fizik atama yoki kattalikka tegishli?",
+      "options": [
+        "Qalay",
+        "Erish",
+        "Volfram",
+        "Qotish"
+      ],
+      "answer": 0,
+      "explain": "Qalay — 232 °C da eriydigan yumshoq metall.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Qalay» — 232 °C da eriydigan yumshoq metall.",
+      "answer": true,
+      "explain": "Qalay — 232 °C da eriydigan yumshoq metall.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «Oltin» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "Qattiq jismning suyuq holatga o'tishi",
+        "1064 °C da eriydigan qimmatbaho metall",
+        "Eng qiyin eriydigan metall (3410 °C)",
+        "Suyuqlikning issiqlik chiqarib kristallanishi"
+      ],
+      "answer": 1,
+      "explain": "Oltin — 1064 °C da eriydigan qimmatbaho metall.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«1064 °C da eriydigan qimmatbaho metall» izohi qaysi fizik atama yoki kattalikka tegishli?",
+      "options": [
+        "Oltin",
+        "Erish",
+        "Qotish",
+        "Volfram"
+      ],
+      "answer": 0,
+      "explain": "Oltin — 1064 °C da eriydigan qimmatbaho metall.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Oltin» — 1064 °C da eriydigan qimmatbaho metall.",
+      "answer": true,
+      "explain": "Oltin — 1064 °C da eriydigan qimmatbaho metall.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«1539 °C da eriydigan metall» izohi qaysi fizik atama yoki kattalikka tegishli?",
+      "options": [
+        "Erish",
+        "Qotish",
+        "Temir",
+        "Volfram"
+      ],
+      "answer": 2,
+      "explain": "Temir — 1539 °C da eriydigan metall.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Temir» — 1539 °C da eriydigan metall.",
+      "answer": true,
+      "explain": "Temir — 1539 °C da eriydigan metall.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «Muz» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "Suyuqlikning issiqlik chiqarib kristallanishi",
+        "Qattiq jismning suyuq holatga o'tishi",
+        "Eng qiyin eriydigan metall (3410 °C)",
+        "0 °C da eriydigan, λ = 334 kJ/kg modda"
+      ],
+      "answer": 3,
+      "explain": "Muz — 0 °C da eriydigan, λ = 334 kJ/kg modda.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«0 °C da eriydigan, λ = 334 kJ/kg modda» izohi qaysi fizik atama yoki kattalikka tegishli?",
+      "options": [
+        "Volfram",
+        "Qotish",
+        "Muz",
+        "Erish"
+      ],
+      "answer": 2,
+      "explain": "Muz — 0 °C da eriydigan, λ = 334 kJ/kg modda.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Muz» — 0 °C da eriydigan, λ = 334 kJ/kg modda.",
+      "answer": true,
+      "explain": "Muz — 0 °C da eriydigan, λ = 334 kJ/kg modda.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «Choyan» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "Eng qiyin eriydigan metall (3410 °C)",
+        "Erish temperaturasi 1220 °C bo'lgan qotishma",
+        "Suyuqlikning issiqlik chiqarib kristallanishi",
+        "Qattiq jismning suyuq holatga o'tishi"
+      ],
+      "answer": 1,
+      "explain": "Choyan — erish temperaturasi 1220 °C bo'lgan qotishma.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«Erish temperaturasi 1220 °C bo'lgan qotishma» izohi qaysi fizik atama yoki kattalikka tegishli?",
+      "options": [
+        "Erish",
+        "Volfram",
+        "Qotish",
+        "Choyan"
+      ],
+      "answer": 3,
+      "explain": "Choyan — erish temperaturasi 1220 °C bo'lgan qotishma.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Choyan» — erish temperaturasi 1220 °C bo'lgan qotishma.",
+      "answer": true,
+      "explain": "Choyan — erish temperaturasi 1220 °C bo'lgan qotishma.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«Erish temperaturasi 1769 °C bo'lgan metall» izohi qaysi fizik atama yoki kattalikka tegishli?",
+      "options": [
+        "Platina",
+        "Qotish",
+        "Volfram",
+        "Erish"
+      ],
+      "answer": 0,
+      "explain": "Platina — erish temperaturasi 1769 °C bo'lgan metall.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Platina» — erish temperaturasi 1769 °C bo'lgan metall.",
+      "answer": true,
+      "explain": "Platina — erish temperaturasi 1769 °C bo'lgan metall.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «Rux» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "Suyuqlikning issiqlik chiqarib kristallanishi",
+        "Qattiq jismning suyuq holatga o'tishi",
+        "Erish temperaturasi 420 °C bo'lgan metall",
+        "Eng qiyin eriydigan metall (3410 °C)"
+      ],
+      "answer": 2,
+      "explain": "Rux — erish temperaturasi 420 °C bo'lgan metall.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«Erish temperaturasi 420 °C bo'lgan metall» izohi qaysi fizik atama yoki kattalikka tegishli?",
+      "options": [
+        "Qotish",
+        "Erish",
+        "Volfram",
+        "Rux"
+      ],
+      "answer": 3,
+      "explain": "Rux — erish temperaturasi 420 °C bo'lgan metall.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Rux» — erish temperaturasi 420 °C bo'lgan metall.",
+      "answer": true,
+      "explain": "Rux — erish temperaturasi 420 °C bo'lgan metall.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Qotish (kristallanish) jarayoni», «Erishda energiya sarfi va temperatura doimiyligi» yoki «Qo'rg'oshinning qizish va erish grafigi»ga emas, balki «Erish jarayoni»ga tegishli?",
+      "options": [
+        "Moddaning qattiq holatdan suyuq holatga o'tishi; kristall jismlar qat'iy o'zgarmas erish temperaturasida t_e issiqlik yutib eriydi",
+        "Erish paytida berilgan issiqlik molekulalar tezligini emas, balki kristall panjarani buzishga (zarralar potensial energiyasini oshirishga) sarflanadi",
+        "Moddaning suyuq holatdan qattiq holatga o'tishi; har bir kristall modda aynan erish temperaturasida Q = λm issiqlik chiqarib qotadi",
+        "0,1 kg qo'rg'oshin 27 °C dan 327 °C (600 K) gacha qizib (3,9 kJ), keyin o'zgarmas 327 °C da to'liq eriydi (3,9 -> 6,4 kJ, A–B gorizontal qism); sovishda grafik ustma-ust tushadi"
+      ],
+      "answer": 0,
+      "explain": "Erish moddaning qattiq holatdan suyuq holatga o'tishi bo'lib, kristallar uchun qat'iy erish temperaturasida yuz beradi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Qattiq jismlarning erishi va kristallanishi, solishtirma erish issiqligi» mavzusida qaysi tushuncha «moddaning qattiq holatdan suyuq holatga o'tishi; kristall jismlar qat'iy o'zgarmas erish temperaturasida t_e issiqlik yutib eriydi» mazmunini ifodalaydi?",
+      "options": [
+        "Qotish (kristallanish) jarayoni",
+        "Erish jarayoni",
+        "Qo'rg'oshinning qizish va erish grafigi",
+        "Erishda energiya sarfi va temperatura doimiyligi"
+      ],
+      "answer": 1,
+      "explain": "Erish moddaning qattiq holatdan suyuq holatga o'tishi bo'lib, kristallar uchun qat'iy erish temperaturasida yuz beradi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Erishda energiya sarfi va temperatura doimiyligi», «Qo'rg'oshinning qizish va erish grafigi» yoki «Amorf jismning erish grafigi (54-rasm)»ga emas, balki «Qotish (kristallanish) jarayoni»ga tegishli?",
+      "options": [
+        "Erish paytida berilgan issiqlik molekulalar tezligini emas, balki kristall panjarani buzishga (zarralar potensial energiyasini oshirishga) sarflanadi",
+        "Amorf jismlarda gorizontal temperatura maydonchasi yo'q: isitilganda yumshash harorat oralig'ida temperatura uzluksiz ko'tarilib suyuqlanadi",
+        "0,1 kg qo'rg'oshin 27 °C dan 327 °C (600 K) gacha qizib (3,9 kJ), keyin o'zgarmas 327 °C da to'liq eriydi (3,9 -> 6,4 kJ, A–B gorizontal qism); sovishda grafik ustma-ust tushadi",
+        "Moddaning suyuq holatdan qattiq holatga o'tishi; har bir kristall modda aynan erish temperaturasida Q = λm issiqlik chiqarib qotadi"
+      ],
+      "answer": 3,
+      "explain": "Kristallanish suyuq moddaning erish temperaturasida issiqlik chiqarib qattiq holatga o'tishidir.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Qattiq jismlarning erishi va kristallanishi, solishtirma erish issiqligi» mavzusida qaysi tushuncha «moddaning suyuq holatdan qattiq holatga o'tishi; har bir kristall modda aynan erish temperaturasida Q = λm issiqlik chiqarib qotadi» mazmunini ifodalaydi?",
+      "options": [
+        "Erishda energiya sarfi va temperatura doimiyligi",
+        "Qotish (kristallanish) jarayoni",
+        "Qo'rg'oshinning qizish va erish grafigi",
+        "Amorf jismning erish grafigi (54-rasm)"
+      ],
+      "answer": 1,
+      "explain": "Kristallanish suyuq moddaning erish temperaturasida issiqlik chiqarib qattiq holatga o'tishidir.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Qo'rg'oshinning qizish va erish grafigi», «Amorf jismning erish grafigi (54-rasm)» yoki «Solishtirma erish issiqligi (λ)»ga emas, balki «Erishda energiya sarfi va temperatura doimiyligi»ga tegishli?",
+      "options": [
+        "Amorf jismlarda gorizontal temperatura maydonchasi yo'q: isitilganda yumshash harorat oralig'ida temperatura uzluksiz ko'tarilib suyuqlanadi",
+        "0,1 kg qo'rg'oshin 27 °C dan 327 °C (600 K) gacha qizib (3,9 kJ), keyin o'zgarmas 327 °C da to'liq eriydi (3,9 -> 6,4 kJ, A–B gorizontal qism); sovishda grafik ustma-ust tushadi",
+        "Erish paytida berilgan issiqlik molekulalar tezligini emas, balki kristall panjarani buzishga (zarralar potensial energiyasini oshirishga) sarflanadi",
+        "Erish temperaturasida olingan 1 kg kristall moddani suyuq holatga o'tkazish uchun zarur bo'lgan issiqlik miqdori: λ = Q_e / m, SI birligi J/kg"
+      ],
+      "answer": 2,
+      "explain": "Erishda berilgan issiqlik kristall panjarani buzib zarralar potensial energiyasini oshirishga ketadi, shuning uchun T o'zgarmaydi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Qattiq jismlarning erishi va kristallanishi, solishtirma erish issiqligi» mavzusida qaysi tushuncha «erish paytida berilgan issiqlik molekulalar tezligini emas, balki kristall panjarani buzishga (zarralar potensial energiyasini oshirishga) sarflanadi» mazmunini ifodalaydi?",
+      "options": [
+        "Erishda energiya sarfi va temperatura doimiyligi",
+        "Qo'rg'oshinning qizish va erish grafigi",
+        "Amorf jismning erish grafigi (54-rasm)",
+        "Solishtirma erish issiqligi (λ)"
+      ],
+      "answer": 0,
+      "explain": "Erishda berilgan issiqlik kristall panjarani buzib zarralar potensial energiyasini oshirishga ketadi, shuning uchun T o'zgarmaydi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Amorf jismning erish grafigi (54-rasm)», «Solishtirma erish issiqligi (λ)» yoki «Erish va qotishdagi issiqlik miqdori formulasi»ga emas, balki «Qo'rg'oshinning qizish va erish grafigi»ga tegishli?",
+      "options": [
+        "Erish temperaturasida olingan 1 kg kristall moddani suyuq holatga o'tkazish uchun zarur bo'lgan issiqlik miqdori: λ = Q_e / m, SI birligi J/kg",
+        "Erish temperaturasidagi m massali modda eriganda Q = λm issiqlik yutadi, qotganda esa Q = -λm issiqlik ajratadi",
+        "0,1 kg qo'rg'oshin 27 °C dan 327 °C (600 K) gacha qizib (3,9 kJ), keyin o'zgarmas 327 °C da to'liq eriydi (3,9 -> 6,4 kJ, A–B gorizontal qism); sovishda grafik ustma-ust tushadi",
+        "Amorf jismlarda gorizontal temperatura maydonchasi yo'q: isitilganda yumshash harorat oralig'ida temperatura uzluksiz ko'tarilib suyuqlanadi"
+      ],
+      "answer": 2,
+      "explain": "0,1 kg qo'rg'oshin 327 °C da eriganda Q = 3,9 kJ dan 6,4 kJ gacha ortib, temperatura o'zgarmaydi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Qattiq jismlarning erishi va kristallanishi, solishtirma erish issiqligi» mavzusida qaysi tushuncha «0,1 kg qo'rg'oshin 27 °C dan 327 °C (600 K) gacha qizib (3,9 kJ), keyin o'zgarmas 327 °C da to'liq eriydi (3,9 -> 6,4 kJ, A–B gorizontal qism); sovishda grafik ustma-ust tushadi» mazmunini ifodalaydi?",
+      "options": [
+        "Amorf jismning erish grafigi (54-rasm)",
+        "Qo'rg'oshinning qizish va erish grafigi",
+        "Erish va qotishdagi issiqlik miqdori formulasi",
+        "Solishtirma erish issiqligi (λ)"
+      ],
+      "answer": 1,
+      "explain": "0,1 kg qo'rg'oshin 327 °C da eriganda Q = 3,9 kJ dan 6,4 kJ gacha ortib, temperatura o'zgarmaydi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Solishtirma erish issiqligi (λ)», «Erish va qotishdagi issiqlik miqdori formulasi» yoki «Muzdan po'lat idishda metall eritish sharti»ga emas, balki «Amorf jismning erish grafigi (54-rasm)»ga tegishli?",
+      "options": [
+        "Amorf jismlarda gorizontal temperatura maydonchasi yo'q: isitilganda yumshash harorat oralig'ida temperatura uzluksiz ko'tarilib suyuqlanadi",
+        "Erish temperaturasidagi m massali modda eriganda Q = λm issiqlik yutadi, qotganda esa Q = -λm issiqlik ajratadi",
+        "Erish temperaturasida olingan 1 kg kristall moddani suyuq holatga o'tkazish uchun zarur bo'lgan issiqlik miqdori: λ = Q_e / m, SI birligi J/kg",
+        "Po'lat idishda volframdan (3410 °C) tashqari qalay, qo'rg'oshin va alyuminiyni eritish mumkin, ammo po'lat (1539 °C) idishda volfram erimaydi, chunki idishning o'zi oldin erib ketadi"
+      ],
+      "answer": 0,
+      "explain": "Amorf jismlar erish grafigida gorizontal maydoncha bo'lmaydi, balki ma'lum yumshash oralig'ida yumshab boradi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Qattiq jismlarning erishi va kristallanishi, solishtirma erish issiqligi» mavzusida qaysi tushuncha «amorf jismlarda gorizontal temperatura maydonchasi yo'q: isitilganda yumshash harorat oralig'ida temperatura uzluksiz ko'tarilib suyuqlanadi» mazmunini ifodalaydi?",
+      "options": [
+        "Solishtirma erish issiqligi (λ)",
+        "Erish va qotishdagi issiqlik miqdori formulasi",
+        "Muzdan po'lat idishda metall eritish sharti",
+        "Amorf jismning erish grafigi (54-rasm)"
+      ],
+      "answer": 3,
+      "explain": "Amorf jismlar erish grafigida gorizontal maydoncha bo'lmaydi, balki ma'lum yumshash oralig'ida yumshab boradi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Erish va qotishdagi issiqlik miqdori formulasi», «Muzdan po'lat idishda metall eritish sharti» yoki «Cho'g'lanma lampa tolasi uchun volfram tanlanishi»ga emas, balki «Solishtirma erish issiqligi (λ)»ga tegishli?",
+      "options": [
+        "Erish temperaturasidagi m massali modda eriganda Q = λm issiqlik yutadi, qotganda esa Q = -λm issiqlik ajratadi",
+        "Po'lat idishda volframdan (3410 °C) tashqari qalay, qo'rg'oshin va alyuminiyni eritish mumkin, ammo po'lat (1539 °C) idishda volfram erimaydi, chunki idishning o'zi oldin erib ketadi",
+        "Erish temperaturasida olingan 1 kg kristall moddani suyuq holatga o'tkazish uchun zarur bo'lgan issiqlik miqdori: λ = Q_e / m, SI birligi J/kg",
+        "Cho'g'lanma elektr lampasining qizdirish tolasi eng qiyin eriydigan metall — volframdan (t_e = 3410 °C) tayyorlanadi"
+      ],
+      "answer": 2,
+      "explain": "Solishtirma erish issiqligi λ = Q_e/m erish temperaturasidagi 1 kg kristallni suyuqlantirish issiqligi bo'lib, J/kg da o'lchanadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Qattiq jismlarning erishi va kristallanishi, solishtirma erish issiqligi» mavzusida qaysi tushuncha «erish temperaturasida olingan 1 kg kristall moddani suyuq holatga o'tkazish uchun zarur bo'lgan issiqlik miqdori: λ = Q_e / m, SI birligi J/kg» mazmunini ifodalaydi?",
+      "options": [
+        "Erish va qotishdagi issiqlik miqdori formulasi",
+        "Cho'g'lanma lampa tolasi uchun volfram tanlanishi",
+        "Muzdan po'lat idishda metall eritish sharti",
+        "Solishtirma erish issiqligi (λ)"
+      ],
+      "answer": 3,
+      "explain": "Solishtirma erish issiqligi λ = Q_e/m erish temperaturasidagi 1 kg kristallni suyuqlantirish issiqligi bo'lib, J/kg da o'lchanadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Muzdan po'lat idishda metall eritish sharti», «Cho'g'lanma lampa tolasi uchun volfram tanlanishi» yoki «Erishda jismni avval qizdirish va keyin eritish»ga emas, balki «Erish va qotishdagi issiqlik miqdori formulasi»ga tegishli?",
+      "options": [
+        "Erish temperaturasidagi m massali modda eriganda Q = λm issiqlik yutadi, qotganda esa Q = -λm issiqlik ajratadi",
+        "Erish temperaturasidan past (t < t_e) qattiq jismni eritish uchun jami Q = c m (t_e - t) + λ m issiqlik sarflanadi",
+        "Cho'g'lanma elektr lampasining qizdirish tolasi eng qiyin eriydigan metall — volframdan (t_e = 3410 °C) tayyorlanadi",
+        "Po'lat idishda volframdan (3410 °C) tashqari qalay, qo'rg'oshin va alyuminiyni eritish mumkin, ammo po'lat (1539 °C) idishda volfram erimaydi, chunki idishning o'zi oldin erib ketadi"
+      ],
+      "answer": 0,
+      "explain": "Erish temperaturasida m massali jismni eritish uchun Q = λm issiqlik beriladi, qotganda shuncha issiqlik ajraladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Qattiq jismlarning erishi va kristallanishi, solishtirma erish issiqligi» mavzusida qaysi tushuncha «erish temperaturasidagi m massali modda eriganda Q = λm issiqlik yutadi, qotganda esa Q = -λm issiqlik ajratadi» mazmunini ifodalaydi?",
+      "options": [
+        "Erishda jismni avval qizdirish va keyin eritish",
+        "Erish va qotishdagi issiqlik miqdori formulasi",
+        "Cho'g'lanma lampa tolasi uchun volfram tanlanishi",
+        "Muzdan po'lat idishda metall eritish sharti"
+      ],
+      "answer": 1,
+      "explain": "Erish temperaturasida m massali jismni eritish uchun Q = λm issiqlik beriladi, qotganda shuncha issiqlik ajraladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Cho'g'lanma lampa tolasi uchun volfram tanlanishi», «Erishda jismni avval qizdirish va keyin eritish» yoki «Qishloq xo'jaligida muzlashdan himoyalanish»ga emas, balki «Muzdan po'lat idishda metall eritish sharti»ga tegishli?",
+      "options": [
+        "Cho'g'lanma elektr lampasining qizdirish tolasi eng qiyin eriydigan metall — volframdan (t_e = 3410 °C) tayyorlanadi",
+        "Erish temperaturasidan past (t < t_e) qattiq jismni eritish uchun jami Q = c m (t_e - t) + λ m issiqlik sarflanadi",
+        "Po'lat idishda volframdan (3410 °C) tashqari qalay, qo'rg'oshin va alyuminiyni eritish mumkin, ammo po'lat (1539 °C) idishda volfram erimaydi, chunki idishning o'zi oldin erib ketadi",
+        "Kuzgi sovuqlarda meva bog'larini sug'orish yoki suv purkashda suv muzlaganda atrofga Q = λm issiqlik ajratib, daraxtlarni qattiq sovib ketishdan saqlaydi"
+      ],
+      "answer": 2,
+      "explain": "Biror metallni eritish uchun tigel (idish) materialining erish temperaturasi undan yuqori bo'lishi shart.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Qattiq jismlarning erishi va kristallanishi, solishtirma erish issiqligi» mavzusida qaysi tushuncha «po'lat idishda volframdan (3410 °C) tashqari qalay, qo'rg'oshin va alyuminiyni eritish mumkin, ammo po'lat (1539 °C) idishda volfram erimaydi, chunki idishning o'zi oldin erib ketadi» mazmunini ifodalaydi?",
+      "options": [
+        "Muzdan po'lat idishda metall eritish sharti",
+        "Erishda jismni avval qizdirish va keyin eritish",
+        "Cho'g'lanma lampa tolasi uchun volfram tanlanishi",
+        "Qishloq xo'jaligida muzlashdan himoyalanish"
+      ],
+      "answer": 0,
+      "explain": "Biror metallni eritish uchun tigel (idish) materialining erish temperaturasi undan yuqori bo'lishi shart.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Erishda jismni avval qizdirish va keyin eritish», «Qishloq xo'jaligida muzlashdan himoyalanish» yoki «Sovuq o'lkalarda termometr suyuqligi»ga emas, balki «Cho'g'lanma lampa tolasi uchun volfram tanlanishi»ga tegishli?",
+      "options": [
+        "Kuzgi sovuqlarda meva bog'larini sug'orish yoki suv purkashda suv muzlaganda atrofga Q = λm issiqlik ajratib, daraxtlarni qattiq sovib ketishdan saqlaydi",
+        "Simob -39 °C da qotib qolgani uchun juda sovuq Arktika va Antarktida sharoitida spirtli (qotishi -114 °C) termometrlardan foydalaniladi",
+        "Erish temperaturasidan past (t < t_e) qattiq jismni eritish uchun jami Q = c m (t_e - t) + λ m issiqlik sarflanadi",
+        "Cho'g'lanma elektr lampasining qizdirish tolasi eng qiyin eriydigan metall — volframdan (t_e = 3410 °C) tayyorlanadi"
+      ],
+      "answer": 3,
+      "explain": "Cho'g'lanma lampalarda juda yuqori haroratda erimasligi uchun volfram (3410 °C) tolasidan foydalaniladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Qattiq jismlarning erishi va kristallanishi, solishtirma erish issiqligi» mavzusida qaysi tushuncha «cho'g'lanma elektr lampasining qizdirish tolasi eng qiyin eriydigan metall — volframdan (t_e = 3410 °C) tayyorlanadi» mazmunini ifodalaydi?",
+      "options": [
+        "Sovuq o'lkalarda termometr suyuqligi",
+        "Cho'g'lanma lampa tolasi uchun volfram tanlanishi",
+        "Qishloq xo'jaligida muzlashdan himoyalanish",
+        "Erishda jismni avval qizdirish va keyin eritish"
+      ],
+      "answer": 1,
+      "explain": "Cho'g'lanma lampalarda juda yuqori haroratda erimasligi uchun volfram (3410 °C) tolasidan foydalaniladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Qishloq xo'jaligida muzlashdan himoyalanish», «Sovuq o'lkalarda termometr suyuqligi» yoki «Suv va muzning zichlik xususiyati (qotishda)»ga emas, balki «Erishda jismni avval qizdirish va keyin eritish»ga tegishli?",
+      "options": [
+        "Erish temperaturasidan past (t < t_e) qattiq jismni eritish uchun jami Q = c m (t_e - t) + λ m issiqlik sarflanadi",
+        "Kuzgi sovuqlarda meva bog'larini sug'orish yoki suv purkashda suv muzlaganda atrofga Q = λm issiqlik ajratib, daraxtlarni qattiq sovib ketishdan saqlaydi",
+        "Simob -39 °C da qotib qolgani uchun juda sovuq Arktika va Antarktida sharoitida spirtli (qotishi -114 °C) termometrlardan foydalaniladi",
+        "Ko'pchilik metallar qotganda hajmi kichrayadi, ammo suv (va cho'yan, vismut) muzlaganda hajmi kengayadi — shu bois muz suvda suzadi"
+      ],
+      "answer": 0,
+      "explain": "Erish temperaturasidan sovuqroq jismni to'liq eritish uchun jami Q = cm(t_e - t) + λm issiqlik beriladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Qattiq jismlarning erishi va kristallanishi, solishtirma erish issiqligi» mavzusida qaysi tushuncha «erish temperaturasidan past (t < t_e) qattiq jismni eritish uchun jami Q = c m (t_e - t) + λ m issiqlik sarflanadi» mazmunini ifodalaydi?",
+      "options": [
+        "Sovuq o'lkalarda termometr suyuqligi",
+        "Qishloq xo'jaligida muzlashdan himoyalanish",
+        "Erishda jismni avval qizdirish va keyin eritish",
+        "Suv va muzning zichlik xususiyati (qotishda)"
+      ],
+      "answer": 2,
+      "explain": "Erish temperaturasidan sovuqroq jismni to'liq eritish uchun jami Q = cm(t_e - t) + λm issiqlik beriladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Sovuq o'lkalarda termometr suyuqligi», «Suv va muzning zichlik xususiyati (qotishda)» yoki «Amorf jismlar va smolaning sovishi»ga emas, balki «Qishloq xo'jaligida muzlashdan himoyalanish»ga tegishli?",
+      "options": [
+        "Simob -39 °C da qotib qolgani uchun juda sovuq Arktika va Antarktida sharoitida spirtli (qotishi -114 °C) termometrlardan foydalaniladi",
+        "Kuzgi sovuqlarda meva bog'larini sug'orish yoki suv purkashda suv muzlaganda atrofga Q = λm issiqlik ajratib, daraxtlarni qattiq sovib ketishdan saqlaydi",
+        "Ko'pchilik metallar qotganda hajmi kichrayadi, ammo suv (va cho'yan, vismut) muzlaganda hajmi kengayadi — shu bois muz suvda suzadi",
+        "Amorf moddalar (smola, shisha, plastmassa) qizdirilganda sekin-asta yumshab suyuqlanadi va soviganda ham ma'lum temperatura oralig'ida asta-sekin qotadi"
+      ],
+      "answer": 1,
+      "explain": "Suv muzlayotganda katta solishtirma issiqlik (334 kJ/kg) ajratgani uchun bog'larni sovuq urishidan saqlashda qo'llaniladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Qattiq jismlarning erishi va kristallanishi, solishtirma erish issiqligi» mavzusida qaysi tushuncha «kuzgi sovuqlarda meva bog'larini sug'orish yoki suv purkashda suv muzlaganda atrofga Q = λm issiqlik ajratib, daraxtlarni qattiq sovib ketishdan saqlaydi» mazmunini ifodalaydi?",
+      "options": [
+        "Amorf jismlar va smolaning sovishi",
+        "Sovuq o'lkalarda termometr suyuqligi",
+        "Suv va muzning zichlik xususiyati (qotishda)",
+        "Qishloq xo'jaligida muzlashdan himoyalanish"
+      ],
+      "answer": 3,
+      "explain": "Suv muzlayotganda katta solishtirma issiqlik (334 kJ/kg) ajratgani uchun bog'larni sovuq urishidan saqlashda qo'llaniladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Suv va muzning zichlik xususiyati (qotishda)», «Amorf jismlar va smolaning sovishi» yoki «Erish jarayoni»ga emas, balki «Sovuq o'lkalarda termometr suyuqligi»ga tegishli?",
+      "options": [
+        "Amorf moddalar (smola, shisha, plastmassa) qizdirilganda sekin-asta yumshab suyuqlanadi va soviganda ham ma'lum temperatura oralig'ida asta-sekin qotadi",
+        "Ko'pchilik metallar qotganda hajmi kichrayadi, ammo suv (va cho'yan, vismut) muzlaganda hajmi kengayadi — shu bois muz suvda suzadi",
+        "Moddaning qattiq holatdan suyuq holatga o'tishi; kristall jismlar qat'iy o'zgarmas erish temperaturasida t_e issiqlik yutib eriydi",
+        "Simob -39 °C da qotib qolgani uchun juda sovuq Arktika va Antarktida sharoitida spirtli (qotishi -114 °C) termometrlardan foydalaniladi"
+      ],
+      "answer": 3,
+      "explain": "Simob -39 °C da qotishi sababli o'ta sovuq hududlarda spirtli termometrlar qo'llaniladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Qattiq jismlarning erishi va kristallanishi, solishtirma erish issiqligi» mavzusida qaysi tushuncha «simob -39 °C da qotib qolgani uchun juda sovuq Arktika va Antarktida sharoitida spirtli (qotishi -114 °C) termometrlardan foydalaniladi» mazmunini ifodalaydi?",
+      "options": [
+        "Sovuq o'lkalarda termometr suyuqligi",
+        "Suv va muzning zichlik xususiyati (qotishda)",
+        "Erish jarayoni",
+        "Amorf jismlar va smolaning sovishi"
+      ],
+      "answer": 0,
+      "explain": "Simob -39 °C da qotishi sababli o'ta sovuq hududlarda spirtli termometrlar qo'llaniladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Amorf jismlar va smolaning sovishi», «Erish jarayoni» yoki «Qotish (kristallanish) jarayoni»ga emas, balki «Suv va muzning zichlik xususiyati (qotishda)»ga tegishli?",
+      "options": [
+        "Moddaning suyuq holatdan qattiq holatga o'tishi; har bir kristall modda aynan erish temperaturasida Q = λm issiqlik chiqarib qotadi",
+        "Ko'pchilik metallar qotganda hajmi kichrayadi, ammo suv (va cho'yan, vismut) muzlaganda hajmi kengayadi — shu bois muz suvda suzadi",
+        "Amorf moddalar (smola, shisha, plastmassa) qizdirilganda sekin-asta yumshab suyuqlanadi va soviganda ham ma'lum temperatura oralig'ida asta-sekin qotadi",
+        "Moddaning qattiq holatdan suyuq holatga o'tishi; kristall jismlar qat'iy o'zgarmas erish temperaturasida t_e issiqlik yutib eriydi"
+      ],
+      "answer": 1,
+      "explain": "Suv muzga aylanganda kristall panjarasi tufayli hajmi kengayadi va zichligi suvnikidan kamroq (900 kg/m^3) bo'ladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Qattiq jismlarning erishi va kristallanishi, solishtirma erish issiqligi» mavzusida qaysi tushuncha «ko'pchilik metallar qotganda hajmi kichrayadi, ammo suv (va cho'yan, vismut) muzlaganda hajmi kengayadi — shu bois muz suvda suzadi» mazmunini ifodalaydi?",
+      "options": [
+        "Amorf jismlar va smolaning sovishi",
+        "Qotish (kristallanish) jarayoni",
+        "Suv va muzning zichlik xususiyati (qotishda)",
+        "Erish jarayoni"
+      ],
+      "answer": 2,
+      "explain": "Suv muzga aylanganda kristall panjarasi tufayli hajmi kengayadi va zichligi suvnikidan kamroq (900 kg/m^3) bo'ladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Erish jarayoni», «Qotish (kristallanish) jarayoni» yoki «Erishda energiya sarfi va temperatura doimiyligi»ga emas, balki «Amorf jismlar va smolaning sovishi»ga tegishli?",
+      "options": [
+        "Moddaning suyuq holatdan qattiq holatga o'tishi; har bir kristall modda aynan erish temperaturasida Q = λm issiqlik chiqarib qotadi",
+        "Amorf moddalar (smola, shisha, plastmassa) qizdirilganda sekin-asta yumshab suyuqlanadi va soviganda ham ma'lum temperatura oralig'ida asta-sekin qotadi",
+        "Moddaning qattiq holatdan suyuq holatga o'tishi; kristall jismlar qat'iy o'zgarmas erish temperaturasida t_e issiqlik yutib eriydi",
+        "Erish paytida berilgan issiqlik molekulalar tezligini emas, balki kristall panjarani buzishga (zarralar potensial energiyasini oshirishga) sarflanadi"
+      ],
+      "answer": 1,
+      "explain": "Amorf jismlarning erish va qotish jarayonlari aniq bitta temperaturada emas, balki yumshash oralig'ida sodir bo'ladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Qattiq jismlarning erishi va kristallanishi, solishtirma erish issiqligi» mavzusida qaysi tushuncha «amorf moddalar (smola, shisha, plastmassa) qizdirilganda sekin-asta yumshab suyuqlanadi va soviganda ham ma'lum temperatura oralig'ida asta-sekin qotadi» mazmunini ifodalaydi?",
+      "options": [
+        "Qotish (kristallanish) jarayoni",
+        "Erishda energiya sarfi va temperatura doimiyligi",
+        "Erish jarayoni",
+        "Amorf jismlar va smolaning sovishi"
+      ],
+      "answer": 3,
+      "explain": "Amorf jismlarning erish va qotish jarayonlari aniq bitta temperaturada emas, balki yumshash oralig'ida sodir bo'ladi.",
+      "difficulty": "medium"
+    }
+  ],
+  "cards": [
+    [
+      "Qattiq -> suyuq",
+      "Moddaning qattiq holatdan suyuq holatga o'tishi"
+    ],
+    [
+      "Suyuq -> qattiq",
+      "Moddaning suyuq holatdan qattiq holatga o'tishi"
+    ],
+    [
+      "Panjarani buzishga ketadi",
+      "Erish paytida berilgan issiqlik molekulalar tezligini emas"
+    ],
+    [
+      "327 °C gorizontal qism",
+      "0,1 kg qo'rg'oshin 27 °C dan 327 °C"
+    ],
+    [
+      "Yumshash oralig'i",
+      "Amorf jismlarda gorizontal temperatura maydonchasi yo'q: isitilganda"
+    ],
+    [
+      "λ = Q_e / m",
+      "Erish temperaturasida olingan 1 kg kristall moddani suyuq holatga"
+    ],
+    [
+      "Q = λ · m",
+      "Erish temperaturasidagi m massali modda eriganda Q = λm issiqlik"
+    ],
+    [
+      "Idish t_e katta bo'lishi kerak",
+      "Po'lat idishda volframdan"
+    ],
+    [
+      "Volfram (3410 °C)",
+      "Cho'g'lanma elektr lampasining qizdirish tolasi eng qiyin eriydigan"
+    ],
+    [
+      "Q = cm(t_e - t) + λm",
+      "Erish temperaturasidan past"
+    ],
+    [
+      "Muzlashda issiqlik ajraladi",
+      "Kuzgi sovuqlarda meva bog'larini sug'orish yoki suv purkashda suv"
+    ],
+    [
+      "Spirtli termometr",
+      "Simob -39 °C da qotib qolgani uchun juda sovuq Arktika va Antarktida"
+    ],
+    [
+      "Muzlaganda hajmi kengayadi",
+      "Ko'pchilik metallar qotganda hajmi kichrayadi, ammo suv"
+    ],
+    [
+      "Asta-sekin yumshash va qotish",
+      "Amorf moddalar"
+    ],
+    [
+      "Simob, muz, qalay, qo'rg'oshin erish temperaturalari",
+      "Simob -39, Muz 0, Qalay 232, Qo'rg'oshin 327 °C"
+    ],
+    [
+      "Alyuminiy, mis, temir va volfram erish temperaturalari",
+      "Alyuminiy 660, Mis 1083, Temir 1539, Volfram 3410 °C"
+    ],
+    [
+      "Rux, oltin, cho'yan, platina erish temperaturalari",
+      "Rux 420, Oltin 1064, Cho'yan 1220, Platina 1769 °C"
+    ],
+    [
+      "Muz, alyuminiy, mis va temirning λ qiymatlari",
+      "Muz 334, Alyuminiy 385, Mis 205, Temir 266 kJ/kg"
+    ],
+    [
+      "Erish",
+      "Qattiq jismning suyuq holatga o'tishi"
+    ],
+    [
+      "Qotish",
+      "Suyuqlikning issiqlik chiqarib kristallanishi"
+    ],
+    [
+      "Volfram",
+      "Eng qiyin eriydigan metall (3410 °C)"
+    ],
+    [
+      "Simob",
+      "Eng past erish nuqtali metall (-39 °C)"
+    ],
+    [
+      "Qalay",
+      "232 °C da eriydigan yumshoq metall"
+    ],
+    [
+      "Oltin",
+      "1064 °C da eriydigan qimmatbaho metall"
+    ],
+    [
+      "Temir",
+      "1539 °C da eriydigan metall"
+    ],
+    [
+      "Muz",
+      "0 °C da eriydigan, λ = 334 kJ/kg modda"
+    ],
+    [
+      "Choyan",
+      "Erish temperaturasi 1220 °C bo'lgan qotishma"
+    ],
+    [
+      "Platina",
+      "Erish temperaturasi 1769 °C bo'lgan metall"
+    ],
+    [
+      "Rux",
+      "Erish temperaturasi 420 °C bo'lgan metall"
+    ]
+  ]
+}

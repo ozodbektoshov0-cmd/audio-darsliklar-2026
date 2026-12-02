@@ -1,20 +1,24 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# Test formati
 
-# Run and deploy your AI Studio app
+Bu papkaga `<id>.json` fayl tashlansa, test saytda avtomatik chiqadi (kodni o'zgartirish shart emas).
 
-This contains everything you need to run your app locally.
+```json
+{
+  "id": "g8-uz-adabiyot-1",
+  "subjectId": "g8-uz-adabiyot",
+  "title": "8-sinf Adabiyot: 1-bob",
+  "grade": "8",
+  "lang": "uz",
+  "source": "Adabiyot 8-sinf (2019), 5-40-betlar",
+  "questions": [
+    { "type": "choice", "q": "…?", "options": ["A", "B", "C", "D"], "answer": 1, "explain": "…" },
+    { "type": "truefalse", "q": "…", "answer": true },
+    { "type": "fill", "q": "… ___ …", "answer": ["javob", "muqobil javob"] }
+  ],
+  "cards": [["Atama", "Ta'rif"]]
+}
+```
 
-View your app in AI Studio: https://ai.studio/apps/eaa2abea-458e-4f7c-bfc5-924b9e5f1eed
-
-## Run Locally
-
-**Prerequisites:**  Node.js
-
-
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+- `subjectId` — `src/data` ichidagi fan `id`si; shunda kutubxonada o'sha fan yonida "Test va o'yinlar" tugmasi chiqadi.
+- `cards` ixtiyoriy: bo'lmasa, kartochkalar va juftlash o'yini variantli savollardan yasaladi.
+- Noto'g'ri formatdagi fayl o'tkazib yuboriladi (brauzer konsolida ogohlantirish chiqadi).

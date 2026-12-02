@@ -1,0 +1,2478 @@
+{
+  "id": "g9-uz-fizika-16-optika-yoruglik-tezligi-qaytish-sinish",
+  "subjectId": "g9-uz-fizika",
+  "grade": "9",
+  "lang": "uz",
+  "subjectName": "Fizika",
+  "topicTitle": "44–46-§. Yorug'lik tezligi, geometrik optika qonunlari, qaytish va sinish",
+  "title": "44–46-§. Yorug'lik tezligi, geometrik optika qonunlari, qaytish va sinish",
+  "source": "Fizika 9-sinf (2019), V bob, 44–46-§, 130–139-betlar",
+  "questions": [
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Optika bo'limi va yorug'lik tabiati» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Suyuqliklarning kapillyar ko'tarilishini o'rganuvchi bo'lim",
+        "Issiqlik dvigatellarining FIK ini hisoblovchi bo'lim",
+        "Optika (grekcha optikos — ko'rilgan) — yorug'lik hodisalari, nurlarning tarqalishi va jismlar bilan ta'sirlashishini o'rganuvchi fizika bo'limi",
+        "Faqat tovush to'lqinlarining qattiq jismlarda tarqalishini o'rganuvchi bo'lim"
+      ],
+      "answer": 2,
+      "explain": "Optika — yorug'likning tarqalishi va uning moddalar bilan ta'sirlashish qonunlarini o'rganuvchi fizika bo'limidir.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Optika (grekcha optikos — ko'rilgan) — yorug'lik hodisalari, nurlarning tarqalishi va jismlar bilan ta'sirlashishini o'rganuvchi fizika bo'limi»?",
+      "options": [
+        "Akustika",
+        "Termodinamika",
+        "MKN",
+        "Optika"
+      ],
+      "answer": 3,
+      "explain": "Optika — yorug'likning tarqalishi va uning moddalar bilan ta'sirlashish qonunlarini o'rganuvchi fizika bo'limidir.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Optika — yorug'likning tarqalishi va uning moddalar bilan ta'sirlashish qonunlarini o'rganuvchi fizika bo'limidir.",
+      "answer": true,
+      "explain": "Optika — yorug'likning tarqalishi va uning moddalar bilan ta'sirlashish qonunlarini o'rganuvchi fizika bo'limidir.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Optika bo'limi faqat gazlarning ichki energiyasini o'rganadi.",
+      "answer": false,
+      "explain": "Noto'g'ri: optika yorug'lik va ko'rish hodisalarini o'rganadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Optika (grekcha optikos — ko'rilgan) — yorug'lik hodisalari, nurlarning tarqalishi va jismlar bilan ta'sirlashishini o'rganuvchi fizika bo'limi — bu ____.",
+      "answer": "Optika",
+      "explain": "Optika — yorug'likning tarqalishi va uning moddalar bilan ta'sirlashish qonunlarini o'rganuvchi fizika bo'limidir.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Geometrik optikaning to'rt asosiy qonuni» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Bir jinsli muhitda to'g'ri chiziqli tarqalish, yorug'lik dastalarining mustaqillik qonuni, qaytish qonuni va sinish qonuni",
+        "Kesishgan yorug'lik nurlari bir-birini yo'q qilib so'nadi",
+        "Yorug'lik faqat ko'zgusimon sirtdan qaytadi",
+        "Yorug'lik bir jinsli muhitda doimo aylana bo'ylab tarqaladi"
+      ],
+      "answer": 0,
+      "explain": "Yorug'lik bir jinsli muhitda to'g'ri chiziq bo'ylab tarqaladi va kesishganda nurlar mustaqillik qonuniga bo'ysunadi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Bir jinsli muhitda to'g'ri chiziqli tarqalish, yorug'lik dastalarining mustaqillik qonuni, qaytish qonuni va sinish qonuni»?",
+      "options": [
+        "O'zaro yo'qoluvchi",
+        "To'g'ri chiziqli va mustaqil",
+        "Faqat to'lqinli",
+        "Faqat egri chiziqli"
+      ],
+      "answer": 1,
+      "explain": "Yorug'lik bir jinsli muhitda to'g'ri chiziq bo'ylab tarqaladi va kesishganda nurlar mustaqillik qonuniga bo'ysunadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Yorug'lik bir jinsli muhitda to'g'ri chiziq bo'ylab tarqaladi va kesishganda nurlar mustaqillik qonuniga bo'ysunadi.",
+      "answer": true,
+      "explain": "Yorug'lik bir jinsli muhitda to'g'ri chiziq bo'ylab tarqaladi va kesishganda nurlar mustaqillik qonuniga bo'ysunadi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Ikki yorug'lik dastasi kesishganda ular bir-birining tarqalishiga xalaqit berib yo'nalishini o'zgartiradi.",
+      "answer": false,
+      "explain": "Noto'g'ri: mustaqillik qonuniga ko'ra kesishgan yorug'lik nurlari bir-biriga ta'sir qilmay tarqaladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Bir jinsli muhitda to'g'ri chiziqli tarqalish, yorug'lik dastalarining mustaqillik qonuni, qaytish qonuni va sinish qonuni — bu ____.",
+      "answer": "To'g'ri chiziqli va mustaqil",
+      "explain": "Yorug'lik bir jinsli muhitda to'g'ri chiziq bo'ylab tarqaladi va kesishganda nurlar mustaqillik qonuniga bo'ysunadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Yorug'likning qaytish qonuni» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Tushuvchi nur, qaytgan nur va tushish nuqtasiga o'tkazilgan perpendikulyar bir tekislikda yotadi hamda qaytish burchagi tushish burchagiga teng: α = γ",
+        "Tushuvchi va qaytgan nurlar o'zaro perpendikulyar tekisliklarda yotadi",
+        "Diffuz qaytishda qaytish qonuni bajarilmaydi",
+        "Qaytish burchagi tushish burchagidan doimo 2 marta katta"
+      ],
+      "answer": 0,
+      "explain": "Qaytish qonuniga ko'ra tushish burchagi α va qaytish burchagi γ bir tekislikda yotadi hamda o'zaro teng: α = γ.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Tushuvchi nur, qaytgan nur va tushish nuqtasiga o'tkazilgan perpendikulyar bir tekislikda yotadi hamda qaytish burchagi tushish burchagiga teng: α = γ»?",
+      "options": [
+        "α = 2γ",
+        "α = γ",
+        "α + γ = 90°",
+        "sin α = sin β"
+      ],
+      "answer": 1,
+      "explain": "Qaytish qonuniga ko'ra tushish burchagi α va qaytish burchagi γ bir tekislikda yotadi hamda o'zaro teng: α = γ.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Qaytish qonuniga ko'ra tushish burchagi α va qaytish burchagi γ bir tekislikda yotadi hamda o'zaro teng: α = γ.",
+      "answer": true,
+      "explain": "Qaytish qonuniga ko'ra tushish burchagi α va qaytish burchagi γ bir tekislikda yotadi hamda o'zaro teng: α = γ.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Yassi ko'zguga nur 30° burchak ostida tushsa, qaytish burchagi 60° bo'ladi.",
+      "answer": false,
+      "explain": "Noto'g'ri: qaytish qonuniga binoan α = γ = 30° bo'ladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Tushuvchi nur, qaytgan nur va tushish nuqtasiga o'tkazilgan perpendikulyar bir tekislikda yotadi hamda qaytish burchagi tushish burchagiga teng: α = γ — bu ____.",
+      "answer": "α = γ",
+      "explain": "Qaytish qonuniga ko'ra tushish burchagi α va qaytish burchagi γ bir tekislikda yotadi hamda o'zaro teng: α = γ.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Ko'zgusimon va tarqoq (diffuz) qaytish» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Diffuz qaytishda har bir mayda yuza uchun qaytish qonuni buziladi",
+        "Ko'zgusimon qaytishda tasvir ko'rinmaydi",
+        "Kitob sahifasidan yorug'lik faqat ko'zgusimon qaytadi",
+        "Silliq sirtdan parallel nurlar parallel qaytadi (ko'zgusimon); g'adir-budur sirtdan tushgan nurlar turli yo'nalishlarga sochiladi (diffuz — jismlarni ko'rish imkoniyati)"
+      ],
+      "answer": 3,
+      "explain": "G'adir-budur sirtdan diffuz (tarqoq) qaytish tufayli biz atrofimizdagi yoritilgan barcha jismlarni ko'ramiz.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Silliq sirtdan parallel nurlar parallel qaytadi (ko'zgusimon); g'adir-budur sirtdan tushgan nurlar turli yo'nalishlarga sochiladi (diffuz — jismlarni ko'rish imkoniyati)»?",
+      "options": [
+        "To'la ichki qaytish",
+        "Faqat sinish",
+        "Ko'zgusimon va diffuz",
+        "Fokuslash"
+      ],
+      "answer": 2,
+      "explain": "G'adir-budur sirtdan diffuz (tarqoq) qaytish tufayli biz atrofimizdagi yoritilgan barcha jismlarni ko'ramiz.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "G'adir-budur sirtdan diffuz (tarqoq) qaytish tufayli biz atrofimizdagi yoritilgan barcha jismlarni ko'ramiz.",
+      "answer": true,
+      "explain": "G'adir-budur sirtdan diffuz (tarqoq) qaytish tufayli biz atrofimizdagi yoritilgan barcha jismlarni ko'ramiz.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Diffuz qaytish tufayli ko'zgudagi aniq aksimiz hosil bo'ladi.",
+      "answer": false,
+      "explain": "Noto'g'ri: aniq tasvir silliq sirtdagi ko'zgusimon qaytish natijasida hosil bo'ladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Silliq sirtdan parallel nurlar parallel qaytadi (ko'zgusimon); g'adir-budur sirtdan tushgan nurlar turli yo'nalishlarga sochiladi (diffuz — jismlarni ko'rish imkoniyati) — bu ____.",
+      "answer": "Ko'zgusimon va diffuz",
+      "explain": "G'adir-budur sirtdan diffuz (tarqoq) qaytish tufayli biz atrofimizdagi yoritilgan barcha jismlarni ko'ramiz.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Yorug'likning sinish qonuni (Snellius)» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Optik zichroq muhitga o'tganda sinish burchagi tushish burchagidan katta bo'ladi",
+        "α / β nisbati doimo o'zgarmas",
+        "Nur normal bo'ylab tik tushganda ham kuchli sinadi",
+        "Tushish burchagi sinusining sinish burchagi sinusiga nisbati berilgan ikki muhit uchun o'zgarmas kattalik — nisbiy sinish ko'rsatkichidir: sinα/sinβ = n_21 = n_2/n_1 = v_1/v_2"
+      ],
+      "answer": 3,
+      "explain": "Snellius sinish qonuniga ko'ra sinα / sinβ = n_21 = n_2 / n_1 = v_1 / v_2 o'zgarmas kattalikdir.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Tushish burchagi sinusining sinish burchagi sinusiga nisbati berilgan ikki muhit uchun o'zgarmas kattalik — nisbiy sinish ko'rsatkichidir: sinα/sinβ = n_21 = n_2/n_1 = v_1/v_2»?",
+      "options": [
+        "sinα · sinβ = const",
+        "sinα / sinβ = n_2 / n_1",
+        "sinβ / sinα = n_2",
+        "α / β = n_2"
+      ],
+      "answer": 1,
+      "explain": "Snellius sinish qonuniga ko'ra sinα / sinβ = n_21 = n_2 / n_1 = v_1 / v_2 o'zgarmas kattalikdir.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "Snellius sinish qonuniga ko'ra sinα / sinβ = n_21 = n_2 / n_1 = v_1 / v_2 o'zgarmas kattalikdir.",
+      "answer": true,
+      "explain": "Snellius sinish qonuniga ko'ra sinα / sinβ = n_21 = n_2 / n_1 = v_1 / v_2 o'zgarmas kattalikdir.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Yorug'lik havodan suvga o'tganda sinish burchagi β tushish burchagi α dan katta bo'ladi.",
+      "answer": false,
+      "explain": "Noto'g'ri: suv optik jihatdan zichroq (n_2 > n_1) bo'lgani uchun nur normalga yaqinlashadi va β < α bo'ladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Tushish burchagi sinusining sinish burchagi sinusiga nisbati berilgan ikki muhit uchun o'zgarmas kattalik — nisbiy sinish ko'rsatkichidir: sinα/sinβ = n_21 = n_2/n_1 = v_1/v_2 — bu ____.",
+      "answer": "sinα / sinβ = n_2 / n_1",
+      "explain": "Snellius sinish qonuniga ko'ra sinα / sinβ = n_21 = n_2 / n_1 = v_1 / v_2 o'zgarmas kattalikdir.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Absolyut sinish ko'rsatkichi (n)» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Suvning absolyut sinish ko'rsatkichi 1 dan kichik",
+        "Absolyut sinish ko'rsatkichi n = v / c formula bilan topiladi",
+        "Vakuumdagi yorug'lik tezligi c ning mazkur muhitdagi tezligi v ga nisbati: n = c / v (n > 1, o'lchamsiz)",
+        "Absolyut sinish ko'rsatkichining SI birligi m/s ga teng"
+      ],
+      "answer": 2,
+      "explain": "Muhitning absolyut sinish ko'rsatkichi n = c / v bo'lib, yorug'lik tezligi muhitda necha marta kichikligini ko'rsatadi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Vakuumdagi yorug'lik tezligi c ning mazkur muhitdagi tezligi v ga nisbati: n = c / v (n > 1, o'lchamsiz)»?",
+      "options": [
+        "n = c / v",
+        "n = v / c",
+        "n = 1 / v",
+        "n = c · v"
+      ],
+      "answer": 0,
+      "explain": "Muhitning absolyut sinish ko'rsatkichi n = c / v bo'lib, yorug'lik tezligi muhitda necha marta kichikligini ko'rsatadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Muhitning absolyut sinish ko'rsatkichi n = c / v bo'lib, yorug'lik tezligi muhitda necha marta kichikligini ko'rsatadi.",
+      "answer": true,
+      "explain": "Muhitning absolyut sinish ko'rsatkichi n = c / v bo'lib, yorug'lik tezligi muhitda necha marta kichikligini ko'rsatadi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Olmosda yorug'lik tezligi vakuumdagi tezlikdan 2,42 marta katta.",
+      "answer": false,
+      "explain": "Noto'g'ri: v = c / n bo'lgani uchun olmosda (n = 2,42) yorug'lik tezligi 2,42 marta kichik (1,24·10^8 m/s).",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Vakuumdagi yorug'lik tezligi c ning mazkur muhitdagi tezligi v ga nisbati: n = c / v (n > 1, o'lchamsiz) — bu ____.",
+      "answer": "n = c / v",
+      "explain": "Muhitning absolyut sinish ko'rsatkichi n = c / v bo'lib, yorug'lik tezligi muhitda necha marta kichikligini ko'rsatadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Yorug'lik tezligi va metr ta'rifi (1983)» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Vakuumda yorug'lik tezligi 3·10^5 m/s ga teng",
+        "Yorug'lik tezligi barcha shaffof muhitlarda vakuumdagi bilan bir xil",
+        "Metr ta'rifi 1676-yilda Olaf Ryomer tomonidan qabul qilingan",
+        "Vakuumda c = 299 792 458 m/s (lotincha celeritas — tezlik; masalalarda 3·10^8 m/s); 1983-yildan 1 metr — yorug'likning vakuumda 1/299 792 458 s da o'tgan masofasi"
+      ],
+      "answer": 3,
+      "explain": "Vakuumda yorug'lik tezligi c = 299 792 458 m/s (≈ 3·10^8 m/s) bo'lib, 1983-yilda metr ta'rifi shu tezlikka bog'langan.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Vakuumda c = 299 792 458 m/s (lotincha celeritas — tezlik; masalalarda 3·10^8 m/s); 1983-yildan 1 metr — yorug'likning vakuumda 1/299 792 458 s da o'tgan masofasi»?",
+      "options": [
+        "340 m/s",
+        "3·10^5 m/s",
+        "3·10^8 m/s (299 792 458)",
+        "215 000 m/s"
+      ],
+      "answer": 2,
+      "explain": "Vakuumda yorug'lik tezligi c = 299 792 458 m/s (≈ 3·10^8 m/s) bo'lib, 1983-yilda metr ta'rifi shu tezlikka bog'langan.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "Vakuumda yorug'lik tezligi c = 299 792 458 m/s (≈ 3·10^8 m/s) bo'lib, 1983-yilda metr ta'rifi shu tezlikka bog'langan.",
+      "answer": true,
+      "explain": "Vakuumda yorug'lik tezligi c = 299 792 458 m/s (≈ 3·10^8 m/s) bo'lib, 1983-yilda metr ta'rifi shu tezlikka bog'langan.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "1983-yilda qabul qilingan ta'rifga ko'ra 1 metr yorug'lik 1 sekundda o'tadigan masofaga teng.",
+      "answer": false,
+      "explain": "Noto'g'ri: 1 metr — yorug'lik vakuumda 1 / 299 792 458 sekundda bosib o'tadigan masofadir.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Vakuumda c = 299 792 458 m/s (lotincha celeritas — tezlik; masalalarda 3·10^8 m/s); 1983-yildan 1 metr — yorug'likning vakuumda 1/299 792 458 s da o'tgan masofasi — bu ____.",
+      "answer": "3·10^8 m/s (299 792 458)",
+      "explain": "Vakuumda yorug'lik tezligi c = 299 792 458 m/s (≈ 3·10^8 m/s) bo'lib, 1983-yilda metr ta'rifi shu tezlikka bog'langan.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Fizo tishli g'ildiragi formulasi» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Tishli g'ildirak 100 ta tishga ega bo'lgan",
+        "Arman Fizo 1849-yilda N = 720 tishli g'ildirak, l = 8,6 km masofa va ν = 12,67 s^-1 aylanish chastotasidan c = 4 N l ν ≈ 313 300 000 m/s ni topdi",
+        "Fizo tajribasida c = N l ν formula ishlatilgan",
+        "Fizo tajribasi Yupiterning Io yo'ldoshini kuzatishga asoslangan"
+      ],
+      "answer": 1,
+      "explain": "Arman Fizo N = 720 tishli g'ildirak bilan yorug'lik tezligini c = 4 N l ν formula orqali o'lchagan.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Arman Fizo 1849-yilda N = 720 tishli g'ildirak, l = 8,6 km masofa va ν = 12,67 s^-1 aylanish chastotasidan c = 4 N l ν ≈ 313 300 000 m/s ni topdi»?",
+      "options": [
+        "c = 4 N l ν",
+        "c = l / ν",
+        "c = 2 N l ν",
+        "c = 4 N / (l ν)"
+      ],
+      "answer": 0,
+      "explain": "Arman Fizo N = 720 tishli g'ildirak bilan yorug'lik tezligini c = 4 N l ν formula orqali o'lchagan.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Arman Fizo N = 720 tishli g'ildirak bilan yorug'lik tezligini c = 4 N l ν formula orqali o'lchagan.",
+      "answer": true,
+      "explain": "Arman Fizo N = 720 tishli g'ildirak bilan yorug'lik tezligini c = 4 N l ν formula orqali o'lchagan.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Fizo tajribasida yorug'lik tezligi 215 000 km/s chiqqan.",
+      "answer": false,
+      "explain": "Noto'g'ri: 215 000 km/s Ryomerning astronomik usulida chiqqan; Fizoda esa 313 300 km/s olingan.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Arman Fizo 1849-yilda N = 720 tishli g'ildirak, l = 8,6 km masofa va ν = 12,67 s^-1 aylanish chastotasidan c = 4 N l ν ≈ 313 300 000 m/s ni topdi — bu ____.",
+      "answer": "c = 4 N l ν",
+      "explain": "Arman Fizo N = 720 tishli g'ildirak bilan yorug'lik tezligini c = 4 N l ν formula orqali o'lchagan.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Yassi ko'zgudagi tasvir xossalari» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Yassi ko'zgu jismning mavhum, to'g'ri, jism o'lchamiga teng va ko'zgu sirtidan jism masofasiga teng masofada simmetrik tasvirini beradi",
+        "Yassi ko'zguda tasvir jismdan 2 marta kichik bo'ladi",
+        "Yassi ko'zgu ekranga tushiriladigan haqiqiy teskari tasvir beradi",
+        "Tasvir ko'zguga jismdan 2 marta yaqinroq joylashadi"
+      ],
+      "answer": 0,
+      "explain": "Yassi ko'zguda hosil bo'ladigan tasvir mavhum, to'g'ri, o'lchami jismga teng va ko'zguga nisbatan simmetrik joylashadi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Yassi ko'zgu jismning mavhum, to'g'ri, jism o'lchamiga teng va ko'zgu sirtidan jism masofasiga teng masofada simmetrik tasvirini beradi»?",
+      "options": [
+        "2 marta kichik",
+        "Haqiqiy, teskari",
+        "Kattalashgan",
+        "Mavhum, to'g'ri, simmetrik teng"
+      ],
+      "answer": 3,
+      "explain": "Yassi ko'zguda hosil bo'ladigan tasvir mavhum, to'g'ri, o'lchami jismga teng va ko'zguga nisbatan simmetrik joylashadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Yassi ko'zguda hosil bo'ladigan tasvir mavhum, to'g'ri, o'lchami jismga teng va ko'zguga nisbatan simmetrik joylashadi.",
+      "answer": true,
+      "explain": "Yassi ko'zguda hosil bo'ladigan tasvir mavhum, to'g'ri, o'lchami jismga teng va ko'zguga nisbatan simmetrik joylashadi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Yassi ko'zgu yordamida devor yoki ekranda haqiqiy tasvir hosil qilish mumkin.",
+      "answer": false,
+      "explain": "Noto'g'ri: yassi ko'zguda qaytgan nurlarning o'zi emas, davomi kesishgani uchun faqat mavhum tasvir hosil bo'ladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Yassi ko'zgu jismning mavhum, to'g'ri, jism o'lchamiga teng va ko'zgu sirtidan jism masofasiga teng masofada simmetrik tasvirini beradi — bu ____.",
+      "answer": "Mavhum, to'g'ri, simmetrik teng",
+      "explain": "Yassi ko'zguda hosil bo'ladigan tasvir mavhum, to'g'ri, o'lchami jismga teng va ko'zguga nisbatan simmetrik joylashadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Nur qaytishining qaytaruvchanlik xossasi» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Singan nur teskari yo'nalishda butunlay boshqa burchakda chiqadi",
+        "Agar qaytgan yoki singan nur yo'nalishiga qarama-qarshi nur yuborilsa, u aynan avvalgi tushuvchi nur izi bo'ylab orqaga qaytadi",
+        "Yorug'lik nurlari faqat bir tomonga harakatlanishi mumkin",
+        "Ko'zguga qarama-qarshi nur tushsa, yutilib qoladi"
+      ],
+      "answer": 1,
+      "explain": "Geometrik optikada nurlar yo'lining qaytaruvchanligi tufayli ko'zgu yoki shishada nurni teskari izdan o'tkazish mumkin.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Agar qaytgan yoki singan nur yo'nalishiga qarama-qarshi nur yuborilsa, u aynan avvalgi tushuvchi nur izi bo'ylab orqaga qaytadi»?",
+      "options": [
+        "Orqaga qaytmaydi",
+        "Faqat bir yo'nalishli",
+        "Nurlar yo'li qaytaruvchan",
+        "Sinmaydi"
+      ],
+      "answer": 2,
+      "explain": "Geometrik optikada nurlar yo'lining qaytaruvchanligi tufayli ko'zgu yoki shishada nurni teskari izdan o'tkazish mumkin.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "Geometrik optikada nurlar yo'lining qaytaruvchanligi tufayli ko'zgu yoki shishada nurni teskari izdan o'tkazish mumkin.",
+      "answer": true,
+      "explain": "Geometrik optikada nurlar yo'lining qaytaruvchanligi tufayli ko'zgu yoki shishada nurni teskari izdan o'tkazish mumkin.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Yorug'lik havodan suvga sinib o'tgan yo'li bo'ylab teskari yuborilsa, havoga boshqa burchakda chiqadi.",
+      "answer": false,
+      "explain": "Noto'g'ri: nurlar yo'lining qaytaruvchanlik prinsipi bo'yicha nur aynan tushgan burchagi bo'ylab chiqadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Agar qaytgan yoki singan nur yo'nalishiga qarama-qarshi nur yuborilsa, u aynan avvalgi tushuvchi nur izi bo'ylab orqaga qaytadi — bu ____.",
+      "answer": "Nurlar yo'li qaytaruvchan",
+      "explain": "Geometrik optikada nurlar yo'lining qaytaruvchanligi tufayli ko'zgu yoki shishada nurni teskari izdan o'tkazish mumkin.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Soyalar va yarim soyalar hosil bo'lishi» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Nuqtaviy yorug'lik manbaidan faqat yarim soya hosil bo'ladi",
+        "Soyaning hosil bo'lishi yorug'likning sinish qonunini isbotlaydi",
+        "Yorug'likning to'g'ri chiziqli tarqalishi natijasida tiniq bo'lmagan to'siq ortida to'liq soya (nuqtaviy manbadan) hamda yarim soya (Quyosh/Oydagi tutilishlar) hosil bo'ladi",
+        "Quyosh tutilishi Yer Oy bilan Quyosh orasiga kirganda bo'ladi"
+      ],
+      "answer": 2,
+      "explain": "Soya va yarim soya hamda Quyosh va Oy tutilishlari yorug'likning bir jinsli muhitda to'g'ri chiziqli tarqalishini tasdiqlaydi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Yorug'likning to'g'ri chiziqli tarqalishi natijasida tiniq bo'lmagan to'siq ortida to'liq soya (nuqtaviy manbadan) hamda yarim soya (Quyosh/Oydagi tutilishlar) hosil bo'ladi»?",
+      "options": [
+        "To'la ichki qaytish",
+        "Diffuz qaytish",
+        "Sinish qonuni",
+        "To'g'ri chiziqli tarqalish"
+      ],
+      "answer": 3,
+      "explain": "Soya va yarim soya hamda Quyosh va Oy tutilishlari yorug'likning bir jinsli muhitda to'g'ri chiziqli tarqalishini tasdiqlaydi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Soya va yarim soya hamda Quyosh va Oy tutilishlari yorug'likning bir jinsli muhitda to'g'ri chiziqli tarqalishini tasdiqlaydi.",
+      "answer": true,
+      "explain": "Soya va yarim soya hamda Quyosh va Oy tutilishlari yorug'likning bir jinsli muhitda to'g'ri chiziqli tarqalishini tasdiqlaydi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Quyosh tutilishi Oy Yerning soyasiga kirib qolganda yuz beradi.",
+      "answer": false,
+      "explain": "Noto'g'ri: Oy Yer soyasiga kirsa — Oy tutilishi; Oy Quyosh va Yer orasiga o'tib soya tushirsa — Quyosh tutilishi bo'ladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Yorug'likning to'g'ri chiziqli tarqalishi natijasida tiniq bo'lmagan to'siq ortida to'liq soya (nuqtaviy manbadan) hamda yarim soya (Quyosh/Oydagi tutilishlar) hosil bo'ladi — bu ____.",
+      "answer": "To'g'ri chiziqli tarqalish",
+      "explain": "Soya va yarim soya hamda Quyosh va Oy tutilishlari yorug'likning bir jinsli muhitda to'g'ri chiziqli tarqalishini tasdiqlaydi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Qadimgi va Sharq allomalarining optika fikrlari» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Platon va Yevklid nurlar ko'zdan chiqadi deb o'ylagan bo'lsa, Aristotel, Ibn Sino va Beruniy yorug'lik jismlardan ko'zga tushishini to'g'ri izohlaganlar",
+        "Yevklid ko'zgudan qaytish burchagini mutlaqo bilmagan",
+        "Gyugens 1690-yilda yorug'likni zarralar oqimi deb atagan",
+        "Ibn Sino ham nurlar odam ko'zidan chiqadi deb hisoblagan"
+      ],
+      "answer": 0,
+      "explain": "Aristotel, Ibn Sino va Beruniy qadimgi ko'zdan nur chiqadi degan qarashni rad etib, yorug'lik manbadan jismlarga va ko'zga tushishini ko'rsatgan.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Platon va Yevklid nurlar ko'zdan chiqadi deb o'ylagan bo'lsa, Aristotel, Ibn Sino va Beruniy yorug'lik jismlardan ko'zga tushishini to'g'ri izohlaganlar»?",
+      "options": [
+        "Ko'zdan nur chiqadi",
+        "Aristotel, Ibn Sino, Beruniy",
+        "Ryomer va Fizo",
+        "Platon fikri to'g'ri"
+      ],
+      "answer": 1,
+      "explain": "Aristotel, Ibn Sino va Beruniy qadimgi ko'zdan nur chiqadi degan qarashni rad etib, yorug'lik manbadan jismlarga va ko'zga tushishini ko'rsatgan.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "Aristotel, Ibn Sino va Beruniy qadimgi ko'zdan nur chiqadi degan qarashni rad etib, yorug'lik manbadan jismlarga va ko'zga tushishini ko'rsatgan.",
+      "answer": true,
+      "explain": "Aristotel, Ibn Sino va Beruniy qadimgi ko'zdan nur chiqadi degan qarashni rad etib, yorug'lik manbadan jismlarga va ko'zga tushishini ko'rsatgan.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Abu Ali ibn Sino ham Platon singari inson ko'zidan nurlar chiqib narsalarni yoritadi deb hisoblagan.",
+      "answer": false,
+      "explain": "Noto'g'ri: Ibn Sino va Beruniy ko'rish nurlar manbadan qaytib ko'zga kirganda sodir bo'lishini isbotlaganlar.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Platon va Yevklid nurlar ko'zdan chiqadi deb o'ylagan bo'lsa, Aristotel, Ibn Sino va Beruniy yorug'lik jismlardan ko'zga tushishini to'g'ri izohlaganlar — bu ____.",
+      "answer": "Aristotel, Ibn Sino, Beruniy",
+      "explain": "Aristotel, Ibn Sino va Beruniy qadimgi ko'zdan nur chiqadi degan qarashni rad etib, yorug'lik manbadan jismlarga va ko'zga tushishini ko'rsatgan.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Guk va Gyugens yorug'lik to'lqini haqida» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "1672-yilda R. Guk yorug'likni ko'ndalang to'lqin, 1690-yilda X. Gyugens esa bo'ylama to'lqin deb qaragan; Nyuton korpuskulyar nazariyani ilgari surgan",
+        "Nyuton yorug'likni faqat bo'ylama to'lqin deb hisoblagan",
+        "Guk yorug'lik tezligini 299 792 458 m/s qilib o'lchagan",
+        "Gyugens 1672-yilda sinish qonunini tajribada topgan"
+      ],
+      "answer": 0,
+      "explain": "Yorug'likning to'lqin nazariyasi rivojida 1672-yilda R. Guk va 1690-yilda X. Gyugens muhim rol o'ynagan.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «1672-yilda R. Guk yorug'likni ko'ndalang to'lqin, 1690-yilda X. Gyugens esa bo'ylama to'lqin deb qaragan; Nyuton korpuskulyar nazariyani ilgari surgan»?",
+      "options": [
+        "Ryomer va Fuko",
+        "Snellius va Dekart",
+        "Guk (1672) va Gyugens (1690)",
+        "Fizo va Maykelson"
+      ],
+      "answer": 2,
+      "explain": "Yorug'likning to'lqin nazariyasi rivojida 1672-yilda R. Guk va 1690-yilda X. Gyugens muhim rol o'ynagan.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Yorug'likning to'lqin nazariyasi rivojida 1672-yilda R. Guk va 1690-yilda X. Gyugens muhim rol o'ynagan.",
+      "answer": true,
+      "explain": "Yorug'likning to'lqin nazariyasi rivojida 1672-yilda R. Guk va 1690-yilda X. Gyugens muhim rol o'ynagan.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Xristian Gyugens 1690-yilda yorug'likni qattiq zarrachalar oqimi sifatida tushuntirgan.",
+      "answer": false,
+      "explain": "Noto'g'ri: Gyugens to'lqin nazariyasini, Nyuton esa korpuskulyar (zarrachalar) nazariyasini qo'llagan.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: 1672-yilda R. Guk yorug'likni ko'ndalang to'lqin, 1690-yilda X. Gyugens esa bo'ylama to'lqin deb qaragan; Nyuton korpuskulyar nazariyani ilgari surgan — bu ____.",
+      "answer": "Guk (1672) va Gyugens (1690)",
+      "explain": "Yorug'likning to'lqin nazariyasi rivojida 1672-yilda R. Guk va 1690-yilda X. Gyugens muhim rol o'ynagan.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Nisbiy sinish ko'rsatkichi (n_21)» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "n_21 = n_1 / n_2 ga teng",
+        "n_21 = v_2 / v_1 ga teng",
+        "Nisbiy sinish ko'rsatkichi hech qachon 1 dan kichik bo'lmaydi",
+        "Ikkinchi muhitning birinchi muhitga nisbatan sinish ko'rsatkichi n_21 = n_2 / n_1 = v_1 / v_2 ga teng"
+      ],
+      "answer": 3,
+      "explain": "Ikkinchi muhitning birinchisiga nisbatan sinish ko'rsatkichi n_21 = n_2/n_1 = v_1/v_2 formulasi bilan aniqlanadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Ikkinchi muhitning birinchi muhitga nisbatan sinish ko'rsatkichi n_21 = n_2 / n_1 = v_1 / v_2 ga teng»?",
+      "options": [
+        "n_21 = n_1 · n_2",
+        "n_21 = n_2 / n_1",
+        "n_21 = n_1 / n_2",
+        "n_21 = v_2 / v_1"
+      ],
+      "answer": 1,
+      "explain": "Ikkinchi muhitning birinchisiga nisbatan sinish ko'rsatkichi n_21 = n_2/n_1 = v_1/v_2 formulasi bilan aniqlanadi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Ikkinchi muhitning birinchisiga nisbatan sinish ko'rsatkichi n_21 = n_2/n_1 = v_1/v_2 formulasi bilan aniqlanadi.",
+      "answer": true,
+      "explain": "Ikkinchi muhitning birinchisiga nisbatan sinish ko'rsatkichi n_21 = n_2/n_1 = v_1/v_2 formulasi bilan aniqlanadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Suvning shishaga nisbatan sinish ko'rsatkichi 1,5 / 1,33 ga teng.",
+      "answer": false,
+      "explain": "Noto'g'ri: suvning shishaga nisbatan sinish ko'rsatkichi n_2/n_1 = 1,33 / 1,5 < 1 bo'ladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Ikkinchi muhitning birinchi muhitga nisbatan sinish ko'rsatkichi n_21 = n_2 / n_1 = v_1 / v_2 ga teng — bu ____.",
+      "answer": "n_21 = n_2 / n_1",
+      "explain": "Ikkinchi muhitning birinchisiga nisbatan sinish ko'rsatkichi n_21 = n_2/n_1 = v_1/v_2 formulasi bilan aniqlanadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Optika bo'limi va yorug'lik tabiati» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Qaytish qonuniga ko'ra tushish burchagi α va qaytish burchagi γ bir tekislikda yotadi hamda o'zaro teng: α = γ.",
+        "G'adir-budur sirtdan diffuz (tarqoq) qaytish tufayli biz atrofimizdagi yoritilgan barcha jismlarni ko'ramiz.",
+        "Yorug'lik bir jinsli muhitda to'g'ri chiziq bo'ylab tarqaladi va kesishganda nurlar mustaqillik qonuniga bo'ysunadi.",
+        "Optika bo'limi faqat gazlarning ichki energiyasini o'rganadi."
+      ],
+      "answer": 3,
+      "explain": "Noto'g'ri: optika yorug'lik va ko'rish hodisalarini o'rganadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Optika bo'limi va yorug'lik tabiati» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Yassi ko'zguga nur 30° burchak ostida tushsa, qaytish burchagi 60° bo'ladi.",
+        "Ikki yorug'lik dastasi kesishganda ular bir-birining tarqalishiga xalaqit berib yo'nalishini o'zgartiradi.",
+        "Optika — yorug'likning tarqalishi va uning moddalar bilan ta'sirlashish qonunlarini o'rganuvchi fizika bo'limidir.",
+        "Optika bo'limi faqat gazlarning ichki energiyasini o'rganadi."
+      ],
+      "answer": 2,
+      "explain": "Optika — yorug'likning tarqalishi va uning moddalar bilan ta'sirlashish qonunlarini o'rganuvchi fizika bo'limidir.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Darslik jumlasini to'ldiring: ____ — yorug'likning tarqalishi va uning moddalar bilan ta'sirlashish qonunlarini o'rganuvchi fizika bo'limidir.",
+      "answer": "Optika",
+      "explain": "Optika — yorug'likning tarqalishi va uning moddalar bilan ta'sirlashish qonunlarini o'rganuvchi fizika bo'limidir.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Geometrik optikaning to'rt asosiy qonuni» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Ikki yorug'lik dastasi kesishganda ular bir-birining tarqalishiga xalaqit berib yo'nalishini o'zgartiradi.",
+        "Snellius sinish qonuniga ko'ra sinα / sinβ = n_21 = n_2 / n_1 = v_1 / v_2 o'zgarmas kattalikdir.",
+        "Qaytish qonuniga ko'ra tushish burchagi α va qaytish burchagi γ bir tekislikda yotadi hamda o'zaro teng: α = γ.",
+        "G'adir-budur sirtdan diffuz (tarqoq) qaytish tufayli biz atrofimizdagi yoritilgan barcha jismlarni ko'ramiz."
+      ],
+      "answer": 0,
+      "explain": "Noto'g'ri: mustaqillik qonuniga ko'ra kesishgan yorug'lik nurlari bir-biriga ta'sir qilmay tarqaladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Geometrik optikaning to'rt asosiy qonuni» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Diffuz qaytish tufayli ko'zgudagi aniq aksimiz hosil bo'ladi.",
+        "Yorug'lik bir jinsli muhitda to'g'ri chiziq bo'ylab tarqaladi va kesishganda nurlar mustaqillik qonuniga bo'ysunadi.",
+        "Ikki yorug'lik dastasi kesishganda ular bir-birining tarqalishiga xalaqit berib yo'nalishini o'zgartiradi.",
+        "Yassi ko'zguga nur 30° burchak ostida tushsa, qaytish burchagi 60° bo'ladi."
+      ],
+      "answer": 1,
+      "explain": "Yorug'lik bir jinsli muhitda to'g'ri chiziq bo'ylab tarqaladi va kesishganda nurlar mustaqillik qonuniga bo'ysunadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Yorug'likning qaytish qonuni» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Yassi ko'zguga nur 30° burchak ostida tushsa, qaytish burchagi 60° bo'ladi.",
+        "G'adir-budur sirtdan diffuz (tarqoq) qaytish tufayli biz atrofimizdagi yoritilgan barcha jismlarni ko'ramiz.",
+        "Muhitning absolyut sinish ko'rsatkichi n = c / v bo'lib, yorug'lik tezligi muhitda necha marta kichikligini ko'rsatadi.",
+        "Snellius sinish qonuniga ko'ra sinα / sinβ = n_21 = n_2 / n_1 = v_1 / v_2 o'zgarmas kattalikdir."
+      ],
+      "answer": 0,
+      "explain": "Noto'g'ri: qaytish qonuniga binoan α = γ = 30° bo'ladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Yorug'likning qaytish qonuni» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Diffuz qaytish tufayli ko'zgudagi aniq aksimiz hosil bo'ladi.",
+        "Qaytish qonuniga ko'ra tushish burchagi α va qaytish burchagi γ bir tekislikda yotadi hamda o'zaro teng: α = γ.",
+        "Yorug'lik havodan suvga o'tganda sinish burchagi β tushish burchagi α dan katta bo'ladi.",
+        "Yassi ko'zguga nur 30° burchak ostida tushsa, qaytish burchagi 60° bo'ladi."
+      ],
+      "answer": 1,
+      "explain": "Qaytish qonuniga ko'ra tushish burchagi α va qaytish burchagi γ bir tekislikda yotadi hamda o'zaro teng: α = γ.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Darslik jumlasini to'ldiring: Qaytish qonuniga ko'ra tushish burchagi α va qaytish burchagi γ bir tekislikda yotadi hamda o'zaro teng: ____.",
+      "answer": "α = γ",
+      "explain": "Qaytish qonuniga ko'ra tushish burchagi α va qaytish burchagi γ bir tekislikda yotadi hamda o'zaro teng: α = γ.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Ko'zgusimon va tarqoq (diffuz) qaytish» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Vakuumda yorug'lik tezligi c = 299 792 458 m/s (≈ 3·10^8 m/s) bo'lib, 1983-yilda metr ta'rifi shu tezlikka bog'langan.",
+        "Snellius sinish qonuniga ko'ra sinα / sinβ = n_21 = n_2 / n_1 = v_1 / v_2 o'zgarmas kattalikdir.",
+        "Muhitning absolyut sinish ko'rsatkichi n = c / v bo'lib, yorug'lik tezligi muhitda necha marta kichikligini ko'rsatadi.",
+        "Diffuz qaytish tufayli ko'zgudagi aniq aksimiz hosil bo'ladi."
+      ],
+      "answer": 3,
+      "explain": "Noto'g'ri: aniq tasvir silliq sirtdagi ko'zgusimon qaytish natijasida hosil bo'ladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Ko'zgusimon va tarqoq (diffuz) qaytish» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Diffuz qaytish tufayli ko'zgudagi aniq aksimiz hosil bo'ladi.",
+        "Olmosda yorug'lik tezligi vakuumdagi tezlikdan 2,42 marta katta.",
+        "G'adir-budur sirtdan diffuz (tarqoq) qaytish tufayli biz atrofimizdagi yoritilgan barcha jismlarni ko'ramiz.",
+        "Yorug'lik havodan suvga o'tganda sinish burchagi β tushish burchagi α dan katta bo'ladi."
+      ],
+      "answer": 2,
+      "explain": "G'adir-budur sirtdan diffuz (tarqoq) qaytish tufayli biz atrofimizdagi yoritilgan barcha jismlarni ko'ramiz.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Yorug'likning sinish qonuni (Snellius)» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Muhitning absolyut sinish ko'rsatkichi n = c / v bo'lib, yorug'lik tezligi muhitda necha marta kichikligini ko'rsatadi.",
+        "Yorug'lik havodan suvga o'tganda sinish burchagi β tushish burchagi α dan katta bo'ladi.",
+        "Arman Fizo N = 720 tishli g'ildirak bilan yorug'lik tezligini c = 4 N l ν formula orqali o'lchagan.",
+        "Vakuumda yorug'lik tezligi c = 299 792 458 m/s (≈ 3·10^8 m/s) bo'lib, 1983-yilda metr ta'rifi shu tezlikka bog'langan."
+      ],
+      "answer": 1,
+      "explain": "Noto'g'ri: suv optik jihatdan zichroq (n_2 > n_1) bo'lgani uchun nur normalga yaqinlashadi va β < α bo'ladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Yorug'likning sinish qonuni (Snellius)» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Yorug'lik havodan suvga o'tganda sinish burchagi β tushish burchagi α dan katta bo'ladi.",
+        "1983-yilda qabul qilingan ta'rifga ko'ra 1 metr yorug'lik 1 sekundda o'tadigan masofaga teng.",
+        "Olmosda yorug'lik tezligi vakuumdagi tezlikdan 2,42 marta katta.",
+        "Snellius sinish qonuniga ko'ra sinα / sinβ = n_21 = n_2 / n_1 = v_1 / v_2 o'zgarmas kattalikdir."
+      ],
+      "answer": 3,
+      "explain": "Snellius sinish qonuniga ko'ra sinα / sinβ = n_21 = n_2 / n_1 = v_1 / v_2 o'zgarmas kattalikdir.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Absolyut sinish ko'rsatkichi (n)» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Yassi ko'zguda hosil bo'ladigan tasvir mavhum, to'g'ri, o'lchami jismga teng va ko'zguga nisbatan simmetrik joylashadi.",
+        "Vakuumda yorug'lik tezligi c = 299 792 458 m/s (≈ 3·10^8 m/s) bo'lib, 1983-yilda metr ta'rifi shu tezlikka bog'langan.",
+        "Olmosda yorug'lik tezligi vakuumdagi tezlikdan 2,42 marta katta.",
+        "Arman Fizo N = 720 tishli g'ildirak bilan yorug'lik tezligini c = 4 N l ν formula orqali o'lchagan."
+      ],
+      "answer": 2,
+      "explain": "Noto'g'ri: v = c / n bo'lgani uchun olmosda (n = 2,42) yorug'lik tezligi 2,42 marta kichik (1,24·10^8 m/s).",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Absolyut sinish ko'rsatkichi (n)» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Muhitning absolyut sinish ko'rsatkichi n = c / v bo'lib, yorug'lik tezligi muhitda necha marta kichikligini ko'rsatadi.",
+        "Olmosda yorug'lik tezligi vakuumdagi tezlikdan 2,42 marta katta.",
+        "Fizo tajribasida yorug'lik tezligi 215 000 km/s chiqqan.",
+        "1983-yilda qabul qilingan ta'rifga ko'ra 1 metr yorug'lik 1 sekundda o'tadigan masofaga teng."
+      ],
+      "answer": 0,
+      "explain": "Muhitning absolyut sinish ko'rsatkichi n = c / v bo'lib, yorug'lik tezligi muhitda necha marta kichikligini ko'rsatadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Darslik jumlasini to'ldiring: Muhitning absolyut sinish ko'rsatkichi ____ bo'lib, yorug'lik tezligi muhitda necha marta kichikligini ko'rsatadi.",
+      "answer": "n = c / v",
+      "explain": "Muhitning absolyut sinish ko'rsatkichi n = c / v bo'lib, yorug'lik tezligi muhitda necha marta kichikligini ko'rsatadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Yorug'lik tezligi va metr ta'rifi (1983)» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "1983-yilda qabul qilingan ta'rifga ko'ra 1 metr yorug'lik 1 sekundda o'tadigan masofaga teng.",
+        "Arman Fizo N = 720 tishli g'ildirak bilan yorug'lik tezligini c = 4 N l ν formula orqali o'lchagan.",
+        "Geometrik optikada nurlar yo'lining qaytaruvchanligi tufayli ko'zgu yoki shishada nurni teskari izdan o'tkazish mumkin.",
+        "Yassi ko'zguda hosil bo'ladigan tasvir mavhum, to'g'ri, o'lchami jismga teng va ko'zguga nisbatan simmetrik joylashadi."
+      ],
+      "answer": 0,
+      "explain": "Noto'g'ri: 1 metr — yorug'lik vakuumda 1 / 299 792 458 sekundda bosib o'tadigan masofadir.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Yorug'lik tezligi va metr ta'rifi (1983)» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Yassi ko'zgu yordamida devor yoki ekranda haqiqiy tasvir hosil qilish mumkin.",
+        "Fizo tajribasida yorug'lik tezligi 215 000 km/s chiqqan.",
+        "Vakuumda yorug'lik tezligi c = 299 792 458 m/s (≈ 3·10^8 m/s) bo'lib, 1983-yilda metr ta'rifi shu tezlikka bog'langan.",
+        "1983-yilda qabul qilingan ta'rifga ko'ra 1 metr yorug'lik 1 sekundda o'tadigan masofaga teng."
+      ],
+      "answer": 2,
+      "explain": "Vakuumda yorug'lik tezligi c = 299 792 458 m/s (≈ 3·10^8 m/s) bo'lib, 1983-yilda metr ta'rifi shu tezlikka bog'langan.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Fizo tishli g'ildiragi formulasi» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Yassi ko'zguda hosil bo'ladigan tasvir mavhum, to'g'ri, o'lchami jismga teng va ko'zguga nisbatan simmetrik joylashadi.",
+        "Geometrik optikada nurlar yo'lining qaytaruvchanligi tufayli ko'zgu yoki shishada nurni teskari izdan o'tkazish mumkin.",
+        "Soya va yarim soya hamda Quyosh va Oy tutilishlari yorug'likning bir jinsli muhitda to'g'ri chiziqli tarqalishini tasdiqlaydi.",
+        "Fizo tajribasida yorug'lik tezligi 215 000 km/s chiqqan."
+      ],
+      "answer": 3,
+      "explain": "Noto'g'ri: 215 000 km/s Ryomerning astronomik usulida chiqqan; Fizoda esa 313 300 km/s olingan.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Fizo tishli g'ildiragi formulasi» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Yorug'lik havodan suvga sinib o'tgan yo'li bo'ylab teskari yuborilsa, havoga boshqa burchakda chiqadi.",
+        "Arman Fizo N = 720 tishli g'ildirak bilan yorug'lik tezligini c = 4 N l ν formula orqali o'lchagan.",
+        "Fizo tajribasida yorug'lik tezligi 215 000 km/s chiqqan.",
+        "Yassi ko'zgu yordamida devor yoki ekranda haqiqiy tasvir hosil qilish mumkin."
+      ],
+      "answer": 1,
+      "explain": "Arman Fizo N = 720 tishli g'ildirak bilan yorug'lik tezligini c = 4 N l ν formula orqali o'lchagan.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Darslik jumlasini to'ldiring: Arman Fizo N = 720 tishli g'ildirak bilan yorug'lik tezligini ____ formula orqali o'lchagan.",
+      "answer": "c = 4 N l ν",
+      "explain": "Arman Fizo N = 720 tishli g'ildirak bilan yorug'lik tezligini c = 4 N l ν formula orqali o'lchagan.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Yassi ko'zgudagi tasvir xossalari» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Aristotel, Ibn Sino va Beruniy qadimgi ko'zdan nur chiqadi degan qarashni rad etib, yorug'lik manbadan jismlarga va ko'zga tushishini ko'rsatgan.",
+        "Soya va yarim soya hamda Quyosh va Oy tutilishlari yorug'likning bir jinsli muhitda to'g'ri chiziqli tarqalishini tasdiqlaydi.",
+        "Geometrik optikada nurlar yo'lining qaytaruvchanligi tufayli ko'zgu yoki shishada nurni teskari izdan o'tkazish mumkin.",
+        "Yassi ko'zgu yordamida devor yoki ekranda haqiqiy tasvir hosil qilish mumkin."
+      ],
+      "answer": 3,
+      "explain": "Noto'g'ri: yassi ko'zguda qaytgan nurlarning o'zi emas, davomi kesishgani uchun faqat mavhum tasvir hosil bo'ladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Yassi ko'zgudagi tasvir xossalari» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Yassi ko'zgu yordamida devor yoki ekranda haqiqiy tasvir hosil qilish mumkin.",
+        "Quyosh tutilishi Oy Yerning soyasiga kirib qolganda yuz beradi.",
+        "Yassi ko'zguda hosil bo'ladigan tasvir mavhum, to'g'ri, o'lchami jismga teng va ko'zguga nisbatan simmetrik joylashadi.",
+        "Yorug'lik havodan suvga sinib o'tgan yo'li bo'ylab teskari yuborilsa, havoga boshqa burchakda chiqadi."
+      ],
+      "answer": 2,
+      "explain": "Yassi ko'zguda hosil bo'ladigan tasvir mavhum, to'g'ri, o'lchami jismga teng va ko'zguga nisbatan simmetrik joylashadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Nur qaytishining qaytaruvchanlik xossasi» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Soya va yarim soya hamda Quyosh va Oy tutilishlari yorug'likning bir jinsli muhitda to'g'ri chiziqli tarqalishini tasdiqlaydi.",
+        "Yorug'lik havodan suvga sinib o'tgan yo'li bo'ylab teskari yuborilsa, havoga boshqa burchakda chiqadi.",
+        "Yorug'likning to'lqin nazariyasi rivojida 1672-yilda R. Guk va 1690-yilda X. Gyugens muhim rol o'ynagan.",
+        "Aristotel, Ibn Sino va Beruniy qadimgi ko'zdan nur chiqadi degan qarashni rad etib, yorug'lik manbadan jismlarga va ko'zga tushishini ko'rsatgan."
+      ],
+      "answer": 1,
+      "explain": "Noto'g'ri: nurlar yo'lining qaytaruvchanlik prinsipi bo'yicha nur aynan tushgan burchagi bo'ylab chiqadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Nur qaytishining qaytaruvchanlik xossasi» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Geometrik optikada nurlar yo'lining qaytaruvchanligi tufayli ko'zgu yoki shishada nurni teskari izdan o'tkazish mumkin.",
+        "Yorug'lik havodan suvga sinib o'tgan yo'li bo'ylab teskari yuborilsa, havoga boshqa burchakda chiqadi.",
+        "Abu Ali ibn Sino ham Platon singari inson ko'zidan nurlar chiqib narsalarni yoritadi deb hisoblagan.",
+        "Quyosh tutilishi Oy Yerning soyasiga kirib qolganda yuz beradi."
+      ],
+      "answer": 0,
+      "explain": "Geometrik optikada nurlar yo'lining qaytaruvchanligi tufayli ko'zgu yoki shishada nurni teskari izdan o'tkazish mumkin.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Soyalar va yarim soyalar hosil bo'lishi» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Yorug'likning to'lqin nazariyasi rivojida 1672-yilda R. Guk va 1690-yilda X. Gyugens muhim rol o'ynagan.",
+        "Aristotel, Ibn Sino va Beruniy qadimgi ko'zdan nur chiqadi degan qarashni rad etib, yorug'lik manbadan jismlarga va ko'zga tushishini ko'rsatgan.",
+        "Ikkinchi muhitning birinchisiga nisbatan sinish ko'rsatkichi n_21 = n_2/n_1 = v_1/v_2 formulasi bilan aniqlanadi.",
+        "Quyosh tutilishi Oy Yerning soyasiga kirib qolganda yuz beradi."
+      ],
+      "answer": 3,
+      "explain": "Noto'g'ri: Oy Yer soyasiga kirsa — Oy tutilishi; Oy Quyosh va Yer orasiga o'tib soya tushirsa — Quyosh tutilishi bo'ladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Soyalar va yarim soyalar hosil bo'lishi» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Abu Ali ibn Sino ham Platon singari inson ko'zidan nurlar chiqib narsalarni yoritadi deb hisoblagan.",
+        "Quyosh tutilishi Oy Yerning soyasiga kirib qolganda yuz beradi.",
+        "Soya va yarim soya hamda Quyosh va Oy tutilishlari yorug'likning bir jinsli muhitda to'g'ri chiziqli tarqalishini tasdiqlaydi.",
+        "Xristian Gyugens 1690-yilda yorug'likni qattiq zarrachalar oqimi sifatida tushuntirgan."
+      ],
+      "answer": 2,
+      "explain": "Soya va yarim soya hamda Quyosh va Oy tutilishlari yorug'likning bir jinsli muhitda to'g'ri chiziqli tarqalishini tasdiqlaydi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Qadimgi va Sharq allomalarining optika fikrlari» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Ikkinchi muhitning birinchisiga nisbatan sinish ko'rsatkichi n_21 = n_2/n_1 = v_1/v_2 formulasi bilan aniqlanadi.",
+        "Abu Ali ibn Sino ham Platon singari inson ko'zidan nurlar chiqib narsalarni yoritadi deb hisoblagan.",
+        "Optika — yorug'likning tarqalishi va uning moddalar bilan ta'sirlashish qonunlarini o'rganuvchi fizika bo'limidir.",
+        "Yorug'likning to'lqin nazariyasi rivojida 1672-yilda R. Guk va 1690-yilda X. Gyugens muhim rol o'ynagan."
+      ],
+      "answer": 1,
+      "explain": "Noto'g'ri: Ibn Sino va Beruniy ko'rish nurlar manbadan qaytib ko'zga kirganda sodir bo'lishini isbotlaganlar.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Qadimgi va Sharq allomalarining optika fikrlari» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Aristotel, Ibn Sino va Beruniy qadimgi ko'zdan nur chiqadi degan qarashni rad etib, yorug'lik manbadan jismlarga va ko'zga tushishini ko'rsatgan.",
+        "Abu Ali ibn Sino ham Platon singari inson ko'zidan nurlar chiqib narsalarni yoritadi deb hisoblagan.",
+        "Xristian Gyugens 1690-yilda yorug'likni qattiq zarrachalar oqimi sifatida tushuntirgan.",
+        "Suvning shishaga nisbatan sinish ko'rsatkichi 1,5 / 1,33 ga teng."
+      ],
+      "answer": 0,
+      "explain": "Aristotel, Ibn Sino va Beruniy qadimgi ko'zdan nur chiqadi degan qarashni rad etib, yorug'lik manbadan jismlarga va ko'zga tushishini ko'rsatgan.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Guk va Gyugens yorug'lik to'lqini haqida» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Xristian Gyugens 1690-yilda yorug'likni qattiq zarrachalar oqimi sifatida tushuntirgan.",
+        "Yorug'lik bir jinsli muhitda to'g'ri chiziq bo'ylab tarqaladi va kesishganda nurlar mustaqillik qonuniga bo'ysunadi.",
+        "Ikkinchi muhitning birinchisiga nisbatan sinish ko'rsatkichi n_21 = n_2/n_1 = v_1/v_2 formulasi bilan aniqlanadi.",
+        "Optika — yorug'likning tarqalishi va uning moddalar bilan ta'sirlashish qonunlarini o'rganuvchi fizika bo'limidir."
+      ],
+      "answer": 0,
+      "explain": "Noto'g'ri: Gyugens to'lqin nazariyasini, Nyuton esa korpuskulyar (zarrachalar) nazariyasini qo'llagan.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Guk va Gyugens yorug'lik to'lqini haqida» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Suvning shishaga nisbatan sinish ko'rsatkichi 1,5 / 1,33 ga teng.",
+        "Optika bo'limi faqat gazlarning ichki energiyasini o'rganadi.",
+        "Xristian Gyugens 1690-yilda yorug'likni qattiq zarrachalar oqimi sifatida tushuntirgan.",
+        "Yorug'likning to'lqin nazariyasi rivojida 1672-yilda R. Guk va 1690-yilda X. Gyugens muhim rol o'ynagan."
+      ],
+      "answer": 3,
+      "explain": "Yorug'likning to'lqin nazariyasi rivojida 1672-yilda R. Guk va 1690-yilda X. Gyugens muhim rol o'ynagan.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Nisbiy sinish ko'rsatkichi (n_21)» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Yorug'lik bir jinsli muhitda to'g'ri chiziq bo'ylab tarqaladi va kesishganda nurlar mustaqillik qonuniga bo'ysunadi.",
+        "Optika — yorug'likning tarqalishi va uning moddalar bilan ta'sirlashish qonunlarini o'rganuvchi fizika bo'limidir.",
+        "Suvning shishaga nisbatan sinish ko'rsatkichi 1,5 / 1,33 ga teng.",
+        "Qaytish qonuniga ko'ra tushish burchagi α va qaytish burchagi γ bir tekislikda yotadi hamda o'zaro teng: α = γ."
+      ],
+      "answer": 2,
+      "explain": "Noto'g'ri: suvning shishaga nisbatan sinish ko'rsatkichi n_2/n_1 = 1,33 / 1,5 < 1 bo'ladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Nisbiy sinish ko'rsatkichi (n_21)» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Ikki yorug'lik dastasi kesishganda ular bir-birining tarqalishiga xalaqit berib yo'nalishini o'zgartiradi.",
+        "Ikkinchi muhitning birinchisiga nisbatan sinish ko'rsatkichi n_21 = n_2/n_1 = v_1/v_2 formulasi bilan aniqlanadi.",
+        "Optika bo'limi faqat gazlarning ichki energiyasini o'rganadi.",
+        "Suvning shishaga nisbatan sinish ko'rsatkichi 1,5 / 1,33 ga teng."
+      ],
+      "answer": 1,
+      "explain": "Ikkinchi muhitning birinchisiga nisbatan sinish ko'rsatkichi n_21 = n_2/n_1 = v_1/v_2 formulasi bilan aniqlanadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Fizika tarixida «Yupiterning Io yo'ldoshi tutilishi kechikishidan (22 min, D = 284 mln km) yorug'lik tezligini birinchi marta o'lchash (215 000 000 m/s)» kimning nomi bilan bog'liq?",
+      "options": [
+        "Olaf Ryomer",
+        "Jan Fuko",
+        "Albert Maykelson",
+        "Arman Fizo"
+      ],
+      "answer": 0,
+      "explain": "Olaf Ryomer (1676-yil) — Yupiterning Io yo'ldoshi tutilishi kechikishidan (22 min, D = 284 mln km) yorug'lik tezligini birinchi marta o'lchash (215 000 000 m/s).",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Olaf Ryomer (1676-yil) qaysi ilmiy natijasi bilan tanilgan?",
+      "options": [
+        "Yorug'likning sinish qonunini kashf etish",
+        "Aylanuvchi ko'zgular bilan yorug'lik tezligini o'lchash",
+        "Yupiterning Io yo'ldoshi tutilishi kechikishidan (22 min, D = 284 mln km) yorug'lik tezligini birinchi marta o'lchash (215 000 000 m/s)",
+        "Tishli g'ildirak yordamida yorug'lik tezligini o'lchash"
+      ],
+      "answer": 2,
+      "explain": "Olaf Ryomer (1676-yil) yupiterning Io yo'ldoshi tutilishi kechikishidan (22 min, D = 284 mln km) yorug'lik tezligini birinchi marta o'lchash (215 000 000 m/s) bilan mashhur.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Olaf Ryomer tomonidan yupiterning Io yo'ldoshi tutilishi kechikishidan (22 min, D = 284 mln km) yorug'lik tezligini birinchi marta o'lchash (215 000 000 m/s) qachon amalga oshirilgan?",
+      "options": [
+        "1862-yil",
+        "1676-yil",
+        "1927-yil",
+        "1849-yil"
+      ],
+      "answer": 1,
+      "explain": "Olaf Ryomer 1676-yilda bu kashfiyot yoki tajribani amalga oshirgan.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Olaf Ryomer ____ davrida yupiterning Io yo'ldoshi tutilishi kechikishidan (22 min, D = 284 mln km) yorug'lik tezligini birinchi marta o'lchash (215 000 000 m/s)ni amalga oshirgan.",
+      "answer": [
+        "1676-yil",
+        "1676"
+      ],
+      "explain": "Olaf Ryomer (1676-yil) — Yupiterning Io yo'ldoshi tutilishi kechikishidan (22 min, D = 284 mln km) yorug'lik tezligini birinchi marta o'lchash (215 000 000 m/s).",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "Olaf Ryomer (1676-yil) yupiterning Io yo'ldoshi tutilishi kechikishidan (22 min, D = 284 mln km) yorug'lik tezligini birinchi marta o'lchash (215 000 000 m/s)ni amalga oshirgan.",
+      "answer": true,
+      "explain": "Olaf Ryomer (1676-yil) — Yupiterning Io yo'ldoshi tutilishi kechikishidan (22 min, D = 284 mln km) yorug'lik tezligini birinchi marta o'lchash (215 000 000 m/s).",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslikka ko'ra, Arman Fizo «Yupiterning Io yo'ldoshi tutilishi kechikishidan (22 min, D = 284 mln km) yorug'lik tezligini birinchi marta o'lchash (215 000 000 m/s)» muallifi hisoblanadi.",
+      "answer": false,
+      "explain": "Noto'g'ri: bu natija Olaf Ryomer (1676-yil) nomi bilan bog'liq.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Fizika tarixida «Yer sharoitida tishli g'ildirak (N = 720, l = 8,6 km) yordamida yorug'lik tezligini o'lchash (313 300 000 m/s)» kimning nomi bilan bog'liq?",
+      "options": [
+        "Rene Dekart",
+        "Olaf Ryomer",
+        "Xristian Gyugens",
+        "Arman Fizo"
+      ],
+      "answer": 3,
+      "explain": "Arman Fizo (1849-yil) — Yer sharoitida tishli g'ildirak (N = 720, l = 8,6 km) yordamida yorug'lik tezligini o'lchash (313 300 000 m/s).",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Arman Fizo (1849-yil) qaysi ilmiy natijasi bilan tanilgan?",
+      "options": [
+        "Sadi Karno siklini tuzish",
+        "Yer sharoitida tishli g'ildirak (N = 720, l = 8,6 km) yordamida yorug'lik tezligini o'lchash (313 300 000 m/s)",
+        "Mikroskop yaratish",
+        "Yupiter yo'ldoshi tutilishini kuzatish"
+      ],
+      "answer": 1,
+      "explain": "Arman Fizo (1849-yil) yer sharoitida tishli g'ildirak (N = 720, l = 8,6 km) yordamida yorug'lik tezligini o'lchash (313 300 000 m/s) bilan mashhur.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Arman Fizo tomonidan yer sharoitida tishli g'ildirak (N = 720, l = 8,6 km) yordamida yorug'lik tezligini o'lchash (313 300 000 m/s) qachon amalga oshirilgan?",
+      "options": [
+        "1862-yil",
+        "1927-yil",
+        "1676-yil",
+        "1849-yil"
+      ],
+      "answer": 3,
+      "explain": "Arman Fizo 1849-yilda bu kashfiyot yoki tajribani amalga oshirgan.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Arman Fizo ____ davrida yer sharoitida tishli g'ildirak (N = 720, l = 8,6 km) yordamida yorug'lik tezligini o'lchash (313 300 000 m/s)ni amalga oshirgan.",
+      "answer": [
+        "1849-yil",
+        "1849"
+      ],
+      "explain": "Arman Fizo (1849-yil) — Yer sharoitida tishli g'ildirak (N = 720, l = 8,6 km) yordamida yorug'lik tezligini o'lchash (313 300 000 m/s).",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "Arman Fizo (1849-yil) yer sharoitida tishli g'ildirak (N = 720, l = 8,6 km) yordamida yorug'lik tezligini o'lchash (313 300 000 m/s)ni amalga oshirgan.",
+      "answer": true,
+      "explain": "Arman Fizo (1849-yil) — Yer sharoitida tishli g'ildirak (N = 720, l = 8,6 km) yordamida yorug'lik tezligini o'lchash (313 300 000 m/s).",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslikka ko'ra, Olaf Ryomer «Yer sharoitida tishli g'ildirak (N = 720, l = 8,6 km) yordamida yorug'lik tezligini o'lchash (313 300 000 m/s)» muallifi hisoblanadi.",
+      "answer": false,
+      "explain": "Noto'g'ri: bu natija Arman Fizo (1849-yil) nomi bilan bog'liq.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Fizika tarixida «Aylanuvchi ko'zgular usuli bilan yorug'lik tezligini o'lchash (298 000 000 m/s)» kimning nomi bilan bog'liq?",
+      "options": [
+        "Arman Fizo",
+        "Olaf Ryomer",
+        "Jan Fuko",
+        "Vilgelm Snellius"
+      ],
+      "answer": 2,
+      "explain": "Jan Fuko (1862-yil) — Aylanuvchi ko'zgular usuli bilan yorug'lik tezligini o'lchash (298 000 000 m/s).",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Jan Fuko (1862-yil) qaysi ilmiy natijasi bilan tanilgan?",
+      "options": [
+        "Aylanuvchi ko'zgular usuli bilan yorug'lik tezligini o'lchash (298 000 000 m/s)",
+        "Yupiter yo'ldoshini kuzatish",
+        "Sinish qonunini yaratish",
+        "Tishli g'ildirak tajribasini o'tkazish"
+      ],
+      "answer": 0,
+      "explain": "Jan Fuko (1862-yil) aylanuvchi ko'zgular usuli bilan yorug'lik tezligini o'lchash (298 000 000 m/s) bilan mashhur.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Jan Fuko tomonidan aylanuvchi ko'zgular usuli bilan yorug'lik tezligini o'lchash (298 000 000 m/s) qachon amalga oshirilgan?",
+      "options": [
+        "1927-yil",
+        "1849-yil",
+        "1676-yil",
+        "1862-yil"
+      ],
+      "answer": 3,
+      "explain": "Jan Fuko 1862-yilda bu kashfiyot yoki tajribani amalga oshirgan.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Jan Fuko ____ davrida aylanuvchi ko'zgular usuli bilan yorug'lik tezligini o'lchash (298 000 000 m/s)ni amalga oshirgan.",
+      "answer": [
+        "1862-yil",
+        "1862"
+      ],
+      "explain": "Jan Fuko (1862-yil) — Aylanuvchi ko'zgular usuli bilan yorug'lik tezligini o'lchash (298 000 000 m/s).",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "Jan Fuko (1862-yil) aylanuvchi ko'zgular usuli bilan yorug'lik tezligini o'lchash (298 000 000 m/s)ni amalga oshirgan.",
+      "answer": true,
+      "explain": "Jan Fuko (1862-yil) — Aylanuvchi ko'zgular usuli bilan yorug'lik tezligini o'lchash (298 000 000 m/s).",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslikka ko'ra, Olaf Ryomer «Aylanuvchi ko'zgular usuli bilan yorug'lik tezligini o'lchash (298 000 000 m/s)» muallifi hisoblanadi.",
+      "answer": false,
+      "explain": "Noto'g'ri: bu natija Jan Fuko (1862-yil) nomi bilan bog'liq.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Fizika tarixida «Takomillashtirilgan optik tajriba bilan yorug'lik tezligini 299 796 000 m/s aniqlikda o'lchash» kimning nomi bilan bog'liq?",
+      "options": [
+        "Arman Fizo",
+        "Robert Guk",
+        "Albert Maykelson",
+        "Olaf Ryomer"
+      ],
+      "answer": 2,
+      "explain": "Albert Maykelson (1927-yil) — Takomillashtirilgan optik tajriba bilan yorug'lik tezligini 299 796 000 m/s aniqlikda o'lchash.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Albert Maykelson (1927-yil) qaysi ilmiy natijasi bilan tanilgan?",
+      "options": [
+        "Quyosh sandonini qurish",
+        "Takomillashtirilgan optik tajriba bilan yorug'lik tezligini 299 796 000 m/s aniqlikda o'lchash",
+        "Bo'ylama to'lqin nazariyasini ilgari surish",
+        "Linza formulasini keltirib chiqarish"
+      ],
+      "answer": 1,
+      "explain": "Albert Maykelson (1927-yil) takomillashtirilgan optik tajriba bilan yorug'lik tezligini 299 796 000 m/s aniqlikda o'lchash bilan mashhur.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Albert Maykelson tomonidan takomillashtirilgan optik tajriba bilan yorug'lik tezligini 299 796 000 m/s aniqlikda o'lchash qachon amalga oshirilgan?",
+      "options": [
+        "1927-yil",
+        "1862-yil",
+        "1676-yil",
+        "1849-yil"
+      ],
+      "answer": 0,
+      "explain": "Albert Maykelson 1927-yilda bu kashfiyot yoki tajribani amalga oshirgan.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Albert Maykelson ____ davrida takomillashtirilgan optik tajriba bilan yorug'lik tezligini 299 796 000 m/s aniqlikda o'lchashni amalga oshirgan.",
+      "answer": [
+        "1927-yil",
+        "1927"
+      ],
+      "explain": "Albert Maykelson (1927-yil) — Takomillashtirilgan optik tajriba bilan yorug'lik tezligini 299 796 000 m/s aniqlikda o'lchash.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "Albert Maykelson (1927-yil) takomillashtirilgan optik tajriba bilan yorug'lik tezligini 299 796 000 m/s aniqlikda o'lchashni amalga oshirgan.",
+      "answer": true,
+      "explain": "Albert Maykelson (1927-yil) — Takomillashtirilgan optik tajriba bilan yorug'lik tezligini 299 796 000 m/s aniqlikda o'lchash.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslikka ko'ra, Arman Fizo «Takomillashtirilgan optik tajriba bilan yorug'lik tezligini 299 796 000 m/s aniqlikda o'lchash» muallifi hisoblanadi.",
+      "answer": false,
+      "explain": "Noto'g'ri: bu natija Albert Maykelson (1927-yil) nomi bilan bog'liq.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Fizika tarixida «Yorug'likning sinish qonunini (sinα / sinβ = const) tajribada va nazariy jihatdan ochish» kimning nomi bilan bog'liq?",
+      "options": [
+        "Jan Fuko",
+        "Vilgelm Snellius va Rene Dekart",
+        "Olaf Ryomer",
+        "Xristian Gyugens"
+      ],
+      "answer": 1,
+      "explain": "Vilgelm Snellius va Rene Dekart (1620–1630-yillar) — Yorug'likning sinish qonunini (sinα / sinβ = const) tajribada va nazariy jihatdan ochish.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Vilgelm Snellius va Rene Dekart (1620–1630-yillar) qaysi ilmiy natijasi bilan tanilgan?",
+      "options": [
+        "Yorug'lik tezligini 299 796 000 m/s o'lchash",
+        "Termodinamikaning II qonunini yozish",
+        "Yorug'likning sinish qonunini (sinα / sinβ = const) tajribada va nazariy jihatdan ochish",
+        "Optik tolani ixtiro qilish"
+      ],
+      "answer": 2,
+      "explain": "Vilgelm Snellius va Rene Dekart (1620–1630-yillar) yorug'likning sinish qonunini (sinα / sinβ = const) tajribada va nazariy jihatdan ochish bilan mashhur.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "«Yorug'likning sinish qonunini (sinα / sinβ = const) tajribada va nazariy jihatdan ochish» kashfiyoti yoki tajribasi muallifi — ____.",
+      "answer": "Vilgelm Snellius va Rene Dekart",
+      "explain": "Vilgelm Snellius va Rene Dekart (1620–1630-yillar) — Yorug'likning sinish qonunini (sinα / sinβ = const) tajribada va nazariy jihatdan ochish.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Vilgelm Snellius va Rene Dekart (1620–1630-yillar) yorug'likning sinish qonunini (sinα / sinβ = const) tajribada va nazariy jihatdan ochishni amalga oshirgan.",
+      "answer": true,
+      "explain": "Vilgelm Snellius va Rene Dekart (1620–1630-yillar) — Yorug'likning sinish qonunini (sinα / sinβ = const) tajribada va nazariy jihatdan ochish.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslikka ko'ra, Xristian Gyugens «Yorug'likning sinish qonunini (sinα / sinβ = const) tajribada va nazariy jihatdan ochish» muallifi hisoblanadi.",
+      "answer": false,
+      "explain": "Noto'g'ri: bu natija Vilgelm Snellius va Rene Dekart (1620–1630-yillar) nomi bilan bog'liq.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Darslik ma'lumotiga ko'ra, Suv, muz, shisha va kvarsning sinish ko'rsatkichi n (136-bet)ning absolyut sinish ko'rsatkichi nechaga teng?",
+      "options": [
+        "Muz 1,31; Suv 1,33; Shisha 1,5; Kvars 1,54",
+        "Muz 2,29; Suv 2,25; Shisha 2,0; Kvars 1,95",
+        "Muz 1,5; Suv 1,76; Shisha 2,42; Kvars 1,24",
+        "Muz 1,0; Suv 1,1; Shisha 1,2; Kvars 1,3"
+      ],
+      "answer": 0,
+      "explain": "136-bet jadvaliga ko'ra sinish ko'rsatkichi: muz 1,31, suv 1,33, shisha 1,5, kvars 1,54.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill",
+      "q": "Suv, muz, shisha va kvarsning sinish ko'rsatkichi n (136-bet) uchun absolyut sinish ko'rsatkichi — ____.",
+      "answer": [
+        "Muz 1,31; Suv 1,33; Shisha 1,5; Kvars 1,54",
+        "1,31; 1,33; 1,5; 1,54"
+      ],
+      "explain": "136-bet jadvaliga ko'ra sinish ko'rsatkichi: muz 1,31, suv 1,33, shisha 1,5, kvars 1,54.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "136-bet jadvaliga ko'ra sinish ko'rsatkichi: muz 1,31, suv 1,33, shisha 1,5, kvars 1,54.",
+      "answer": true,
+      "explain": "136-bet jadvaliga ko'ra sinish ko'rsatkichi: muz 1,31, suv 1,33, shisha 1,5, kvars 1,54.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Suvning absolyut sinish ko'rsatkichi shishanikidan katta.",
+      "answer": false,
+      "explain": "Noto'g'ri: suv 1,33, shisha esa 1,5 ga teng.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Suv, muz, shisha va kvarsning sinish ko'rsatkichi n (136-bet)» ko'rsatkichiga oid NOTO'G'RI sonli ma'lumotni aniqlang:",
+      "options": [
+        "Optika — yorug'likning tarqalishi va uning moddalar bilan ta'sirlashish qonunlarini o'rganuvchi fizika bo'limidir.",
+        "Qaytish qonuniga ko'ra tushish burchagi α va qaytish burchagi γ bir tekislikda yotadi hamda o'zaro teng: α = γ.",
+        "Yorug'lik bir jinsli muhitda to'g'ri chiziq bo'ylab tarqaladi va kesishganda nurlar mustaqillik qonuniga bo'ysunadi.",
+        "Suvning absolyut sinish ko'rsatkichi shishanikidan katta."
+      ],
+      "answer": 3,
+      "explain": "Noto'g'ri: suv 1,33, shisha esa 1,5 ga teng.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslik ma'lumotiga ko'ra, Yoqut va olmosdagi yorug'lik tezligi va sinish ko'rsatkichining 136-bet jadval qiymatlari nechaga teng?",
+      "options": [
+        "Yoqut n=1,76 (v=1,70·10^8 m/s); Olmos n=2,42 (v=1,24·10^8 m/s)",
+        "Yoqut n=1,31 (v=2,29·10^8); Olmos n=1,54 (v=1,95·10^8)",
+        "Yoqut n=2,42; Olmos n=1,33",
+        "Yoqut n=1,5; Olmos n=1,76"
+      ],
+      "answer": 0,
+      "explain": "136-bet jadvalida yoqutda n = 1,76 (v = 1,70·10^8 m/s), olmosda esa n = 2,42 (v = 1,24·10^8 m/s).",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Yoqut va olmosdagi yorug'lik tezligi va sinish ko'rsatkichi uchun 136-bet jadval qiymatlari — ____.",
+      "answer": [
+        "Yoqut n=1,76 (v=1,70·10^8 m/s); Olmos n=2,42 (v=1,24·10^8 m/s)",
+        "1,76 va 2,42"
+      ],
+      "explain": "136-bet jadvalida yoqutda n = 1,76 (v = 1,70·10^8 m/s), olmosda esa n = 2,42 (v = 1,24·10^8 m/s).",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "136-bet jadvalida yoqutda n = 1,76 (v = 1,70·10^8 m/s), olmosda esa n = 2,42 (v = 1,24·10^8 m/s).",
+      "answer": true,
+      "explain": "136-bet jadvalida yoqutda n = 1,76 (v = 1,70·10^8 m/s), olmosda esa n = 2,42 (v = 1,24·10^8 m/s).",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Olmosda yorug'lik tezligi suvdagiga qaraganda kattaroq.",
+      "answer": false,
+      "explain": "Noto'g'ri: olmos sinish ko'rsatkichi eng katta (2,42) bo'lgani uchun yorug'lik tezligi eng kichik (1,24·10^8 m/s).",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Yoqut va olmosdagi yorug'lik tezligi va sinish ko'rsatkichi» ko'rsatkichiga oid NOTO'G'RI sonli ma'lumotni aniqlang:",
+      "options": [
+        "G'adir-budur sirtdan diffuz (tarqoq) qaytish tufayli biz atrofimizdagi yoritilgan barcha jismlarni ko'ramiz.",
+        "Yorug'lik bir jinsli muhitda to'g'ri chiziq bo'ylab tarqaladi va kesishganda nurlar mustaqillik qonuniga bo'ysunadi.",
+        "Qaytish qonuniga ko'ra tushish burchagi α va qaytish burchagi γ bir tekislikda yotadi hamda o'zaro teng: α = γ.",
+        "Olmosda yorug'lik tezligi suvdagiga qaraganda kattaroq."
+      ],
+      "answer": 3,
+      "explain": "Noto'g'ri: olmos sinish ko'rsatkichi eng katta (2,42) bo'lgani uchun yorug'lik tezligi eng kichik (1,24·10^8 m/s).",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Ko'zgusimon qaytish va Diffuz (tarqoq) qaytish o'rtasidagi umumiy belgi qaysi?",
+      "options": [
+        "Har ikkisi ham aniq ko'zgu tasvirini hosil qiladi",
+        "Har ikkisi ham faqat shaffof muhitlar ichida bo'ladi",
+        "Har ikkisida ham har bir tushuvchi nur uchun qaytish qonuni (α = γ) bajariladi",
+        "Har ikkisida ham nurlar faqat 45° ga buriladi"
+      ],
+      "answer": 2,
+      "explain": "Ko'zgusimon qaytish va Diffuz (tarqoq) qaytish uchun umumiy xususiyat: har ikkisida ham har bir tushuvchi nur uchun qaytish qonuni (α = γ) bajariladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagilardan qaysi belgi Diffuz (tarqoq) qaytishdan farqli ravishda aynan Ko'zgusimon qaytishga xos?",
+      "options": [
+        "Vakuumda tarqalish tezligini o'zgartiradi",
+        "Silliq yassi sirtdan parallel nurlar dastasi parallel bo'lib qaytadi va aniq tasvir beradi",
+        "Sinish burchagini 90° qiladi",
+        "Notekis sirtdan tushgan parallel nurlar har tomonga tarqalib qaytadi"
+      ],
+      "answer": 1,
+      "explain": "Ko'zgusimon qaytishga xos xususiyat: silliq yassi sirtdan parallel nurlar dastasi parallel bo'lib qaytadi va aniq tasvir beradi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagilardan qaysi xususiyat Ko'zgusimon qaytishdan farqli ravishda Diffuz (tarqoq) qaytishga xos?",
+      "options": [
+        "Notekis sirtdan tushgan parallel nurlar har tomonga tarqalib qaytadi",
+        "Vakuumda tarqalish tezligini o'zgartiradi",
+        "Silliq yassi sirtdan parallel nurlar dastasi parallel bo'lib qaytadi va aniq tasvir beradi",
+        "Sinish burchagini 90° qiladi"
+      ],
+      "answer": 0,
+      "explain": "Diffuz (tarqoq) qaytishga xos xususiyat: notekis sirtdan tushgan parallel nurlar har tomonga tarqalib qaytadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Ko'zgusimon qaytish» va «Diffuz (tarqoq) qaytish» juftligiga TEGISHLI BO'LMAGAN fikr qaysi?",
+      "options": [
+        "Ko'zgusimon qaytish: silliq yassi sirtdan parallel nurlar dastasi parallel bo'lib qaytadi va aniq tasvir beradi",
+        "Har ikkisi ham faqat shaffof muhitlar ichida bo'ladi",
+        "Diffuz (tarqoq) qaytish: notekis sirtdan tushgan parallel nurlar har tomonga tarqalib qaytadi",
+        "Har ikkisida ham har bir tushuvchi nur uchun qaytish qonuni (α = γ) bajariladi"
+      ],
+      "answer": 1,
+      "explain": "Noto'g'ri fikr: «Har ikkisi ham faqat shaffof muhitlar ichida bo'ladi» ularning hech biriga mos emas.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "Ko'zgusimon qaytish uchun xos xususiyat: silliq yassi sirtdan parallel nurlar dastasi parallel bo'lib qaytadi va aniq tasvir beradi.",
+      "answer": true,
+      "explain": "Ko'zgusimon qaytish — silliq yassi sirtdan parallel nurlar dastasi parallel bo'lib qaytadi va aniq tasvir beradi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Diffuz (tarqoq) qaytish uchun xos xususiyat: notekis sirtdan tushgan parallel nurlar har tomonga tarqalib qaytadi.",
+      "answer": true,
+      "explain": "Diffuz (tarqoq) qaytish — notekis sirtdan tushgan parallel nurlar har tomonga tarqalib qaytadi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Diffuz (tarqoq) qaytish uchun xos belgi aynan «silliq yassi sirtdan parallel nurlar dastasi parallel bo'lib qaytadi va aniq tasvir beradi» hisoblanadi.",
+      "answer": false,
+      "explain": "Noto'g'ri: bu xususiyat Ko'zgusimon qaytishga xos, Diffuz (tarqoq) qaytishga esa «notekis sirtdan tushgan parallel nurlar har tomonga tarqalib qaytadi» xos.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "24-mashq (2). Quyoshdan Yergacha (t_1) va Oydan Yergacha (t_2) yorug'lik qancha vaqtda yetib keladi?",
+      "options": [
+        "t_1 ≈ 2095 s, t_2 ≈ 5 s",
+        "t_1 ≈ 100 s, t_2 ≈ 0,5 s",
+        "t_1 ≈ 500 s, t_2 ≈ 1,3 s",
+        "t_1 ≈ 50 s, t_2 ≈ 13 s"
+      ],
+      "answer": 2,
+      "explain": "Quyoshdan Yergacha ≈ 500 s (8 min 20 s), Oydan Yergacha ≈ 1,3 s (24-mashq, 2-masala, 169-bet).",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "25-mashq (1). Tushuvchi va qaytgan nurlar orasidagi burchak 70° bo'lsa, tushish burchagi α nechaga teng?",
+      "options": [
+        "55°",
+        "70°",
+        "140°",
+        "35°"
+      ],
+      "answer": 3,
+      "explain": "α + γ = 2α = 70° => α = 35° (25-mashq, 1-masala).",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "25-mashq (2). Yassi ko'zgu oldida 60 cm masofada turgan jism va uning tasviri orasidagi masofa d qancha?",
+      "options": [
+        "0,6 m",
+        "0,3 m",
+        "1,2 m",
+        "2,4 m"
+      ],
+      "answer": 2,
+      "explain": "Jismdan ko'zgugacha 0,6 m, tasvirigacha yana 0,6 m — jami d = 1,2 m (25-mashq, 2-masala).",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "25-mashq (3) va namuna. Sinish ko'rsatkichi n = 2 (yoki n_1=√2, 45°->30°) muhitda yorug'lik tezligi qancha?",
+      "options": [
+        "6·10^8 m/s",
+        "2·10^8 m/s",
+        "3·10^8 m/s",
+        "1,5·10^8 m/s"
+      ],
+      "answer": 3,
+      "explain": "v = c/n = 3·10^8 / 2 = 1,5·10^8 m/s (25-mashq, 3-masala).",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "25-mashq (4). Havodan shishaga (n = 1,5) nur 30° burchak ostida tushsa, sinish burchagi β taxminan qancha?",
+      "options": [
+        "≈ 12°",
+        "≈ 19°",
+        "≈ 30°",
+        "≈ 45°"
+      ],
+      "answer": 1,
+      "explain": "sin β = sin 30° / 1,5 = 0,5 / 1,5 ≈ 0,333 => β ≈ 19° (25-mashq, 4-masala).",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "V bob test (1). Yorug'lik havodan suvga tushganda tushish burchagi α va sinish burchagi β qanday munosabatda bo'ladi?",
+      "options": [
+        "β < α",
+        "β > α",
+        "β = 90°",
+        "β = α"
+      ],
+      "answer": 0,
+      "explain": "Optik zichroq muhitga kirganda nur normalga yaqinlashadi, shuning uchun β < α (V bob 1-test, D).",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "V bob test (2). Yorug'lik muhitga 60° burchak ostida tushib 30° burchak ostida sinsa, sinish ko'rsatkichi n qancha?",
+      "options": [
+        "√2",
+        "2",
+        "1/√3",
+        "√3"
+      ],
+      "answer": 3,
+      "explain": "n = sin 60° / sin 30° = (√3/2)/(1/2) = √3 (V bob 2-test, D).",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "V bob test (3). Tushuvchi va qaytgan nurlar o'zaro perpendikulyar va sinish burchagi 30° bo'lsa, V bob 3-test javobi bo'yicha n qiymati qancha?",
+      "options": [
+        "√3",
+        "1,33",
+        "2",
+        "1,5"
+      ],
+      "answer": 0,
+      "explain": "Darslik 170-bet V bob 3-test javobi: D = √3.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «Optika» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "Yorug'lik tezligini birinchi o'lchagan olim",
+        "Tishli g'ildirakda tezlikni o'lchagan olim",
+        "Yorug'lik hodisalarini o'rganuvchi fizika bo'limi",
+        "Aylanuvchi ko'zguda tezlikni o'lchagan olim"
+      ],
+      "answer": 2,
+      "explain": "Optika — yorug'lik hodisalarini o'rganuvchi fizika bo'limi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«Yorug'lik hodisalarini o'rganuvchi fizika bo'limi» izohi qaysi fizik atama yoki kattalikka tegishli?",
+      "options": [
+        "Fuko",
+        "Optika",
+        "Fizo",
+        "Ryomer"
+      ],
+      "answer": 1,
+      "explain": "Optika — yorug'lik hodisalarini o'rganuvchi fizika bo'limi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Optika» — yorug'lik hodisalarini o'rganuvchi fizika bo'limi.",
+      "answer": true,
+      "explain": "Optika — yorug'lik hodisalarini o'rganuvchi fizika bo'limi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «Ryomer» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "Aylanuvchi ko'zguda tezlikni o'lchagan olim",
+        "Yorug'lik tezligini birinchi o'lchagan olim",
+        "Yorug'lik hodisalarini o'rganuvchi fizika bo'limi",
+        "Tishli g'ildirakda tezlikni o'lchagan olim"
+      ],
+      "answer": 1,
+      "explain": "Ryomer — yorug'lik tezligini birinchi o'lchagan olim.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«Yorug'lik tezligini birinchi o'lchagan olim» izohi qaysi fizik atama yoki kattalikka tegishli?",
+      "options": [
+        "Optika",
+        "Fuko",
+        "Fizo",
+        "Ryomer"
+      ],
+      "answer": 3,
+      "explain": "Ryomer — yorug'lik tezligini birinchi o'lchagan olim.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Ryomer» — yorug'lik tezligini birinchi o'lchagan olim.",
+      "answer": true,
+      "explain": "Ryomer — yorug'lik tezligini birinchi o'lchagan olim.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «Fizo» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "Yorug'lik hodisalarini o'rganuvchi fizika bo'limi",
+        "Yorug'lik tezligini birinchi o'lchagan olim",
+        "Tishli g'ildirakda tezlikni o'lchagan olim",
+        "Aylanuvchi ko'zguda tezlikni o'lchagan olim"
+      ],
+      "answer": 2,
+      "explain": "Fizo — tishli g'ildirakda tezlikni o'lchagan olim.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«Tishli g'ildirakda tezlikni o'lchagan olim» izohi qaysi fizik atama yoki kattalikka tegishli?",
+      "options": [
+        "Fizo",
+        "Fuko",
+        "Ryomer",
+        "Optika"
+      ],
+      "answer": 0,
+      "explain": "Fizo — tishli g'ildirakda tezlikni o'lchagan olim.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Fizo» — tishli g'ildirakda tezlikni o'lchagan olim.",
+      "answer": true,
+      "explain": "Fizo — tishli g'ildirakda tezlikni o'lchagan olim.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «Fuko» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "Aylanuvchi ko'zguda tezlikni o'lchagan olim",
+        "Yorug'lik hodisalarini o'rganuvchi fizika bo'limi",
+        "Tishli g'ildirakda tezlikni o'lchagan olim",
+        "Yorug'lik tezligini birinchi o'lchagan olim"
+      ],
+      "answer": 0,
+      "explain": "Fuko — aylanuvchi ko'zguda tezlikni o'lchagan olim.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«Aylanuvchi ko'zguda tezlikni o'lchagan olim» izohi qaysi fizik atama yoki kattalikka tegishli?",
+      "options": [
+        "Fizo",
+        "Fuko",
+        "Optika",
+        "Ryomer"
+      ],
+      "answer": 1,
+      "explain": "Fuko — aylanuvchi ko'zguda tezlikni o'lchagan olim.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Fuko» — aylanuvchi ko'zguda tezlikni o'lchagan olim.",
+      "answer": true,
+      "explain": "Fuko — aylanuvchi ko'zguda tezlikni o'lchagan olim.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «Snellius» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "Yorug'lik tezligini birinchi o'lchagan olim",
+        "Tishli g'ildirakda tezlikni o'lchagan olim",
+        "Yorug'lik hodisalarini o'rganuvchi fizika bo'limi",
+        "Yorug'likning sinish qonuni muallifi"
+      ],
+      "answer": 3,
+      "explain": "Snellius — yorug'likning sinish qonuni muallifi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«Yorug'likning sinish qonuni muallifi» izohi qaysi fizik atama yoki kattalikka tegishli?",
+      "options": [
+        "Fizo",
+        "Optika",
+        "Snellius",
+        "Ryomer"
+      ],
+      "answer": 2,
+      "explain": "Snellius — yorug'likning sinish qonuni muallifi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Snellius» — yorug'likning sinish qonuni muallifi.",
+      "answer": true,
+      "explain": "Snellius — yorug'likning sinish qonuni muallifi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«Sinish ko'rsatkichi 2,42 ga teng shaffof jism» izohi qaysi fizik atama yoki kattalikka tegishli?",
+      "options": [
+        "Optika",
+        "Ryomer",
+        "Olmos",
+        "Fizo"
+      ],
+      "answer": 2,
+      "explain": "Olmos — sinish ko'rsatkichi 2,42 ga teng shaffof jism.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Olmos» — sinish ko'rsatkichi 2,42 ga teng shaffof jism.",
+      "answer": true,
+      "explain": "Olmos — sinish ko'rsatkichi 2,42 ga teng shaffof jism.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «Ko'zgu» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "Nurlarni ko'zgusimon qaytaruvchi silliq sirt",
+        "Yorug'lik tezligini birinchi o'lchagan olim",
+        "Yorug'lik hodisalarini o'rganuvchi fizika bo'limi",
+        "Tishli g'ildirakda tezlikni o'lchagan olim"
+      ],
+      "answer": 0,
+      "explain": "Ko'zgu — nurlarni ko'zgusimon qaytaruvchi silliq sirt.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«Nurlarni ko'zgusimon qaytaruvchi silliq sirt» izohi qaysi fizik atama yoki kattalikka tegishli?",
+      "options": [
+        "Optika",
+        "Ko'zgu",
+        "Ryomer",
+        "Fizo"
+      ],
+      "answer": 1,
+      "explain": "Ko'zgu — nurlarni ko'zgusimon qaytaruvchi silliq sirt.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Ko'zgu» — nurlarni ko'zgusimon qaytaruvchi silliq sirt.",
+      "answer": true,
+      "explain": "Ko'zgu — nurlarni ko'zgusimon qaytaruvchi silliq sirt.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «Diffuz» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "Yorug'lik hodisalarini o'rganuvchi fizika bo'limi",
+        "Yorug'lik tezligini birinchi o'lchagan olim",
+        "Tishli g'ildirakda tezlikni o'lchagan olim",
+        "Nurlarning notekis sirtdan har tomonga sochilishi"
+      ],
+      "answer": 3,
+      "explain": "Diffuz — nurlarning notekis sirtdan har tomonga sochilishi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«Nurlarning notekis sirtdan har tomonga sochilishi» izohi qaysi fizik atama yoki kattalikka tegishli?",
+      "options": [
+        "Optika",
+        "Ryomer",
+        "Fizo",
+        "Diffuz"
+      ],
+      "answer": 3,
+      "explain": "Diffuz — nurlarning notekis sirtdan har tomonga sochilishi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Diffuz» — nurlarning notekis sirtdan har tomonga sochilishi.",
+      "answer": true,
+      "explain": "Diffuz — nurlarning notekis sirtdan har tomonga sochilishi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «Dekart» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "Yorug'lik tezligini birinchi o'lchagan olim",
+        "Yorug'lik hodisalarini o'rganuvchi fizika bo'limi",
+        "Sinish qonunini nazariy isbotlagan olim",
+        "Tishli g'ildirakda tezlikni o'lchagan olim"
+      ],
+      "answer": 2,
+      "explain": "Dekart — sinish qonunini nazariy isbotlagan olim.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«Sinish qonunini nazariy isbotlagan olim» izohi qaysi fizik atama yoki kattalikka tegishli?",
+      "options": [
+        "Optika",
+        "Dekart",
+        "Ryomer",
+        "Fizo"
+      ],
+      "answer": 1,
+      "explain": "Dekart — sinish qonunini nazariy isbotlagan olim.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Dekart» — sinish qonunini nazariy isbotlagan olim.",
+      "answer": true,
+      "explain": "Dekart — sinish qonunini nazariy isbotlagan olim.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «Maykelson» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "1927-yilda c ni aniq o'lchagan olim",
+        "Tishli g'ildirakda tezlikni o'lchagan olim",
+        "Yorug'lik hodisalarini o'rganuvchi fizika bo'limi",
+        "Yorug'lik tezligini birinchi o'lchagan olim"
+      ],
+      "answer": 0,
+      "explain": "Maykelson — 1927-yilda c ni aniq o'lchagan olim.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«1927-yilda c ni aniq o'lchagan olim» izohi qaysi fizik atama yoki kattalikka tegishli?",
+      "options": [
+        "Ryomer",
+        "Optika",
+        "Fizo",
+        "Maykelson"
+      ],
+      "answer": 3,
+      "explain": "Maykelson — 1927-yilda c ni aniq o'lchagan olim.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Maykelson» — 1927-yilda c ni aniq o'lchagan olim.",
+      "answer": true,
+      "explain": "Maykelson — 1927-yilda c ni aniq o'lchagan olim.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «Gyugens» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "Yorug'lik hodisalarini o'rganuvchi fizika bo'limi",
+        "1690-yilda yorug'lik to'lqin nazariyasi muallifi",
+        "Tishli g'ildirakda tezlikni o'lchagan olim",
+        "Yorug'lik tezligini birinchi o'lchagan olim"
+      ],
+      "answer": 1,
+      "explain": "Gyugens — 1690-yilda yorug'lik to'lqin nazariyasi muallifi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«1690-yilda yorug'lik to'lqin nazariyasi muallifi» izohi qaysi fizik atama yoki kattalikka tegishli?",
+      "options": [
+        "Ryomer",
+        "Optika",
+        "Gyugens",
+        "Fizo"
+      ],
+      "answer": 2,
+      "explain": "Gyugens — 1690-yilda yorug'lik to'lqin nazariyasi muallifi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Gyugens» — 1690-yilda yorug'lik to'lqin nazariyasi muallifi.",
+      "answer": true,
+      "explain": "Gyugens — 1690-yilda yorug'lik to'lqin nazariyasi muallifi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Geometrik optikaning to'rt asosiy qonuni», «Yorug'likning qaytish qonuni» yoki «Ko'zgusimon va tarqoq (diffuz) qaytish»ga emas, balki «Optika bo'limi va yorug'lik tabiati»ga tegishli?",
+      "options": [
+        "Optika (grekcha optikos — ko'rilgan) — yorug'lik hodisalari, nurlarning tarqalishi va jismlar bilan ta'sirlashishini o'rganuvchi fizika bo'limi",
+        "Silliq sirtdan parallel nurlar parallel qaytadi (ko'zgusimon); g'adir-budur sirtdan tushgan nurlar turli yo'nalishlarga sochiladi (diffuz — jismlarni ko'rish imkoniyati)",
+        "Bir jinsli muhitda to'g'ri chiziqli tarqalish, yorug'lik dastalarining mustaqillik qonuni, qaytish qonuni va sinish qonuni",
+        "Tushuvchi nur, qaytgan nur va tushish nuqtasiga o'tkazilgan perpendikulyar bir tekislikda yotadi hamda qaytish burchagi tushish burchagiga teng: α = γ"
+      ],
+      "answer": 0,
+      "explain": "Optika — yorug'likning tarqalishi va uning moddalar bilan ta'sirlashish qonunlarini o'rganuvchi fizika bo'limidir.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Yorug'lik tezligi, geometrik optika qonunlari, qaytish va sinish» mavzusida qaysi tushuncha «optika (grekcha optikos — ko'rilgan) — yorug'lik hodisalari, nurlarning tarqalishi va jismlar bilan ta'sirlashishini o'rganuvchi fizika bo'limi» mazmunini ifodalaydi?",
+      "options": [
+        "Ko'zgusimon va tarqoq (diffuz) qaytish",
+        "Geometrik optikaning to'rt asosiy qonuni",
+        "Yorug'likning qaytish qonuni",
+        "Optika bo'limi va yorug'lik tabiati"
+      ],
+      "answer": 3,
+      "explain": "Optika — yorug'likning tarqalishi va uning moddalar bilan ta'sirlashish qonunlarini o'rganuvchi fizika bo'limidir.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Yorug'likning qaytish qonuni», «Ko'zgusimon va tarqoq (diffuz) qaytish» yoki «Yorug'likning sinish qonuni (Snellius)»ga emas, balki «Geometrik optikaning to'rt asosiy qonuni»ga tegishli?",
+      "options": [
+        "Silliq sirtdan parallel nurlar parallel qaytadi (ko'zgusimon); g'adir-budur sirtdan tushgan nurlar turli yo'nalishlarga sochiladi (diffuz — jismlarni ko'rish imkoniyati)",
+        "Tushuvchi nur, qaytgan nur va tushish nuqtasiga o'tkazilgan perpendikulyar bir tekislikda yotadi hamda qaytish burchagi tushish burchagiga teng: α = γ",
+        "Bir jinsli muhitda to'g'ri chiziqli tarqalish, yorug'lik dastalarining mustaqillik qonuni, qaytish qonuni va sinish qonuni",
+        "Tushish burchagi sinusining sinish burchagi sinusiga nisbati berilgan ikki muhit uchun o'zgarmas kattalik — nisbiy sinish ko'rsatkichidir: sinα/sinβ = n_21 = n_2/n_1 = v_1/v_2"
+      ],
+      "answer": 2,
+      "explain": "Yorug'lik bir jinsli muhitda to'g'ri chiziq bo'ylab tarqaladi va kesishganda nurlar mustaqillik qonuniga bo'ysunadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Yorug'lik tezligi, geometrik optika qonunlari, qaytish va sinish» mavzusida qaysi tushuncha «bir jinsli muhitda to'g'ri chiziqli tarqalish, yorug'lik dastalarining mustaqillik qonuni, qaytish qonuni va sinish qonuni» mazmunini ifodalaydi?",
+      "options": [
+        "Yorug'likning qaytish qonuni",
+        "Geometrik optikaning to'rt asosiy qonuni",
+        "Ko'zgusimon va tarqoq (diffuz) qaytish",
+        "Yorug'likning sinish qonuni (Snellius)"
+      ],
+      "answer": 1,
+      "explain": "Yorug'lik bir jinsli muhitda to'g'ri chiziq bo'ylab tarqaladi va kesishganda nurlar mustaqillik qonuniga bo'ysunadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Ko'zgusimon va tarqoq (diffuz) qaytish», «Yorug'likning sinish qonuni (Snellius)» yoki «Absolyut sinish ko'rsatkichi (n)»ga emas, balki «Yorug'likning qaytish qonuni»ga tegishli?",
+      "options": [
+        "Tushuvchi nur, qaytgan nur va tushish nuqtasiga o'tkazilgan perpendikulyar bir tekislikda yotadi hamda qaytish burchagi tushish burchagiga teng: α = γ",
+        "Vakuumdagi yorug'lik tezligi c ning mazkur muhitdagi tezligi v ga nisbati: n = c / v (n > 1, o'lchamsiz)",
+        "Tushish burchagi sinusining sinish burchagi sinusiga nisbati berilgan ikki muhit uchun o'zgarmas kattalik — nisbiy sinish ko'rsatkichidir: sinα/sinβ = n_21 = n_2/n_1 = v_1/v_2",
+        "Silliq sirtdan parallel nurlar parallel qaytadi (ko'zgusimon); g'adir-budur sirtdan tushgan nurlar turli yo'nalishlarga sochiladi (diffuz — jismlarni ko'rish imkoniyati)"
+      ],
+      "answer": 0,
+      "explain": "Qaytish qonuniga ko'ra tushish burchagi α va qaytish burchagi γ bir tekislikda yotadi hamda o'zaro teng: α = γ.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Yorug'lik tezligi, geometrik optika qonunlari, qaytish va sinish» mavzusida qaysi tushuncha «tushuvchi nur, qaytgan nur va tushish nuqtasiga o'tkazilgan perpendikulyar bir tekislikda yotadi hamda qaytish burchagi tushish burchagiga teng: α = γ» mazmunini ifodalaydi?",
+      "options": [
+        "Absolyut sinish ko'rsatkichi (n)",
+        "Yorug'likning qaytish qonuni",
+        "Yorug'likning sinish qonuni (Snellius)",
+        "Ko'zgusimon va tarqoq (diffuz) qaytish"
+      ],
+      "answer": 1,
+      "explain": "Qaytish qonuniga ko'ra tushish burchagi α va qaytish burchagi γ bir tekislikda yotadi hamda o'zaro teng: α = γ.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Yorug'likning sinish qonuni (Snellius)», «Absolyut sinish ko'rsatkichi (n)» yoki «Yorug'lik tezligi va metr ta'rifi (1983)»ga emas, balki «Ko'zgusimon va tarqoq (diffuz) qaytish»ga tegishli?",
+      "options": [
+        "Tushish burchagi sinusining sinish burchagi sinusiga nisbati berilgan ikki muhit uchun o'zgarmas kattalik — nisbiy sinish ko'rsatkichidir: sinα/sinβ = n_21 = n_2/n_1 = v_1/v_2",
+        "Vakuumdagi yorug'lik tezligi c ning mazkur muhitdagi tezligi v ga nisbati: n = c / v (n > 1, o'lchamsiz)",
+        "Vakuumda c = 299 792 458 m/s (lotincha celeritas — tezlik; masalalarda 3·10^8 m/s); 1983-yildan 1 metr — yorug'likning vakuumda 1/299 792 458 s da o'tgan masofasi",
+        "Silliq sirtdan parallel nurlar parallel qaytadi (ko'zgusimon); g'adir-budur sirtdan tushgan nurlar turli yo'nalishlarga sochiladi (diffuz — jismlarni ko'rish imkoniyati)"
+      ],
+      "answer": 3,
+      "explain": "G'adir-budur sirtdan diffuz (tarqoq) qaytish tufayli biz atrofimizdagi yoritilgan barcha jismlarni ko'ramiz.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Yorug'lik tezligi, geometrik optika qonunlari, qaytish va sinish» mavzusida qaysi tushuncha «silliq sirtdan parallel nurlar parallel qaytadi (ko'zgusimon); g'adir-budur sirtdan tushgan nurlar turli yo'nalishlarga sochiladi (diffuz — jismlarni ko'rish imkoniyati)» mazmunini ifodalaydi?",
+      "options": [
+        "Ko'zgusimon va tarqoq (diffuz) qaytish",
+        "Yorug'likning sinish qonuni (Snellius)",
+        "Absolyut sinish ko'rsatkichi (n)",
+        "Yorug'lik tezligi va metr ta'rifi (1983)"
+      ],
+      "answer": 0,
+      "explain": "G'adir-budur sirtdan diffuz (tarqoq) qaytish tufayli biz atrofimizdagi yoritilgan barcha jismlarni ko'ramiz.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Absolyut sinish ko'rsatkichi (n)», «Yorug'lik tezligi va metr ta'rifi (1983)» yoki «Fizo tishli g'ildiragi formulasi»ga emas, balki «Yorug'likning sinish qonuni (Snellius)»ga tegishli?",
+      "options": [
+        "Vakuumda c = 299 792 458 m/s (lotincha celeritas — tezlik; masalalarda 3·10^8 m/s); 1983-yildan 1 metr — yorug'likning vakuumda 1/299 792 458 s da o'tgan masofasi",
+        "Vakuumdagi yorug'lik tezligi c ning mazkur muhitdagi tezligi v ga nisbati: n = c / v (n > 1, o'lchamsiz)",
+        "Tushish burchagi sinusining sinish burchagi sinusiga nisbati berilgan ikki muhit uchun o'zgarmas kattalik — nisbiy sinish ko'rsatkichidir: sinα/sinβ = n_21 = n_2/n_1 = v_1/v_2",
+        "Arman Fizo 1849-yilda N = 720 tishli g'ildirak, l = 8,6 km masofa va ν = 12,67 s^-1 aylanish chastotasidan c = 4 N l ν ≈ 313 300 000 m/s ni topdi"
+      ],
+      "answer": 2,
+      "explain": "Snellius sinish qonuniga ko'ra sinα / sinβ = n_21 = n_2 / n_1 = v_1 / v_2 o'zgarmas kattalikdir.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Yorug'lik tezligi, geometrik optika qonunlari, qaytish va sinish» mavzusida qaysi tushuncha «tushish burchagi sinusining sinish burchagi sinusiga nisbati berilgan ikki muhit uchun o'zgarmas kattalik — nisbiy sinish ko'rsatkichidir: sinα/sinβ = n_21 = n_2/n_1 = v_1/v_2» mazmunini ifodalaydi?",
+      "options": [
+        "Absolyut sinish ko'rsatkichi (n)",
+        "Fizo tishli g'ildiragi formulasi",
+        "Yorug'likning sinish qonuni (Snellius)",
+        "Yorug'lik tezligi va metr ta'rifi (1983)"
+      ],
+      "answer": 2,
+      "explain": "Snellius sinish qonuniga ko'ra sinα / sinβ = n_21 = n_2 / n_1 = v_1 / v_2 o'zgarmas kattalikdir.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Yorug'lik tezligi va metr ta'rifi (1983)», «Fizo tishli g'ildiragi formulasi» yoki «Yassi ko'zgudagi tasvir xossalari»ga emas, balki «Absolyut sinish ko'rsatkichi (n)»ga tegishli?",
+      "options": [
+        "Yassi ko'zgu jismning mavhum, to'g'ri, jism o'lchamiga teng va ko'zgu sirtidan jism masofasiga teng masofada simmetrik tasvirini beradi",
+        "Vakuumdagi yorug'lik tezligi c ning mazkur muhitdagi tezligi v ga nisbati: n = c / v (n > 1, o'lchamsiz)",
+        "Arman Fizo 1849-yilda N = 720 tishli g'ildirak, l = 8,6 km masofa va ν = 12,67 s^-1 aylanish chastotasidan c = 4 N l ν ≈ 313 300 000 m/s ni topdi",
+        "Vakuumda c = 299 792 458 m/s (lotincha celeritas — tezlik; masalalarda 3·10^8 m/s); 1983-yildan 1 metr — yorug'likning vakuumda 1/299 792 458 s da o'tgan masofasi"
+      ],
+      "answer": 1,
+      "explain": "Muhitning absolyut sinish ko'rsatkichi n = c / v bo'lib, yorug'lik tezligi muhitda necha marta kichikligini ko'rsatadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Yorug'lik tezligi, geometrik optika qonunlari, qaytish va sinish» mavzusida qaysi tushuncha «vakuumdagi yorug'lik tezligi c ning mazkur muhitdagi tezligi v ga nisbati: n = c / v (n > 1, o'lchamsiz)» mazmunini ifodalaydi?",
+      "options": [
+        "Absolyut sinish ko'rsatkichi (n)",
+        "Fizo tishli g'ildiragi formulasi",
+        "Yorug'lik tezligi va metr ta'rifi (1983)",
+        "Yassi ko'zgudagi tasvir xossalari"
+      ],
+      "answer": 0,
+      "explain": "Muhitning absolyut sinish ko'rsatkichi n = c / v bo'lib, yorug'lik tezligi muhitda necha marta kichikligini ko'rsatadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Fizo tishli g'ildiragi formulasi», «Yassi ko'zgudagi tasvir xossalari» yoki «Nur qaytishining qaytaruvchanlik xossasi»ga emas, balki «Yorug'lik tezligi va metr ta'rifi (1983)»ga tegishli?",
+      "options": [
+        "Arman Fizo 1849-yilda N = 720 tishli g'ildirak, l = 8,6 km masofa va ν = 12,67 s^-1 aylanish chastotasidan c = 4 N l ν ≈ 313 300 000 m/s ni topdi",
+        "Agar qaytgan yoki singan nur yo'nalishiga qarama-qarshi nur yuborilsa, u aynan avvalgi tushuvchi nur izi bo'ylab orqaga qaytadi",
+        "Yassi ko'zgu jismning mavhum, to'g'ri, jism o'lchamiga teng va ko'zgu sirtidan jism masofasiga teng masofada simmetrik tasvirini beradi",
+        "Vakuumda c = 299 792 458 m/s (lotincha celeritas — tezlik; masalalarda 3·10^8 m/s); 1983-yildan 1 metr — yorug'likning vakuumda 1/299 792 458 s da o'tgan masofasi"
+      ],
+      "answer": 3,
+      "explain": "Vakuumda yorug'lik tezligi c = 299 792 458 m/s (≈ 3·10^8 m/s) bo'lib, 1983-yilda metr ta'rifi shu tezlikka bog'langan.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Yorug'lik tezligi, geometrik optika qonunlari, qaytish va sinish» mavzusida qaysi tushuncha «vakuumda c = 299 792 458 m/s (lotincha celeritas — tezlik; masalalarda 3·10^8 m/s); 1983-yildan 1 metr — yorug'likning vakuumda 1/299 792 458 s da o'tgan masofasi» mazmunini ifodalaydi?",
+      "options": [
+        "Nur qaytishining qaytaruvchanlik xossasi",
+        "Yorug'lik tezligi va metr ta'rifi (1983)",
+        "Yassi ko'zgudagi tasvir xossalari",
+        "Fizo tishli g'ildiragi formulasi"
+      ],
+      "answer": 1,
+      "explain": "Vakuumda yorug'lik tezligi c = 299 792 458 m/s (≈ 3·10^8 m/s) bo'lib, 1983-yilda metr ta'rifi shu tezlikka bog'langan.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Yassi ko'zgudagi tasvir xossalari», «Nur qaytishining qaytaruvchanlik xossasi» yoki «Soyalar va yarim soyalar hosil bo'lishi»ga emas, balki «Fizo tishli g'ildiragi formulasi»ga tegishli?",
+      "options": [
+        "Yassi ko'zgu jismning mavhum, to'g'ri, jism o'lchamiga teng va ko'zgu sirtidan jism masofasiga teng masofada simmetrik tasvirini beradi",
+        "Agar qaytgan yoki singan nur yo'nalishiga qarama-qarshi nur yuborilsa, u aynan avvalgi tushuvchi nur izi bo'ylab orqaga qaytadi",
+        "Yorug'likning to'g'ri chiziqli tarqalishi natijasida tiniq bo'lmagan to'siq ortida to'liq soya (nuqtaviy manbadan) hamda yarim soya (Quyosh/Oydagi tutilishlar) hosil bo'ladi",
+        "Arman Fizo 1849-yilda N = 720 tishli g'ildirak, l = 8,6 km masofa va ν = 12,67 s^-1 aylanish chastotasidan c = 4 N l ν ≈ 313 300 000 m/s ni topdi"
+      ],
+      "answer": 3,
+      "explain": "Arman Fizo N = 720 tishli g'ildirak bilan yorug'lik tezligini c = 4 N l ν formula orqali o'lchagan.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Yorug'lik tezligi, geometrik optika qonunlari, qaytish va sinish» mavzusida qaysi tushuncha «arman Fizo 1849-yilda N = 720 tishli g'ildirak, l = 8,6 km masofa va ν = 12,67 s^-1 aylanish chastotasidan c = 4 N l ν ≈ 313 300 000 m/s ni topdi» mazmunini ifodalaydi?",
+      "options": [
+        "Fizo tishli g'ildiragi formulasi",
+        "Yassi ko'zgudagi tasvir xossalari",
+        "Soyalar va yarim soyalar hosil bo'lishi",
+        "Nur qaytishining qaytaruvchanlik xossasi"
+      ],
+      "answer": 0,
+      "explain": "Arman Fizo N = 720 tishli g'ildirak bilan yorug'lik tezligini c = 4 N l ν formula orqali o'lchagan.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Nur qaytishining qaytaruvchanlik xossasi», «Soyalar va yarim soyalar hosil bo'lishi» yoki «Qadimgi va Sharq allomalarining optika fikrlari»ga emas, balki «Yassi ko'zgudagi tasvir xossalari»ga tegishli?",
+      "options": [
+        "Platon va Yevklid nurlar ko'zdan chiqadi deb o'ylagan bo'lsa, Aristotel, Ibn Sino va Beruniy yorug'lik jismlardan ko'zga tushishini to'g'ri izohlaganlar",
+        "Yorug'likning to'g'ri chiziqli tarqalishi natijasida tiniq bo'lmagan to'siq ortida to'liq soya (nuqtaviy manbadan) hamda yarim soya (Quyosh/Oydagi tutilishlar) hosil bo'ladi",
+        "Yassi ko'zgu jismning mavhum, to'g'ri, jism o'lchamiga teng va ko'zgu sirtidan jism masofasiga teng masofada simmetrik tasvirini beradi",
+        "Agar qaytgan yoki singan nur yo'nalishiga qarama-qarshi nur yuborilsa, u aynan avvalgi tushuvchi nur izi bo'ylab orqaga qaytadi"
+      ],
+      "answer": 2,
+      "explain": "Yassi ko'zguda hosil bo'ladigan tasvir mavhum, to'g'ri, o'lchami jismga teng va ko'zguga nisbatan simmetrik joylashadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Yorug'lik tezligi, geometrik optika qonunlari, qaytish va sinish» mavzusida qaysi tushuncha «yassi ko'zgu jismning mavhum, to'g'ri, jism o'lchamiga teng va ko'zgu sirtidan jism masofasiga teng masofada simmetrik tasvirini beradi» mazmunini ifodalaydi?",
+      "options": [
+        "Yassi ko'zgudagi tasvir xossalari",
+        "Qadimgi va Sharq allomalarining optika fikrlari",
+        "Soyalar va yarim soyalar hosil bo'lishi",
+        "Nur qaytishining qaytaruvchanlik xossasi"
+      ],
+      "answer": 0,
+      "explain": "Yassi ko'zguda hosil bo'ladigan tasvir mavhum, to'g'ri, o'lchami jismga teng va ko'zguga nisbatan simmetrik joylashadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Soyalar va yarim soyalar hosil bo'lishi», «Qadimgi va Sharq allomalarining optika fikrlari» yoki «Guk va Gyugens yorug'lik to'lqini haqida»ga emas, balki «Nur qaytishining qaytaruvchanlik xossasi»ga tegishli?",
+      "options": [
+        "Yorug'likning to'g'ri chiziqli tarqalishi natijasida tiniq bo'lmagan to'siq ortida to'liq soya (nuqtaviy manbadan) hamda yarim soya (Quyosh/Oydagi tutilishlar) hosil bo'ladi",
+        "1672-yilda R. Guk yorug'likni ko'ndalang to'lqin, 1690-yilda X. Gyugens esa bo'ylama to'lqin deb qaragan; Nyuton korpuskulyar nazariyani ilgari surgan",
+        "Agar qaytgan yoki singan nur yo'nalishiga qarama-qarshi nur yuborilsa, u aynan avvalgi tushuvchi nur izi bo'ylab orqaga qaytadi",
+        "Platon va Yevklid nurlar ko'zdan chiqadi deb o'ylagan bo'lsa, Aristotel, Ibn Sino va Beruniy yorug'lik jismlardan ko'zga tushishini to'g'ri izohlaganlar"
+      ],
+      "answer": 2,
+      "explain": "Geometrik optikada nurlar yo'lining qaytaruvchanligi tufayli ko'zgu yoki shishada nurni teskari izdan o'tkazish mumkin.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Yorug'lik tezligi, geometrik optika qonunlari, qaytish va sinish» mavzusida qaysi tushuncha «agar qaytgan yoki singan nur yo'nalishiga qarama-qarshi nur yuborilsa, u aynan avvalgi tushuvchi nur izi bo'ylab orqaga qaytadi» mazmunini ifodalaydi?",
+      "options": [
+        "Qadimgi va Sharq allomalarining optika fikrlari",
+        "Soyalar va yarim soyalar hosil bo'lishi",
+        "Guk va Gyugens yorug'lik to'lqini haqida",
+        "Nur qaytishining qaytaruvchanlik xossasi"
+      ],
+      "answer": 3,
+      "explain": "Geometrik optikada nurlar yo'lining qaytaruvchanligi tufayli ko'zgu yoki shishada nurni teskari izdan o'tkazish mumkin.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Qadimgi va Sharq allomalarining optika fikrlari», «Guk va Gyugens yorug'lik to'lqini haqida» yoki «Nisbiy sinish ko'rsatkichi (n_21)»ga emas, balki «Soyalar va yarim soyalar hosil bo'lishi»ga tegishli?",
+      "options": [
+        "Platon va Yevklid nurlar ko'zdan chiqadi deb o'ylagan bo'lsa, Aristotel, Ibn Sino va Beruniy yorug'lik jismlardan ko'zga tushishini to'g'ri izohlaganlar",
+        "Yorug'likning to'g'ri chiziqli tarqalishi natijasida tiniq bo'lmagan to'siq ortida to'liq soya (nuqtaviy manbadan) hamda yarim soya (Quyosh/Oydagi tutilishlar) hosil bo'ladi",
+        "Ikkinchi muhitning birinchi muhitga nisbatan sinish ko'rsatkichi n_21 = n_2 / n_1 = v_1 / v_2 ga teng",
+        "1672-yilda R. Guk yorug'likni ko'ndalang to'lqin, 1690-yilda X. Gyugens esa bo'ylama to'lqin deb qaragan; Nyuton korpuskulyar nazariyani ilgari surgan"
+      ],
+      "answer": 1,
+      "explain": "Soya va yarim soya hamda Quyosh va Oy tutilishlari yorug'likning bir jinsli muhitda to'g'ri chiziqli tarqalishini tasdiqlaydi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Yorug'lik tezligi, geometrik optika qonunlari, qaytish va sinish» mavzusida qaysi tushuncha «yorug'likning to'g'ri chiziqli tarqalishi natijasida tiniq bo'lmagan to'siq ortida to'liq soya (nuqtaviy manbadan) hamda yarim soya (Quyosh/Oydagi tutilishlar) hosil bo'ladi» mazmunini ifodalaydi?",
+      "options": [
+        "Guk va Gyugens yorug'lik to'lqini haqida",
+        "Nisbiy sinish ko'rsatkichi (n_21)",
+        "Qadimgi va Sharq allomalarining optika fikrlari",
+        "Soyalar va yarim soyalar hosil bo'lishi"
+      ],
+      "answer": 3,
+      "explain": "Soya va yarim soya hamda Quyosh va Oy tutilishlari yorug'likning bir jinsli muhitda to'g'ri chiziqli tarqalishini tasdiqlaydi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Guk va Gyugens yorug'lik to'lqini haqida», «Nisbiy sinish ko'rsatkichi (n_21)» yoki «Optika bo'limi va yorug'lik tabiati»ga emas, balki «Qadimgi va Sharq allomalarining optika fikrlari»ga tegishli?",
+      "options": [
+        "Platon va Yevklid nurlar ko'zdan chiqadi deb o'ylagan bo'lsa, Aristotel, Ibn Sino va Beruniy yorug'lik jismlardan ko'zga tushishini to'g'ri izohlaganlar",
+        "Optika (grekcha optikos — ko'rilgan) — yorug'lik hodisalari, nurlarning tarqalishi va jismlar bilan ta'sirlashishini o'rganuvchi fizika bo'limi",
+        "Ikkinchi muhitning birinchi muhitga nisbatan sinish ko'rsatkichi n_21 = n_2 / n_1 = v_1 / v_2 ga teng",
+        "1672-yilda R. Guk yorug'likni ko'ndalang to'lqin, 1690-yilda X. Gyugens esa bo'ylama to'lqin deb qaragan; Nyuton korpuskulyar nazariyani ilgari surgan"
+      ],
+      "answer": 0,
+      "explain": "Aristotel, Ibn Sino va Beruniy qadimgi ko'zdan nur chiqadi degan qarashni rad etib, yorug'lik manbadan jismlarga va ko'zga tushishini ko'rsatgan.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Yorug'lik tezligi, geometrik optika qonunlari, qaytish va sinish» mavzusida qaysi tushuncha «platon va Yevklid nurlar ko'zdan chiqadi deb o'ylagan bo'lsa, Aristotel, Ibn Sino va Beruniy yorug'lik jismlardan ko'zga tushishini to'g'ri izohlaganlar» mazmunini ifodalaydi?",
+      "options": [
+        "Optika bo'limi va yorug'lik tabiati",
+        "Qadimgi va Sharq allomalarining optika fikrlari",
+        "Nisbiy sinish ko'rsatkichi (n_21)",
+        "Guk va Gyugens yorug'lik to'lqini haqida"
+      ],
+      "answer": 1,
+      "explain": "Aristotel, Ibn Sino va Beruniy qadimgi ko'zdan nur chiqadi degan qarashni rad etib, yorug'lik manbadan jismlarga va ko'zga tushishini ko'rsatgan.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Nisbiy sinish ko'rsatkichi (n_21)», «Optika bo'limi va yorug'lik tabiati» yoki «Geometrik optikaning to'rt asosiy qonuni»ga emas, balki «Guk va Gyugens yorug'lik to'lqini haqida»ga tegishli?",
+      "options": [
+        "Optika (grekcha optikos — ko'rilgan) — yorug'lik hodisalari, nurlarning tarqalishi va jismlar bilan ta'sirlashishini o'rganuvchi fizika bo'limi",
+        "Ikkinchi muhitning birinchi muhitga nisbatan sinish ko'rsatkichi n_21 = n_2 / n_1 = v_1 / v_2 ga teng",
+        "1672-yilda R. Guk yorug'likni ko'ndalang to'lqin, 1690-yilda X. Gyugens esa bo'ylama to'lqin deb qaragan; Nyuton korpuskulyar nazariyani ilgari surgan",
+        "Bir jinsli muhitda to'g'ri chiziqli tarqalish, yorug'lik dastalarining mustaqillik qonuni, qaytish qonuni va sinish qonuni"
+      ],
+      "answer": 2,
+      "explain": "Yorug'likning to'lqin nazariyasi rivojida 1672-yilda R. Guk va 1690-yilda X. Gyugens muhim rol o'ynagan.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Yorug'lik tezligi, geometrik optika qonunlari, qaytish va sinish» mavzusida qaysi tushuncha «1672-yilda R. Guk yorug'likni ko'ndalang to'lqin, 1690-yilda X. Gyugens esa bo'ylama to'lqin deb qaragan; Nyuton korpuskulyar nazariyani ilgari surgan» mazmunini ifodalaydi?",
+      "options": [
+        "Geometrik optikaning to'rt asosiy qonuni",
+        "Nisbiy sinish ko'rsatkichi (n_21)",
+        "Optika bo'limi va yorug'lik tabiati",
+        "Guk va Gyugens yorug'lik to'lqini haqida"
+      ],
+      "answer": 3,
+      "explain": "Yorug'likning to'lqin nazariyasi rivojida 1672-yilda R. Guk va 1690-yilda X. Gyugens muhim rol o'ynagan.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Optika bo'limi va yorug'lik tabiati», «Geometrik optikaning to'rt asosiy qonuni» yoki «Yorug'likning qaytish qonuni»ga emas, balki «Nisbiy sinish ko'rsatkichi (n_21)»ga tegishli?",
+      "options": [
+        "Bir jinsli muhitda to'g'ri chiziqli tarqalish, yorug'lik dastalarining mustaqillik qonuni, qaytish qonuni va sinish qonuni",
+        "Ikkinchi muhitning birinchi muhitga nisbatan sinish ko'rsatkichi n_21 = n_2 / n_1 = v_1 / v_2 ga teng",
+        "Optika (grekcha optikos — ko'rilgan) — yorug'lik hodisalari, nurlarning tarqalishi va jismlar bilan ta'sirlashishini o'rganuvchi fizika bo'limi",
+        "Tushuvchi nur, qaytgan nur va tushish nuqtasiga o'tkazilgan perpendikulyar bir tekislikda yotadi hamda qaytish burchagi tushish burchagiga teng: α = γ"
+      ],
+      "answer": 1,
+      "explain": "Ikkinchi muhitning birinchisiga nisbatan sinish ko'rsatkichi n_21 = n_2/n_1 = v_1/v_2 formulasi bilan aniqlanadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Yorug'lik tezligi, geometrik optika qonunlari, qaytish va sinish» mavzusida qaysi tushuncha «ikkinchi muhitning birinchi muhitga nisbatan sinish ko'rsatkichi n_21 = n_2 / n_1 = v_1 / v_2 ga teng» mazmunini ifodalaydi?",
+      "options": [
+        "Nisbiy sinish ko'rsatkichi (n_21)",
+        "Geometrik optikaning to'rt asosiy qonuni",
+        "Yorug'likning qaytish qonuni",
+        "Optika bo'limi va yorug'lik tabiati"
+      ],
+      "answer": 0,
+      "explain": "Ikkinchi muhitning birinchisiga nisbatan sinish ko'rsatkichi n_21 = n_2/n_1 = v_1/v_2 formulasi bilan aniqlanadi.",
+      "difficulty": "medium"
+    }
+  ],
+  "cards": [
+    [
+      "Optika",
+      "Optika (grekcha optikos — ko'rilgan) — yorug'lik hodisalari"
+    ],
+    [
+      "To'g'ri chiziqli va mustaqil",
+      "Bir jinsli muhitda to'g'ri chiziqli tarqalish"
+    ],
+    [
+      "α = γ",
+      "Tushuvchi nur"
+    ],
+    [
+      "Ko'zgusimon va diffuz",
+      "Silliq sirtdan parallel nurlar parallel qaytadi"
+    ],
+    [
+      "sinα / sinβ = n_2 / n_1",
+      "Tushish burchagi sinusining sinish burchagi sinusiga nisbati berilgan"
+    ],
+    [
+      "n = c / v",
+      "Vakuumdagi yorug'lik tezligi c ning mazkur muhitdagi tezligi v ga"
+    ],
+    [
+      "3·10^8 m/s (299 792 458)",
+      "Vakuumda c = 299 792 458 m/s"
+    ],
+    [
+      "c = 4 N l ν",
+      "Arman Fizo 1849-yilda N = 720 tishli g'ildirak"
+    ],
+    [
+      "Mavhum, to'g'ri, simmetrik teng",
+      "Yassi ko'zgu jismning mavhum"
+    ],
+    [
+      "Nurlar yo'li qaytaruvchan",
+      "Agar qaytgan yoki singan nur yo'nalishiga qarama-qarshi nur yuborilsa"
+    ],
+    [
+      "To'g'ri chiziqli tarqalish",
+      "Yorug'likning to'g'ri chiziqli tarqalishi natijasida tiniq bo'lmagan"
+    ],
+    [
+      "Aristotel, Ibn Sino, Beruniy",
+      "Platon va Yevklid nurlar ko'zdan chiqadi deb o'ylagan bo'lsa"
+    ],
+    [
+      "Guk (1672) va Gyugens (1690)",
+      "1672-yilda R. Guk yorug'likni ko'ndalang to'lqin"
+    ],
+    [
+      "n_21 = n_2 / n_1",
+      "Ikkinchi muhitning birinchi muhitga nisbatan sinish ko'rsatkichi n_21"
+    ],
+    [
+      "Olaf Ryomer",
+      "1676-yil: Yupiterning Io yo'ldoshi tutilishi kechikishidan (22 min, D"
+    ],
+    [
+      "Arman Fizo",
+      "1849-yil: Yer sharoitida tishli g'ildirak (N = 720, l = 8,6 km) yordam"
+    ],
+    [
+      "Jan Fuko",
+      "1862-yil: Aylanuvchi ko'zgular usuli bilan yorug'lik tezligini o'lchas"
+    ],
+    [
+      "Albert Maykelson",
+      "1927-yil: Takomillashtirilgan optik tajriba bilan yorug'lik tezligini"
+    ],
+    [
+      "Vilgelm Snellius va Rene Dekart",
+      "1620–1630-yillar: Yorug'likning sinish qonunini (sinα / sinβ = const)"
+    ],
+    [
+      "Suv, muz, shisha va kvarsning sinish ko'rsatkichi n (136-bet)",
+      "Muz 1,31; Suv 1,33; Shisha 1,5; Kvars 1,54"
+    ],
+    [
+      "Yoqut va olmosdagi yorug'lik tezligi va sinish ko'rsatkichi",
+      "Yoqut n=1,76 (v=1,70·10^8 m/s); Olmos n=2,42 (v=1,24·10^8 m/s)"
+    ],
+    [
+      "Ryomer",
+      "Yorug'lik tezligini birinchi o'lchagan olim"
+    ],
+    [
+      "Fizo",
+      "Tishli g'ildirakda tezlikni o'lchagan olim"
+    ],
+    [
+      "Fuko",
+      "Aylanuvchi ko'zguda tezlikni o'lchagan olim"
+    ],
+    [
+      "Snellius",
+      "Yorug'likning sinish qonuni muallifi"
+    ],
+    [
+      "Olmos",
+      "Sinish ko'rsatkichi 2,42 ga teng shaffof jism"
+    ],
+    [
+      "Ko'zgu",
+      "Nurlarni ko'zgusimon qaytaruvchi silliq sirt"
+    ],
+    [
+      "Diffuz",
+      "Nurlarning notekis sirtdan har tomonga sochilishi"
+    ],
+    [
+      "Dekart",
+      "Sinish qonunini nazariy isbotlagan olim"
+    ],
+    [
+      "Maykelson",
+      "1927-yilda c ni aniq o'lchagan olim"
+    ],
+    [
+      "Gyugens",
+      "1690-yilda yorug'lik to'lqin nazariyasi muallifi"
+    ]
+  ]
+}

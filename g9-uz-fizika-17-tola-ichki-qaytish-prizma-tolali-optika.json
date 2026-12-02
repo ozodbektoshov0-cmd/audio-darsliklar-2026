@@ -1,0 +1,2379 @@
+{
+  "id": "g9-uz-fizika-17-tola-ichki-qaytish-prizma-tolali-optika",
+  "subjectId": "g9-uz-fizika",
+  "grade": "9",
+  "lang": "uz",
+  "subjectName": "Fizika",
+  "topicTitle": "47–49-§. To'la ichki qaytish, prizmalar, tolali optika va laboratoriya",
+  "title": "47–49-§. To'la ichki qaytish, prizmalar, tolali optika va laboratoriya",
+  "source": "Fizika 9-sinf (2019), V bob, 47–49-§, 139–143-betlar",
+  "questions": [
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «To'la ichki qaytish hodisasi» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Nurning 50 % i sinib, 50 % i qaytishi",
+        "Yorug'lik optik zichroq muhitdan optik zichligi kichikroq muhitga (n_1 > n_2) chegaraviy α_0 burchakdan katta burchak ostida tushganda ikkinchi muhitga o'tmay to'liq qaytishi",
+        "Yorug'lik havodan suvga kirganda yuz beradigan hodisa",
+        "Tushish burchagi α_0 dan kichik bo'lganda kuzatiladi"
+      ],
+      "answer": 1,
+      "explain": "To'la ichki qaytish yorug'lik optik zichroq muhitdan siyrakroq muhitga (n_1 > n_2) α >= α_0 burchakda tushganda sodir bo'ladi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Yorug'lik optik zichroq muhitdan optik zichligi kichikroq muhitga (n_1 > n_2) chegaraviy α_0 burchakdan katta burchak ostida tushganda ikkinchi muhitga o'tmay to'liq qaytishi»?",
+      "options": [
+        "Faqat metall ko'zguda",
+        "n_1 < n_2",
+        "n_1 > n_2 va α > α_0",
+        "α = 0°"
+      ],
+      "answer": 2,
+      "explain": "To'la ichki qaytish yorug'lik optik zichroq muhitdan siyrakroq muhitga (n_1 > n_2) α >= α_0 burchakda tushganda sodir bo'ladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "To'la ichki qaytish yorug'lik optik zichroq muhitdan siyrakroq muhitga (n_1 > n_2) α >= α_0 burchakda tushganda sodir bo'ladi.",
+      "answer": true,
+      "explain": "To'la ichki qaytish yorug'lik optik zichroq muhitdan siyrakroq muhitga (n_1 > n_2) α >= α_0 burchakda tushganda sodir bo'ladi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "To'la ichki qaytish yorug'lik havodan shishaga o'tayotganda ham kuzatiladi.",
+      "answer": false,
+      "explain": "Noto'g'ri: to'la ichki qaytish faqat n_1 > n_2 (masalan, shishadan havoga, suvdan havoga) o'tishda bo'ladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Yorug'lik optik zichroq muhitdan optik zichligi kichikroq muhitga (n_1 > n_2) chegaraviy α_0 burchakdan katta burchak ostida tushganda ikkinchi muhitga o'tmay to'liq qaytishi — bu ____.",
+      "answer": "n_1 > n_2 va α > α_0",
+      "explain": "To'la ichki qaytish yorug'lik optik zichroq muhitdan siyrakroq muhitga (n_1 > n_2) α >= α_0 burchakda tushganda sodir bo'ladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «To'la ichki qaytishning chegaraviy burchagi (α_0)» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Sinish burchagi β = 90° bo'lgan holga mos tushish burchagi: sin α_0 = n_2 / n_1 (muhit–havo chegarasi uchun sin α_0 = 1 / n)",
+        "Olmos uchun chegaraviy burchak shishanikidan katta",
+        "Chegaraviy burchakda sinish burchagi β = 0° bo'ladi",
+        "sin α_0 = n_1 / n_2 formula bilan hisoblanadi"
+      ],
+      "answer": 0,
+      "explain": "To'la ichki qaytishning chegaraviy burchagi β = 90° ga mos bo'lib, sin α_0 = n_2/n_1 (havoga nisbatan 1/n) dan topiladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Sinish burchagi β = 90° bo'lgan holga mos tushish burchagi: sin α_0 = n_2 / n_1 (muhit–havo chegarasi uchun sin α_0 = 1 / n)»?",
+      "options": [
+        "tg α_0 = n",
+        "cos α_0 = 1 / n",
+        "sin α_0 = n_1 / n_2",
+        "sin α_0 = n_2 / n_1"
+      ],
+      "answer": 3,
+      "explain": "To'la ichki qaytishning chegaraviy burchagi β = 90° ga mos bo'lib, sin α_0 = n_2/n_1 (havoga nisbatan 1/n) dan topiladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "To'la ichki qaytishning chegaraviy burchagi β = 90° ga mos bo'lib, sin α_0 = n_2/n_1 (havoga nisbatan 1/n) dan topiladi.",
+      "answer": true,
+      "explain": "To'la ichki qaytishning chegaraviy burchagi β = 90° ga mos bo'lib, sin α_0 = n_2/n_1 (havoga nisbatan 1/n) dan topiladi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Sinish ko'rsatkichi qancha katta bo'lsa, chegaraviy burchak α_0 shuncha katta bo'ladi.",
+      "answer": false,
+      "explain": "Noto'g'ri: sin α_0 = 1/n bo'lgani uchun n ortishi bilan α_0 kamayadi (olmosda α_0 ≈ 24°).",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Sinish burchagi β = 90° bo'lgan holga mos tushish burchagi: sin α_0 = n_2 / n_1 (muhit–havo chegarasi uchun sin α_0 = 1 / n) — bu ____.",
+      "answer": "sin α_0 = n_2 / n_1",
+      "explain": "To'la ichki qaytishning chegaraviy burchagi β = 90° ga mos bo'lib, sin α_0 = n_2/n_1 (havoga nisbatan 1/n) dan topiladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Shisha–havo chegarasi uchun α_0» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Shishaning sinish ko'rsatkichi n ≈ 1,5 bo'lgani uchun sin α_0 = 1/1,5 ≈ 0,667 va chegaraviy burchak α_0 ≈ 42° ga teng",
+        "Shishaning chegaraviy burchagi 60° ga teng",
+        "Shishada to'la ichki qaytish 15° da boshlanadi",
+        "Shisha–havo chegarasi uchun α_0 = 90°"
+      ],
+      "answer": 0,
+      "explain": "Shishadan (n = 1,5) havoga chiqishda to'la ichki qaytishning chegaraviy burchagi taxminan 42° ga teng.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Shishaning sinish ko'rsatkichi n ≈ 1,5 bo'lgani uchun sin α_0 = 1/1,5 ≈ 0,667 va chegaraviy burchak α_0 ≈ 42° ga teng»?",
+      "options": [
+        "24°",
+        "60°",
+        "90°",
+        "≈ 42°"
+      ],
+      "answer": 3,
+      "explain": "Shishadan (n = 1,5) havoga chiqishda to'la ichki qaytishning chegaraviy burchagi taxminan 42° ga teng.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "Shishadan (n = 1,5) havoga chiqishda to'la ichki qaytishning chegaraviy burchagi taxminan 42° ga teng.",
+      "answer": true,
+      "explain": "Shishadan (n = 1,5) havoga chiqishda to'la ichki qaytishning chegaraviy burchagi taxminan 42° ga teng.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "45° burchakli teng yonli shisha prizmada α = 45° tushgan nur to'la ichki qaytmay tashqariga chiqib ketadi.",
+      "answer": false,
+      "explain": "Noto'g'ri: 45° > 42° (α > α_0) bo'lgani uchun nur shisha prizma qirrasidan 100 % to'la ichki qaytadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Shishaning sinish ko'rsatkichi n ≈ 1,5 bo'lgani uchun sin α_0 = 1/1,5 ≈ 0,667 va chegaraviy burchak α_0 ≈ 42° ga teng — bu ____.",
+      "answer": "≈ 42°",
+      "explain": "Shishadan (n = 1,5) havoga chiqishda to'la ichki qaytishning chegaraviy burchagi taxminan 42° ga teng.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Aylantiruvchi prizmalar (71-rasm)» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Prizma sirti ko'zgu kabi kumush bilan qoplanishi shart",
+        "45° burchakli to'g'ri burchakli shisha prizmalar nur yo'nalishini 90° yoki 180° ga deyarli yo'qotishsiz buradi (periskop va binokllarda qo'llaniladi)",
+        "Prizmalarda to'la ichki qaytish hodisasi ishlatilmaydi",
+        "Aylantiruvchi prizma yorug'likning 50 % ini yutib qoladi"
+      ],
+      "answer": 1,
+      "explain": "To'la ichki qaytish hodisasiga asoslangan aylantiruvchi prizmalar binokl va periskoplarda qo'llaniladi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «45° burchakli to'g'ri burchakli shisha prizmalar nur yo'nalishini 90° yoki 180° ga deyarli yo'qotishsiz buradi (periskop va binokllarda qo'llaniladi)»?",
+      "options": [
+        "Psixrometr",
+        "Kalorimetr",
+        "Binokl va periskop",
+        "Mikroskop va lupa"
+      ],
+      "answer": 2,
+      "explain": "To'la ichki qaytish hodisasiga asoslangan aylantiruvchi prizmalar binokl va periskoplarda qo'llaniladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "To'la ichki qaytish hodisasiga asoslangan aylantiruvchi prizmalar binokl va periskoplarda qo'llaniladi.",
+      "answer": true,
+      "explain": "To'la ichki qaytish hodisasiga asoslangan aylantiruvchi prizmalar binokl va periskoplarda qo'llaniladi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Oddiy kumush ko'zgu prizmadagi to'la ichki qaytishga qaraganda ko'proq yorug'lik qaytaradi.",
+      "answer": false,
+      "explain": "Noto'g'ri: to'la ichki qaytishda yorug'lik deyarli yo'qotishsiz (100 % ga yaqin) qaytadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: 45° burchakli to'g'ri burchakli shisha prizmalar nur yo'nalishini 90° yoki 180° ga deyarli yo'qotishsiz buradi (periskop va binokllarda qo'llaniladi) — bu ____.",
+      "answer": "Binokl va periskop",
+      "explain": "To'la ichki qaytish hodisasiga asoslangan aylantiruvchi prizmalar binokl va periskoplarda qo'llaniladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Nur tolalari (optik tolalar) tuzilishi» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Optik tola metall simdan elektr toki o'tkazish uchun yasalgan",
+        "Optik tolada tashqi qobiqning sinish ko'rsatkichi ichki o'zaknikidan katta",
+        "Yorug'lik tola ichida faqat to'g'ri chiziq bo'ylab, egilmasdan boradi",
+        "Sinish ko'rsatkichi kattaroq ichki o'zak (shisha/kvars) va sinish ko'rsatkichi kichikroq tashqi qobiqdan iborat egiluvchan tola (72-rasm)"
+      ],
+      "answer": 3,
+      "explain": "Nur tolasida o'zak sinish ko'rsatkichi qobiqnikidan katta bo'lgani uchun nur ko'p martali to'la ichki qaytish bilan uzoqqa uzatiladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Sinish ko'rsatkichi kattaroq ichki o'zak (shisha/kvars) va sinish ko'rsatkichi kichikroq tashqi qobiqdan iborat egiluvchan tola (72-rasm)»?",
+      "options": [
+        "Faqat mis sim",
+        "O'zak n < qobiq n",
+        "O'zak n > qobiq n",
+        "Havo quvuri"
+      ],
+      "answer": 2,
+      "explain": "Nur tolasida o'zak sinish ko'rsatkichi qobiqnikidan katta bo'lgani uchun nur ko'p martali to'la ichki qaytish bilan uzoqqa uzatiladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "Nur tolasida o'zak sinish ko'rsatkichi qobiqnikidan katta bo'lgani uchun nur ko'p martali to'la ichki qaytish bilan uzoqqa uzatiladi.",
+      "answer": true,
+      "explain": "Nur tolasida o'zak sinish ko'rsatkichi qobiqnikidan katta bo'lgani uchun nur ko'p martali to'la ichki qaytish bilan uzoqqa uzatiladi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Optik tolali aloqada ma'lumot uzatish uchun qobiqning sinish ko'rsatkichi o'zaknikidan katta qilinadi.",
+      "answer": false,
+      "explain": "Noto'g'ri: to'la ichki qaytish ro'y berishi uchun ichki o'zak optik jihatdan zichroq (n_o'zak > n_qobiq) bo'lishi kerak.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Sinish ko'rsatkichi kattaroq ichki o'zak (shisha/kvars) va sinish ko'rsatkichi kichikroq tashqi qobiqdan iborat egiluvchan tola (72-rasm) — bu ____.",
+      "answer": "O'zak n > qobiq n",
+      "explain": "Nur tolasida o'zak sinish ko'rsatkichi qobiqnikidan katta bo'lgani uchun nur ko'p martali to'la ichki qaytish bilan uzoqqa uzatiladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Tolali optikaning qo'llanilishi» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Tolali optikadan faqat issiqlik elektr stansiyalarida yoqilg'i sifatida foydalaniladi",
+        "Tinch va Atlantika okeanlari tagidan o'tgan kabellar, O'zbekiston orqali o'tgan Yevropa–Xitoy magistrali va tibbiyotda oshqozon ichini ko'ruvchi endoskop",
+        "Endoskopda rentgen nurlari bilan tekshiriladi",
+        "Optik tolalar yordamida telefon signalini uzatib bo'lmaydi"
+      ],
+      "answer": 1,
+      "explain": "Tolali optika okeanlar osti internet kabellarida, O'zbekiston orqali xalqaro aloqada va tibbiyotda endoskopiyada qo'llaniladi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Tinch va Atlantika okeanlari tagidan o'tgan kabellar, O'zbekiston orqali o'tgan Yevropa–Xitoy magistrali va tibbiyotda oshqozon ichini ko'ruvchi endoskop»?",
+      "options": [
+        "Aloqa va endoskopiya",
+        "Faqat isitish",
+        "Yuk ko'tarish",
+        "Suyuqlik haydash"
+      ],
+      "answer": 0,
+      "explain": "Tolali optika okeanlar osti internet kabellarida, O'zbekiston orqali xalqaro aloqada va tibbiyotda endoskopiyada qo'llaniladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Tolali optika okeanlar osti internet kabellarida, O'zbekiston orqali xalqaro aloqada va tibbiyotda endoskopiyada qo'llaniladi.",
+      "answer": true,
+      "explain": "Tolali optika okeanlar osti internet kabellarida, O'zbekiston orqali xalqaro aloqada va tibbiyotda endoskopiyada qo'llaniladi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Endoskopiya amaliyotida shisha prizmalar emas, to'g'ri metall quvur ishlatiladi.",
+      "answer": false,
+      "explain": "Noto'g'ri: tibbiyotda ichki a'zolarni yoritish va tasvirni chiqarish uchun egiluvchan nur tolali endoskop qo'llaniladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Tinch va Atlantika okeanlari tagidan o'tgan kabellar, O'zbekiston orqali o'tgan Yevropa–Xitoy magistrali va tibbiyotda oshqozon ichini ko'ruvchi endoskop — bu ____.",
+      "answer": "Aloqa va endoskopiya",
+      "explain": "Tolali optika okeanlar osti internet kabellarida, O'zbekiston orqali xalqaro aloqada va tibbiyotda endoskopiyada qo'llaniladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «49-§ laboratoriya ishi» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Shisha plastinka sirt taranglik koeffitsiyentini o'lchaydi",
+        "Laboratoriya ishida suyuqlik kapillyardan ko'tariladi",
+        "Yassi-parallel shisha plastinka yoki uchburchakli shisha prizma yordamida n = sin α / sin β (yoki sin((α+γ)/2)/sin(α/2)) shishaning sinish ko'rsatkichini aniqlash",
+        "49-§ laboratoriya ishida shishaning erish temperaturasi o'lchanadi"
+      ],
+      "answer": 2,
+      "explain": "49-§ laboratoriya ishida uchburchakli shisha prizma yoki plastinka orqali nurni o'tkazib shishaning sinish ko'rsatkichi n aniqlanadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Yassi-parallel shisha plastinka yoki uchburchakli shisha prizma yordamida n = sin α / sin β (yoki sin((α+γ)/2)/sin(α/2)) shishaning sinish ko'rsatkichini aniqlash»?",
+      "options": [
+        "Havo namligi",
+        "Erish issiqligi",
+        "Yung moduli",
+        "Shisha n ni aniqlash"
+      ],
+      "answer": 3,
+      "explain": "49-§ laboratoriya ishida uchburchakli shisha prizma yoki plastinka orqali nurni o'tkazib shishaning sinish ko'rsatkichi n aniqlanadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "49-§ laboratoriya ishida uchburchakli shisha prizma yoki plastinka orqali nurni o'tkazib shishaning sinish ko'rsatkichi n aniqlanadi.",
+      "answer": true,
+      "explain": "49-§ laboratoriya ishida uchburchakli shisha prizma yoki plastinka orqali nurni o'tkazib shishaning sinish ko'rsatkichi n aniqlanadi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "49-§ laboratoriya ishida shishaning zichligi va solishtirma issiqlik sig'imi topiladi.",
+      "answer": false,
+      "explain": "Noto'g'ri: 49-§ laboratoriya ishi shishaning sinish ko'rsatkichini aniqlashga bag'ishlangan.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Yassi-parallel shisha plastinka yoki uchburchakli shisha prizma yordamida n = sin α / sin β (yoki sin((α+γ)/2)/sin(α/2)) shishaning sinish ko'rsatkichini aniqlash — bu ____.",
+      "answer": "Shisha n ni aniqlash",
+      "explain": "49-§ laboratoriya ishida uchburchakli shisha prizma yoki plastinka orqali nurni o'tkazib shishaning sinish ko'rsatkichi n aniqlanadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Olmosning yaltirashi va to'la ichki qaytish» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Olmosning chegaraviy burchagi suvnikidan (49°) katta",
+        "Olmosning sinish ko'rsatkichi n = 2,42 juda katta bo'lgani uchun chegaraviy burchagi juda kichik (α_0 ≈ 24°); kirgan nurlar ko'p marta to'la ichki qaytib brilyantning yaltirashini beradi",
+        "Olmosda to'la ichki qaytish sodir bo'lmaydi",
+        "Olmosning sinish ko'rsatkichi 1,1 ga teng"
+      ],
+      "answer": 1,
+      "explain": "Olmosda n = 2,42 yuqori bo'lgani uchun α_0 ≈ 24° kichik va qirralangan olmos ichida ko'p martali to'la ichki qaytish yuz beradi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Olmosning sinish ko'rsatkichi n = 2,42 juda katta bo'lgani uchun chegaraviy burchagi juda kichik (α_0 ≈ 24°); kirgan nurlar ko'p marta to'la ichki qaytib brilyantning yaltirashini beradi»?",
+      "options": [
+        "Kichik α_0 (≈ 24°)",
+        "Katta α_0 (60°)",
+        "n = 1,31",
+        "Diffuz sochilish"
+      ],
+      "answer": 0,
+      "explain": "Olmosda n = 2,42 yuqori bo'lgani uchun α_0 ≈ 24° kichik va qirralangan olmos ichida ko'p martali to'la ichki qaytish yuz beradi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "Olmosda n = 2,42 yuqori bo'lgani uchun α_0 ≈ 24° kichik va qirralangan olmos ichida ko'p martali to'la ichki qaytish yuz beradi.",
+      "answer": true,
+      "explain": "Olmosda n = 2,42 yuqori bo'lgani uchun α_0 ≈ 24° kichik va qirralangan olmos ichida ko'p martali to'la ichki qaytish yuz beradi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Olmosning to'la ichki qaytish chegaraviy burchagi 60° dan katta.",
+      "answer": false,
+      "explain": "Noto'g'ri: sin α_0 = 1/2,42 ≈ 0,413 bo'lgani uchun α_0 ≈ 24° ga teng.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Olmosning sinish ko'rsatkichi n = 2,42 juda katta bo'lgani uchun chegaraviy burchagi juda kichik (α_0 ≈ 24°); kirgan nurlar ko'p marta to'la ichki qaytib brilyantning yaltirashini beradi — bu ____.",
+      "answer": "Kichik α_0 (≈ 24°)",
+      "explain": "Olmosda n = 2,42 yuqori bo'lgani uchun α_0 ≈ 24° kichik va qirralangan olmos ichida ko'p martali to'la ichki qaytish yuz beradi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Sarob (miraj) hodisasining optik tabiati» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Sarob faqat tunda muzlagan suv ustida ko'rinadi",
+        "Sarobda havo zichligi hamma balandlikda bir xil bo'ladi",
+        "Cho'l qumi ustidagi qizigan havo zichligi va sinish ko'rsatkichi pastdagidan yuqoriga qarab o'zgaradi; uzoqdagi jismlardan kelgan nurlar egilib to'la ichki qaytadi va suv aksiday sarob ko'rinadi",
+        "Sarob ko'z gavharining issiqda erib ketishidan paydo bo'ladi"
+      ],
+      "answer": 2,
+      "explain": "Cho'ldagi sarob hodisasi qizigan va sovuq havo qatlamlarida yorug'lik sinishi hamda to'la ichki qaytishi natijasidir.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Cho'l qumi ustidagi qizigan havo zichligi va sinish ko'rsatkichi pastdagidan yuqoriga qarab o'zgaradi; uzoqdagi jismlardan kelgan nurlar egilib to'la ichki qaytadi va suv aksiday sarob ko'rinadi»?",
+      "options": [
+        "Ko'z nuqsoni",
+        "Havoda n o'zgarishi va to'la qaytish",
+        "Qumdagi suv bug'i",
+        "Linza fokusi"
+      ],
+      "answer": 1,
+      "explain": "Cho'ldagi sarob hodisasi qizigan va sovuq havo qatlamlarida yorug'lik sinishi hamda to'la ichki qaytishi natijasidir.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "Cho'ldagi sarob hodisasi qizigan va sovuq havo qatlamlarida yorug'lik sinishi hamda to'la ichki qaytishi natijasidir.",
+      "answer": true,
+      "explain": "Cho'ldagi sarob hodisasi qizigan va sovuq havo qatlamlarida yorug'lik sinishi hamda to'la ichki qaytishi natijasidir.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Sarob haqiqiy yerosti ko'lining osmondagi aksidan boshqa narsa emas.",
+      "answer": false,
+      "explain": "Noto'g'ri: sarob osmonda yoki uzoq daraxtlardan kelayotgan nurlarning qizigan havo qatlamida egilib to'la ichki qaytishi natijasidir.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Cho'l qumi ustidagi qizigan havo zichligi va sinish ko'rsatkichi pastdagidan yuqoriga qarab o'zgaradi; uzoqdagi jismlardan kelgan nurlar egilib to'la ichki qaytadi va suv aksiday sarob ko'rinadi — bu ____.",
+      "answer": "Havoda n o'zgarishi va to'la qaytish",
+      "explain": "Cho'ldagi sarob hodisasi qizigan va sovuq havo qatlamlarida yorug'lik sinishi hamda to'la ichki qaytishi natijasidir.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Suv ostidan yuqoriga qaragandagi ko'rish konusi» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Suv sirti hech qanday burchakda nur qaytarmaydi",
+        "Suv ostidan barcha yo'nalishda 90° burchakkacha osmon ko'rinadi",
+        "Suvdan havoga o'tishda chegaraviy burchak 15° ga teng",
+        "Suv ichidagi g'avvos yoki baliq suv yuzasiga tik qaraganda yuqoridagi osmonni ko'radi, 49° dan katta burchaklarda esa suv yuzasi ko'zgu kabi suv tubini aks ettiradi"
+      ],
+      "answer": 3,
+      "explain": "Suv (n = 1,33) uchun α_0 ≈ 49° bo'lgani sababli g'avvos α > 49° burchak ostida suv sirtida tubning ko'zgusimon aksini ko'radi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Suv ichidagi g'avvos yoki baliq suv yuzasiga tik qaraganda yuqoridagi osmonni ko'radi, 49° dan katta burchaklarda esa suv yuzasi ko'zgu kabi suv tubini aks ettiradi»?",
+      "options": [
+        "49° konus ichida osmon",
+        "Umuman ko'rinmaydi",
+        "15° konus",
+        "90° barcha tomon"
+      ],
+      "answer": 0,
+      "explain": "Suv (n = 1,33) uchun α_0 ≈ 49° bo'lgani sababli g'avvos α > 49° burchak ostida suv sirtida tubning ko'zgusimon aksini ko'radi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Suv (n = 1,33) uchun α_0 ≈ 49° bo'lgani sababli g'avvos α > 49° burchak ostida suv sirtida tubning ko'zgusimon aksini ko'radi.",
+      "answer": true,
+      "explain": "Suv (n = 1,33) uchun α_0 ≈ 49° bo'lgani sababli g'avvos α > 49° burchak ostida suv sirtida tubning ko'zgusimon aksini ko'radi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "G'avvos suv ostidan yuqoriga 70° burchak bilan qarasa, tashqaridagi daraxtlarni aniq ko'radi.",
+      "answer": false,
+      "explain": "Noto'g'ri: 70° > 49° (to'la ichki qaytish) bo'lgani uchun tashqaridan nur o'tmaydi, suv sirti ko'zgu vazifasini bajaradi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Suv ichidagi g'avvos yoki baliq suv yuzasiga tik qaraganda yuqoridagi osmonni ko'radi, 49° dan katta burchaklarda esa suv yuzasi ko'zgu kabi suv tubini aks ettiradi — bu ____.",
+      "answer": "49° konus ichida osmon",
+      "explain": "Suv (n = 1,33) uchun α_0 ≈ 49° bo'lgani sababli g'avvos α > 49° burchak ostida suv sirtida tubning ko'zgusimon aksini ko'radi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Optik tolali aloqa tarmoqlarining afzalliklari» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Optik tolada signal uzatish magnit bo'ronlaridan kuchli buziladi",
+        "Mis kabellarga nisbatan optik tola yorug'lik signali orqali juda katta hajmdagi axborotni katta tezlikda, elektromagnit shovqinlarsiz va kam yo'qotish bilan uzatadi",
+        "Optik tola faqat 10 metr masofagacha ishlaydi",
+        "Optik tola elektr tokini mis simdan 10 marta tez o'tkazadi"
+      ],
+      "answer": 1,
+      "explain": "Optik tolali aloqa liniyalari katta o'tkazuvchanlik qobiliyatiga ega bo'lib, elektromagnit xalaqitlarga berilmaydi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Mis kabellarga nisbatan optik tola yorug'lik signali orqali juda katta hajmdagi axborotni katta tezlikda, elektromagnit shovqinlarsiz va kam yo'qotish bilan uzatadi»?",
+      "options": [
+        "Shovqinsiz yuqori tezlikli aloqa",
+        "Elektr toki o'tkazish",
+        "Magnitga sezgir",
+        "Qisqa masofa (10 m)"
+      ],
+      "answer": 0,
+      "explain": "Optik tolali aloqa liniyalari katta o'tkazuvchanlik qobiliyatiga ega bo'lib, elektromagnit xalaqitlarga berilmaydi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Optik tolali aloqa liniyalari katta o'tkazuvchanlik qobiliyatiga ega bo'lib, elektromagnit xalaqitlarga berilmaydi.",
+      "answer": true,
+      "explain": "Optik tolali aloqa liniyalari katta o'tkazuvchanlik qobiliyatiga ega bo'lib, elektromagnit xalaqitlarga berilmaydi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "O'zbekiston hududidan Yevropa va Xitoyni bog'lovchi hech qanday optik tolali aloqa tarmog'i o'tmagan.",
+      "answer": false,
+      "explain": "Noto'g'ri: 48-§ ga ko'ra O'zbekiston orqali Yevropa va Xitoy davlatlarini bog'lovchi xalqaro optik tolali aloqa tarmog'i o'tkazilgan.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Mis kabellarga nisbatan optik tola yorug'lik signali orqali juda katta hajmdagi axborotni katta tezlikda, elektromagnit shovqinlarsiz va kam yo'qotish bilan uzatadi — bu ____.",
+      "answer": "Shovqinsiz yuqori tezlikli aloqa",
+      "explain": "Optik tolali aloqa liniyalari katta o'tkazuvchanlik qobiliyatiga ega bo'lib, elektromagnit xalaqitlarga berilmaydi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «To'g'ri burchakli prizmalarning 90° va 180° burishi» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Prizma ichida nur to'la qaytmasligi uchun sirtini suv bilan ho'llash kerak",
+        "Teng yonli to'g'ri burchakli prizma nurni faqat 15° ga buradi",
+        "Nur katetga tik tushganda sinish burchagi 45° bo'ladi",
+        "45°-45°-90° shisha prizmaning katetiga tik tushgan nur gipotenuzaga 45° (> 42°) ostida tushib 90° ga buriladi; gipotenuzaga tik tushsa ikki marta qaytib 180° ortga qaytadi"
+      ],
+      "answer": 3,
+      "explain": "To'g'ri burchakli teng yonli prizmalar nurni katet orqali 90° ga, gipotenuza orqali esa 180° ga to'la ichki qaytarib buradi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «45°-45°-90° shisha prizmaning katetiga tik tushgan nur gipotenuzaga 45° (> 42°) ostida tushib 90° ga buriladi; gipotenuzaga tik tushsa ikki marta qaytib 180° ortga qaytadi»?",
+      "options": [
+        "30° burish",
+        "0° burish",
+        "90° va 180° burish",
+        "45° sinish"
+      ],
+      "answer": 2,
+      "explain": "To'g'ri burchakli teng yonli prizmalar nurni katet orqali 90° ga, gipotenuza orqali esa 180° ga to'la ichki qaytarib buradi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "To'g'ri burchakli teng yonli prizmalar nurni katet orqali 90° ga, gipotenuza orqali esa 180° ga to'la ichki qaytarib buradi.",
+      "answer": true,
+      "explain": "To'g'ri burchakli teng yonli prizmalar nurni katet orqali 90° ga, gipotenuza orqali esa 180° ga to'la ichki qaytarib buradi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "90° burchakli prizmaning gipotenuzasiga tik tushgan nur qarama-qarshi tomondan to'g'ri o'tib ketadi.",
+      "answer": false,
+      "explain": "Noto'g'ri: gipotenuzaga tik kirgan nur ikkala katetdan navbatma-navbat 45° ostida to'la ichki qaytib 180° orqaga qaytadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: 45°-45°-90° shisha prizmaning katetiga tik tushgan nur gipotenuzaga 45° (> 42°) ostida tushib 90° ga buriladi; gipotenuzaga tik tushsa ikki marta qaytib 180° ortga qaytadi — bu ____.",
+      "answer": "90° va 180° burish",
+      "explain": "To'g'ri burchakli teng yonli prizmalar nurni katet orqali 90° ga, gipotenuza orqali esa 180° ga to'la ichki qaytarib buradi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Suv va shishaning chegaraviy burchaklari farqi» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Shishaning chegaraviy burchagi 60° ga teng",
+        "Suv (n = 1,33) uchun chegaraviy burchak α_0 ≈ 49°, shisha (n = 1,5) uchun α_0 ≈ 42°, olmos (n = 2,42) uchun esa α_0 ≈ 24° ga teng",
+        "Suvning chegaraviy burchagi olmosnikidan kichik",
+        "Muhit sinish ko'rsatkichi qancha katta bo'lsa, chegaraviy burchak shuncha katta"
+      ],
+      "answer": 1,
+      "explain": "To'la ichki qaytishning chegaraviy burchagi suvda ≈ 49°, shishada ≈ 42°, olmosda ≈ 24° ga teng.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Suv (n = 1,33) uchun chegaraviy burchak α_0 ≈ 49°, shisha (n = 1,5) uchun α_0 ≈ 42°, olmos (n = 2,42) uchun esa α_0 ≈ 24° ga teng»?",
+      "options": [
+        "Suv 24°, olmos 49°",
+        "Hammasi 45°",
+        "Suv 49°, shisha 42°, olmos 24°",
+        "Shisha 90°"
+      ],
+      "answer": 2,
+      "explain": "To'la ichki qaytishning chegaraviy burchagi suvda ≈ 49°, shishada ≈ 42°, olmosda ≈ 24° ga teng.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "To'la ichki qaytishning chegaraviy burchagi suvda ≈ 49°, shishada ≈ 42°, olmosda ≈ 24° ga teng.",
+      "answer": true,
+      "explain": "To'la ichki qaytishning chegaraviy burchagi suvda ≈ 49°, shishada ≈ 42°, olmosda ≈ 24° ga teng.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Muhitning sinish ko'rsatkichi n ortishi bilan chegaraviy burchak α_0 ham ortib boradi.",
+      "answer": false,
+      "explain": "Noto'g'ri: sin α_0 = 1/n bo'lgani uchun sinish ko'rsatkichi n ortganda α_0 kamayadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Suv (n = 1,33) uchun chegaraviy burchak α_0 ≈ 49°, shisha (n = 1,5) uchun α_0 ≈ 42°, olmos (n = 2,42) uchun esa α_0 ≈ 24° ga teng — bu ____.",
+      "answer": "Suv 49°, shisha 42°, olmos 24°",
+      "explain": "To'la ichki qaytishning chegaraviy burchagi suvda ≈ 49°, shishada ≈ 42°, olmosda ≈ 24° ga teng.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Yorug'likning shisha–suv chegarasidagi to'la ichki qaytishi» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Nur shishadan (n_1 = 1,5) suvga (n_2 = 1,33) o'tayotganda n_1 > n_2 sharti bajarilgani uchun sin α_0 = 1,33/1,5 ≈ 0,887 (α_0 ≈ 62,5°) da to'la ichki qaytadi",
+        "Shisha–suv chegarasida chegaraviy burchak 42° ga teng",
+        "Ikki suyuq yoki qattiq shaffof muhit orasida to'la ichki qaytish bo'lmaydi",
+        "Nur suvdan shishaga o'tayotganda to'la ichki qaytish yuz beradi"
+      ],
+      "answer": 0,
+      "explain": "Nur shishadan suvga o'tayotganda shisha zichroq (1,5 > 1,33) bo'lgani uchun sin α_0 = 1,33/1,5 shartda to'la ichki qaytish mumkin.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Nur shishadan (n_1 = 1,5) suvga (n_2 = 1,33) o'tayotganda n_1 > n_2 sharti bajarilgani uchun sin α_0 = 1,33/1,5 ≈ 0,887 (α_0 ≈ 62,5°) da to'la ichki qaytadi»?",
+      "options": [
+        "Suvdan shishaga o'tishda",
+        "Bo'lishi mumkin emas",
+        "sin α_0 = n_shisha / n_suv",
+        "sin α_0 = n_suv / n_shisha"
+      ],
+      "answer": 3,
+      "explain": "Nur shishadan suvga o'tayotganda shisha zichroq (1,5 > 1,33) bo'lgani uchun sin α_0 = 1,33/1,5 shartda to'la ichki qaytish mumkin.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Nur shishadan suvga o'tayotganda shisha zichroq (1,5 > 1,33) bo'lgani uchun sin α_0 = 1,33/1,5 shartda to'la ichki qaytish mumkin.",
+      "answer": true,
+      "explain": "Nur shishadan suvga o'tayotganda shisha zichroq (1,5 > 1,33) bo'lgani uchun sin α_0 = 1,33/1,5 shartda to'la ichki qaytish mumkin.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Yorug'lik suvdan (n = 1,33) shishaga (n = 1,5) tushganda to'la ichki qaytish yuz beradi.",
+      "answer": false,
+      "explain": "Noto'g'ri: suv optik jihatdan shishadan siyrakroq (1,33 < 1,5), shuning uchun suvdan shishaga o'tishda to'la ichki qaytish bo'lmaydi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Nur shishadan (n_1 = 1,5) suvga (n_2 = 1,33) o'tayotganda n_1 > n_2 sharti bajarilgani uchun sin α_0 = 1,33/1,5 ≈ 0,887 (α_0 ≈ 62,5°) da to'la ichki qaytadi — bu ____.",
+      "answer": "sin α_0 = n_suv / n_shisha",
+      "explain": "Nur shishadan suvga o'tayotganda shisha zichroq (1,5 > 1,33) bo'lgani uchun sin α_0 = 1,33/1,5 shartda to'la ichki qaytish mumkin.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Tibbiy endoskopning ishlash prinsipi» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Endoskopda to'la ichki qaytish o'rniga rentgen nurlari qo'llaniladi",
+        "Tolali endoskop egiluvchan emas, qattiq metall tayoqdan iborat",
+        "Endoskop faqat ultratovush to'lqinlarini yuboradi",
+        "Endoskop ichida minglab egiluvchan shisha tolalar tutami bo'lib, bir tutam yorug'lik bilan ichki a'zoni yoritadi, ikkinchisi esa tasvirni tashqariga uzatadi"
+      ],
+      "answer": 3,
+      "explain": "Tibbiyotdagi endoskoplarda ichki a'zolarni yoritish va tasvirni ko'rish uchun egiluvchan shisha tolalar tutami qo'llaniladi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Endoskop ichida minglab egiluvchan shisha tolalar tutami bo'lib, bir tutam yorug'lik bilan ichki a'zoni yoritadi, ikkinchisi esa tasvirni tashqariga uzatadi»?",
+      "options": [
+        "Yassi ko'zgu",
+        "Ikki tutamli nur tolalari",
+        "Rentgen trubkasi",
+        "Ultratovush to'lqini"
+      ],
+      "answer": 1,
+      "explain": "Tibbiyotdagi endoskoplarda ichki a'zolarni yoritish va tasvirni ko'rish uchun egiluvchan shisha tolalar tutami qo'llaniladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Tibbiyotdagi endoskoplarda ichki a'zolarni yoritish va tasvirni ko'rish uchun egiluvchan shisha tolalar tutami qo'llaniladi.",
+      "answer": true,
+      "explain": "Tibbiyotdagi endoskoplarda ichki a'zolarni yoritish va tasvirni ko'rish uchun egiluvchan shisha tolalar tutami qo'llaniladi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Optik tola egilgan joyda yorug'lik nuri albatta tashqariga chiqib ketadi.",
+      "answer": false,
+      "explain": "Noto'g'ri: tola egriligi me'yorda bo'lganda barcha nurlar devorga α > α_0 burchakda tushib to'la ichki qaytishda davom etadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Endoskop ichida minglab egiluvchan shisha tolalar tutami bo'lib, bir tutam yorug'lik bilan ichki a'zoni yoritadi, ikkinchisi esa tasvirni tashqariga uzatadi — bu ____.",
+      "answer": "Ikki tutamli nur tolalari",
+      "explain": "Tibbiyotdagi endoskoplarda ichki a'zolarni yoritish va tasvirni ko'rish uchun egiluvchan shisha tolalar tutami qo'llaniladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «49-§ laboratoriya ishida uchburchak prizma formulasi» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Laboratoriya ishida suv va spirt aralashtiriladi",
+        "49-§ laboratoriya ishida shishaning optik kuchi dioptriyada topiladi",
+        "Shisha prizma sinish ko'rsatkichi tushish burchagi α va prizma sindiruvchi burchagi yoki qaytish o'lchovi orqali n = sin(α+γ)/sin α formula bilan ham aniqlanadi",
+        "Uchburchak prizmada yorug'lik umuman sinmaydi"
+      ],
+      "answer": 2,
+      "explain": "49-§ laboratoriya ishida shisha prizma yordamida shishaning sinish ko'rsatkichi tajriba yo'li bilan hisoblanadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Shisha prizma sinish ko'rsatkichi tushish burchagi α va prizma sindiruvchi burchagi yoki qaytish o'lchovi orqali n = sin(α+γ)/sin α formula bilan ham aniqlanadi»?",
+      "options": [
+        "n = sin(α+γ)/sin α",
+        "Q = λm",
+        "h = 2σ/(ρrg)",
+        "D = 1/F"
+      ],
+      "answer": 0,
+      "explain": "49-§ laboratoriya ishida shisha prizma yordamida shishaning sinish ko'rsatkichi tajriba yo'li bilan hisoblanadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "49-§ laboratoriya ishida shisha prizma yordamida shishaning sinish ko'rsatkichi tajriba yo'li bilan hisoblanadi.",
+      "answer": true,
+      "explain": "49-§ laboratoriya ishida shisha prizma yordamida shishaning sinish ko'rsatkichi tajriba yo'li bilan hisoblanadi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "49-§ laboratoriya ishi shishaning mustahkamlik chegarasini o'lchashga bag'ishlangan.",
+      "answer": false,
+      "explain": "Noto'g'ri: 49-§ laboratoriya ishi shishaning sinish ko'rsatkichini aniqlashdir.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Shisha prizma sinish ko'rsatkichi tushish burchagi α va prizma sindiruvchi burchagi yoki qaytish o'lchovi orqali n = sin(α+γ)/sin α formula bilan ham aniqlanadi — bu ____.",
+      "answer": "n = sin(α+γ)/sin α",
+      "explain": "49-§ laboratoriya ishida shisha prizma yordamida shishaning sinish ko'rsatkichi tajriba yo'li bilan hisoblanadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«To'la ichki qaytish hodisasi» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "To'la ichki qaytishning chegaraviy burchagi β = 90° ga mos bo'lib, sin α_0 = n_2/n_1 (havoga nisbatan 1/n) dan topiladi.",
+        "To'la ichki qaytish yorug'lik havodan shishaga o'tayotganda ham kuzatiladi.",
+        "Shishadan (n = 1,5) havoga chiqishda to'la ichki qaytishning chegaraviy burchagi taxminan 42° ga teng.",
+        "To'la ichki qaytish hodisasiga asoslangan aylantiruvchi prizmalar binokl va periskoplarda qo'llaniladi."
+      ],
+      "answer": 1,
+      "explain": "Noto'g'ri: to'la ichki qaytish faqat n_1 > n_2 (masalan, shishadan havoga, suvdan havoga) o'tishda bo'ladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«To'la ichki qaytish hodisasi» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "45° burchakli teng yonli shisha prizmada α = 45° tushgan nur to'la ichki qaytmay tashqariga chiqib ketadi.",
+        "Sinish ko'rsatkichi qancha katta bo'lsa, chegaraviy burchak α_0 shuncha katta bo'ladi.",
+        "To'la ichki qaytish yorug'lik optik zichroq muhitdan siyrakroq muhitga (n_1 > n_2) α >= α_0 burchakda tushganda sodir bo'ladi.",
+        "To'la ichki qaytish yorug'lik havodan shishaga o'tayotganda ham kuzatiladi."
+      ],
+      "answer": 2,
+      "explain": "To'la ichki qaytish yorug'lik optik zichroq muhitdan siyrakroq muhitga (n_1 > n_2) α >= α_0 burchakda tushganda sodir bo'ladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«To'la ichki qaytishning chegaraviy burchagi (α_0)» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "To'la ichki qaytish hodisasiga asoslangan aylantiruvchi prizmalar binokl va periskoplarda qo'llaniladi.",
+        "Nur tolasida o'zak sinish ko'rsatkichi qobiqnikidan katta bo'lgani uchun nur ko'p martali to'la ichki qaytish bilan uzoqqa uzatiladi.",
+        "Shishadan (n = 1,5) havoga chiqishda to'la ichki qaytishning chegaraviy burchagi taxminan 42° ga teng.",
+        "Sinish ko'rsatkichi qancha katta bo'lsa, chegaraviy burchak α_0 shuncha katta bo'ladi."
+      ],
+      "answer": 3,
+      "explain": "Noto'g'ri: sin α_0 = 1/n bo'lgani uchun n ortishi bilan α_0 kamayadi (olmosda α_0 ≈ 24°).",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«To'la ichki qaytishning chegaraviy burchagi (α_0)» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "To'la ichki qaytishning chegaraviy burchagi β = 90° ga mos bo'lib, sin α_0 = n_2/n_1 (havoga nisbatan 1/n) dan topiladi.",
+        "Oddiy kumush ko'zgu prizmadagi to'la ichki qaytishga qaraganda ko'proq yorug'lik qaytaradi.",
+        "45° burchakli teng yonli shisha prizmada α = 45° tushgan nur to'la ichki qaytmay tashqariga chiqib ketadi.",
+        "Sinish ko'rsatkichi qancha katta bo'lsa, chegaraviy burchak α_0 shuncha katta bo'ladi."
+      ],
+      "answer": 0,
+      "explain": "To'la ichki qaytishning chegaraviy burchagi β = 90° ga mos bo'lib, sin α_0 = n_2/n_1 (havoga nisbatan 1/n) dan topiladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Shisha–havo chegarasi uchun α_0» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Nur tolasida o'zak sinish ko'rsatkichi qobiqnikidan katta bo'lgani uchun nur ko'p martali to'la ichki qaytish bilan uzoqqa uzatiladi.",
+        "45° burchakli teng yonli shisha prizmada α = 45° tushgan nur to'la ichki qaytmay tashqariga chiqib ketadi.",
+        "Tolali optika okeanlar osti internet kabellarida, O'zbekiston orqali xalqaro aloqada va tibbiyotda endoskopiyada qo'llaniladi.",
+        "To'la ichki qaytish hodisasiga asoslangan aylantiruvchi prizmalar binokl va periskoplarda qo'llaniladi."
+      ],
+      "answer": 1,
+      "explain": "Noto'g'ri: 45° > 42° (α > α_0) bo'lgani uchun nur shisha prizma qirrasidan 100 % to'la ichki qaytadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Shisha–havo chegarasi uchun α_0» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "45° burchakli teng yonli shisha prizmada α = 45° tushgan nur to'la ichki qaytmay tashqariga chiqib ketadi.",
+        "Oddiy kumush ko'zgu prizmadagi to'la ichki qaytishga qaraganda ko'proq yorug'lik qaytaradi.",
+        "Optik tolali aloqada ma'lumot uzatish uchun qobiqning sinish ko'rsatkichi o'zaknikidan katta qilinadi.",
+        "Shishadan (n = 1,5) havoga chiqishda to'la ichki qaytishning chegaraviy burchagi taxminan 42° ga teng."
+      ],
+      "answer": 3,
+      "explain": "Shishadan (n = 1,5) havoga chiqishda to'la ichki qaytishning chegaraviy burchagi taxminan 42° ga teng.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Aylantiruvchi prizmalar (71-rasm)» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Oddiy kumush ko'zgu prizmadagi to'la ichki qaytishga qaraganda ko'proq yorug'lik qaytaradi.",
+        "Nur tolasida o'zak sinish ko'rsatkichi qobiqnikidan katta bo'lgani uchun nur ko'p martali to'la ichki qaytish bilan uzoqqa uzatiladi.",
+        "49-§ laboratoriya ishida uchburchakli shisha prizma yoki plastinka orqali nurni o'tkazib shishaning sinish ko'rsatkichi n aniqlanadi.",
+        "Tolali optika okeanlar osti internet kabellarida, O'zbekiston orqali xalqaro aloqada va tibbiyotda endoskopiyada qo'llaniladi."
+      ],
+      "answer": 0,
+      "explain": "Noto'g'ri: to'la ichki qaytishda yorug'lik deyarli yo'qotishsiz (100 % ga yaqin) qaytadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Aylantiruvchi prizmalar (71-rasm)» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Oddiy kumush ko'zgu prizmadagi to'la ichki qaytishga qaraganda ko'proq yorug'lik qaytaradi.",
+        "Endoskopiya amaliyotida shisha prizmalar emas, to'g'ri metall quvur ishlatiladi.",
+        "To'la ichki qaytish hodisasiga asoslangan aylantiruvchi prizmalar binokl va periskoplarda qo'llaniladi.",
+        "Optik tolali aloqada ma'lumot uzatish uchun qobiqning sinish ko'rsatkichi o'zaknikidan katta qilinadi."
+      ],
+      "answer": 2,
+      "explain": "To'la ichki qaytish hodisasiga asoslangan aylantiruvchi prizmalar binokl va periskoplarda qo'llaniladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Nur tolalari (optik tolalar) tuzilishi» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Olmosda n = 2,42 yuqori bo'lgani uchun α_0 ≈ 24° kichik va qirralangan olmos ichida ko'p martali to'la ichki qaytish yuz beradi.",
+        "49-§ laboratoriya ishida uchburchakli shisha prizma yoki plastinka orqali nurni o'tkazib shishaning sinish ko'rsatkichi n aniqlanadi.",
+        "Tolali optika okeanlar osti internet kabellarida, O'zbekiston orqali xalqaro aloqada va tibbiyotda endoskopiyada qo'llaniladi.",
+        "Optik tolali aloqada ma'lumot uzatish uchun qobiqning sinish ko'rsatkichi o'zaknikidan katta qilinadi."
+      ],
+      "answer": 3,
+      "explain": "Noto'g'ri: to'la ichki qaytish ro'y berishi uchun ichki o'zak optik jihatdan zichroq (n_o'zak > n_qobiq) bo'lishi kerak.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Nur tolalari (optik tolalar) tuzilishi» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Endoskopiya amaliyotida shisha prizmalar emas, to'g'ri metall quvur ishlatiladi.",
+        "Nur tolasida o'zak sinish ko'rsatkichi qobiqnikidan katta bo'lgani uchun nur ko'p martali to'la ichki qaytish bilan uzoqqa uzatiladi.",
+        "Optik tolali aloqada ma'lumot uzatish uchun qobiqning sinish ko'rsatkichi o'zaknikidan katta qilinadi.",
+        "49-§ laboratoriya ishida shishaning zichligi va solishtirma issiqlik sig'imi topiladi."
+      ],
+      "answer": 1,
+      "explain": "Nur tolasida o'zak sinish ko'rsatkichi qobiqnikidan katta bo'lgani uchun nur ko'p martali to'la ichki qaytish bilan uzoqqa uzatiladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Tolali optikaning qo'llanilishi» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Endoskopiya amaliyotida shisha prizmalar emas, to'g'ri metall quvur ishlatiladi.",
+        "49-§ laboratoriya ishida uchburchakli shisha prizma yoki plastinka orqali nurni o'tkazib shishaning sinish ko'rsatkichi n aniqlanadi.",
+        "Cho'ldagi sarob hodisasi qizigan va sovuq havo qatlamlarida yorug'lik sinishi hamda to'la ichki qaytishi natijasidir.",
+        "Olmosda n = 2,42 yuqori bo'lgani uchun α_0 ≈ 24° kichik va qirralangan olmos ichida ko'p martali to'la ichki qaytish yuz beradi."
+      ],
+      "answer": 0,
+      "explain": "Noto'g'ri: tibbiyotda ichki a'zolarni yoritish va tasvirni chiqarish uchun egiluvchan nur tolali endoskop qo'llaniladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Tolali optikaning qo'llanilishi» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Olmosning to'la ichki qaytish chegaraviy burchagi 60° dan katta.",
+        "49-§ laboratoriya ishida shishaning zichligi va solishtirma issiqlik sig'imi topiladi.",
+        "Tolali optika okeanlar osti internet kabellarida, O'zbekiston orqali xalqaro aloqada va tibbiyotda endoskopiyada qo'llaniladi.",
+        "Endoskopiya amaliyotida shisha prizmalar emas, to'g'ri metall quvur ishlatiladi."
+      ],
+      "answer": 2,
+      "explain": "Tolali optika okeanlar osti internet kabellarida, O'zbekiston orqali xalqaro aloqada va tibbiyotda endoskopiyada qo'llaniladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«49-§ laboratoriya ishi» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "49-§ laboratoriya ishida shishaning zichligi va solishtirma issiqlik sig'imi topiladi.",
+        "Suv (n = 1,33) uchun α_0 ≈ 49° bo'lgani sababli g'avvos α > 49° burchak ostida suv sirtida tubning ko'zgusimon aksini ko'radi.",
+        "Olmosda n = 2,42 yuqori bo'lgani uchun α_0 ≈ 24° kichik va qirralangan olmos ichida ko'p martali to'la ichki qaytish yuz beradi.",
+        "Cho'ldagi sarob hodisasi qizigan va sovuq havo qatlamlarida yorug'lik sinishi hamda to'la ichki qaytishi natijasidir."
+      ],
+      "answer": 0,
+      "explain": "Noto'g'ri: 49-§ laboratoriya ishi shishaning sinish ko'rsatkichini aniqlashga bag'ishlangan.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«49-§ laboratoriya ishi» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "49-§ laboratoriya ishida shishaning zichligi va solishtirma issiqlik sig'imi topiladi.",
+        "Olmosning to'la ichki qaytish chegaraviy burchagi 60° dan katta.",
+        "Sarob haqiqiy yerosti ko'lining osmondagi aksidan boshqa narsa emas.",
+        "49-§ laboratoriya ishida uchburchakli shisha prizma yoki plastinka orqali nurni o'tkazib shishaning sinish ko'rsatkichi n aniqlanadi."
+      ],
+      "answer": 3,
+      "explain": "49-§ laboratoriya ishida uchburchakli shisha prizma yoki plastinka orqali nurni o'tkazib shishaning sinish ko'rsatkichi n aniqlanadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Olmosning yaltirashi va to'la ichki qaytish» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Cho'ldagi sarob hodisasi qizigan va sovuq havo qatlamlarida yorug'lik sinishi hamda to'la ichki qaytishi natijasidir.",
+        "Olmosning to'la ichki qaytish chegaraviy burchagi 60° dan katta.",
+        "Suv (n = 1,33) uchun α_0 ≈ 49° bo'lgani sababli g'avvos α > 49° burchak ostida suv sirtida tubning ko'zgusimon aksini ko'radi.",
+        "Optik tolali aloqa liniyalari katta o'tkazuvchanlik qobiliyatiga ega bo'lib, elektromagnit xalaqitlarga berilmaydi."
+      ],
+      "answer": 1,
+      "explain": "Noto'g'ri: sin α_0 = 1/2,42 ≈ 0,413 bo'lgani uchun α_0 ≈ 24° ga teng.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Olmosning yaltirashi va to'la ichki qaytish» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "G'avvos suv ostidan yuqoriga 70° burchak bilan qarasa, tashqaridagi daraxtlarni aniq ko'radi.",
+        "Sarob haqiqiy yerosti ko'lining osmondagi aksidan boshqa narsa emas.",
+        "Olmosda n = 2,42 yuqori bo'lgani uchun α_0 ≈ 24° kichik va qirralangan olmos ichida ko'p martali to'la ichki qaytish yuz beradi.",
+        "Olmosning to'la ichki qaytish chegaraviy burchagi 60° dan katta."
+      ],
+      "answer": 2,
+      "explain": "Olmosda n = 2,42 yuqori bo'lgani uchun α_0 ≈ 24° kichik va qirralangan olmos ichida ko'p martali to'la ichki qaytish yuz beradi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Sarob (miraj) hodisasining optik tabiati» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Optik tolali aloqa liniyalari katta o'tkazuvchanlik qobiliyatiga ega bo'lib, elektromagnit xalaqitlarga berilmaydi.",
+        "Suv (n = 1,33) uchun α_0 ≈ 49° bo'lgani sababli g'avvos α > 49° burchak ostida suv sirtida tubning ko'zgusimon aksini ko'radi.",
+        "To'g'ri burchakli teng yonli prizmalar nurni katet orqali 90° ga, gipotenuza orqali esa 180° ga to'la ichki qaytarib buradi.",
+        "Sarob haqiqiy yerosti ko'lining osmondagi aksidan boshqa narsa emas."
+      ],
+      "answer": 3,
+      "explain": "Noto'g'ri: sarob osmonda yoki uzoq daraxtlardan kelayotgan nurlarning qizigan havo qatlamida egilib to'la ichki qaytishi natijasidir.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Sarob (miraj) hodisasining optik tabiati» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Sarob haqiqiy yerosti ko'lining osmondagi aksidan boshqa narsa emas.",
+        "Cho'ldagi sarob hodisasi qizigan va sovuq havo qatlamlarida yorug'lik sinishi hamda to'la ichki qaytishi natijasidir.",
+        "G'avvos suv ostidan yuqoriga 70° burchak bilan qarasa, tashqaridagi daraxtlarni aniq ko'radi.",
+        "O'zbekiston hududidan Yevropa va Xitoyni bog'lovchi hech qanday optik tolali aloqa tarmog'i o'tmagan."
+      ],
+      "answer": 1,
+      "explain": "Cho'ldagi sarob hodisasi qizigan va sovuq havo qatlamlarida yorug'lik sinishi hamda to'la ichki qaytishi natijasidir.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Suv ostidan yuqoriga qaragandagi ko'rish konusi» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "G'avvos suv ostidan yuqoriga 70° burchak bilan qarasa, tashqaridagi daraxtlarni aniq ko'radi.",
+        "To'la ichki qaytishning chegaraviy burchagi suvda ≈ 49°, shishada ≈ 42°, olmosda ≈ 24° ga teng.",
+        "Optik tolali aloqa liniyalari katta o'tkazuvchanlik qobiliyatiga ega bo'lib, elektromagnit xalaqitlarga berilmaydi.",
+        "To'g'ri burchakli teng yonli prizmalar nurni katet orqali 90° ga, gipotenuza orqali esa 180° ga to'la ichki qaytarib buradi."
+      ],
+      "answer": 0,
+      "explain": "Noto'g'ri: 70° > 49° (to'la ichki qaytish) bo'lgani uchun tashqaridan nur o'tmaydi, suv sirti ko'zgu vazifasini bajaradi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Suv ostidan yuqoriga qaragandagi ko'rish konusi» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "90° burchakli prizmaning gipotenuzasiga tik tushgan nur qarama-qarshi tomondan to'g'ri o'tib ketadi.",
+        "O'zbekiston hududidan Yevropa va Xitoyni bog'lovchi hech qanday optik tolali aloqa tarmog'i o'tmagan.",
+        "Suv (n = 1,33) uchun α_0 ≈ 49° bo'lgani sababli g'avvos α > 49° burchak ostida suv sirtida tubning ko'zgusimon aksini ko'radi.",
+        "G'avvos suv ostidan yuqoriga 70° burchak bilan qarasa, tashqaridagi daraxtlarni aniq ko'radi."
+      ],
+      "answer": 2,
+      "explain": "Suv (n = 1,33) uchun α_0 ≈ 49° bo'lgani sababli g'avvos α > 49° burchak ostida suv sirtida tubning ko'zgusimon aksini ko'radi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Optik tolali aloqa tarmoqlarining afzalliklari» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "To'la ichki qaytishning chegaraviy burchagi suvda ≈ 49°, shishada ≈ 42°, olmosda ≈ 24° ga teng.",
+        "To'g'ri burchakli teng yonli prizmalar nurni katet orqali 90° ga, gipotenuza orqali esa 180° ga to'la ichki qaytarib buradi.",
+        "O'zbekiston hududidan Yevropa va Xitoyni bog'lovchi hech qanday optik tolali aloqa tarmog'i o'tmagan.",
+        "Nur shishadan suvga o'tayotganda shisha zichroq (1,5 > 1,33) bo'lgani uchun sin α_0 = 1,33/1,5 shartda to'la ichki qaytish mumkin."
+      ],
+      "answer": 2,
+      "explain": "Noto'g'ri: 48-§ ga ko'ra O'zbekiston orqali Yevropa va Xitoy davlatlarini bog'lovchi xalqaro optik tolali aloqa tarmog'i o'tkazilgan.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Optik tolali aloqa tarmoqlarining afzalliklari» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "90° burchakli prizmaning gipotenuzasiga tik tushgan nur qarama-qarshi tomondan to'g'ri o'tib ketadi.",
+        "Muhitning sinish ko'rsatkichi n ortishi bilan chegaraviy burchak α_0 ham ortib boradi.",
+        "O'zbekiston hududidan Yevropa va Xitoyni bog'lovchi hech qanday optik tolali aloqa tarmog'i o'tmagan.",
+        "Optik tolali aloqa liniyalari katta o'tkazuvchanlik qobiliyatiga ega bo'lib, elektromagnit xalaqitlarga berilmaydi."
+      ],
+      "answer": 3,
+      "explain": "Optik tolali aloqa liniyalari katta o'tkazuvchanlik qobiliyatiga ega bo'lib, elektromagnit xalaqitlarga berilmaydi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«To'g'ri burchakli prizmalarning 90° va 180° burishi» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "To'la ichki qaytishning chegaraviy burchagi suvda ≈ 49°, shishada ≈ 42°, olmosda ≈ 24° ga teng.",
+        "90° burchakli prizmaning gipotenuzasiga tik tushgan nur qarama-qarshi tomondan to'g'ri o'tib ketadi.",
+        "Nur shishadan suvga o'tayotganda shisha zichroq (1,5 > 1,33) bo'lgani uchun sin α_0 = 1,33/1,5 shartda to'la ichki qaytish mumkin.",
+        "Tibbiyotdagi endoskoplarda ichki a'zolarni yoritish va tasvirni ko'rish uchun egiluvchan shisha tolalar tutami qo'llaniladi."
+      ],
+      "answer": 1,
+      "explain": "Noto'g'ri: gipotenuzaga tik kirgan nur ikkala katetdan navbatma-navbat 45° ostida to'la ichki qaytib 180° orqaga qaytadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«To'g'ri burchakli prizmalarning 90° va 180° burishi» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "To'g'ri burchakli teng yonli prizmalar nurni katet orqali 90° ga, gipotenuza orqali esa 180° ga to'la ichki qaytarib buradi.",
+        "Muhitning sinish ko'rsatkichi n ortishi bilan chegaraviy burchak α_0 ham ortib boradi.",
+        "90° burchakli prizmaning gipotenuzasiga tik tushgan nur qarama-qarshi tomondan to'g'ri o'tib ketadi.",
+        "Yorug'lik suvdan (n = 1,33) shishaga (n = 1,5) tushganda to'la ichki qaytish yuz beradi."
+      ],
+      "answer": 0,
+      "explain": "To'g'ri burchakli teng yonli prizmalar nurni katet orqali 90° ga, gipotenuza orqali esa 180° ga to'la ichki qaytarib buradi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Suv va shishaning chegaraviy burchaklari farqi» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Muhitning sinish ko'rsatkichi n ortishi bilan chegaraviy burchak α_0 ham ortib boradi.",
+        "49-§ laboratoriya ishida shisha prizma yordamida shishaning sinish ko'rsatkichi tajriba yo'li bilan hisoblanadi.",
+        "Nur shishadan suvga o'tayotganda shisha zichroq (1,5 > 1,33) bo'lgani uchun sin α_0 = 1,33/1,5 shartda to'la ichki qaytish mumkin.",
+        "Tibbiyotdagi endoskoplarda ichki a'zolarni yoritish va tasvirni ko'rish uchun egiluvchan shisha tolalar tutami qo'llaniladi."
+      ],
+      "answer": 0,
+      "explain": "Noto'g'ri: sin α_0 = 1/n bo'lgani uchun sinish ko'rsatkichi n ortganda α_0 kamayadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Suv va shishaning chegaraviy burchaklari farqi» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Muhitning sinish ko'rsatkichi n ortishi bilan chegaraviy burchak α_0 ham ortib boradi.",
+        "Optik tola egilgan joyda yorug'lik nuri albatta tashqariga chiqib ketadi.",
+        "Yorug'lik suvdan (n = 1,33) shishaga (n = 1,5) tushganda to'la ichki qaytish yuz beradi.",
+        "To'la ichki qaytishning chegaraviy burchagi suvda ≈ 49°, shishada ≈ 42°, olmosda ≈ 24° ga teng."
+      ],
+      "answer": 3,
+      "explain": "To'la ichki qaytishning chegaraviy burchagi suvda ≈ 49°, shishada ≈ 42°, olmosda ≈ 24° ga teng.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Yorug'likning shisha–suv chegarasidagi to'la ichki qaytishi» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "49-§ laboratoriya ishida shisha prizma yordamida shishaning sinish ko'rsatkichi tajriba yo'li bilan hisoblanadi.",
+        "Yorug'lik suvdan (n = 1,33) shishaga (n = 1,5) tushganda to'la ichki qaytish yuz beradi.",
+        "To'la ichki qaytish yorug'lik optik zichroq muhitdan siyrakroq muhitga (n_1 > n_2) α >= α_0 burchakda tushganda sodir bo'ladi.",
+        "Tibbiyotdagi endoskoplarda ichki a'zolarni yoritish va tasvirni ko'rish uchun egiluvchan shisha tolalar tutami qo'llaniladi."
+      ],
+      "answer": 1,
+      "explain": "Noto'g'ri: suv optik jihatdan shishadan siyrakroq (1,33 < 1,5), shuning uchun suvdan shishaga o'tishda to'la ichki qaytish bo'lmaydi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Yorug'likning shisha–suv chegarasidagi to'la ichki qaytishi» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Optik tola egilgan joyda yorug'lik nuri albatta tashqariga chiqib ketadi.",
+        "Yorug'lik suvdan (n = 1,33) shishaga (n = 1,5) tushganda to'la ichki qaytish yuz beradi.",
+        "Nur shishadan suvga o'tayotganda shisha zichroq (1,5 > 1,33) bo'lgani uchun sin α_0 = 1,33/1,5 shartda to'la ichki qaytish mumkin.",
+        "49-§ laboratoriya ishi shishaning mustahkamlik chegarasini o'lchashga bag'ishlangan."
+      ],
+      "answer": 2,
+      "explain": "Nur shishadan suvga o'tayotganda shisha zichroq (1,5 > 1,33) bo'lgani uchun sin α_0 = 1,33/1,5 shartda to'la ichki qaytish mumkin.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Tibbiy endoskopning ishlash prinsipi» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "To'la ichki qaytish yorug'lik optik zichroq muhitdan siyrakroq muhitga (n_1 > n_2) α >= α_0 burchakda tushganda sodir bo'ladi.",
+        "To'la ichki qaytishning chegaraviy burchagi β = 90° ga mos bo'lib, sin α_0 = n_2/n_1 (havoga nisbatan 1/n) dan topiladi.",
+        "Optik tola egilgan joyda yorug'lik nuri albatta tashqariga chiqib ketadi.",
+        "49-§ laboratoriya ishida shisha prizma yordamida shishaning sinish ko'rsatkichi tajriba yo'li bilan hisoblanadi."
+      ],
+      "answer": 2,
+      "explain": "Noto'g'ri: tola egriligi me'yorda bo'lganda barcha nurlar devorga α > α_0 burchakda tushib to'la ichki qaytishda davom etadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Tibbiy endoskopning ishlash prinsipi» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "To'la ichki qaytish yorug'lik havodan shishaga o'tayotganda ham kuzatiladi.",
+        "Tibbiyotdagi endoskoplarda ichki a'zolarni yoritish va tasvirni ko'rish uchun egiluvchan shisha tolalar tutami qo'llaniladi.",
+        "49-§ laboratoriya ishi shishaning mustahkamlik chegarasini o'lchashga bag'ishlangan.",
+        "Optik tola egilgan joyda yorug'lik nuri albatta tashqariga chiqib ketadi."
+      ],
+      "answer": 1,
+      "explain": "Tibbiyotdagi endoskoplarda ichki a'zolarni yoritish va tasvirni ko'rish uchun egiluvchan shisha tolalar tutami qo'llaniladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«49-§ laboratoriya ishida uchburchak prizma formulasi» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "To'la ichki qaytish yorug'lik optik zichroq muhitdan siyrakroq muhitga (n_1 > n_2) α >= α_0 burchakda tushganda sodir bo'ladi.",
+        "Shishadan (n = 1,5) havoga chiqishda to'la ichki qaytishning chegaraviy burchagi taxminan 42° ga teng.",
+        "To'la ichki qaytishning chegaraviy burchagi β = 90° ga mos bo'lib, sin α_0 = n_2/n_1 (havoga nisbatan 1/n) dan topiladi.",
+        "49-§ laboratoriya ishi shishaning mustahkamlik chegarasini o'lchashga bag'ishlangan."
+      ],
+      "answer": 3,
+      "explain": "Noto'g'ri: 49-§ laboratoriya ishi shishaning sinish ko'rsatkichini aniqlashdir.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«49-§ laboratoriya ishida uchburchak prizma formulasi» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "49-§ laboratoriya ishida shisha prizma yordamida shishaning sinish ko'rsatkichi tajriba yo'li bilan hisoblanadi.",
+        "To'la ichki qaytish yorug'lik havodan shishaga o'tayotganda ham kuzatiladi.",
+        "49-§ laboratoriya ishi shishaning mustahkamlik chegarasini o'lchashga bag'ishlangan.",
+        "Sinish ko'rsatkichi qancha katta bo'lsa, chegaraviy burchak α_0 shuncha katta bo'ladi."
+      ],
+      "answer": 0,
+      "explain": "49-§ laboratoriya ishida shisha prizma yordamida shishaning sinish ko'rsatkichi tajriba yo'li bilan hisoblanadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Darslik ma'lumotiga ko'ra, 48-§ 2-namuna: α_0 = 37° (sin 37° ≈ 0,6)ning muhitdagi yorug'lik tezligi v_1 nechaga teng?",
+      "options": [
+        "1,8·10^8 m/s",
+        "2,4·10^8 m/s",
+        "3·10^8 m/s",
+        "1,5·10^8 m/s"
+      ],
+      "answer": 0,
+      "explain": "48-§ namunaviy masalasida chegaraviy burchak α_0 = 37° bo'lgan muhitda yorug'lik tezligi v_1 = c·sin 37° = 1,8·10^8 m/s topiladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "48-§ 2-namuna: α_0 = 37° (sin 37° ≈ 0,6) uchun muhitdagi yorug'lik tezligi v_1 — ____.",
+      "answer": [
+        "1,8·10^8 m/s",
+        "1,8"
+      ],
+      "explain": "48-§ namunaviy masalasida chegaraviy burchak α_0 = 37° bo'lgan muhitda yorug'lik tezligi v_1 = c·sin 37° = 1,8·10^8 m/s topiladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "48-§ namunaviy masalasida chegaraviy burchak α_0 = 37° bo'lgan muhitda yorug'lik tezligi v_1 = c·sin 37° = 1,8·10^8 m/s topiladi.",
+      "answer": true,
+      "explain": "48-§ namunaviy masalasida chegaraviy burchak α_0 = 37° bo'lgan muhitda yorug'lik tezligi v_1 = c·sin 37° = 1,8·10^8 m/s topiladi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Chegaraviy burchak α_0 = 37° bo'lganda muhitda yorug'lik tezligi 3·10^8 m/s ga teng.",
+      "answer": false,
+      "explain": "Noto'g'ri: v_1 = c·sin α_0 = 3·10^8 · 0,6 = 1,8·10^8 m/s.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«48-§ 2-namuna: α_0 = 37° (sin 37° ≈ 0,6)» ko'rsatkichiga oid NOTO'G'RI sonli ma'lumotni aniqlang:",
+      "options": [
+        "To'la ichki qaytishning chegaraviy burchagi β = 90° ga mos bo'lib, sin α_0 = n_2/n_1 (havoga nisbatan 1/n) dan topiladi.",
+        "Chegaraviy burchak α_0 = 37° bo'lganda muhitda yorug'lik tezligi 3·10^8 m/s ga teng.",
+        "To'la ichki qaytish yorug'lik optik zichroq muhitdan siyrakroq muhitga (n_1 > n_2) α >= α_0 burchakda tushganda sodir bo'ladi.",
+        "Shishadan (n = 1,5) havoga chiqishda to'la ichki qaytishning chegaraviy burchagi taxminan 42° ga teng."
+      ],
+      "answer": 1,
+      "explain": "Noto'g'ri: v_1 = c·sin α_0 = 3·10^8 · 0,6 = 1,8·10^8 m/s.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslik ma'lumotiga ko'ra, 48-§ 1-namuna: tushish burchagi 30°, sinish 45° (havoga)ning to'la ichki qaytish burchagi α_0 nechaga teng?",
+      "options": [
+        "60°",
+        "30°",
+        "45°",
+        "42°"
+      ],
+      "answer": 2,
+      "explain": "48-§ 1-namunada nur muhitdan havoga 30° da tushib 45° da sinsa, chegaraviy burchak α_0 = 45° chiqadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "48-§ 1-namuna: tushish burchagi 30°, sinish 45° (havoga) uchun to'la ichki qaytish burchagi α_0 — ____.",
+      "answer": [
+        "45°",
+        "45"
+      ],
+      "explain": "48-§ 1-namunada nur muhitdan havoga 30° da tushib 45° da sinsa, chegaraviy burchak α_0 = 45° chiqadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "48-§ 1-namunada nur muhitdan havoga 30° da tushib 45° da sinsa, chegaraviy burchak α_0 = 45° chiqadi.",
+      "answer": true,
+      "explain": "48-§ 1-namunada nur muhitdan havoga 30° da tushib 45° da sinsa, chegaraviy burchak α_0 = 45° chiqadi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "48-§ 1-namuna masalasida chegaraviy burchak 30° ga teng chiqqan.",
+      "answer": false,
+      "explain": "Noto'g'ri: n = sin 45° / sin 30° = √2 => sin α_0 = 1/√2 => α_0 = 45°.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«48-§ 1-namuna: tushish burchagi 30°, sinish 45° (havoga)» ko'rsatkichiga oid NOTO'G'RI sonli ma'lumotni aniqlang:",
+      "options": [
+        "To'la ichki qaytishning chegaraviy burchagi β = 90° ga mos bo'lib, sin α_0 = n_2/n_1 (havoga nisbatan 1/n) dan topiladi.",
+        "Shishadan (n = 1,5) havoga chiqishda to'la ichki qaytishning chegaraviy burchagi taxminan 42° ga teng.",
+        "To'la ichki qaytish hodisasiga asoslangan aylantiruvchi prizmalar binokl va periskoplarda qo'llaniladi.",
+        "48-§ 1-namuna masalasida chegaraviy burchak 30° ga teng chiqqan."
+      ],
+      "answer": 3,
+      "explain": "Noto'g'ri: n = sin 45° / sin 30° = √2 => sin α_0 = 1/√2 => α_0 = 45°.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Oddiy sinish (α < α_0) va To'la ichki qaytish (α >= α_0) o'rtasidagi umumiy belgi qaysi?",
+      "options": [
+        "Har ikkisida ham nur ikkinchi muhitga to'liq o'tadi",
+        "Har ikkisi ham faqat n_1 < n_2 da ro'y beradi",
+        "Har ikkisi ham yorug'lik n_1 > n_2 bo'lgan ikki shaffof muhit chegarasiga tushganda sodir bo'lishi mumkin",
+        "Har ikkisida ham sinish burchagi 90° dan katta"
+      ],
+      "answer": 2,
+      "explain": "Oddiy sinish (α < α_0) va To'la ichki qaytish (α >= α_0) uchun umumiy xususiyat: har ikkisi ham yorug'lik n_1 > n_2 bo'lgan ikki shaffof muhit chegarasiga tushganda sodir bo'lishi mumkin.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagilardan qaysi belgi To'la ichki qaytish (α >= α_0)dan farqli ravishda aynan Oddiy sinish (α < α_0)ga xos?",
+      "options": [
+        "Nurning bir qismi qaytadi, asosiy qismi ikkinchi muhitga sinib o'tadi",
+        "Yorug'lik tezligini 3·10^8 dan oshiradi",
+        "Nur ikkinchi muhitga umuman o'tmaydi va energiyaning deyarli 100 % i birinchi muhitga qaytadi",
+        "Faqat diffuz sirtlarda kuzatiladi"
+      ],
+      "answer": 0,
+      "explain": "Oddiy sinish (α < α_0)ga xos xususiyat: nurning bir qismi qaytadi, asosiy qismi ikkinchi muhitga sinib o'tadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagilardan qaysi xususiyat Oddiy sinish (α < α_0)dan farqli ravishda To'la ichki qaytish (α >= α_0)ga xos?",
+      "options": [
+        "Faqat diffuz sirtlarda kuzatiladi",
+        "Nur ikkinchi muhitga umuman o'tmaydi va energiyaning deyarli 100 % i birinchi muhitga qaytadi",
+        "Yorug'lik tezligini 3·10^8 dan oshiradi",
+        "Nurning bir qismi qaytadi, asosiy qismi ikkinchi muhitga sinib o'tadi"
+      ],
+      "answer": 1,
+      "explain": "To'la ichki qaytish (α >= α_0)ga xos xususiyat: nur ikkinchi muhitga umuman o'tmaydi va energiyaning deyarli 100 % i birinchi muhitga qaytadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Oddiy sinish (α < α_0)» va «To'la ichki qaytish (α >= α_0)» juftligiga TEGISHLI BO'LMAGAN fikr qaysi?",
+      "options": [
+        "Har ikkisi ham yorug'lik n_1 > n_2 bo'lgan ikki shaffof muhit chegarasiga tushganda sodir bo'lishi mumkin",
+        "Oddiy sinish (α < α_0): nurning bir qismi qaytadi, asosiy qismi ikkinchi muhitga sinib o'tadi",
+        "To'la ichki qaytish (α >= α_0): nur ikkinchi muhitga umuman o'tmaydi va energiyaning deyarli 100 % i birinchi muhitga qaytadi",
+        "Har ikkisida ham sinish burchagi 90° dan katta"
+      ],
+      "answer": 3,
+      "explain": "Noto'g'ri fikr: «Har ikkisida ham sinish burchagi 90° dan katta» ularning hech biriga mos emas.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "Oddiy sinish (α < α_0) uchun xos xususiyat: nurning bir qismi qaytadi, asosiy qismi ikkinchi muhitga sinib o'tadi.",
+      "answer": true,
+      "explain": "Oddiy sinish (α < α_0) — nurning bir qismi qaytadi, asosiy qismi ikkinchi muhitga sinib o'tadi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "To'la ichki qaytish (α >= α_0) uchun xos xususiyat: nur ikkinchi muhitga umuman o'tmaydi va energiyaning deyarli 100 % i birinchi muhitga qaytadi.",
+      "answer": true,
+      "explain": "To'la ichki qaytish (α >= α_0) — nur ikkinchi muhitga umuman o'tmaydi va energiyaning deyarli 100 % i birinchi muhitga qaytadi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "To'la ichki qaytish (α >= α_0) uchun xos belgi aynan «nurning bir qismi qaytadi, asosiy qismi ikkinchi muhitga sinib o'tadi» hisoblanadi.",
+      "answer": false,
+      "explain": "Noto'g'ri: bu xususiyat Oddiy sinish (α < α_0)ga xos, To'la ichki qaytish (α >= α_0)ga esa «nur ikkinchi muhitga umuman o'tmaydi va energiyaning deyarli 100 % i birinchi muhitga qaytadi» xos.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "26-mashq (1). Suv (n = 1,33) — havo chegarasida to'la ichki qaytishning chegaraviy burchagi α_0 nechaga teng?",
+      "options": [
+        "49°",
+        "24°",
+        "30°",
+        "42°"
+      ],
+      "answer": 0,
+      "explain": "sin α_0 = 1/1,33 ≈ 0,752 => α_0 ≈ 49° (26-mashq, 1-masala, 169-bet).",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "26-mashq (2). To'la ichki qaytish burchagi α_0 = 34° bo'lgan muhitning sinish ko'rsatkichi n qancha?",
+      "options": [
+        "1,50",
+        "1,33",
+        "1,79",
+        "2,42"
+      ],
+      "answer": 2,
+      "explain": "n = 1 / sin 34° ≈ 1 / 0,559 ≈ 1,79 (26-mashq, 2-masala).",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "26-mashq (3). Sinish ko'rsatkichi n = 2 bo'lgan moddadan havoga chiqishda chegaraviy burchak α_0 qancha?",
+      "options": [
+        "60°",
+        "30°",
+        "45°",
+        "15°"
+      ],
+      "answer": 1,
+      "explain": "sin α_0 = 1 / 2 = 0,5 => α_0 = 30° (26-mashq, 3-masala).",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "26-mashq (4). 26-mashq 4-masala shartiga ko'ra ikkinchi muhit/nisbiy sinish ko'rsatkichi n nechaga teng?",
+      "options": [
+        "2,0",
+        "1,79",
+        "1,64",
+        "1,2"
+      ],
+      "answer": 3,
+      "explain": "Darslik 169-bet 26-mashq 4-masala javobi: n = 1,2.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "26-mashq (5). Chegaraviy burchak 37,5° atrofida bo'lgan shaffof modda uchun 26-mashq 5-masala javobidagi sinish ko'rsatkichi n qancha?",
+      "options": [
+        "1,2",
+        "1,79",
+        "1,64",
+        "1,33"
+      ],
+      "answer": 2,
+      "explain": "Darslik 169-bet 26-mashq 5-masala javobi: n = 1,64.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «Chegaraviy» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "Nurni burish va spektrga ajratish shishasi",
+        "Sinish burchagi 90° bo'ladigan tushish burchagi",
+        "Prizmalar orqali yuqoridan ko'rish asbobi",
+        "Ikki ko'zli prizmali optik kuzatish asbobi"
+      ],
+      "answer": 1,
+      "explain": "Chegaraviy — sinish burchagi 90° bo'ladigan tushish burchagi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«Sinish burchagi 90° bo'ladigan tushish burchagi» izohi qaysi fizik atama yoki kattalikka tegishli?",
+      "options": [
+        "Chegaraviy",
+        "Binokl",
+        "Periskop",
+        "Prizma"
+      ],
+      "answer": 0,
+      "explain": "Chegaraviy — sinish burchagi 90° bo'ladigan tushish burchagi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Chegaraviy» — sinish burchagi 90° bo'ladigan tushish burchagi.",
+      "answer": true,
+      "explain": "Chegaraviy — sinish burchagi 90° bo'ladigan tushish burchagi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «Prizma» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "Ikki ko'zli prizmali optik kuzatish asbobi",
+        "Prizmalar orqali yuqoridan ko'rish asbobi",
+        "Sinish burchagi 90° bo'ladigan tushish burchagi",
+        "Nurni burish va spektrga ajratish shishasi"
+      ],
+      "answer": 3,
+      "explain": "Prizma — nurni burish va spektrga ajratish shishasi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«Nurni burish va spektrga ajratish shishasi» izohi qaysi fizik atama yoki kattalikka tegishli?",
+      "options": [
+        "Prizma",
+        "Binokl",
+        "Chegaraviy",
+        "Periskop"
+      ],
+      "answer": 0,
+      "explain": "Prizma — nurni burish va spektrga ajratish shishasi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Prizma» — nurni burish va spektrga ajratish shishasi.",
+      "answer": true,
+      "explain": "Prizma — nurni burish va spektrga ajratish shishasi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «Periskop» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "Sinish burchagi 90° bo'ladigan tushish burchagi",
+        "Prizmalar orqali yuqoridan ko'rish asbobi",
+        "Ikki ko'zli prizmali optik kuzatish asbobi",
+        "Nurni burish va spektrga ajratish shishasi"
+      ],
+      "answer": 1,
+      "explain": "Periskop — prizmalar orqali yuqoridan ko'rish asbobi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«Prizmalar orqali yuqoridan ko'rish asbobi» izohi qaysi fizik atama yoki kattalikka tegishli?",
+      "options": [
+        "Prizma",
+        "Chegaraviy",
+        "Periskop",
+        "Binokl"
+      ],
+      "answer": 2,
+      "explain": "Periskop — prizmalar orqali yuqoridan ko'rish asbobi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Periskop» — prizmalar orqali yuqoridan ko'rish asbobi.",
+      "answer": true,
+      "explain": "Periskop — prizmalar orqali yuqoridan ko'rish asbobi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «Binokl» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "Nurni burish va spektrga ajratish shishasi",
+        "Sinish burchagi 90° bo'ladigan tushish burchagi",
+        "Prizmalar orqali yuqoridan ko'rish asbobi",
+        "Ikki ko'zli prizmali optik kuzatish asbobi"
+      ],
+      "answer": 3,
+      "explain": "Binokl — ikki ko'zli prizmali optik kuzatish asbobi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«Ikki ko'zli prizmali optik kuzatish asbobi» izohi qaysi fizik atama yoki kattalikka tegishli?",
+      "options": [
+        "Chegaraviy",
+        "Prizma",
+        "Binokl",
+        "Periskop"
+      ],
+      "answer": 2,
+      "explain": "Binokl — ikki ko'zli prizmali optik kuzatish asbobi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Binokl» — ikki ko'zli prizmali optik kuzatish asbobi.",
+      "answer": true,
+      "explain": "Binokl — ikki ko'zli prizmali optik kuzatish asbobi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «Endoskop» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "Prizmalar orqali yuqoridan ko'rish asbobi",
+        "Sinish burchagi 90° bo'ladigan tushish burchagi",
+        "Nurni burish va spektrga ajratish shishasi",
+        "Tibbiyotda ichki a'zolarni ko'ruvchi tolali asbob"
+      ],
+      "answer": 3,
+      "explain": "Endoskop — tibbiyotda ichki a'zolarni ko'ruvchi tolali asbob.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«Tibbiyotda ichki a'zolarni ko'ruvchi tolali asbob» izohi qaysi fizik atama yoki kattalikka tegishli?",
+      "options": [
+        "Prizma",
+        "Endoskop",
+        "Periskop",
+        "Chegaraviy"
+      ],
+      "answer": 1,
+      "explain": "Endoskop — tibbiyotda ichki a'zolarni ko'ruvchi tolali asbob.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Endoskop» — tibbiyotda ichki a'zolarni ko'ruvchi tolali asbob.",
+      "answer": true,
+      "explain": "Endoskop — tibbiyotda ichki a'zolarni ko'ruvchi tolali asbob.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «Tola» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "Yorug'likni ko'p marta qaytaruvchi shisha ip",
+        "Sinish burchagi 90° bo'ladigan tushish burchagi",
+        "Nurni burish va spektrga ajratish shishasi",
+        "Prizmalar orqali yuqoridan ko'rish asbobi"
+      ],
+      "answer": 0,
+      "explain": "Tola — yorug'likni ko'p marta qaytaruvchi shisha ip.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«Yorug'likni ko'p marta qaytaruvchi shisha ip» izohi qaysi fizik atama yoki kattalikka tegishli?",
+      "options": [
+        "Periskop",
+        "Prizma",
+        "Tola",
+        "Chegaraviy"
+      ],
+      "answer": 2,
+      "explain": "Tola — yorug'likni ko'p marta qaytaruvchi shisha ip.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Tola» — yorug'likni ko'p marta qaytaruvchi shisha ip.",
+      "answer": true,
+      "explain": "Tola — yorug'likni ko'p marta qaytaruvchi shisha ip.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«Chegaraviy burchagi 42° bo'lgan muhit» izohi qaysi fizik atama yoki kattalikka tegishli?",
+      "options": [
+        "Periskop",
+        "Shisha",
+        "Chegaraviy",
+        "Prizma"
+      ],
+      "answer": 1,
+      "explain": "Shisha — chegaraviy burchagi 42° bo'lgan muhit.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Shisha» — chegaraviy burchagi 42° bo'lgan muhit.",
+      "answer": true,
+      "explain": "Shisha — chegaraviy burchagi 42° bo'lgan muhit.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «Kvars» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "Optik tolalarda ishlatiladigan shaffof material",
+        "Sinish burchagi 90° bo'ladigan tushish burchagi",
+        "Nurni burish va spektrga ajratish shishasi",
+        "Prizmalar orqali yuqoridan ko'rish asbobi"
+      ],
+      "answer": 0,
+      "explain": "Kvars — optik tolalarda ishlatiladigan shaffof material.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«Optik tolalarda ishlatiladigan shaffof material» izohi qaysi fizik atama yoki kattalikka tegishli?",
+      "options": [
+        "Chegaraviy",
+        "Prizma",
+        "Periskop",
+        "Kvars"
+      ],
+      "answer": 3,
+      "explain": "Kvars — optik tolalarda ishlatiladigan shaffof material.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Kvars» — optik tolalarda ishlatiladigan shaffof material.",
+      "answer": true,
+      "explain": "Kvars — optik tolalarda ishlatiladigan shaffof material.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «Sarob» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "Prizmalar orqali yuqoridan ko'rish asbobi",
+        "Qizigan havo qatlamida to'la ichki qaytish",
+        "Nurni burish va spektrga ajratish shishasi",
+        "Sinish burchagi 90° bo'ladigan tushish burchagi"
+      ],
+      "answer": 1,
+      "explain": "Sarob — qizigan havo qatlamida to'la ichki qaytish.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«Qizigan havo qatlamida to'la ichki qaytish» izohi qaysi fizik atama yoki kattalikka tegishli?",
+      "options": [
+        "Sarob",
+        "Prizma",
+        "Chegaraviy",
+        "Periskop"
+      ],
+      "answer": 0,
+      "explain": "Sarob — qizigan havo qatlamida to'la ichki qaytish.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Sarob» — qizigan havo qatlamida to'la ichki qaytish.",
+      "answer": true,
+      "explain": "Sarob — qizigan havo qatlamida to'la ichki qaytish.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «Gavvos» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "Nurni burish va spektrga ajratish shishasi",
+        "Prizmalar orqali yuqoridan ko'rish asbobi",
+        "Suv ostida 49° dan tashqarida ko'zgu ko'ruvchi",
+        "Sinish burchagi 90° bo'ladigan tushish burchagi"
+      ],
+      "answer": 2,
+      "explain": "Gavvos — suv ostida 49° dan tashqarida ko'zgu ko'ruvchi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«Suv ostida 49° dan tashqarida ko'zgu ko'ruvchi» izohi qaysi fizik atama yoki kattalikka tegishli?",
+      "options": [
+        "Periskop",
+        "Chegaraviy",
+        "Prizma",
+        "Gavvos"
+      ],
+      "answer": 3,
+      "explain": "Gavvos — suv ostida 49° dan tashqarida ko'zgu ko'ruvchi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Gavvos» — suv ostida 49° dan tashqarida ko'zgu ko'ruvchi.",
+      "answer": true,
+      "explain": "Gavvos — suv ostida 49° dan tashqarida ko'zgu ko'ruvchi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «Brilyant» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "To'la ichki qaytish bilan yaltiraydigan olmos",
+        "Prizmalar orqali yuqoridan ko'rish asbobi",
+        "Sinish burchagi 90° bo'ladigan tushish burchagi",
+        "Nurni burish va spektrga ajratish shishasi"
+      ],
+      "answer": 0,
+      "explain": "Brilyant — to'la ichki qaytish bilan yaltiraydigan olmos.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«To'la ichki qaytish bilan yaltiraydigan olmos» izohi qaysi fizik atama yoki kattalikka tegishli?",
+      "options": [
+        "Periskop",
+        "Chegaraviy",
+        "Brilyant",
+        "Prizma"
+      ],
+      "answer": 2,
+      "explain": "Brilyant — to'la ichki qaytish bilan yaltiraydigan olmos.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Brilyant» — to'la ichki qaytish bilan yaltiraydigan olmos.",
+      "answer": true,
+      "explain": "Brilyant — to'la ichki qaytish bilan yaltiraydigan olmos.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «To'la ichki qaytishning chegaraviy burchagi (α_0)», «Shisha–havo chegarasi uchun α_0» yoki «Aylantiruvchi prizmalar (71-rasm)»ga emas, balki «To'la ichki qaytish hodisasi»ga tegishli?",
+      "options": [
+        "Shishaning sinish ko'rsatkichi n ≈ 1,5 bo'lgani uchun sin α_0 = 1/1,5 ≈ 0,667 va chegaraviy burchak α_0 ≈ 42° ga teng",
+        "Sinish burchagi β = 90° bo'lgan holga mos tushish burchagi: sin α_0 = n_2 / n_1 (muhit–havo chegarasi uchun sin α_0 = 1 / n)",
+        "45° burchakli to'g'ri burchakli shisha prizmalar nur yo'nalishini 90° yoki 180° ga deyarli yo'qotishsiz buradi (periskop va binokllarda qo'llaniladi)",
+        "Yorug'lik optik zichroq muhitdan optik zichligi kichikroq muhitga (n_1 > n_2) chegaraviy α_0 burchakdan katta burchak ostida tushganda ikkinchi muhitga o'tmay to'liq qaytishi"
+      ],
+      "answer": 3,
+      "explain": "To'la ichki qaytish yorug'lik optik zichroq muhitdan siyrakroq muhitga (n_1 > n_2) α >= α_0 burchakda tushganda sodir bo'ladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«To'la ichki qaytish, prizmalar, tolali optika va laboratoriya» mavzusida qaysi tushuncha «yorug'lik optik zichroq muhitdan optik zichligi kichikroq muhitga (n_1 > n_2) chegaraviy α_0 burchakdan katta burchak ostida tushganda ikkinchi muhitga o'tmay to'liq qaytishi» mazmunini ifodalaydi?",
+      "options": [
+        "To'la ichki qaytishning chegaraviy burchagi (α_0)",
+        "To'la ichki qaytish hodisasi",
+        "Aylantiruvchi prizmalar (71-rasm)",
+        "Shisha–havo chegarasi uchun α_0"
+      ],
+      "answer": 1,
+      "explain": "To'la ichki qaytish yorug'lik optik zichroq muhitdan siyrakroq muhitga (n_1 > n_2) α >= α_0 burchakda tushganda sodir bo'ladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Shisha–havo chegarasi uchun α_0», «Aylantiruvchi prizmalar (71-rasm)» yoki «Nur tolalari (optik tolalar) tuzilishi»ga emas, balki «To'la ichki qaytishning chegaraviy burchagi (α_0)»ga tegishli?",
+      "options": [
+        "45° burchakli to'g'ri burchakli shisha prizmalar nur yo'nalishini 90° yoki 180° ga deyarli yo'qotishsiz buradi (periskop va binokllarda qo'llaniladi)",
+        "Sinish ko'rsatkichi kattaroq ichki o'zak (shisha/kvars) va sinish ko'rsatkichi kichikroq tashqi qobiqdan iborat egiluvchan tola (72-rasm)",
+        "Shishaning sinish ko'rsatkichi n ≈ 1,5 bo'lgani uchun sin α_0 = 1/1,5 ≈ 0,667 va chegaraviy burchak α_0 ≈ 42° ga teng",
+        "Sinish burchagi β = 90° bo'lgan holga mos tushish burchagi: sin α_0 = n_2 / n_1 (muhit–havo chegarasi uchun sin α_0 = 1 / n)"
+      ],
+      "answer": 3,
+      "explain": "To'la ichki qaytishning chegaraviy burchagi β = 90° ga mos bo'lib, sin α_0 = n_2/n_1 (havoga nisbatan 1/n) dan topiladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«To'la ichki qaytish, prizmalar, tolali optika va laboratoriya» mavzusida qaysi tushuncha «sinish burchagi β = 90° bo'lgan holga mos tushish burchagi: sin α_0 = n_2 / n_1 (muhit–havo chegarasi uchun sin α_0 = 1 / n)» mazmunini ifodalaydi?",
+      "options": [
+        "Aylantiruvchi prizmalar (71-rasm)",
+        "To'la ichki qaytishning chegaraviy burchagi (α_0)",
+        "Nur tolalari (optik tolalar) tuzilishi",
+        "Shisha–havo chegarasi uchun α_0"
+      ],
+      "answer": 1,
+      "explain": "To'la ichki qaytishning chegaraviy burchagi β = 90° ga mos bo'lib, sin α_0 = n_2/n_1 (havoga nisbatan 1/n) dan topiladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Aylantiruvchi prizmalar (71-rasm)», «Nur tolalari (optik tolalar) tuzilishi» yoki «Tolali optikaning qo'llanilishi»ga emas, balki «Shisha–havo chegarasi uchun α_0»ga tegishli?",
+      "options": [
+        "45° burchakli to'g'ri burchakli shisha prizmalar nur yo'nalishini 90° yoki 180° ga deyarli yo'qotishsiz buradi (periskop va binokllarda qo'llaniladi)",
+        "Tinch va Atlantika okeanlari tagidan o'tgan kabellar, O'zbekiston orqali o'tgan Yevropa–Xitoy magistrali va tibbiyotda oshqozon ichini ko'ruvchi endoskop",
+        "Shishaning sinish ko'rsatkichi n ≈ 1,5 bo'lgani uchun sin α_0 = 1/1,5 ≈ 0,667 va chegaraviy burchak α_0 ≈ 42° ga teng",
+        "Sinish ko'rsatkichi kattaroq ichki o'zak (shisha/kvars) va sinish ko'rsatkichi kichikroq tashqi qobiqdan iborat egiluvchan tola (72-rasm)"
+      ],
+      "answer": 2,
+      "explain": "Shishadan (n = 1,5) havoga chiqishda to'la ichki qaytishning chegaraviy burchagi taxminan 42° ga teng.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«To'la ichki qaytish, prizmalar, tolali optika va laboratoriya» mavzusida qaysi tushuncha «shishaning sinish ko'rsatkichi n ≈ 1,5 bo'lgani uchun sin α_0 = 1/1,5 ≈ 0,667 va chegaraviy burchak α_0 ≈ 42° ga teng» mazmunini ifodalaydi?",
+      "options": [
+        "Shisha–havo chegarasi uchun α_0",
+        "Tolali optikaning qo'llanilishi",
+        "Nur tolalari (optik tolalar) tuzilishi",
+        "Aylantiruvchi prizmalar (71-rasm)"
+      ],
+      "answer": 0,
+      "explain": "Shishadan (n = 1,5) havoga chiqishda to'la ichki qaytishning chegaraviy burchagi taxminan 42° ga teng.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Nur tolalari (optik tolalar) tuzilishi», «Tolali optikaning qo'llanilishi» yoki «49-§ laboratoriya ishi»ga emas, balki «Aylantiruvchi prizmalar (71-rasm)»ga tegishli?",
+      "options": [
+        "Tinch va Atlantika okeanlari tagidan o'tgan kabellar, O'zbekiston orqali o'tgan Yevropa–Xitoy magistrali va tibbiyotda oshqozon ichini ko'ruvchi endoskop",
+        "Sinish ko'rsatkichi kattaroq ichki o'zak (shisha/kvars) va sinish ko'rsatkichi kichikroq tashqi qobiqdan iborat egiluvchan tola (72-rasm)",
+        "45° burchakli to'g'ri burchakli shisha prizmalar nur yo'nalishini 90° yoki 180° ga deyarli yo'qotishsiz buradi (periskop va binokllarda qo'llaniladi)",
+        "Yassi-parallel shisha plastinka yoki uchburchakli shisha prizma yordamida n = sin α / sin β (yoki sin((α+γ)/2)/sin(α/2)) shishaning sinish ko'rsatkichini aniqlash"
+      ],
+      "answer": 2,
+      "explain": "To'la ichki qaytish hodisasiga asoslangan aylantiruvchi prizmalar binokl va periskoplarda qo'llaniladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«To'la ichki qaytish, prizmalar, tolali optika va laboratoriya» mavzusida qaysi tushuncha «45° burchakli to'g'ri burchakli shisha prizmalar nur yo'nalishini 90° yoki 180° ga deyarli yo'qotishsiz buradi (periskop va binokllarda qo'llaniladi)» mazmunini ifodalaydi?",
+      "options": [
+        "49-§ laboratoriya ishi",
+        "Nur tolalari (optik tolalar) tuzilishi",
+        "Tolali optikaning qo'llanilishi",
+        "Aylantiruvchi prizmalar (71-rasm)"
+      ],
+      "answer": 3,
+      "explain": "To'la ichki qaytish hodisasiga asoslangan aylantiruvchi prizmalar binokl va periskoplarda qo'llaniladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Tolali optikaning qo'llanilishi», «49-§ laboratoriya ishi» yoki «Olmosning yaltirashi va to'la ichki qaytish»ga emas, balki «Nur tolalari (optik tolalar) tuzilishi»ga tegishli?",
+      "options": [
+        "Sinish ko'rsatkichi kattaroq ichki o'zak (shisha/kvars) va sinish ko'rsatkichi kichikroq tashqi qobiqdan iborat egiluvchan tola (72-rasm)",
+        "Olmosning sinish ko'rsatkichi n = 2,42 juda katta bo'lgani uchun chegaraviy burchagi juda kichik (α_0 ≈ 24°); kirgan nurlar ko'p marta to'la ichki qaytib brilyantning yaltirashini beradi",
+        "Yassi-parallel shisha plastinka yoki uchburchakli shisha prizma yordamida n = sin α / sin β (yoki sin((α+γ)/2)/sin(α/2)) shishaning sinish ko'rsatkichini aniqlash",
+        "Tinch va Atlantika okeanlari tagidan o'tgan kabellar, O'zbekiston orqali o'tgan Yevropa–Xitoy magistrali va tibbiyotda oshqozon ichini ko'ruvchi endoskop"
+      ],
+      "answer": 0,
+      "explain": "Nur tolasida o'zak sinish ko'rsatkichi qobiqnikidan katta bo'lgani uchun nur ko'p martali to'la ichki qaytish bilan uzoqqa uzatiladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«To'la ichki qaytish, prizmalar, tolali optika va laboratoriya» mavzusida qaysi tushuncha «sinish ko'rsatkichi kattaroq ichki o'zak (shisha/kvars) va sinish ko'rsatkichi kichikroq tashqi qobiqdan iborat egiluvchan tola (72-rasm)» mazmunini ifodalaydi?",
+      "options": [
+        "49-§ laboratoriya ishi",
+        "Nur tolalari (optik tolalar) tuzilishi",
+        "Tolali optikaning qo'llanilishi",
+        "Olmosning yaltirashi va to'la ichki qaytish"
+      ],
+      "answer": 1,
+      "explain": "Nur tolasida o'zak sinish ko'rsatkichi qobiqnikidan katta bo'lgani uchun nur ko'p martali to'la ichki qaytish bilan uzoqqa uzatiladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «49-§ laboratoriya ishi», «Olmosning yaltirashi va to'la ichki qaytish» yoki «Sarob (miraj) hodisasining optik tabiati»ga emas, balki «Tolali optikaning qo'llanilishi»ga tegishli?",
+      "options": [
+        "Tinch va Atlantika okeanlari tagidan o'tgan kabellar, O'zbekiston orqali o'tgan Yevropa–Xitoy magistrali va tibbiyotda oshqozon ichini ko'ruvchi endoskop",
+        "Cho'l qumi ustidagi qizigan havo zichligi va sinish ko'rsatkichi pastdagidan yuqoriga qarab o'zgaradi; uzoqdagi jismlardan kelgan nurlar egilib to'la ichki qaytadi va suv aksiday sarob ko'rinadi",
+        "Yassi-parallel shisha plastinka yoki uchburchakli shisha prizma yordamida n = sin α / sin β (yoki sin((α+γ)/2)/sin(α/2)) shishaning sinish ko'rsatkichini aniqlash",
+        "Olmosning sinish ko'rsatkichi n = 2,42 juda katta bo'lgani uchun chegaraviy burchagi juda kichik (α_0 ≈ 24°); kirgan nurlar ko'p marta to'la ichki qaytib brilyantning yaltirashini beradi"
+      ],
+      "answer": 0,
+      "explain": "Tolali optika okeanlar osti internet kabellarida, O'zbekiston orqali xalqaro aloqada va tibbiyotda endoskopiyada qo'llaniladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«To'la ichki qaytish, prizmalar, tolali optika va laboratoriya» mavzusida qaysi tushuncha «tinch va Atlantika okeanlari tagidan o'tgan kabellar, O'zbekiston orqali o'tgan Yevropa–Xitoy magistrali va tibbiyotda oshqozon ichini ko'ruvchi endoskop» mazmunini ifodalaydi?",
+      "options": [
+        "Olmosning yaltirashi va to'la ichki qaytish",
+        "49-§ laboratoriya ishi",
+        "Tolali optikaning qo'llanilishi",
+        "Sarob (miraj) hodisasining optik tabiati"
+      ],
+      "answer": 2,
+      "explain": "Tolali optika okeanlar osti internet kabellarida, O'zbekiston orqali xalqaro aloqada va tibbiyotda endoskopiyada qo'llaniladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Olmosning yaltirashi va to'la ichki qaytish», «Sarob (miraj) hodisasining optik tabiati» yoki «Suv ostidan yuqoriga qaragandagi ko'rish konusi»ga emas, balki «49-§ laboratoriya ishi»ga tegishli?",
+      "options": [
+        "Suv ichidagi g'avvos yoki baliq suv yuzasiga tik qaraganda yuqoridagi osmonni ko'radi, 49° dan katta burchaklarda esa suv yuzasi ko'zgu kabi suv tubini aks ettiradi",
+        "Yassi-parallel shisha plastinka yoki uchburchakli shisha prizma yordamida n = sin α / sin β (yoki sin((α+γ)/2)/sin(α/2)) shishaning sinish ko'rsatkichini aniqlash",
+        "Cho'l qumi ustidagi qizigan havo zichligi va sinish ko'rsatkichi pastdagidan yuqoriga qarab o'zgaradi; uzoqdagi jismlardan kelgan nurlar egilib to'la ichki qaytadi va suv aksiday sarob ko'rinadi",
+        "Olmosning sinish ko'rsatkichi n = 2,42 juda katta bo'lgani uchun chegaraviy burchagi juda kichik (α_0 ≈ 24°); kirgan nurlar ko'p marta to'la ichki qaytib brilyantning yaltirashini beradi"
+      ],
+      "answer": 1,
+      "explain": "49-§ laboratoriya ishida uchburchakli shisha prizma yoki plastinka orqali nurni o'tkazib shishaning sinish ko'rsatkichi n aniqlanadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«To'la ichki qaytish, prizmalar, tolali optika va laboratoriya» mavzusida qaysi tushuncha «yassi-parallel shisha plastinka yoki uchburchakli shisha prizma yordamida n = sin α / sin β (yoki sin((α+γ)/2)/sin(α/2)) shishaning sinish ko'rsatkichini aniqlash» mazmunini ifodalaydi?",
+      "options": [
+        "Suv ostidan yuqoriga qaragandagi ko'rish konusi",
+        "Sarob (miraj) hodisasining optik tabiati",
+        "Olmosning yaltirashi va to'la ichki qaytish",
+        "49-§ laboratoriya ishi"
+      ],
+      "answer": 3,
+      "explain": "49-§ laboratoriya ishida uchburchakli shisha prizma yoki plastinka orqali nurni o'tkazib shishaning sinish ko'rsatkichi n aniqlanadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Sarob (miraj) hodisasining optik tabiati», «Suv ostidan yuqoriga qaragandagi ko'rish konusi» yoki «Optik tolali aloqa tarmoqlarining afzalliklari»ga emas, balki «Olmosning yaltirashi va to'la ichki qaytish»ga tegishli?",
+      "options": [
+        "Olmosning sinish ko'rsatkichi n = 2,42 juda katta bo'lgani uchun chegaraviy burchagi juda kichik (α_0 ≈ 24°); kirgan nurlar ko'p marta to'la ichki qaytib brilyantning yaltirashini beradi",
+        "Mis kabellarga nisbatan optik tola yorug'lik signali orqali juda katta hajmdagi axborotni katta tezlikda, elektromagnit shovqinlarsiz va kam yo'qotish bilan uzatadi",
+        "Suv ichidagi g'avvos yoki baliq suv yuzasiga tik qaraganda yuqoridagi osmonni ko'radi, 49° dan katta burchaklarda esa suv yuzasi ko'zgu kabi suv tubini aks ettiradi",
+        "Cho'l qumi ustidagi qizigan havo zichligi va sinish ko'rsatkichi pastdagidan yuqoriga qarab o'zgaradi; uzoqdagi jismlardan kelgan nurlar egilib to'la ichki qaytadi va suv aksiday sarob ko'rinadi"
+      ],
+      "answer": 0,
+      "explain": "Olmosda n = 2,42 yuqori bo'lgani uchun α_0 ≈ 24° kichik va qirralangan olmos ichida ko'p martali to'la ichki qaytish yuz beradi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«To'la ichki qaytish, prizmalar, tolali optika va laboratoriya» mavzusida qaysi tushuncha «olmosning sinish ko'rsatkichi n = 2,42 juda katta bo'lgani uchun chegaraviy burchagi juda kichik (α_0 ≈ 24°); kirgan nurlar ko'p marta to'la ichki qaytib brilyantning yaltirashini beradi» mazmunini ifodalaydi?",
+      "options": [
+        "Sarob (miraj) hodisasining optik tabiati",
+        "Olmosning yaltirashi va to'la ichki qaytish",
+        "Optik tolali aloqa tarmoqlarining afzalliklari",
+        "Suv ostidan yuqoriga qaragandagi ko'rish konusi"
+      ],
+      "answer": 1,
+      "explain": "Olmosda n = 2,42 yuqori bo'lgani uchun α_0 ≈ 24° kichik va qirralangan olmos ichida ko'p martali to'la ichki qaytish yuz beradi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Suv ostidan yuqoriga qaragandagi ko'rish konusi», «Optik tolali aloqa tarmoqlarining afzalliklari» yoki «To'g'ri burchakli prizmalarning 90° va 180° burishi»ga emas, balki «Sarob (miraj) hodisasining optik tabiati»ga tegishli?",
+      "options": [
+        "Mis kabellarga nisbatan optik tola yorug'lik signali orqali juda katta hajmdagi axborotni katta tezlikda, elektromagnit shovqinlarsiz va kam yo'qotish bilan uzatadi",
+        "Suv ichidagi g'avvos yoki baliq suv yuzasiga tik qaraganda yuqoridagi osmonni ko'radi, 49° dan katta burchaklarda esa suv yuzasi ko'zgu kabi suv tubini aks ettiradi",
+        "Cho'l qumi ustidagi qizigan havo zichligi va sinish ko'rsatkichi pastdagidan yuqoriga qarab o'zgaradi; uzoqdagi jismlardan kelgan nurlar egilib to'la ichki qaytadi va suv aksiday sarob ko'rinadi",
+        "45°-45°-90° shisha prizmaning katetiga tik tushgan nur gipotenuzaga 45° (> 42°) ostida tushib 90° ga buriladi; gipotenuzaga tik tushsa ikki marta qaytib 180° ortga qaytadi"
+      ],
+      "answer": 2,
+      "explain": "Cho'ldagi sarob hodisasi qizigan va sovuq havo qatlamlarida yorug'lik sinishi hamda to'la ichki qaytishi natijasidir.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«To'la ichki qaytish, prizmalar, tolali optika va laboratoriya» mavzusida qaysi tushuncha «cho'l qumi ustidagi qizigan havo zichligi va sinish ko'rsatkichi pastdagidan yuqoriga qarab o'zgaradi; uzoqdagi jismlardan kelgan nurlar egilib to'la ichki qaytadi va suv aksiday sarob ko'rinadi» mazmunini ifodalaydi?",
+      "options": [
+        "Optik tolali aloqa tarmoqlarining afzalliklari",
+        "Suv ostidan yuqoriga qaragandagi ko'rish konusi",
+        "To'g'ri burchakli prizmalarning 90° va 180° burishi",
+        "Sarob (miraj) hodisasining optik tabiati"
+      ],
+      "answer": 3,
+      "explain": "Cho'ldagi sarob hodisasi qizigan va sovuq havo qatlamlarida yorug'lik sinishi hamda to'la ichki qaytishi natijasidir.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Optik tolali aloqa tarmoqlarining afzalliklari», «To'g'ri burchakli prizmalarning 90° va 180° burishi» yoki «Suv va shishaning chegaraviy burchaklari farqi»ga emas, balki «Suv ostidan yuqoriga qaragandagi ko'rish konusi»ga tegishli?",
+      "options": [
+        "Suv ichidagi g'avvos yoki baliq suv yuzasiga tik qaraganda yuqoridagi osmonni ko'radi, 49° dan katta burchaklarda esa suv yuzasi ko'zgu kabi suv tubini aks ettiradi",
+        "45°-45°-90° shisha prizmaning katetiga tik tushgan nur gipotenuzaga 45° (> 42°) ostida tushib 90° ga buriladi; gipotenuzaga tik tushsa ikki marta qaytib 180° ortga qaytadi",
+        "Suv (n = 1,33) uchun chegaraviy burchak α_0 ≈ 49°, shisha (n = 1,5) uchun α_0 ≈ 42°, olmos (n = 2,42) uchun esa α_0 ≈ 24° ga teng",
+        "Mis kabellarga nisbatan optik tola yorug'lik signali orqali juda katta hajmdagi axborotni katta tezlikda, elektromagnit shovqinlarsiz va kam yo'qotish bilan uzatadi"
+      ],
+      "answer": 0,
+      "explain": "Suv (n = 1,33) uchun α_0 ≈ 49° bo'lgani sababli g'avvos α > 49° burchak ostida suv sirtida tubning ko'zgusimon aksini ko'radi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«To'la ichki qaytish, prizmalar, tolali optika va laboratoriya» mavzusida qaysi tushuncha «suv ichidagi g'avvos yoki baliq suv yuzasiga tik qaraganda yuqoridagi osmonni ko'radi, 49° dan katta burchaklarda esa suv yuzasi ko'zgu kabi suv tubini aks ettiradi» mazmunini ifodalaydi?",
+      "options": [
+        "To'g'ri burchakli prizmalarning 90° va 180° burishi",
+        "Suv ostidan yuqoriga qaragandagi ko'rish konusi",
+        "Suv va shishaning chegaraviy burchaklari farqi",
+        "Optik tolali aloqa tarmoqlarining afzalliklari"
+      ],
+      "answer": 1,
+      "explain": "Suv (n = 1,33) uchun α_0 ≈ 49° bo'lgani sababli g'avvos α > 49° burchak ostida suv sirtida tubning ko'zgusimon aksini ko'radi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «To'g'ri burchakli prizmalarning 90° va 180° burishi», «Suv va shishaning chegaraviy burchaklari farqi» yoki «Yorug'likning shisha–suv chegarasidagi to'la ichki qaytishi»ga emas, balki «Optik tolali aloqa tarmoqlarining afzalliklari»ga tegishli?",
+      "options": [
+        "Suv (n = 1,33) uchun chegaraviy burchak α_0 ≈ 49°, shisha (n = 1,5) uchun α_0 ≈ 42°, olmos (n = 2,42) uchun esa α_0 ≈ 24° ga teng",
+        "45°-45°-90° shisha prizmaning katetiga tik tushgan nur gipotenuzaga 45° (> 42°) ostida tushib 90° ga buriladi; gipotenuzaga tik tushsa ikki marta qaytib 180° ortga qaytadi",
+        "Mis kabellarga nisbatan optik tola yorug'lik signali orqali juda katta hajmdagi axborotni katta tezlikda, elektromagnit shovqinlarsiz va kam yo'qotish bilan uzatadi",
+        "Nur shishadan (n_1 = 1,5) suvga (n_2 = 1,33) o'tayotganda n_1 > n_2 sharti bajarilgani uchun sin α_0 = 1,33/1,5 ≈ 0,887 (α_0 ≈ 62,5°) da to'la ichki qaytadi"
+      ],
+      "answer": 2,
+      "explain": "Optik tolali aloqa liniyalari katta o'tkazuvchanlik qobiliyatiga ega bo'lib, elektromagnit xalaqitlarga berilmaydi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«To'la ichki qaytish, prizmalar, tolali optika va laboratoriya» mavzusida qaysi tushuncha «mis kabellarga nisbatan optik tola yorug'lik signali orqali juda katta hajmdagi axborotni katta tezlikda, elektromagnit shovqinlarsiz va kam yo'qotish bilan uzatadi» mazmunini ifodalaydi?",
+      "options": [
+        "To'g'ri burchakli prizmalarning 90° va 180° burishi",
+        "Yorug'likning shisha–suv chegarasidagi to'la ichki qaytishi",
+        "Suv va shishaning chegaraviy burchaklari farqi",
+        "Optik tolali aloqa tarmoqlarining afzalliklari"
+      ],
+      "answer": 3,
+      "explain": "Optik tolali aloqa liniyalari katta o'tkazuvchanlik qobiliyatiga ega bo'lib, elektromagnit xalaqitlarga berilmaydi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Suv va shishaning chegaraviy burchaklari farqi», «Yorug'likning shisha–suv chegarasidagi to'la ichki qaytishi» yoki «Tibbiy endoskopning ishlash prinsipi»ga emas, balki «To'g'ri burchakli prizmalarning 90° va 180° burishi»ga tegishli?",
+      "options": [
+        "45°-45°-90° shisha prizmaning katetiga tik tushgan nur gipotenuzaga 45° (> 42°) ostida tushib 90° ga buriladi; gipotenuzaga tik tushsa ikki marta qaytib 180° ortga qaytadi",
+        "Endoskop ichida minglab egiluvchan shisha tolalar tutami bo'lib, bir tutam yorug'lik bilan ichki a'zoni yoritadi, ikkinchisi esa tasvirni tashqariga uzatadi",
+        "Suv (n = 1,33) uchun chegaraviy burchak α_0 ≈ 49°, shisha (n = 1,5) uchun α_0 ≈ 42°, olmos (n = 2,42) uchun esa α_0 ≈ 24° ga teng",
+        "Nur shishadan (n_1 = 1,5) suvga (n_2 = 1,33) o'tayotganda n_1 > n_2 sharti bajarilgani uchun sin α_0 = 1,33/1,5 ≈ 0,887 (α_0 ≈ 62,5°) da to'la ichki qaytadi"
+      ],
+      "answer": 0,
+      "explain": "To'g'ri burchakli teng yonli prizmalar nurni katet orqali 90° ga, gipotenuza orqali esa 180° ga to'la ichki qaytarib buradi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«To'la ichki qaytish, prizmalar, tolali optika va laboratoriya» mavzusida qaysi tushuncha «45°-45°-90° shisha prizmaning katetiga tik tushgan nur gipotenuzaga 45° (> 42°) ostida tushib 90° ga buriladi; gipotenuzaga tik tushsa ikki marta qaytib 180° ortga qaytadi» mazmunini ifodalaydi?",
+      "options": [
+        "Yorug'likning shisha–suv chegarasidagi to'la ichki qaytishi",
+        "Suv va shishaning chegaraviy burchaklari farqi",
+        "To'g'ri burchakli prizmalarning 90° va 180° burishi",
+        "Tibbiy endoskopning ishlash prinsipi"
+      ],
+      "answer": 2,
+      "explain": "To'g'ri burchakli teng yonli prizmalar nurni katet orqali 90° ga, gipotenuza orqali esa 180° ga to'la ichki qaytarib buradi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Yorug'likning shisha–suv chegarasidagi to'la ichki qaytishi», «Tibbiy endoskopning ishlash prinsipi» yoki «49-§ laboratoriya ishida uchburchak prizma formulasi»ga emas, balki «Suv va shishaning chegaraviy burchaklari farqi»ga tegishli?",
+      "options": [
+        "Shisha prizma sinish ko'rsatkichi tushish burchagi α va prizma sindiruvchi burchagi yoki qaytish o'lchovi orqali n = sin(α+γ)/sin α formula bilan ham aniqlanadi",
+        "Suv (n = 1,33) uchun chegaraviy burchak α_0 ≈ 49°, shisha (n = 1,5) uchun α_0 ≈ 42°, olmos (n = 2,42) uchun esa α_0 ≈ 24° ga teng",
+        "Nur shishadan (n_1 = 1,5) suvga (n_2 = 1,33) o'tayotganda n_1 > n_2 sharti bajarilgani uchun sin α_0 = 1,33/1,5 ≈ 0,887 (α_0 ≈ 62,5°) da to'la ichki qaytadi",
+        "Endoskop ichida minglab egiluvchan shisha tolalar tutami bo'lib, bir tutam yorug'lik bilan ichki a'zoni yoritadi, ikkinchisi esa tasvirni tashqariga uzatadi"
+      ],
+      "answer": 1,
+      "explain": "To'la ichki qaytishning chegaraviy burchagi suvda ≈ 49°, shishada ≈ 42°, olmosda ≈ 24° ga teng.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«To'la ichki qaytish, prizmalar, tolali optika va laboratoriya» mavzusida qaysi tushuncha «suv (n = 1,33) uchun chegaraviy burchak α_0 ≈ 49°, shisha (n = 1,5) uchun α_0 ≈ 42°, olmos (n = 2,42) uchun esa α_0 ≈ 24° ga teng» mazmunini ifodalaydi?",
+      "options": [
+        "Yorug'likning shisha–suv chegarasidagi to'la ichki qaytishi",
+        "49-§ laboratoriya ishida uchburchak prizma formulasi",
+        "Tibbiy endoskopning ishlash prinsipi",
+        "Suv va shishaning chegaraviy burchaklari farqi"
+      ],
+      "answer": 3,
+      "explain": "To'la ichki qaytishning chegaraviy burchagi suvda ≈ 49°, shishada ≈ 42°, olmosda ≈ 24° ga teng.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Tibbiy endoskopning ishlash prinsipi», «49-§ laboratoriya ishida uchburchak prizma formulasi» yoki «To'la ichki qaytish hodisasi»ga emas, balki «Yorug'likning shisha–suv chegarasidagi to'la ichki qaytishi»ga tegishli?",
+      "options": [
+        "Nur shishadan (n_1 = 1,5) suvga (n_2 = 1,33) o'tayotganda n_1 > n_2 sharti bajarilgani uchun sin α_0 = 1,33/1,5 ≈ 0,887 (α_0 ≈ 62,5°) da to'la ichki qaytadi",
+        "Shisha prizma sinish ko'rsatkichi tushish burchagi α va prizma sindiruvchi burchagi yoki qaytish o'lchovi orqali n = sin(α+γ)/sin α formula bilan ham aniqlanadi",
+        "Endoskop ichida minglab egiluvchan shisha tolalar tutami bo'lib, bir tutam yorug'lik bilan ichki a'zoni yoritadi, ikkinchisi esa tasvirni tashqariga uzatadi",
+        "Yorug'lik optik zichroq muhitdan optik zichligi kichikroq muhitga (n_1 > n_2) chegaraviy α_0 burchakdan katta burchak ostida tushganda ikkinchi muhitga o'tmay to'liq qaytishi"
+      ],
+      "answer": 0,
+      "explain": "Nur shishadan suvga o'tayotganda shisha zichroq (1,5 > 1,33) bo'lgani uchun sin α_0 = 1,33/1,5 shartda to'la ichki qaytish mumkin.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«To'la ichki qaytish, prizmalar, tolali optika va laboratoriya» mavzusida qaysi tushuncha «nur shishadan (n_1 = 1,5) suvga (n_2 = 1,33) o'tayotganda n_1 > n_2 sharti bajarilgani uchun sin α_0 = 1,33/1,5 ≈ 0,887 (α_0 ≈ 62,5°) da to'la ichki qaytadi» mazmunini ifodalaydi?",
+      "options": [
+        "To'la ichki qaytish hodisasi",
+        "49-§ laboratoriya ishida uchburchak prizma formulasi",
+        "Yorug'likning shisha–suv chegarasidagi to'la ichki qaytishi",
+        "Tibbiy endoskopning ishlash prinsipi"
+      ],
+      "answer": 2,
+      "explain": "Nur shishadan suvga o'tayotganda shisha zichroq (1,5 > 1,33) bo'lgani uchun sin α_0 = 1,33/1,5 shartda to'la ichki qaytish mumkin.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «49-§ laboratoriya ishida uchburchak prizma formulasi», «To'la ichki qaytish hodisasi» yoki «To'la ichki qaytishning chegaraviy burchagi (α_0)»ga emas, balki «Tibbiy endoskopning ishlash prinsipi»ga tegishli?",
+      "options": [
+        "Yorug'lik optik zichroq muhitdan optik zichligi kichikroq muhitga (n_1 > n_2) chegaraviy α_0 burchakdan katta burchak ostida tushganda ikkinchi muhitga o'tmay to'liq qaytishi",
+        "Sinish burchagi β = 90° bo'lgan holga mos tushish burchagi: sin α_0 = n_2 / n_1 (muhit–havo chegarasi uchun sin α_0 = 1 / n)",
+        "Shisha prizma sinish ko'rsatkichi tushish burchagi α va prizma sindiruvchi burchagi yoki qaytish o'lchovi orqali n = sin(α+γ)/sin α formula bilan ham aniqlanadi",
+        "Endoskop ichida minglab egiluvchan shisha tolalar tutami bo'lib, bir tutam yorug'lik bilan ichki a'zoni yoritadi, ikkinchisi esa tasvirni tashqariga uzatadi"
+      ],
+      "answer": 3,
+      "explain": "Tibbiyotdagi endoskoplarda ichki a'zolarni yoritish va tasvirni ko'rish uchun egiluvchan shisha tolalar tutami qo'llaniladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«To'la ichki qaytish, prizmalar, tolali optika va laboratoriya» mavzusida qaysi tushuncha «endoskop ichida minglab egiluvchan shisha tolalar tutami bo'lib, bir tutam yorug'lik bilan ichki a'zoni yoritadi, ikkinchisi esa tasvirni tashqariga uzatadi» mazmunini ifodalaydi?",
+      "options": [
+        "To'la ichki qaytishning chegaraviy burchagi (α_0)",
+        "Tibbiy endoskopning ishlash prinsipi",
+        "49-§ laboratoriya ishida uchburchak prizma formulasi",
+        "To'la ichki qaytish hodisasi"
+      ],
+      "answer": 1,
+      "explain": "Tibbiyotdagi endoskoplarda ichki a'zolarni yoritish va tasvirni ko'rish uchun egiluvchan shisha tolalar tutami qo'llaniladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «To'la ichki qaytish hodisasi», «To'la ichki qaytishning chegaraviy burchagi (α_0)» yoki «Shisha–havo chegarasi uchun α_0»ga emas, balki «49-§ laboratoriya ishida uchburchak prizma formulasi»ga tegishli?",
+      "options": [
+        "Yorug'lik optik zichroq muhitdan optik zichligi kichikroq muhitga (n_1 > n_2) chegaraviy α_0 burchakdan katta burchak ostida tushganda ikkinchi muhitga o'tmay to'liq qaytishi",
+        "Shisha prizma sinish ko'rsatkichi tushish burchagi α va prizma sindiruvchi burchagi yoki qaytish o'lchovi orqali n = sin(α+γ)/sin α formula bilan ham aniqlanadi",
+        "Shishaning sinish ko'rsatkichi n ≈ 1,5 bo'lgani uchun sin α_0 = 1/1,5 ≈ 0,667 va chegaraviy burchak α_0 ≈ 42° ga teng",
+        "Sinish burchagi β = 90° bo'lgan holga mos tushish burchagi: sin α_0 = n_2 / n_1 (muhit–havo chegarasi uchun sin α_0 = 1 / n)"
+      ],
+      "answer": 1,
+      "explain": "49-§ laboratoriya ishida shisha prizma yordamida shishaning sinish ko'rsatkichi tajriba yo'li bilan hisoblanadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«To'la ichki qaytish, prizmalar, tolali optika va laboratoriya» mavzusida qaysi tushuncha «shisha prizma sinish ko'rsatkichi tushish burchagi α va prizma sindiruvchi burchagi yoki qaytish o'lchovi orqali n = sin(α+γ)/sin α formula bilan ham aniqlanadi» mazmunini ifodalaydi?",
+      "options": [
+        "49-§ laboratoriya ishida uchburchak prizma formulasi",
+        "To'la ichki qaytishning chegaraviy burchagi (α_0)",
+        "Shisha–havo chegarasi uchun α_0",
+        "To'la ichki qaytish hodisasi"
+      ],
+      "answer": 0,
+      "explain": "49-§ laboratoriya ishida shisha prizma yordamida shishaning sinish ko'rsatkichi tajriba yo'li bilan hisoblanadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "To'la ichki qaytish hodisasi haqida darslikda «yorug'lik optik zichroq muhitdan optik zichligi kichikroq muhitga (n_1 > n_2) chegaraviy α_0 burchakdan katta burchak ostida tushganda ikkinchi muhitga o'tmay to'liq qaytishi» deyiladi.",
+      "answer": true,
+      "explain": "To'la ichki qaytish yorug'lik optik zichroq muhitdan siyrakroq muhitga (n_1 > n_2) α >= α_0 burchakda tushganda sodir bo'ladi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "To'la ichki qaytishning chegaraviy burchagi (α_0) haqida darslikda «sinish burchagi β = 90° bo'lgan holga mos tushish burchagi: sin α_0 = n_2 / n_1 (muhit–havo chegarasi uchun sin α_0 = 1 / n)» deyiladi.",
+      "answer": true,
+      "explain": "To'la ichki qaytishning chegaraviy burchagi β = 90° ga mos bo'lib, sin α_0 = n_2/n_1 (havoga nisbatan 1/n) dan topiladi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Shisha–havo chegarasi uchun α_0 haqida darslikda «shishaning sinish ko'rsatkichi n ≈ 1,5 bo'lgani uchun sin α_0 = 1/1,5 ≈ 0,667 va chegaraviy burchak α_0 ≈ 42° ga teng» deyiladi.",
+      "answer": true,
+      "explain": "Shishadan (n = 1,5) havoga chiqishda to'la ichki qaytishning chegaraviy burchagi taxminan 42° ga teng.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Aylantiruvchi prizmalar (71-rasm) haqida darslikda «45° burchakli to'g'ri burchakli shisha prizmalar nur yo'nalishini 90° yoki 180° ga deyarli yo'qotishsiz buradi (periskop va binokllarda qo'llaniladi)» deyiladi.",
+      "answer": true,
+      "explain": "To'la ichki qaytish hodisasiga asoslangan aylantiruvchi prizmalar binokl va periskoplarda qo'llaniladi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Nur tolalari (optik tolalar) tuzilishi haqida darslikda «sinish ko'rsatkichi kattaroq ichki o'zak (shisha/kvars) va sinish ko'rsatkichi kichikroq tashqi qobiqdan iborat egiluvchan tola (72-rasm)» deyiladi.",
+      "answer": true,
+      "explain": "Nur tolasida o'zak sinish ko'rsatkichi qobiqnikidan katta bo'lgani uchun nur ko'p martali to'la ichki qaytish bilan uzoqqa uzatiladi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Tolali optikaning qo'llanilishi haqida darslikda «tinch va Atlantika okeanlari tagidan o'tgan kabellar, O'zbekiston orqali o'tgan Yevropa–Xitoy magistrali va tibbiyotda oshqozon ichini ko'ruvchi endoskop» deyiladi.",
+      "answer": true,
+      "explain": "Tolali optika okeanlar osti internet kabellarida, O'zbekiston orqali xalqaro aloqada va tibbiyotda endoskopiyada qo'llaniladi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "49-§ laboratoriya ishi haqida darslikda «yassi-parallel shisha plastinka yoki uchburchakli shisha prizma yordamida n = sin α / sin β (yoki sin((α+γ)/2)/sin(α/2)) shishaning sinish ko'rsatkichini aniqlash» deyiladi.",
+      "answer": true,
+      "explain": "49-§ laboratoriya ishida uchburchakli shisha prizma yoki plastinka orqali nurni o'tkazib shishaning sinish ko'rsatkichi n aniqlanadi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Olmosning yaltirashi va to'la ichki qaytish haqida darslikda «olmosning sinish ko'rsatkichi n = 2,42 juda katta bo'lgani uchun chegaraviy burchagi juda kichik (α_0 ≈ 24°); kirgan nurlar ko'p marta to'la ichki qaytib brilyantning yaltirashini beradi» deyiladi.",
+      "answer": true,
+      "explain": "Olmosda n = 2,42 yuqori bo'lgani uchun α_0 ≈ 24° kichik va qirralangan olmos ichida ko'p martali to'la ichki qaytish yuz beradi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Sarob (miraj) hodisasining optik tabiati haqida darslikda «cho'l qumi ustidagi qizigan havo zichligi va sinish ko'rsatkichi pastdagidan yuqoriga qarab o'zgaradi; uzoqdagi jismlardan kelgan nurlar egilib to'la ichki qaytadi va suv aksiday sarob ko'rinadi» deyiladi.",
+      "answer": true,
+      "explain": "Cho'ldagi sarob hodisasi qizigan va sovuq havo qatlamlarida yorug'lik sinishi hamda to'la ichki qaytishi natijasidir.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Suv ostidan yuqoriga qaragandagi ko'rish konusi haqida darslikda «suv ichidagi g'avvos yoki baliq suv yuzasiga tik qaraganda yuqoridagi osmonni ko'radi, 49° dan katta burchaklarda esa suv yuzasi ko'zgu kabi suv tubini aks ettiradi» deyiladi.",
+      "answer": true,
+      "explain": "Suv (n = 1,33) uchun α_0 ≈ 49° bo'lgani sababli g'avvos α > 49° burchak ostida suv sirtida tubning ko'zgusimon aksini ko'radi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Optik tolali aloqa tarmoqlarining afzalliklari haqida darslikda «mis kabellarga nisbatan optik tola yorug'lik signali orqali juda katta hajmdagi axborotni katta tezlikda, elektromagnit shovqinlarsiz va kam yo'qotish bilan uzatadi» deyiladi.",
+      "answer": true,
+      "explain": "Optik tolali aloqa liniyalari katta o'tkazuvchanlik qobiliyatiga ega bo'lib, elektromagnit xalaqitlarga berilmaydi.",
+      "difficulty": "easy"
+    }
+  ],
+  "cards": [
+    [
+      "n_1 > n_2 va α > α_0",
+      "Yorug'lik optik zichroq muhitdan optik zichligi kichikroq muhitga"
+    ],
+    [
+      "sin α_0 = n_2 / n_1",
+      "Sinish burchagi β = 90° bo'lgan holga mos tushish burchagi: sin α_0 ="
+    ],
+    [
+      "≈ 42°",
+      "Shishaning sinish ko'rsatkichi n ≈ 1"
+    ],
+    [
+      "Binokl va periskop",
+      "45° burchakli to'g'ri burchakli shisha prizmalar nur yo'nalishini 90°"
+    ],
+    [
+      "O'zak n > qobiq n",
+      "Sinish ko'rsatkichi kattaroq ichki o'zak"
+    ],
+    [
+      "Aloqa va endoskopiya",
+      "Tinch va Atlantika okeanlari tagidan o'tgan kabellar"
+    ],
+    [
+      "Shisha n ni aniqlash",
+      "Yassi-parallel shisha plastinka yoki uchburchakli shisha prizma"
+    ],
+    [
+      "Kichik α_0 (≈ 24°)",
+      "Olmosning sinish ko'rsatkichi n = 2"
+    ],
+    [
+      "Havoda n o'zgarishi va to'la qaytish",
+      "Cho'l qumi ustidagi qizigan havo zichligi va sinish ko'rsatkichi"
+    ],
+    [
+      "49° konus ichida osmon",
+      "Suv ichidagi g'avvos yoki baliq suv yuzasiga tik qaraganda yuqoridagi"
+    ],
+    [
+      "Shovqinsiz yuqori tezlikli aloqa",
+      "Mis kabellarga nisbatan optik tola yorug'lik signali orqali juda katta"
+    ],
+    [
+      "90° va 180° burish",
+      "45°-45°-90° shisha prizmaning katetiga tik tushgan nur gipotenuzaga"
+    ],
+    [
+      "Suv 49°, shisha 42°, olmos 24°",
+      "Suv (n = 1,33) uchun chegaraviy burchak α_0 ≈ 49°, shisha (n = 1,5)"
+    ],
+    [
+      "sin α_0 = n_suv / n_shisha",
+      "Nur shishadan"
+    ],
+    [
+      "Ikki tutamli nur tolalari",
+      "Endoskop ichida minglab egiluvchan shisha tolalar tutami bo'lib"
+    ],
+    [
+      "n = sin(α+γ)/sin α",
+      "Shisha prizma sinish ko'rsatkichi tushish burchagi α va prizma"
+    ],
+    [
+      "48-§ 2-namuna: α_0 = 37° (sin 37° ≈ 0,6)",
+      "1,8·10^8 m/s"
+    ],
+    [
+      "48-§ 1-namuna: tushish burchagi 30°, sinish 45° (havoga)",
+      "45°"
+    ],
+    [
+      "Chegaraviy",
+      "Sinish burchagi 90° bo'ladigan tushish burchagi"
+    ],
+    [
+      "Prizma",
+      "Nurni burish va spektrga ajratish shishasi"
+    ],
+    [
+      "Periskop",
+      "Prizmalar orqali yuqoridan ko'rish asbobi"
+    ],
+    [
+      "Binokl",
+      "Ikki ko'zli prizmali optik kuzatish asbobi"
+    ],
+    [
+      "Endoskop",
+      "Tibbiyotda ichki a'zolarni ko'ruvchi tolali asbob"
+    ],
+    [
+      "Tola",
+      "Yorug'likni ko'p marta qaytaruvchi shisha ip"
+    ],
+    [
+      "Shisha",
+      "Chegaraviy burchagi 42° bo'lgan muhit"
+    ],
+    [
+      "Kvars",
+      "Optik tolalarda ishlatiladigan shaffof material"
+    ],
+    [
+      "Sarob",
+      "Qizigan havo qatlamida to'la ichki qaytish"
+    ],
+    [
+      "Gavvos",
+      "Suv ostida 49° dan tashqarida ko'zgu ko'ruvchi"
+    ],
+    [
+      "Brilyant",
+      "To'la ichki qaytish bilan yaltiraydigan olmos"
+    ]
+  ]
+}

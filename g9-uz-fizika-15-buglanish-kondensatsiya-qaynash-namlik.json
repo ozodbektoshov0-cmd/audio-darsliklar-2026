@@ -1,0 +1,2325 @@
+{
+  "id": "g9-uz-fizika-15-buglanish-kondensatsiya-qaynash-namlik",
+  "subjectId": "g9-uz-fizika",
+  "grade": "9",
+  "lang": "uz",
+  "subjectName": "Fizika",
+  "topicTitle": "40–43-§. Bug'lanish, kondensatsiya, qaynash va havo namligi",
+  "title": "40–43-§. Bug'lanish, kondensatsiya, qaynash va havo namligi",
+  "source": "Fizika 9-sinf (2019), IV bob, 40–43-§, 116–129-betlar",
+  "questions": [
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Bug'lanish hodisasi» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Suv faqat 100 °C ga yetgandagina bug'lana boshlaydi",
+        "Bug'lanish jarayonida suyuqlik har doim qiziydi",
+        "Moddaning suyuq (yoki qattiq) holatdan gaz holatiga o'tishi; sirtidan eng tez harakatlanuvchi molekulalarning uchib chiqishi tufayli istalgan temperaturada kechadi",
+        "Bug'lanish suyuqlikning eng sekin molekulalari chiqib ketishidan sodir bo'ladi"
+      ],
+      "answer": 2,
+      "explain": "Bug'lanish suyuqlik sirtidan tez molekulalarning uchib chiqishi bo'lib, istalgan temperaturada sodir bo'ladi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Moddaning suyuq (yoki qattiq) holatdan gaz holatiga o'tishi; sirtidan eng tez harakatlanuvchi molekulalarning uchib chiqishi tufayli istalgan temperaturada kechadi»?",
+      "options": [
+        "Istalgan temperaturada",
+        "Faqat 100 °C da",
+        "Faqat vakuumda",
+        "Faqat 0 °C da"
+      ],
+      "answer": 0,
+      "explain": "Bug'lanish suyuqlik sirtidan tez molekulalarning uchib chiqishi bo'lib, istalgan temperaturada sodir bo'ladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Bug'lanish suyuqlik sirtidan tez molekulalarning uchib chiqishi bo'lib, istalgan temperaturada sodir bo'ladi.",
+      "answer": true,
+      "explain": "Bug'lanish suyuqlik sirtidan tez molekulalarning uchib chiqishi bo'lib, istalgan temperaturada sodir bo'ladi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Suv 20 °C xona haroratida umuman bug'lanmaydi, faqat 100 °C da bug'lanadi.",
+      "answer": false,
+      "explain": "Noto'g'ri: suyuqlik sirtidan bug'lanish istalgan temperaturada sodir bo'ladi (100 °C — qaynash nuqtasi).",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Moddaning suyuq (yoki qattiq) holatdan gaz holatiga o'tishi; sirtidan eng tez harakatlanuvchi molekulalarning uchib chiqishi tufayli istalgan temperaturada kechadi — bu ____.",
+      "answer": "Istalgan temperaturada",
+      "explain": "Bug'lanish suyuqlik sirtidan tez molekulalarning uchib chiqishi bo'lib, istalgan temperaturada sodir bo'ladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Bug'lanishda suyuqlikning sovishi» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Bug'lanishda temperatura mutlaqo o'zgarmaydi",
+        "Bug'lanishda suyuqlikni eng katta kinetik energiyali molekulalar tark etgani uchun qolgan molekulalarning o'rtacha kinetik energiyasi kamayadi va suyuqlik soviydi",
+        "Bug'lanayotgan suyuqlik atrofga doimo issiqlik ajratadi va qiziydi",
+        "Teri terlashi tanani qizdirish uchun xizmat qiladi"
+      ],
+      "answer": 1,
+      "explain": "Bug'lanish vaqtida katta energiyali molekulalar uchib chiqqani sababli suyuqlik soviydi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Bug'lanishda suyuqlikni eng katta kinetik energiyali molekulalar tark etgani uchun qolgan molekulalarning o'rtacha kinetik energiyasi kamayadi va suyuqlik soviydi»?",
+      "options": [
+        "Bosim nol bo'ladi",
+        "Temperatura o'zgarmas",
+        "Suyuqlik qiziydi",
+        "Suyuqlik soviydi"
+      ],
+      "answer": 3,
+      "explain": "Bug'lanish vaqtida katta energiyali molekulalar uchib chiqqani sababli suyuqlik soviydi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Bug'lanish vaqtida katta energiyali molekulalar uchib chiqqani sababli suyuqlik soviydi.",
+      "answer": true,
+      "explain": "Bug'lanish vaqtida katta energiyali molekulalar uchib chiqqani sababli suyuqlik soviydi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Suyuqlik bug'lanayotganda qolgan molekulalarning o'rtacha kinetik energiyasi ortib boradi.",
+      "answer": false,
+      "explain": "Noto'g'ri: eng tez molekulalar ketgani uchun qolganlarining o'rtacha energiyasi kamayadi va suyuqlik soviydi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Bug'lanishda suyuqlikni eng katta kinetik energiyali molekulalar tark etgani uchun qolgan molekulalarning o'rtacha kinetik energiyasi kamayadi va suyuqlik soviydi — bu ____.",
+      "answer": "Suyuqlik soviydi",
+      "explain": "Bug'lanish vaqtida katta energiyali molekulalar uchib chiqqani sababli suyuqlik soviydi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Bug'lanish tezligiga ta'sir etuvchi omillar» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Shamol bug'lanishni sekinlashtiradi",
+        "Bug'lanish tezligi modda turi (spirt, efir tez), temperatura (yuqori bo'lsa tez), erkin sirt yuzasi (katta bo'lsa tez), shamol va tashqi bosimga bog'liq",
+        "Suyuqlikning sirt yuzasi kichik bo'lsa, bug'lanish shuncha tezlashadi",
+        "Tashqi bosim oshsa, bug'lanish keskin tezlashadi"
+      ],
+      "answer": 1,
+      "explain": "Bug'lanish tezligi temperatura, ochiq sirt yuzasi, shamol va suyuqlik turiga bog'liq.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Bug'lanish tezligi modda turi (spirt, efir tez), temperatura (yuqori bo'lsa tez), erkin sirt yuzasi (katta bo'lsa tez), shamol va tashqi bosimga bog'liq»?",
+      "options": [
+        "Faqat yorug'lik",
+        "Faqat suyuqlik chuqurligi",
+        "Faqat idish rangi",
+        "Harorat, yuza, shamol, bosim"
+      ],
+      "answer": 3,
+      "explain": "Bug'lanish tezligi temperatura, ochiq sirt yuzasi, shamol va suyuqlik turiga bog'liq.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Bug'lanish tezligi temperatura, ochiq sirt yuzasi, shamol va suyuqlik turiga bog'liq.",
+      "answer": true,
+      "explain": "Bug'lanish tezligi temperatura, ochiq sirt yuzasi, shamol va suyuqlik turiga bog'liq.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Likopchadagi suv bilan shishadagi suv bir xil tezlikda bug'lanadi.",
+      "answer": false,
+      "explain": "Noto'g'ri: likopchaning erkin sirt yuzasi katta bo'lgani uchun undagi suv ancha tez bug'lanadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Bug'lanish tezligi modda turi (spirt, efir tez), temperatura (yuqori bo'lsa tez), erkin sirt yuzasi (katta bo'lsa tez), shamol va tashqi bosimga bog'liq — bu ____.",
+      "answer": "Harorat, yuza, shamol, bosim",
+      "explain": "Bug'lanish tezligi temperatura, ochiq sirt yuzasi, shamol va suyuqlik turiga bog'liq.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Solishtirma bug'lanish issiqligi (r)» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Suvning solishtirma bug'lanish issiqligi 334 kJ/kg ga teng",
+        "r ning SI birligi J/(kg·K)",
+        "O'zgarmas temperaturada 1 kg suyuqlikni bug'ga aylantirish uchun zarur issiqlik miqdori: Q_b = r · m; suv uchun (100 °C) r = 2,3·10^6 J/kg",
+        "Kondensatsiya vaqtida modda Q = +rm issiqlik yutadi"
+      ],
+      "answer": 2,
+      "explain": "O'zgarmas temperaturada suyuqlikni bug'lantirish issiqligi Q_b = r·m bo'lib, suv uchun r = 2,3·10^6 J/kg.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «O'zgarmas temperaturada 1 kg suyuqlikni bug'ga aylantirish uchun zarur issiqlik miqdori: Q_b = r · m; suv uchun (100 °C) r = 2,3·10^6 J/kg»?",
+      "options": [
+        "Q_b = r · m",
+        "Q_b = λ · m",
+        "Q_b = r / m",
+        "Q_b = c · r"
+      ],
+      "answer": 0,
+      "explain": "O'zgarmas temperaturada suyuqlikni bug'lantirish issiqligi Q_b = r·m bo'lib, suv uchun r = 2,3·10^6 J/kg.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "O'zgarmas temperaturada suyuqlikni bug'lantirish issiqligi Q_b = r·m bo'lib, suv uchun r = 2,3·10^6 J/kg.",
+      "answer": true,
+      "explain": "O'zgarmas temperaturada suyuqlikni bug'lantirish issiqligi Q_b = r·m bo'lib, suv uchun r = 2,3·10^6 J/kg.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Suvning solishtirma bug'lanish issiqligi 2,3·10^3 J/kg ga teng.",
+      "answer": false,
+      "explain": "Noto'g'ri: suv uchun r = 2,3·10^6 J/kg = 2300 kJ/kg.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: O'zgarmas temperaturada 1 kg suyuqlikni bug'ga aylantirish uchun zarur issiqlik miqdori: Q_b = r · m; suv uchun (100 °C) r = 2,3·10^6 J/kg — bu ____.",
+      "answer": "Q_b = r · m",
+      "explain": "O'zgarmas temperaturada suyuqlikni bug'lantirish issiqligi Q_b = r·m bo'lib, suv uchun r = 2,3·10^6 J/kg.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Kondensatsiya hodisasi» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Bug' qattiq jismga aylansa doimo qaynash deyiladi",
+        "Kondensatsiya jarayonida tashqaridan katta issiqlik yutiladi",
+        "Kondensatsiya faqat 100 °C dan yuqori temperaturada bo'ladi",
+        "Bug'ning suyuqlikka aylanish jarayoni (lotincha condensatio — zichlashish); kondensatsiyada Q_k = -r · m miqdorda issiqlik ajralib chiqadi"
+      ],
+      "answer": 3,
+      "explain": "Kondensatsiya bug'ning suyuqlikka aylanishi bo'lib, bunda r·m miqdorida issiqlik ajralib chiqadi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Bug'ning suyuqlikka aylanish jarayoni (lotincha condensatio — zichlashish); kondensatsiyada Q_k = -r · m miqdorda issiqlik ajralib chiqadi»?",
+      "options": [
+        "Suyuq -> bug'",
+        "Qattiq -> suyuq",
+        "Bug' -> suyuq (issiqlik chiqadi)",
+        "Issiqlik yutilishi"
+      ],
+      "answer": 2,
+      "explain": "Kondensatsiya bug'ning suyuqlikka aylanishi bo'lib, bunda r·m miqdorida issiqlik ajralib chiqadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Kondensatsiya bug'ning suyuqlikka aylanishi bo'lib, bunda r·m miqdorida issiqlik ajralib chiqadi.",
+      "answer": true,
+      "explain": "Kondensatsiya bug'ning suyuqlikka aylanishi bo'lib, bunda r·m miqdorida issiqlik ajralib chiqadi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Suv bug'i kondensatsiyalanganda atrof-muhitdan issiqlik yutadi va havoni sovitadi.",
+      "answer": false,
+      "explain": "Noto'g'ri: kondensatsiyada molekulalar yaqinlashib, Q = rm issiqlik ajraladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Bug'ning suyuqlikka aylanish jarayoni (lotincha condensatio — zichlashish); kondensatsiyada Q_k = -r · m miqdorda issiqlik ajralib chiqadi — bu ____.",
+      "answer": "Bug' -> suyuq (issiqlik chiqadi)",
+      "explain": "Kondensatsiya bug'ning suyuqlikka aylanishi bo'lib, bunda r·m miqdorida issiqlik ajralib chiqadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «To'yingan va to'yinmagan bug'» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Dinamik muvozanatda suyuqlikdan hech qanday molekula bug'lanmaydi",
+        "Yopiq idishda suyuqlikdan chiqayotgan va qaytib tushayotgan molekulalar soni tenglashgan dinamik muvozanat holatidagi bug' to'yingan bug' deyiladi (bosimi hajmga bog'liq emas)",
+        "To'yinmagan bug' Boyl–Mariott qonuniga mutlaqo bo'ysunmaydi",
+        "To'yingan bug' bosimi izotermik siqilganda 2 marta ortadi"
+      ],
+      "answer": 1,
+      "explain": "To'yingan bug' o'z suyuqligi bilan dinamik muvozanatda bo'lib, o'zgarmas temperaturada bosimi hajmga bog'liq emas.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Yopiq idishda suyuqlikdan chiqayotgan va qaytib tushayotgan molekulalar soni tenglashgan dinamik muvozanat holatidagi bug' to'yingan bug' deyiladi (bosimi hajmga bog'liq emas)»?",
+      "options": [
+        "Dinamik muvozanat bug'i",
+        "Vakuum holati",
+        "Ideal gaz bo'lmagan bug'",
+        "Faqat ochiq idish bug'i"
+      ],
+      "answer": 0,
+      "explain": "To'yingan bug' o'z suyuqligi bilan dinamik muvozanatda bo'lib, o'zgarmas temperaturada bosimi hajmga bog'liq emas.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "To'yingan bug' o'z suyuqligi bilan dinamik muvozanatda bo'lib, o'zgarmas temperaturada bosimi hajmga bog'liq emas.",
+      "answer": true,
+      "explain": "To'yingan bug' o'z suyuqligi bilan dinamik muvozanatda bo'lib, o'zgarmas temperaturada bosimi hajmga bog'liq emas.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "To'yingan bug' porshen ostida izotermik siqilsa, uning bosimi ikki barobar ortadi.",
+      "answer": false,
+      "explain": "Noto'g'ri: to'yingan bug' siqilsa, bir qismi kondensatsiyalanib suyuqlikka aylanadi va bosim p = nkT o'zgarmay qoladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Yopiq idishda suyuqlikdan chiqayotgan va qaytib tushayotgan molekulalar soni tenglashgan dinamik muvozanat holatidagi bug' to'yingan bug' deyiladi (bosimi hajmga bog'liq emas) — bu ____.",
+      "answer": "Dinamik muvozanat bug'i",
+      "explain": "To'yingan bug' o'z suyuqligi bilan dinamik muvozanatda bo'lib, o'zgarmas temperaturada bosimi hajmga bog'liq emas.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Qaynash hodisasi va bosim ta'siri» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Suyuqlikning nafaqat sirtidan, balki butun hajmi bo'ylab bug' pufakchalari hosil bo'lib chiqishi; normal bosimda suv 100 °C, spirt 78 °C da qaynaydi; bosim oshsa qaynash temperaturasi ko'tariladi",
+        "Baland tog'da bosim past bo'lgani uchun suv 120 °C da qaynaydi",
+        "Qaynayotgan suvning temperaturasi to'xtovsiz oshib boradi",
+        "Bug' qozonida bosim 16·10^5 Pa bo'lganda suv 100 °C da qaynab ketadi"
+      ],
+      "answer": 0,
+      "explain": "Qaynash suyuqlikning butun hajmi bo'ylab bug' hosil bo'lishi bo'lib, tashqi bosim pasayganda (tog'da) qaynash temperaturasi pasayadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Suyuqlikning nafaqat sirtidan, balki butun hajmi bo'ylab bug' pufakchalari hosil bo'lib chiqishi; normal bosimda suv 100 °C, spirt 78 °C da qaynaydi; bosim oshsa qaynash temperaturasi ko'tariladi»?",
+      "options": [
+        "Sovish jarayoni",
+        "Butun hajmda bug'lanish",
+        "Faqat sirtdan bug'lanish",
+        "Qotish jarayoni"
+      ],
+      "answer": 1,
+      "explain": "Qaynash suyuqlikning butun hajmi bo'ylab bug' hosil bo'lishi bo'lib, tashqi bosim pasayganda (tog'da) qaynash temperaturasi pasayadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "Qaynash suyuqlikning butun hajmi bo'ylab bug' hosil bo'lishi bo'lib, tashqi bosim pasayganda (tog'da) qaynash temperaturasi pasayadi.",
+      "answer": true,
+      "explain": "Qaynash suyuqlikning butun hajmi bo'ylab bug' hosil bo'lishi bo'lib, tashqi bosim pasayganda (tog'da) qaynash temperaturasi pasayadi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "5 km balandlikdagi tog' cho'qqisida bosim kamaygani uchun suv 120 °C da qaynaydi.",
+      "answer": false,
+      "explain": "Noto'g'ri: 5 km balandlikda atmosfera bosimi kichik bo'lgani uchun suv 84 °C dayoq qaynaydi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Suyuqlikning nafaqat sirtidan, balki butun hajmi bo'ylab bug' pufakchalari hosil bo'lib chiqishi; normal bosimda suv 100 °C, spirt 78 °C da qaynaydi; bosim oshsa qaynash temperaturasi ko'tariladi — bu ____.",
+      "answer": "Butun hajmda bug'lanish",
+      "explain": "Qaynash suyuqlikning butun hajmi bo'ylab bug' hosil bo'lishi bo'lib, tashqi bosim pasayganda (tog'da) qaynash temperaturasi pasayadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Absolyut va nisbiy namlik» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Absolyut namlik faqat foizlarda o'lchanadi",
+        "Nisbiy namlik formulasi φ = (ρ_0 / ρ)·100%",
+        "Havo namligi psixrometrda 50 % dan past bo'lsa, havo haddan tashqari nam deyiladi",
+        "Absolyut namlik ρ = m/V — 1 m^3 havodagi suv bug'ining massasi (g/m^3); nisbiy namlik φ = (ρ/ρ_0)·100% = (p/p_0)·100%"
+      ],
+      "answer": 3,
+      "explain": "Absolyut namlik 1 m^3 havodagi suv bug'i massasi (g/m^3), nisbiy namlik esa φ = (ρ/ρ_0)·100% dir.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Absolyut namlik ρ = m/V — 1 m^3 havodagi suv bug'ining massasi (g/m^3); nisbiy namlik φ = (ρ/ρ_0)·100% = (p/p_0)·100%»?",
+      "options": [
+        "φ = m / V",
+        "φ = (ρ_0 / ρ)·100%",
+        "φ = (ρ / ρ_0)·100%",
+        "ρ = φ · V"
+      ],
+      "answer": 2,
+      "explain": "Absolyut namlik 1 m^3 havodagi suv bug'i massasi (g/m^3), nisbiy namlik esa φ = (ρ/ρ_0)·100% dir.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "Absolyut namlik 1 m^3 havodagi suv bug'i massasi (g/m^3), nisbiy namlik esa φ = (ρ/ρ_0)·100% dir.",
+      "answer": true,
+      "explain": "Absolyut namlik 1 m^3 havodagi suv bug'i massasi (g/m^3), nisbiy namlik esa φ = (ρ/ρ_0)·100% dir.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Nisbiy namlik φ 50 % dan kichik bo'lsa, havo nam deb baholanadi.",
+      "answer": false,
+      "explain": "Noto'g'ri: φ < 50 % bo'lganda havo quruq, 50–80 % me'yorida, > 80 % bo'lganda nam hisoblanadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Absolyut namlik ρ = m/V — 1 m^3 havodagi suv bug'ining massasi (g/m^3); nisbiy namlik φ = (ρ/ρ_0)·100% = (p/p_0)·100% — bu ____.",
+      "answer": "φ = (ρ / ρ_0)·100%",
+      "explain": "Absolyut namlik 1 m^3 havodagi suv bug'i massasi (g/m^3), nisbiy namlik esa φ = (ρ/ρ_0)·100% dir.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Psixrometr va shudring nuqtasi» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Shudring nuqtasida havodagi barcha suv bug'i muzlaydi",
+        "Ho'l termometr doimo quruq termometrdan yuqori haroratni ko'rsatadi",
+        "Avgust psixrometri (grekcha psixros — sovuq) quruq va ho'l termometrlar ko'rsatkichi farqi Δt asosida nisbiy namlikni aniqlaydi; shudring nuqtasi t_sh — bug' to'yinadigan temperatura",
+        "Agar ikkala termometr ko'rsatkichi teng bo'lsa, nisbiy namlik 0 % ga teng"
+      ],
+      "answer": 2,
+      "explain": "Psixrometr quruq va ho'l termometrlar ko'rsatkichlari farqidan nisbiy namlikni, gigrometr esa shudring nuqtasini aniqlashga yordam beradi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Avgust psixrometri (grekcha psixros — sovuq) quruq va ho'l termometrlar ko'rsatkichi farqi Δt asosida nisbiy namlikni aniqlaydi; shudring nuqtasi t_sh — bug' to'yinadigan temperatura»?",
+      "options": [
+        "Dinamometr va prizma",
+        "Quruq va ho'l termometr",
+        "Manometr va linza",
+        "Kalorimetr va shisha"
+      ],
+      "answer": 1,
+      "explain": "Psixrometr quruq va ho'l termometrlar ko'rsatkichlari farqidan nisbiy namlikni, gigrometr esa shudring nuqtasini aniqlashga yordam beradi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "Psixrometr quruq va ho'l termometrlar ko'rsatkichlari farqidan nisbiy namlikni, gigrometr esa shudring nuqtasini aniqlashga yordam beradi.",
+      "answer": true,
+      "explain": "Psixrometr quruq va ho'l termometrlar ko'rsatkichlari farqidan nisbiy namlikni, gigrometr esa shudring nuqtasini aniqlashga yordam beradi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Havo mutlaqo quruq bo'lganda psixrometrning ho'l va quruq termometrlari bir xil temperaturani ko'rsatadi.",
+      "answer": false,
+      "explain": "Noto'g'ri: ikkala termometr bir xil ko'rsatsa, bug'lanish to'xtagan — ya'ni nisbiy namlik 100 % bo'ladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Avgust psixrometri (grekcha psixros — sovuq) quruq va ho'l termometrlar ko'rsatkichi farqi Δt asosida nisbiy namlikni aniqlaydi; shudring nuqtasi t_sh — bug' to'yinadigan temperatura — bu ____.",
+      "answer": "Quruq va ho'l termometr",
+      "explain": "Psixrometr quruq va ho'l termometrlar ko'rsatkichlari farqidan nisbiy namlikni, gigrometr esa shudring nuqtasini aniqlashga yordam beradi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Tabiatdagi namlik hodisalari va ob-havo» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Bulut va tuman (mayda tomchilar), shudring (yerga yaqin kondensatsiya), qirov (< 0 °C da muz kristallari), yomg'ir, qor, do'l; ob-havoning uch asosiy elementi: T, namlik va bosim",
+        "Ob-havoni faqat havo harorati belgilaydi",
+        "Yer sirtining faqat 1/10 qismi suv bilan qoplangan",
+        "Shudring faqat 0 °C dan pastda muz kristallari ko'rinishida tushadi"
+      ],
+      "answer": 0,
+      "explain": "Ob-havoni belgilovchi uch asosiy omil — havo temperaturasi, namlik va atmosfera bosimi; qirov 0 °C dan pastda hosil bo'ladi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Bulut va tuman (mayda tomchilar), shudring (yerga yaqin kondensatsiya), qirov (< 0 °C da muz kristallari), yomg'ir, qor, do'l; ob-havoning uch asosiy elementi: T, namlik va bosim»?",
+      "options": [
+        "Tok va kuchlanish",
+        "Zichlik va massa",
+        "Faqat shamol va yorug'lik",
+        "T, namlik va bosim"
+      ],
+      "answer": 3,
+      "explain": "Ob-havoni belgilovchi uch asosiy omil — havo temperaturasi, namlik va atmosfera bosimi; qirov 0 °C dan pastda hosil bo'ladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Ob-havoni belgilovchi uch asosiy omil — havo temperaturasi, namlik va atmosfera bosimi; qirov 0 °C dan pastda hosil bo'ladi.",
+      "answer": true,
+      "explain": "Ob-havoni belgilovchi uch asosiy omil — havo temperaturasi, namlik va atmosfera bosimi; qirov 0 °C dan pastda hosil bo'ladi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Yer yuzasining atigi chorak qismi suv bilan qoplangan.",
+      "answer": false,
+      "explain": "Noto'g'ri: 42-§ ga ko'ra Yer sirtining taxminan 2/3 qismi suv bilan qoplangan.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Bulut va tuman (mayda tomchilar), shudring (yerga yaqin kondensatsiya), qirov (< 0 °C da muz kristallari), yomg'ir, qor, do'l; ob-havoning uch asosiy elementi: T, namlik va bosim — bu ____.",
+      "answer": "T, namlik va bosim",
+      "explain": "Ob-havoni belgilovchi uch asosiy omil — havo temperaturasi, namlik va atmosfera bosimi; qirov 0 °C dan pastda hosil bo'ladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Sublimatsiya (qattiq jismning bug'lanishi)» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Naftalin faqat qaynagandagina hid tarqatadi",
+        "Qattiq jismlar hech qachon bug'lanmaydi",
+        "Qishda sovuqda osilgan ho'l kir muzlagandan keyin qurimaydi",
+        "Qattiq jismlarning (muz, naftalin, kamfora) suyuq holatga o'tmasdan to'g'ridan-to'g'ri bug'ga aylanish jarayoni ham bug'lanish (sublimatsiya) dir"
+      ],
+      "answer": 3,
+      "explain": "Muz, naftalin va quruq muz kabi qattiq jismlar ham to'g'ridan-to'g'ri bug'lana oladi (qishda ho'l kir quriydi).",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Qattiq jismlarning (muz, naftalin, kamfora) suyuq holatga o'tmasdan to'g'ridan-to'g'ri bug'ga aylanish jarayoni ham bug'lanish (sublimatsiya) dir»?",
+      "options": [
+        "Suyuq -> qattiq",
+        "Qattiq -> gaz",
+        "Faqat 100 °C da",
+        "Gaz -> suyuq"
+      ],
+      "answer": 1,
+      "explain": "Muz, naftalin va quruq muz kabi qattiq jismlar ham to'g'ridan-to'g'ri bug'lana oladi (qishda ho'l kir quriydi).",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "Muz, naftalin va quruq muz kabi qattiq jismlar ham to'g'ridan-to'g'ri bug'lana oladi (qishda ho'l kir quriydi).",
+      "answer": true,
+      "explain": "Muz, naftalin va quruq muz kabi qattiq jismlar ham to'g'ridan-to'g'ri bug'lana oladi (qishda ho'l kir quriydi).",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "0 °C dan past sovuqda ho'l kir muzlab qolsa, umuman qurishi mumkin emas.",
+      "answer": false,
+      "explain": "Noto'g'ri: muz ham sirtidan bug'langani (sublimatsiya) uchun sovuq havoda kir quriydi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Qattiq jismlarning (muz, naftalin, kamfora) suyuq holatga o'tmasdan to'g'ridan-to'g'ri bug'ga aylanish jarayoni ham bug'lanish (sublimatsiya) dir — bu ____.",
+      "answer": "Qattiq -> gaz",
+      "explain": "Muz, naftalin va quruq muz kabi qattiq jismlar ham to'g'ridan-to'g'ri bug'lana oladi (qishda ho'l kir quriydi).",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Qaynash davomida temperatura doimiyligi» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Bug'ning temperaturasi qaynayotgan suvnikidan 2 marta yuqori",
+        "Qaynayotgan suvga issiqlik berilganda ham qaynash to'xtaydi",
+        "Suyuqlik qaynab turgan paytda tashqaridan berilayotgan issiqlik temperaturani oshirishga emas, bug' hosil qilish va bug' pufakchalari ishiga sarflanadi — temperatura o'zgarmaydi",
+        "Olov kuchaytirilsa qaynayotgan suv harorati 150 °C ga chiqadi"
+      ],
+      "answer": 2,
+      "explain": "Normal bosimda suv qaynashni boshlagach (100 °C), to'liq bug'lanib ketgunicha uning temperaturasi o'zgarmaydi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Suyuqlik qaynab turgan paytda tashqaridan berilayotgan issiqlik temperaturani oshirishga emas, bug' hosil qilish va bug' pufakchalari ishiga sarflanadi — temperatura o'zgarmaydi»?",
+      "options": [
+        "Qaynashda T o'zgarmas",
+        "Olov T ni 200 °C qiladi",
+        "T pasayadi",
+        "T uzluksiz ortadi"
+      ],
+      "answer": 0,
+      "explain": "Normal bosimda suv qaynashni boshlagach (100 °C), to'liq bug'lanib ketgunicha uning temperaturasi o'zgarmaydi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Normal bosimda suv qaynashni boshlagach (100 °C), to'liq bug'lanib ketgunicha uning temperaturasi o'zgarmaydi.",
+      "answer": true,
+      "explain": "Normal bosimda suv qaynashni boshlagach (100 °C), to'liq bug'lanib ketgunicha uning temperaturasi o'zgarmaydi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Ochiq idishda qaynayotgan suv tagidagi olovni kuchaytirsak, suv temperaturasi 120 °C ga ko'tariladi.",
+      "answer": false,
+      "explain": "Noto'g'ri: olovni kuchaytirish faqat bug'lanish tezligini oshiradi, qaynash temperaturasi esa bosim o'zgarmasa 100 °C da qoladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Suyuqlik qaynab turgan paytda tashqaridan berilayotgan issiqlik temperaturani oshirishga emas, bug' hosil qilish va bug' pufakchalari ishiga sarflanadi — temperatura o'zgarmaydi — bu ____.",
+      "answer": "Qaynashda T o'zgarmas",
+      "explain": "Normal bosimda suv qaynashni boshlagach (100 °C), to'liq bug'lanib ketgunicha uning temperaturasi o'zgarmaydi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Inson va hayvonlarda bug'lanishning ahamiyati» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Nam havo 100 % bo'lganda ter tezroq bug'lanib salqinlik beradi",
+        "Itlar tanasi bilan ko'p terlab soviydi",
+        "Inson terisidan ter bug'lanishi tanadan ortiqcha issiqlikni olib ketib tana haroratini 36,6 °C atrofida saqlaydi; quruq havoda issiqqa chidash osonroq",
+        "Bug'lanish inson tanasini isitishga xizmat qiladi"
+      ],
+      "answer": 2,
+      "explain": "Ter bug'lanishi organizmni haddan tashqari qizib ketishdan saqlaydi; havo namligi yuqori bo'lsa bug'lanish sekinlashib dimiqish seziladi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Inson terisidan ter bug'lanishi tanadan ortiqcha issiqlikni olib ketib tana haroratini 36,6 °C atrofida saqlaydi; quruq havoda issiqqa chidash osonroq»?",
+      "options": [
+        "Ter bug'lanib sovitadi",
+        "Nam havoda tez quriydi",
+        "Ter qaynaydi",
+        "Tanani isitadi"
+      ],
+      "answer": 0,
+      "explain": "Ter bug'lanishi organizmni haddan tashqari qizib ketishdan saqlaydi; havo namligi yuqori bo'lsa bug'lanish sekinlashib dimiqish seziladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Ter bug'lanishi organizmni haddan tashqari qizib ketishdan saqlaydi; havo namligi yuqori bo'lsa bug'lanish sekinlashib dimiqish seziladi.",
+      "answer": true,
+      "explain": "Ter bug'lanishi organizmni haddan tashqari qizib ketishdan saqlaydi; havo namligi yuqori bo'lsa bug'lanish sekinlashib dimiqish seziladi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Nisbiy namlik 95 % bo'lgan issiq kun quruq issiq kunga qaraganda osonroq kechadi.",
+      "answer": false,
+      "explain": "Noto'g'ri: yuqori namlikda ter bug'lanishi qiyinlashib tana sovimaydi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Inson terisidan ter bug'lanishi tanadan ortiqcha issiqlikni olib ketib tana haroratini 36,6 °C atrofida saqlaydi; quruq havoda issiqqa chidash osonroq — bu ____.",
+      "answer": "Ter bug'lanib sovitadi",
+      "explain": "Ter bug'lanishi organizmni haddan tashqari qizib ketishdan saqlaydi; havo namligi yuqori bo'lsa bug'lanish sekinlashib dimiqish seziladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Qaynayotgan bug'ning kuyishi nega xavfliroq» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Bug'ning massasi suvnikidan 10 marta kattaroq",
+        "100 °C li qaynoq suv doimo 100 °C li bug'dan ko'p issiqlik beradi",
+        "Kondensatsiyada bug' teridan issiqlik yutib oladi",
+        "100 °C li suv bug'i teriga tekkanda avval kondensatsiyalanib r·m (2,3 MJ/kg) juda katta issiqlik ajratadi, keyin esa 100 °C suv kabi soviydi"
+      ],
+      "answer": 3,
+      "explain": "100 °C li suv bug'i bir xil massali 100 °C li suvdan kuchliroq kuydiradi, chunki kondensatsiyada qo'shimcha r·m issiqlik chiqaradi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «100 °C li suv bug'i teriga tekkanda avval kondensatsiyalanib r·m (2,3 MJ/kg) juda katta issiqlik ajratadi, keyin esa 100 °C suv kabi soviydi»?",
+      "options": [
+        "Suvda r nolga teng",
+        "Kondensatsiya issiqligi qo'shiladi",
+        "Bug' issiqroq (300 °C)",
+        "Kondensatsiya sovitadi"
+      ],
+      "answer": 1,
+      "explain": "100 °C li suv bug'i bir xil massali 100 °C li suvdan kuchliroq kuydiradi, chunki kondensatsiyada qo'shimcha r·m issiqlik chiqaradi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "100 °C li suv bug'i bir xil massali 100 °C li suvdan kuchliroq kuydiradi, chunki kondensatsiyada qo'shimcha r·m issiqlik chiqaradi.",
+      "answer": true,
+      "explain": "100 °C li suv bug'i bir xil massali 100 °C li suvdan kuchliroq kuydiradi, chunki kondensatsiyada qo'shimcha r·m issiqlik chiqaradi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "100 °C li suv bug'i va 100 °C li qaynoq suv bir xil massada teng issiqlik ajratadi.",
+      "answer": false,
+      "explain": "Noto'g'ri: bug' kondensatsiyalanayotganda har 1 gramm uchun 2300 J qo'shimcha issiqlik ajratadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: 100 °C li suv bug'i teriga tekkanda avval kondensatsiyalanib r·m (2,3 MJ/kg) juda katta issiqlik ajratadi, keyin esa 100 °C suv kabi soviydi — bu ____.",
+      "answer": "Kondensatsiya issiqligi qo'shiladi",
+      "explain": "100 °C li suv bug'i bir xil massali 100 °C li suvdan kuchliroq kuydiradi, chunki kondensatsiyada qo'shimcha r·m issiqlik chiqaradi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Bug'lanish hodisasi» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Bug'lanish vaqtida katta energiyali molekulalar uchib chiqqani sababli suyuqlik soviydi.",
+        "Bug'lanish tezligi temperatura, ochiq sirt yuzasi, shamol va suyuqlik turiga bog'liq.",
+        "Suv 20 °C xona haroratida umuman bug'lanmaydi, faqat 100 °C da bug'lanadi.",
+        "O'zgarmas temperaturada suyuqlikni bug'lantirish issiqligi Q_b = r·m bo'lib, suv uchun r = 2,3·10^6 J/kg."
+      ],
+      "answer": 2,
+      "explain": "Noto'g'ri: suyuqlik sirtidan bug'lanish istalgan temperaturada sodir bo'ladi (100 °C — qaynash nuqtasi).",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Bug'lanish hodisasi» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Likopchadagi suv bilan shishadagi suv bir xil tezlikda bug'lanadi.",
+        "Bug'lanish suyuqlik sirtidan tez molekulalarning uchib chiqishi bo'lib, istalgan temperaturada sodir bo'ladi.",
+        "Suv 20 °C xona haroratida umuman bug'lanmaydi, faqat 100 °C da bug'lanadi.",
+        "Suyuqlik bug'lanayotganda qolgan molekulalarning o'rtacha kinetik energiyasi ortib boradi."
+      ],
+      "answer": 1,
+      "explain": "Bug'lanish suyuqlik sirtidan tez molekulalarning uchib chiqishi bo'lib, istalgan temperaturada sodir bo'ladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Darslik jumlasini to'ldiring: Bug'lanish suyuqlik sirtidan tez molekulalarning uchib chiqishi bo'lib, ____ sodir bo'ladi.",
+      "answer": "Istalgan temperaturada",
+      "explain": "Bug'lanish suyuqlik sirtidan tez molekulalarning uchib chiqishi bo'lib, istalgan temperaturada sodir bo'ladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Bug'lanishda suyuqlikning sovishi» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Bug'lanish tezligi temperatura, ochiq sirt yuzasi, shamol va suyuqlik turiga bog'liq.",
+        "Kondensatsiya bug'ning suyuqlikka aylanishi bo'lib, bunda r·m miqdorida issiqlik ajralib chiqadi.",
+        "O'zgarmas temperaturada suyuqlikni bug'lantirish issiqligi Q_b = r·m bo'lib, suv uchun r = 2,3·10^6 J/kg.",
+        "Suyuqlik bug'lanayotganda qolgan molekulalarning o'rtacha kinetik energiyasi ortib boradi."
+      ],
+      "answer": 3,
+      "explain": "Noto'g'ri: eng tez molekulalar ketgani uchun qolganlarining o'rtacha energiyasi kamayadi va suyuqlik soviydi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Bug'lanishda suyuqlikning sovishi» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Bug'lanish vaqtida katta energiyali molekulalar uchib chiqqani sababli suyuqlik soviydi.",
+        "Likopchadagi suv bilan shishadagi suv bir xil tezlikda bug'lanadi.",
+        "Suvning solishtirma bug'lanish issiqligi 2,3·10^3 J/kg ga teng.",
+        "Suyuqlik bug'lanayotganda qolgan molekulalarning o'rtacha kinetik energiyasi ortib boradi."
+      ],
+      "answer": 0,
+      "explain": "Bug'lanish vaqtida katta energiyali molekulalar uchib chiqqani sababli suyuqlik soviydi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Darslik jumlasini to'ldiring: Bug'lanish vaqtida katta energiyali molekulalar uchib chiqqani sababli ____.",
+      "answer": "Suyuqlik soviydi",
+      "explain": "Bug'lanish vaqtida katta energiyali molekulalar uchib chiqqani sababli suyuqlik soviydi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Bug'lanish tezligiga ta'sir etuvchi omillar» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "To'yingan bug' o'z suyuqligi bilan dinamik muvozanatda bo'lib, o'zgarmas temperaturada bosimi hajmga bog'liq emas.",
+        "O'zgarmas temperaturada suyuqlikni bug'lantirish issiqligi Q_b = r·m bo'lib, suv uchun r = 2,3·10^6 J/kg.",
+        "Kondensatsiya bug'ning suyuqlikka aylanishi bo'lib, bunda r·m miqdorida issiqlik ajralib chiqadi.",
+        "Likopchadagi suv bilan shishadagi suv bir xil tezlikda bug'lanadi."
+      ],
+      "answer": 3,
+      "explain": "Noto'g'ri: likopchaning erkin sirt yuzasi katta bo'lgani uchun undagi suv ancha tez bug'lanadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Bug'lanish tezligiga ta'sir etuvchi omillar» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Suvning solishtirma bug'lanish issiqligi 2,3·10^3 J/kg ga teng.",
+        "Bug'lanish tezligi temperatura, ochiq sirt yuzasi, shamol va suyuqlik turiga bog'liq.",
+        "Suv bug'i kondensatsiyalanganda atrof-muhitdan issiqlik yutadi va havoni sovitadi.",
+        "Likopchadagi suv bilan shishadagi suv bir xil tezlikda bug'lanadi."
+      ],
+      "answer": 1,
+      "explain": "Bug'lanish tezligi temperatura, ochiq sirt yuzasi, shamol va suyuqlik turiga bog'liq.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Solishtirma bug'lanish issiqligi (r)» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Kondensatsiya bug'ning suyuqlikka aylanishi bo'lib, bunda r·m miqdorida issiqlik ajralib chiqadi.",
+        "To'yingan bug' o'z suyuqligi bilan dinamik muvozanatda bo'lib, o'zgarmas temperaturada bosimi hajmga bog'liq emas.",
+        "Suvning solishtirma bug'lanish issiqligi 2,3·10^3 J/kg ga teng.",
+        "Qaynash suyuqlikning butun hajmi bo'ylab bug' hosil bo'lishi bo'lib, tashqi bosim pasayganda (tog'da) qaynash temperaturasi pasayadi."
+      ],
+      "answer": 2,
+      "explain": "Noto'g'ri: suv uchun r = 2,3·10^6 J/kg = 2300 kJ/kg.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Solishtirma bug'lanish issiqligi (r)» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "O'zgarmas temperaturada suyuqlikni bug'lantirish issiqligi Q_b = r·m bo'lib, suv uchun r = 2,3·10^6 J/kg.",
+        "Suv bug'i kondensatsiyalanganda atrof-muhitdan issiqlik yutadi va havoni sovitadi.",
+        "To'yingan bug' porshen ostida izotermik siqilsa, uning bosimi ikki barobar ortadi.",
+        "Suvning solishtirma bug'lanish issiqligi 2,3·10^3 J/kg ga teng."
+      ],
+      "answer": 0,
+      "explain": "O'zgarmas temperaturada suyuqlikni bug'lantirish issiqligi Q_b = r·m bo'lib, suv uchun r = 2,3·10^6 J/kg.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Kondensatsiya hodisasi» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Absolyut namlik 1 m^3 havodagi suv bug'i massasi (g/m^3), nisbiy namlik esa φ = (ρ/ρ_0)·100% dir.",
+        "Qaynash suyuqlikning butun hajmi bo'ylab bug' hosil bo'lishi bo'lib, tashqi bosim pasayganda (tog'da) qaynash temperaturasi pasayadi.",
+        "Suv bug'i kondensatsiyalanganda atrof-muhitdan issiqlik yutadi va havoni sovitadi.",
+        "To'yingan bug' o'z suyuqligi bilan dinamik muvozanatda bo'lib, o'zgarmas temperaturada bosimi hajmga bog'liq emas."
+      ],
+      "answer": 2,
+      "explain": "Noto'g'ri: kondensatsiyada molekulalar yaqinlashib, Q = rm issiqlik ajraladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Kondensatsiya hodisasi» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Suv bug'i kondensatsiyalanganda atrof-muhitdan issiqlik yutadi va havoni sovitadi.",
+        "Kondensatsiya bug'ning suyuqlikka aylanishi bo'lib, bunda r·m miqdorida issiqlik ajralib chiqadi.",
+        "5 km balandlikdagi tog' cho'qqisida bosim kamaygani uchun suv 120 °C da qaynaydi.",
+        "To'yingan bug' porshen ostida izotermik siqilsa, uning bosimi ikki barobar ortadi."
+      ],
+      "answer": 1,
+      "explain": "Kondensatsiya bug'ning suyuqlikka aylanishi bo'lib, bunda r·m miqdorida issiqlik ajralib chiqadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«To'yingan va to'yinmagan bug'» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "To'yingan bug' porshen ostida izotermik siqilsa, uning bosimi ikki barobar ortadi.",
+        "Psixrometr quruq va ho'l termometrlar ko'rsatkichlari farqidan nisbiy namlikni, gigrometr esa shudring nuqtasini aniqlashga yordam beradi.",
+        "Absolyut namlik 1 m^3 havodagi suv bug'i massasi (g/m^3), nisbiy namlik esa φ = (ρ/ρ_0)·100% dir.",
+        "Qaynash suyuqlikning butun hajmi bo'ylab bug' hosil bo'lishi bo'lib, tashqi bosim pasayganda (tog'da) qaynash temperaturasi pasayadi."
+      ],
+      "answer": 0,
+      "explain": "Noto'g'ri: to'yingan bug' siqilsa, bir qismi kondensatsiyalanib suyuqlikka aylanadi va bosim p = nkT o'zgarmay qoladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«To'yingan va to'yinmagan bug'» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "To'yingan bug' porshen ostida izotermik siqilsa, uning bosimi ikki barobar ortadi.",
+        "Nisbiy namlik φ 50 % dan kichik bo'lsa, havo nam deb baholanadi.",
+        "5 km balandlikdagi tog' cho'qqisida bosim kamaygani uchun suv 120 °C da qaynaydi.",
+        "To'yingan bug' o'z suyuqligi bilan dinamik muvozanatda bo'lib, o'zgarmas temperaturada bosimi hajmga bog'liq emas."
+      ],
+      "answer": 3,
+      "explain": "To'yingan bug' o'z suyuqligi bilan dinamik muvozanatda bo'lib, o'zgarmas temperaturada bosimi hajmga bog'liq emas.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Qaynash hodisasi va bosim ta'siri» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Psixrometr quruq va ho'l termometrlar ko'rsatkichlari farqidan nisbiy namlikni, gigrometr esa shudring nuqtasini aniqlashga yordam beradi.",
+        "Ob-havoni belgilovchi uch asosiy omil — havo temperaturasi, namlik va atmosfera bosimi; qirov 0 °C dan pastda hosil bo'ladi.",
+        "Absolyut namlik 1 m^3 havodagi suv bug'i massasi (g/m^3), nisbiy namlik esa φ = (ρ/ρ_0)·100% dir.",
+        "5 km balandlikdagi tog' cho'qqisida bosim kamaygani uchun suv 120 °C da qaynaydi."
+      ],
+      "answer": 3,
+      "explain": "Noto'g'ri: 5 km balandlikda atmosfera bosimi kichik bo'lgani uchun suv 84 °C dayoq qaynaydi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Qaynash hodisasi va bosim ta'siri» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Qaynash suyuqlikning butun hajmi bo'ylab bug' hosil bo'lishi bo'lib, tashqi bosim pasayganda (tog'da) qaynash temperaturasi pasayadi.",
+        "5 km balandlikdagi tog' cho'qqisida bosim kamaygani uchun suv 120 °C da qaynaydi.",
+        "Havo mutlaqo quruq bo'lganda psixrometrning ho'l va quruq termometrlari bir xil temperaturani ko'rsatadi.",
+        "Nisbiy namlik φ 50 % dan kichik bo'lsa, havo nam deb baholanadi."
+      ],
+      "answer": 0,
+      "explain": "Qaynash suyuqlikning butun hajmi bo'ylab bug' hosil bo'lishi bo'lib, tashqi bosim pasayganda (tog'da) qaynash temperaturasi pasayadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Absolyut va nisbiy namlik» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Ob-havoni belgilovchi uch asosiy omil — havo temperaturasi, namlik va atmosfera bosimi; qirov 0 °C dan pastda hosil bo'ladi.",
+        "Nisbiy namlik φ 50 % dan kichik bo'lsa, havo nam deb baholanadi.",
+        "Muz, naftalin va quruq muz kabi qattiq jismlar ham to'g'ridan-to'g'ri bug'lana oladi (qishda ho'l kir quriydi).",
+        "Psixrometr quruq va ho'l termometrlar ko'rsatkichlari farqidan nisbiy namlikni, gigrometr esa shudring nuqtasini aniqlashga yordam beradi."
+      ],
+      "answer": 1,
+      "explain": "Noto'g'ri: φ < 50 % bo'lganda havo quruq, 50–80 % me'yorida, > 80 % bo'lganda nam hisoblanadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Absolyut va nisbiy namlik» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Yer yuzasining atigi chorak qismi suv bilan qoplangan.",
+        "Havo mutlaqo quruq bo'lganda psixrometrning ho'l va quruq termometrlari bir xil temperaturani ko'rsatadi.",
+        "Absolyut namlik 1 m^3 havodagi suv bug'i massasi (g/m^3), nisbiy namlik esa φ = (ρ/ρ_0)·100% dir.",
+        "Nisbiy namlik φ 50 % dan kichik bo'lsa, havo nam deb baholanadi."
+      ],
+      "answer": 2,
+      "explain": "Absolyut namlik 1 m^3 havodagi suv bug'i massasi (g/m^3), nisbiy namlik esa φ = (ρ/ρ_0)·100% dir.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Psixrometr va shudring nuqtasi» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Havo mutlaqo quruq bo'lganda psixrometrning ho'l va quruq termometrlari bir xil temperaturani ko'rsatadi.",
+        "Normal bosimda suv qaynashni boshlagach (100 °C), to'liq bug'lanib ketgunicha uning temperaturasi o'zgarmaydi.",
+        "Ob-havoni belgilovchi uch asosiy omil — havo temperaturasi, namlik va atmosfera bosimi; qirov 0 °C dan pastda hosil bo'ladi.",
+        "Muz, naftalin va quruq muz kabi qattiq jismlar ham to'g'ridan-to'g'ri bug'lana oladi (qishda ho'l kir quriydi)."
+      ],
+      "answer": 0,
+      "explain": "Noto'g'ri: ikkala termometr bir xil ko'rsatsa, bug'lanish to'xtagan — ya'ni nisbiy namlik 100 % bo'ladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Psixrometr va shudring nuqtasi» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Havo mutlaqo quruq bo'lganda psixrometrning ho'l va quruq termometrlari bir xil temperaturani ko'rsatadi.",
+        "Psixrometr quruq va ho'l termometrlar ko'rsatkichlari farqidan nisbiy namlikni, gigrometr esa shudring nuqtasini aniqlashga yordam beradi.",
+        "Yer yuzasining atigi chorak qismi suv bilan qoplangan.",
+        "0 °C dan past sovuqda ho'l kir muzlab qolsa, umuman qurishi mumkin emas."
+      ],
+      "answer": 1,
+      "explain": "Psixrometr quruq va ho'l termometrlar ko'rsatkichlari farqidan nisbiy namlikni, gigrometr esa shudring nuqtasini aniqlashga yordam beradi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Tabiatdagi namlik hodisalari va ob-havo» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Ter bug'lanishi organizmni haddan tashqari qizib ketishdan saqlaydi; havo namligi yuqori bo'lsa bug'lanish sekinlashib dimiqish seziladi.",
+        "Muz, naftalin va quruq muz kabi qattiq jismlar ham to'g'ridan-to'g'ri bug'lana oladi (qishda ho'l kir quriydi).",
+        "Normal bosimda suv qaynashni boshlagach (100 °C), to'liq bug'lanib ketgunicha uning temperaturasi o'zgarmaydi.",
+        "Yer yuzasining atigi chorak qismi suv bilan qoplangan."
+      ],
+      "answer": 3,
+      "explain": "Noto'g'ri: 42-§ ga ko'ra Yer sirtining taxminan 2/3 qismi suv bilan qoplangan.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Tabiatdagi namlik hodisalari va ob-havo» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Yer yuzasining atigi chorak qismi suv bilan qoplangan.",
+        "0 °C dan past sovuqda ho'l kir muzlab qolsa, umuman qurishi mumkin emas.",
+        "Ob-havoni belgilovchi uch asosiy omil — havo temperaturasi, namlik va atmosfera bosimi; qirov 0 °C dan pastda hosil bo'ladi.",
+        "Ochiq idishda qaynayotgan suv tagidagi olovni kuchaytirsak, suv temperaturasi 120 °C ga ko'tariladi."
+      ],
+      "answer": 2,
+      "explain": "Ob-havoni belgilovchi uch asosiy omil — havo temperaturasi, namlik va atmosfera bosimi; qirov 0 °C dan pastda hosil bo'ladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Sublimatsiya (qattiq jismning bug'lanishi)» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Normal bosimda suv qaynashni boshlagach (100 °C), to'liq bug'lanib ketgunicha uning temperaturasi o'zgarmaydi.",
+        "0 °C dan past sovuqda ho'l kir muzlab qolsa, umuman qurishi mumkin emas.",
+        "100 °C li suv bug'i bir xil massali 100 °C li suvdan kuchliroq kuydiradi, chunki kondensatsiyada qo'shimcha r·m issiqlik chiqaradi.",
+        "Ter bug'lanishi organizmni haddan tashqari qizib ketishdan saqlaydi; havo namligi yuqori bo'lsa bug'lanish sekinlashib dimiqish seziladi."
+      ],
+      "answer": 1,
+      "explain": "Noto'g'ri: muz ham sirtidan bug'langani (sublimatsiya) uchun sovuq havoda kir quriydi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Sublimatsiya (qattiq jismning bug'lanishi)» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Nisbiy namlik 95 % bo'lgan issiq kun quruq issiq kunga qaraganda osonroq kechadi.",
+        "0 °C dan past sovuqda ho'l kir muzlab qolsa, umuman qurishi mumkin emas.",
+        "Muz, naftalin va quruq muz kabi qattiq jismlar ham to'g'ridan-to'g'ri bug'lana oladi (qishda ho'l kir quriydi).",
+        "Ochiq idishda qaynayotgan suv tagidagi olovni kuchaytirsak, suv temperaturasi 120 °C ga ko'tariladi."
+      ],
+      "answer": 2,
+      "explain": "Muz, naftalin va quruq muz kabi qattiq jismlar ham to'g'ridan-to'g'ri bug'lana oladi (qishda ho'l kir quriydi).",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Qaynash davomida temperatura doimiyligi» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Bug'lanish suyuqlik sirtidan tez molekulalarning uchib chiqishi bo'lib, istalgan temperaturada sodir bo'ladi.",
+        "100 °C li suv bug'i bir xil massali 100 °C li suvdan kuchliroq kuydiradi, chunki kondensatsiyada qo'shimcha r·m issiqlik chiqaradi.",
+        "Ter bug'lanishi organizmni haddan tashqari qizib ketishdan saqlaydi; havo namligi yuqori bo'lsa bug'lanish sekinlashib dimiqish seziladi.",
+        "Ochiq idishda qaynayotgan suv tagidagi olovni kuchaytirsak, suv temperaturasi 120 °C ga ko'tariladi."
+      ],
+      "answer": 3,
+      "explain": "Noto'g'ri: olovni kuchaytirish faqat bug'lanish tezligini oshiradi, qaynash temperaturasi esa bosim o'zgarmasa 100 °C da qoladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Qaynash davomida temperatura doimiyligi» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Normal bosimda suv qaynashni boshlagach (100 °C), to'liq bug'lanib ketgunicha uning temperaturasi o'zgarmaydi.",
+        "Nisbiy namlik 95 % bo'lgan issiq kun quruq issiq kunga qaraganda osonroq kechadi.",
+        "100 °C li suv bug'i va 100 °C li qaynoq suv bir xil massada teng issiqlik ajratadi.",
+        "Ochiq idishda qaynayotgan suv tagidagi olovni kuchaytirsak, suv temperaturasi 120 °C ga ko'tariladi."
+      ],
+      "answer": 0,
+      "explain": "Normal bosimda suv qaynashni boshlagach (100 °C), to'liq bug'lanib ketgunicha uning temperaturasi o'zgarmaydi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Inson va hayvonlarda bug'lanishning ahamiyati» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Bug'lanish vaqtida katta energiyali molekulalar uchib chiqqani sababli suyuqlik soviydi.",
+        "100 °C li suv bug'i bir xil massali 100 °C li suvdan kuchliroq kuydiradi, chunki kondensatsiyada qo'shimcha r·m issiqlik chiqaradi.",
+        "Nisbiy namlik 95 % bo'lgan issiq kun quruq issiq kunga qaraganda osonroq kechadi.",
+        "Bug'lanish suyuqlik sirtidan tez molekulalarning uchib chiqishi bo'lib, istalgan temperaturada sodir bo'ladi."
+      ],
+      "answer": 2,
+      "explain": "Noto'g'ri: yuqori namlikda ter bug'lanishi qiyinlashib tana sovimaydi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Inson va hayvonlarda bug'lanishning ahamiyati» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Suv 20 °C xona haroratida umuman bug'lanmaydi, faqat 100 °C da bug'lanadi.",
+        "100 °C li suv bug'i va 100 °C li qaynoq suv bir xil massada teng issiqlik ajratadi.",
+        "Nisbiy namlik 95 % bo'lgan issiq kun quruq issiq kunga qaraganda osonroq kechadi.",
+        "Ter bug'lanishi organizmni haddan tashqari qizib ketishdan saqlaydi; havo namligi yuqori bo'lsa bug'lanish sekinlashib dimiqish seziladi."
+      ],
+      "answer": 3,
+      "explain": "Ter bug'lanishi organizmni haddan tashqari qizib ketishdan saqlaydi; havo namligi yuqori bo'lsa bug'lanish sekinlashib dimiqish seziladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Qaynayotgan bug'ning kuyishi nega xavfliroq» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Bug'lanish tezligi temperatura, ochiq sirt yuzasi, shamol va suyuqlik turiga bog'liq.",
+        "100 °C li suv bug'i va 100 °C li qaynoq suv bir xil massada teng issiqlik ajratadi.",
+        "Bug'lanish suyuqlik sirtidan tez molekulalarning uchib chiqishi bo'lib, istalgan temperaturada sodir bo'ladi.",
+        "Bug'lanish vaqtida katta energiyali molekulalar uchib chiqqani sababli suyuqlik soviydi."
+      ],
+      "answer": 1,
+      "explain": "Noto'g'ri: bug' kondensatsiyalanayotganda har 1 gramm uchun 2300 J qo'shimcha issiqlik ajratadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Qaynayotgan bug'ning kuyishi nega xavfliroq» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "100 °C li suv bug'i bir xil massali 100 °C li suvdan kuchliroq kuydiradi, chunki kondensatsiyada qo'shimcha r·m issiqlik chiqaradi.",
+        "Suv 20 °C xona haroratida umuman bug'lanmaydi, faqat 100 °C da bug'lanadi.",
+        "Suyuqlik bug'lanayotganda qolgan molekulalarning o'rtacha kinetik energiyasi ortib boradi.",
+        "100 °C li suv bug'i va 100 °C li qaynoq suv bir xil massada teng issiqlik ajratadi."
+      ],
+      "answer": 0,
+      "explain": "100 °C li suv bug'i bir xil massali 100 °C li suvdan kuchliroq kuydiradi, chunki kondensatsiyada qo'shimcha r·m issiqlik chiqaradi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Darslik ma'lumotiga ko'ra, Suvning solishtirma bug'lanish issiqligi (r)ning 100 °C dagi jadval qiymati nechaga teng?",
+      "options": [
+        "46·10^6 J/kg",
+        "4200 J/kg",
+        "3,34·10^5 J/kg",
+        "2,3·10^6 J/kg"
+      ],
+      "answer": 3,
+      "explain": "Suvning solishtirma bug'lanish issiqligi r = 2,3·10^6 J/kg ga teng.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill",
+      "q": "Suvning solishtirma bug'lanish issiqligi (r) uchun 100 °C dagi jadval qiymati — ____.",
+      "answer": [
+        "2,3·10^6 J/kg",
+        "2300 kJ/kg"
+      ],
+      "explain": "Suvning solishtirma bug'lanish issiqligi r = 2,3·10^6 J/kg ga teng.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Suvning solishtirma bug'lanish issiqligi r = 2,3·10^6 J/kg ga teng.",
+      "answer": true,
+      "explain": "Suvning solishtirma bug'lanish issiqligi r = 2,3·10^6 J/kg ga teng.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "1 kg 100 °C li suvni bug'lantirish uchun atigi 334 kJ issiqlik yetarli.",
+      "answer": false,
+      "explain": "Noto'g'ri: 334 kJ/kg — muzning erish issiqligi; bug'lantirish uchun 2300 kJ/kg (2,3·10^6 J/kg) kerak.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Suvning solishtirma bug'lanish issiqligi (r)» ko'rsatkichiga oid NOTO'G'RI sonli ma'lumotni aniqlang:",
+      "options": [
+        "Bug'lanish tezligi temperatura, ochiq sirt yuzasi, shamol va suyuqlik turiga bog'liq.",
+        "Bug'lanish suyuqlik sirtidan tez molekulalarning uchib chiqishi bo'lib, istalgan temperaturada sodir bo'ladi.",
+        "1 kg 100 °C li suvni bug'lantirish uchun atigi 334 kJ issiqlik yetarli.",
+        "Bug'lanish vaqtida katta energiyali molekulalar uchib chiqqani sababli suyuqlik soviydi."
+      ],
+      "answer": 2,
+      "explain": "Noto'g'ri: 334 kJ/kg — muzning erish issiqligi; bug'lantirish uchun 2300 kJ/kg (2,3·10^6 J/kg) kerak.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslik ma'lumotiga ko'ra, Spirt va suvning normal qaynash temperaturalarining 100 kPa bosimda qaynash harorati nechaga teng?",
+      "options": [
+        "Spirt 100 °C, Suv 78 °C",
+        "Spirt 78 °C, Suv 100 °C",
+        "Spirt 120 °C, Suv 200 °C",
+        "Spirt 39 °C, Suv 84 °C"
+      ],
+      "answer": 1,
+      "explain": "Normal atmosfera bosimida etil spirti 78 °C da, suv esa 100 °C da qaynaydi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill",
+      "q": "Spirt va suvning normal qaynash temperaturalari uchun 100 kPa bosimda qaynash harorati — ____.",
+      "answer": [
+        "Spirt 78 °C, Suv 100 °C",
+        "78 °C, 100 °C"
+      ],
+      "explain": "Normal atmosfera bosimida etil spirti 78 °C da, suv esa 100 °C da qaynaydi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Normal atmosfera bosimida etil spirti 78 °C da, suv esa 100 °C da qaynaydi.",
+      "answer": true,
+      "explain": "Normal atmosfera bosimida etil spirti 78 °C da, suv esa 100 °C da qaynaydi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Normal bosimda spirt 100 °C dan yuqorida qaynaydi.",
+      "answer": false,
+      "explain": "Noto'g'ri: spirtning qaynash temperaturasi 78 °C ga teng.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Spirt va suvning normal qaynash temperaturalari» ko'rsatkichiga oid NOTO'G'RI sonli ma'lumotni aniqlang:",
+      "options": [
+        "Normal bosimda spirt 100 °C dan yuqorida qaynaydi.",
+        "Bug'lanish vaqtida katta energiyali molekulalar uchib chiqqani sababli suyuqlik soviydi.",
+        "O'zgarmas temperaturada suyuqlikni bug'lantirish issiqligi Q_b = r·m bo'lib, suv uchun r = 2,3·10^6 J/kg.",
+        "Bug'lanish tezligi temperatura, ochiq sirt yuzasi, shamol va suyuqlik turiga bog'liq."
+      ],
+      "answer": 0,
+      "explain": "Noto'g'ri: spirtning qaynash temperaturasi 78 °C ga teng.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslik ma'lumotiga ko'ra, 41-§ bosim ta'siri: 16·10^5 Pa qozon va 5 km tog'ning suvning qaynash temperaturasi nechaga teng?",
+      "options": [
+        "16·10^5 Pa da 200 °C da ham qaynamaydi; 5 km tog'da 84 °C",
+        "16·10^5 Pa da 50 °C; 5 km tog'da 150 °C",
+        "Ikkalasida ham 100 °C",
+        "16·10^5 Pa da 84 °C; 5 km tog'da 200 °C"
+      ],
+      "answer": 0,
+      "explain": "16·10^5 Pa bosimli bug' qozonida suv 200 °C da ham qaynamaydi, 5 km tog'da esa 84 °C da qaynaydi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "41-§ bosim ta'siri: 16·10^5 Pa qozon va 5 km tog' uchun suvning qaynash temperaturasi — ____.",
+      "answer": [
+        "16·10^5 Pa da 200 °C da ham qaynamaydi; 5 km tog'da 84 °C",
+        "200 °C va 84 °C"
+      ],
+      "explain": "16·10^5 Pa bosimli bug' qozonida suv 200 °C da ham qaynamaydi, 5 km tog'da esa 84 °C da qaynaydi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "16·10^5 Pa bosimli bug' qozonida suv 200 °C da ham qaynamaydi, 5 km tog'da esa 84 °C da qaynaydi.",
+      "answer": true,
+      "explain": "16·10^5 Pa bosimli bug' qozonida suv 200 °C da ham qaynamaydi, 5 km tog'da esa 84 °C da qaynaydi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "5 km balandlikda havo bosimi yuqori bo'lgani uchun suv 200 °C da qaynaydi.",
+      "answer": false,
+      "explain": "Noto'g'ri: balandlikda atmosfera bosimi past bo'ladi va suv 84 °C da qaynaydi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«41-§ bosim ta'siri: 16·10^5 Pa qozon va 5 km tog'» ko'rsatkichiga oid NOTO'G'RI sonli ma'lumotni aniqlang:",
+      "options": [
+        "Bug'lanish tezligi temperatura, ochiq sirt yuzasi, shamol va suyuqlik turiga bog'liq.",
+        "O'zgarmas temperaturada suyuqlikni bug'lantirish issiqligi Q_b = r·m bo'lib, suv uchun r = 2,3·10^6 J/kg.",
+        "Kondensatsiya bug'ning suyuqlikka aylanishi bo'lib, bunda r·m miqdorida issiqlik ajralib chiqadi.",
+        "5 km balandlikda havo bosimi yuqori bo'lgani uchun suv 200 °C da qaynaydi."
+      ],
+      "answer": 3,
+      "explain": "Noto'g'ri: balandlikda atmosfera bosimi past bo'ladi va suv 84 °C da qaynaydi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslik ma'lumotiga ko'ra, 121-bet psixrometr misoli (quruq 28 °C, ho'l 21 °C)ning jadvaldan nisbiy namlik φ nechaga teng?",
+      "options": [
+        "21 %",
+        "53 %",
+        "75 %",
+        "85 %"
+      ],
+      "answer": 1,
+      "explain": "Quruq termometr 28 °C, ho'l termometr 21 °C (Δt = 7 °C) ko'rsatganda psixrometrik jadvaldan nisbiy namlik 53 % chiqadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "121-bet psixrometr misoli (quruq 28 °C, ho'l 21 °C) uchun jadvaldan nisbiy namlik φ — ____.",
+      "answer": [
+        "53 %",
+        "53%"
+      ],
+      "explain": "Quruq termometr 28 °C, ho'l termometr 21 °C (Δt = 7 °C) ko'rsatganda psixrometrik jadvaldan nisbiy namlik 53 % chiqadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "Quruq termometr 28 °C, ho'l termometr 21 °C (Δt = 7 °C) ko'rsatganda psixrometrik jadvaldan nisbiy namlik 53 % chiqadi.",
+      "answer": true,
+      "explain": "Quruq termometr 28 °C, ho'l termometr 21 °C (Δt = 7 °C) ko'rsatganda psixrometrik jadvaldan nisbiy namlik 53 % chiqadi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Quruq 28 °C va ho'l 21 °C bo'lganda nisbiy namlik 7 % ga teng.",
+      "answer": false,
+      "explain": "Noto'g'ri: Δt = 7 °C farq jadval ustunini bildiradi, 28 °C qatorida 7 °C ustunidan 53 % o'qiladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«121-bet psixrometr misoli (quruq 28 °C, ho'l 21 °C)» ko'rsatkichiga oid NOTO'G'RI sonli ma'lumotni aniqlang:",
+      "options": [
+        "To'yingan bug' o'z suyuqligi bilan dinamik muvozanatda bo'lib, o'zgarmas temperaturada bosimi hajmga bog'liq emas.",
+        "O'zgarmas temperaturada suyuqlikni bug'lantirish issiqligi Q_b = r·m bo'lib, suv uchun r = 2,3·10^6 J/kg.",
+        "Quruq 28 °C va ho'l 21 °C bo'lganda nisbiy namlik 7 % ga teng.",
+        "Kondensatsiya bug'ning suyuqlikka aylanishi bo'lib, bunda r·m miqdorida issiqlik ajralib chiqadi."
+      ],
+      "answer": 2,
+      "explain": "Noto'g'ri: Δt = 7 °C farq jadval ustunini bildiradi, 28 °C qatorida 7 °C ustunidan 53 % o'qiladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Bug'lanish va Qaynash o'rtasidagi umumiy belgi qaysi?",
+      "options": [
+        "Har ikkisi ham moddaning suyuq holatdan gaz (bug') holatiga o'tish jarayonidir",
+        "Har ikkisi ham suyuqlik tubidan boshlanadi",
+        "Har ikkisida ham issiqlik ajralib chiqadi",
+        "Har ikkisi ham faqat 100 °C da yuz beradi"
+      ],
+      "answer": 0,
+      "explain": "Bug'lanish va Qaynash uchun umumiy xususiyat: har ikkisi ham moddaning suyuq holatdan gaz (bug') holatiga o'tish jarayonidir.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagilardan qaysi belgi Qaynashdan farqli ravishda aynan Bug'lanishga xos?",
+      "options": [
+        "Aniq qaynash temperaturasida suyuqlikning butun hajmi bo'ylab bug' pufakchalari bilan kechadi",
+        "Suyuqlikni qattiq jismga aylantiradi",
+        "Istalgan temperaturada faqat suyuqlikning ochiq sirtidan sodir bo'ladi",
+        "Tashqi bosimga mutlaqo bog'liq emas"
+      ],
+      "answer": 2,
+      "explain": "Bug'lanishga xos xususiyat: istalgan temperaturada faqat suyuqlikning ochiq sirtidan sodir bo'ladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagilardan qaysi xususiyat Bug'lanishdan farqli ravishda Qaynashga xos?",
+      "options": [
+        "Istalgan temperaturada faqat suyuqlikning ochiq sirtidan sodir bo'ladi",
+        "Suyuqlikni qattiq jismga aylantiradi",
+        "Tashqi bosimga mutlaqo bog'liq emas",
+        "Aniq qaynash temperaturasida suyuqlikning butun hajmi bo'ylab bug' pufakchalari bilan kechadi"
+      ],
+      "answer": 3,
+      "explain": "Qaynashga xos xususiyat: aniq qaynash temperaturasida suyuqlikning butun hajmi bo'ylab bug' pufakchalari bilan kechadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Bug'lanish» va «Qaynash» juftligiga TEGISHLI BO'LMAGAN fikr qaysi?",
+      "options": [
+        "Bug'lanish: istalgan temperaturada faqat suyuqlikning ochiq sirtidan sodir bo'ladi",
+        "Har ikkisi ham faqat 100 °C da yuz beradi",
+        "Qaynash: aniq qaynash temperaturasida suyuqlikning butun hajmi bo'ylab bug' pufakchalari bilan kechadi",
+        "Har ikkisi ham moddaning suyuq holatdan gaz (bug') holatiga o'tish jarayonidir"
+      ],
+      "answer": 1,
+      "explain": "Noto'g'ri fikr: «Har ikkisi ham faqat 100 °C da yuz beradi» ularning hech biriga mos emas.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "Bug'lanish uchun xos xususiyat: istalgan temperaturada faqat suyuqlikning ochiq sirtidan sodir bo'ladi.",
+      "answer": true,
+      "explain": "Bug'lanish — istalgan temperaturada faqat suyuqlikning ochiq sirtidan sodir bo'ladi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Qaynash uchun xos xususiyat: aniq qaynash temperaturasida suyuqlikning butun hajmi bo'ylab bug' pufakchalari bilan kechadi.",
+      "answer": true,
+      "explain": "Qaynash — aniq qaynash temperaturasida suyuqlikning butun hajmi bo'ylab bug' pufakchalari bilan kechadi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Qaynash uchun xos belgi aynan «istalgan temperaturada faqat suyuqlikning ochiq sirtidan sodir bo'ladi» hisoblanadi.",
+      "answer": false,
+      "explain": "Noto'g'ri: bu xususiyat Bug'lanishga xos, Qaynashga esa «aniq qaynash temperaturasida suyuqlikning butun hajmi bo'ylab bug' pufakchalari bilan kechadi» xos.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "43-§ namuna (1). 125-betdagi 1-namuna masalasiga ko'ra absolyut namlik nechaga teng?",
+      "options": [
+        "9,52 g/m^3",
+        "19,0 g/m^3",
+        "4,55 g/m^3",
+        "14,9 g/m^3"
+      ],
+      "answer": 0,
+      "explain": "125-bet 1-namuna masalasi natijasi: absolyut namlik ρ = 9,52 g/m^3.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "43-§ namuna (2). 20 °C li xonada (ρ_0 = 17,3 g/m^3) nisbiy namlik 86 % bo'lsa, absolyut namlik qancha?",
+      "options": [
+        "9,52 g/m^3",
+        "8,6 g/m^3",
+        "14,9 g/m^3",
+        "20,1 g/m^3"
+      ],
+      "answer": 2,
+      "explain": "ρ = (φ · ρ_0)/100 = 0,86 · 17,3 ≈ 14,9 g/m^3 (43-§, 2-namuna).",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "43-§ namuna (3). 25 °C li havoda (ρ_0 = 23 g/m^3) shudring nuqtasi 12 °C (ρ_0 = 10,7 g/m^3) bo'lsa, nisbiy namlik taxminan necha foiz?",
+      "options": [
+        "58 %",
+        "45,5 %",
+        "62 %",
+        "75 %"
+      ],
+      "answer": 1,
+      "explain": "125-bet 3-namuna masalasi natijasi: φ = 45,5 %.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "23-mashq (1). 100 °C temperaturadagi 5 kg suvni to'liq bug'ga aylantirish uchun qancha issiqlik miqdori kerak (r = 2,3·10^6 J/kg)?",
+      "options": [
+        "5,75 MJ",
+        "2,3 MJ",
+        "23 MJ",
+        "11,5 MJ"
+      ],
+      "answer": 3,
+      "explain": "Q = r·m = 2,3·10^6 · 5 = 11,5 MJ (23-mashq, 1-masala).",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "23-mashq (2). 100 °C li 50 g suv bug'i kondensatsiyalanganda qancha issiqlik ajraladi?",
+      "options": [
+        "11,5 kJ",
+        "50 kJ",
+        "230 kJ",
+        "115 kJ (-115 kJ)"
+      ],
+      "answer": 3,
+      "explain": "Q = -r·m = -2,3·10^6 · 0,05 = -115 kJ (23-mashq, 2-masala).",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "23-mashq (3). Xona harorati 20 °C da (ρ_0 = 17,3 g/m^3) absolyut namlik 10 g/m^3 bo'lsa, nisbiy namlik taxminan necha foiz?",
+      "options": [
+        "≈ 30 %",
+        "≈ 58 %",
+        "≈ 80 %",
+        "≈ 42 %"
+      ],
+      "answer": 1,
+      "explain": "φ = (10 / 17,3)·100 % ≈ 58 % (23-mashq, 3-masala).",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "23-mashq (4). 23-mashq 4-masala shartiga ko'ra havoning nisbiy namligi necha foiz?",
+      "options": [
+        "≈ 63 %",
+        "≈ 85 %",
+        "≈ 45 %",
+        "≈ 36 %"
+      ],
+      "answer": 0,
+      "explain": "Darslik 169-bet 23-mashq 4-masala javobi: φ ≈ 63 %.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "23-mashq (5). 23-mashq 5-masala shartiga ko'ra shudring nuqtasi orqali aniqlangan nisbiy namlik necha foiz?",
+      "options": [
+        "≈ 50 %",
+        "≈ 90 %",
+        "≈ 65 %",
+        "≈ 35 %"
+      ],
+      "answer": 2,
+      "explain": "Darslik 169-bet 23-mashq 5-masala javobi: φ ≈ 65 %.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "23-mashq (6). 20 °C li havoda (ρ_0 = 17,3 g/m^3) nisbiy namlik 63 % bo'lsa, absolyut namlik qancha?",
+      "options": [
+        "17,3 g/m^3",
+        "14,9 g/m^3",
+        "6,3 g/m^3",
+        "10,9 g/m^3"
+      ],
+      "answer": 3,
+      "explain": "ρ = 0,63 · 17,3 ≈ 10,9 g/m^3 (23-mashq, 6-masala).",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "23-mashq (7). 23-mashq 7-masala javobiga ko'ra nisbiy namlik nechaga teng?",
+      "options": [
+        "φ = 26 %",
+        "φ = 42 %",
+        "φ = 62 %",
+        "φ = 82 %"
+      ],
+      "answer": 2,
+      "explain": "Darslik 169-bet 23-mashq 7-masala javobi: φ = 62 %.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «Buglanish» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "Suyuqlik sirtidan gazga o'tish jarayoni",
+        "Havodagi suv bug'i miqdori ko'rsatkichi",
+        "Butun hajm bo'ylab bug' hosil bo'lishi",
+        "Quruq va ho'l termometrli namlik o'lchagich"
+      ],
+      "answer": 0,
+      "explain": "Buglanish — suyuqlik sirtidan gazga o'tish jarayoni.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«Suyuqlik sirtidan gazga o'tish jarayoni» izohi qaysi fizik atama yoki kattalikka tegishli?",
+      "options": [
+        "Qaynash",
+        "Buglanish",
+        "Namlik",
+        "Psixrometr"
+      ],
+      "answer": 1,
+      "explain": "Buglanish — suyuqlik sirtidan gazga o'tish jarayoni.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Buglanish» — suyuqlik sirtidan gazga o'tish jarayoni.",
+      "answer": true,
+      "explain": "Buglanish — suyuqlik sirtidan gazga o'tish jarayoni.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «Qaynash» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "Suyuqlik sirtidan gazga o'tish jarayoni",
+        "Quruq va ho'l termometrli namlik o'lchagich",
+        "Butun hajm bo'ylab bug' hosil bo'lishi",
+        "Havodagi suv bug'i miqdori ko'rsatkichi"
+      ],
+      "answer": 2,
+      "explain": "Qaynash — butun hajm bo'ylab bug' hosil bo'lishi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«Butun hajm bo'ylab bug' hosil bo'lishi» izohi qaysi fizik atama yoki kattalikka tegishli?",
+      "options": [
+        "Qaynash",
+        "Buglanish",
+        "Psixrometr",
+        "Namlik"
+      ],
+      "answer": 0,
+      "explain": "Qaynash — butun hajm bo'ylab bug' hosil bo'lishi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Qaynash» — butun hajm bo'ylab bug' hosil bo'lishi.",
+      "answer": true,
+      "explain": "Qaynash — butun hajm bo'ylab bug' hosil bo'lishi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «Namlik» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "Suyuqlik sirtidan gazga o'tish jarayoni",
+        "Havodagi suv bug'i miqdori ko'rsatkichi",
+        "Butun hajm bo'ylab bug' hosil bo'lishi",
+        "Quruq va ho'l termometrli namlik o'lchagich"
+      ],
+      "answer": 1,
+      "explain": "Namlik — havodagi suv bug'i miqdori ko'rsatkichi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«Havodagi suv bug'i miqdori ko'rsatkichi» izohi qaysi fizik atama yoki kattalikka tegishli?",
+      "options": [
+        "Psixrometr",
+        "Qaynash",
+        "Buglanish",
+        "Namlik"
+      ],
+      "answer": 3,
+      "explain": "Namlik — havodagi suv bug'i miqdori ko'rsatkichi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Namlik» — havodagi suv bug'i miqdori ko'rsatkichi.",
+      "answer": true,
+      "explain": "Namlik — havodagi suv bug'i miqdori ko'rsatkichi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «Psixrometr» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "Quruq va ho'l termometrli namlik o'lchagich",
+        "Havodagi suv bug'i miqdori ko'rsatkichi",
+        "Butun hajm bo'ylab bug' hosil bo'lishi",
+        "Suyuqlik sirtidan gazga o'tish jarayoni"
+      ],
+      "answer": 0,
+      "explain": "Psixrometr — quruq va ho'l termometrli namlik o'lchagich.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«Quruq va ho'l termometrli namlik o'lchagich» izohi qaysi fizik atama yoki kattalikka tegishli?",
+      "options": [
+        "Buglanish",
+        "Psixrometr",
+        "Namlik",
+        "Qaynash"
+      ],
+      "answer": 1,
+      "explain": "Psixrometr — quruq va ho'l termometrli namlik o'lchagich.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Psixrometr» — quruq va ho'l termometrli namlik o'lchagich.",
+      "answer": true,
+      "explain": "Psixrometr — quruq va ho'l termometrli namlik o'lchagich.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «Gigrometr» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "Havodagi suv bug'i miqdori ko'rsatkichi",
+        "Butun hajm bo'ylab bug' hosil bo'lishi",
+        "Suyuqlik sirtidan gazga o'tish jarayoni",
+        "Shudring nuqtasidan namlik o'lchovchi asbob"
+      ],
+      "answer": 3,
+      "explain": "Gigrometr — shudring nuqtasidan namlik o'lchovchi asbob.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«Shudring nuqtasidan namlik o'lchovchi asbob» izohi qaysi fizik atama yoki kattalikka tegishli?",
+      "options": [
+        "Buglanish",
+        "Namlik",
+        "Gigrometr",
+        "Qaynash"
+      ],
+      "answer": 2,
+      "explain": "Gigrometr — shudring nuqtasidan namlik o'lchovchi asbob.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Gigrometr» — shudring nuqtasidan namlik o'lchovchi asbob.",
+      "answer": true,
+      "explain": "Gigrometr — shudring nuqtasidan namlik o'lchovchi asbob.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «Shudring» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "Suyuqlik sirtidan gazga o'tish jarayoni",
+        "Havodagi suv bug'i miqdori ko'rsatkichi",
+        "Havo soviganda o'tga tushadigan suv tomchilari",
+        "Butun hajm bo'ylab bug' hosil bo'lishi"
+      ],
+      "answer": 2,
+      "explain": "Shudring — havo soviganda o'tga tushadigan suv tomchilari.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«Havo soviganda o'tga tushadigan suv tomchilari» izohi qaysi fizik atama yoki kattalikka tegishli?",
+      "options": [
+        "Shudring",
+        "Buglanish",
+        "Qaynash",
+        "Namlik"
+      ],
+      "answer": 0,
+      "explain": "Shudring — havo soviganda o'tga tushadigan suv tomchilari.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Shudring» — havo soviganda o'tga tushadigan suv tomchilari.",
+      "answer": true,
+      "explain": "Shudring — havo soviganda o'tga tushadigan suv tomchilari.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «Qirov» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "Butun hajm bo'ylab bug' hosil bo'lishi",
+        "Havodagi suv bug'i miqdori ko'rsatkichi",
+        "Suyuqlik sirtidan gazga o'tish jarayoni",
+        "0 °C dan pastda hosil bo'luvchi muz kristallari"
+      ],
+      "answer": 3,
+      "explain": "Qirov — 0 °C dan pastda hosil bo'luvchi muz kristallari.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«0 °C dan pastda hosil bo'luvchi muz kristallari» izohi qaysi fizik atama yoki kattalikka tegishli?",
+      "options": [
+        "Buglanish",
+        "Qirov",
+        "Qaynash",
+        "Namlik"
+      ],
+      "answer": 1,
+      "explain": "Qirov — 0 °C dan pastda hosil bo'luvchi muz kristallari.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Qirov» — 0 °C dan pastda hosil bo'luvchi muz kristallari.",
+      "answer": true,
+      "explain": "Qirov — 0 °C dan pastda hosil bo'luvchi muz kristallari.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«Yer yuzasida mayda tomchilardan iborat bulut» izohi qaysi fizik atama yoki kattalikka tegishli?",
+      "options": [
+        "Namlik",
+        "Qaynash",
+        "Buglanish",
+        "Tuman"
+      ],
+      "answer": 3,
+      "explain": "Tuman — yer yuzasida mayda tomchilardan iborat bulut.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Tuman» — yer yuzasida mayda tomchilardan iborat bulut.",
+      "answer": true,
+      "explain": "Tuman — yer yuzasida mayda tomchilardan iborat bulut.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «Yomgir» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "Suyuqlik sirtidan gazga o'tish jarayoni",
+        "Havodagi suv bug'i miqdori ko'rsatkichi",
+        "Bulut tomchilarining birlashib yerga yog'ishi",
+        "Butun hajm bo'ylab bug' hosil bo'lishi"
+      ],
+      "answer": 2,
+      "explain": "Yomgir — bulut tomchilarining birlashib yerga yog'ishi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«Bulut tomchilarining birlashib yerga yog'ishi» izohi qaysi fizik atama yoki kattalikka tegishli?",
+      "options": [
+        "Qaynash",
+        "Yomgir",
+        "Buglanish",
+        "Namlik"
+      ],
+      "answer": 1,
+      "explain": "Yomgir — bulut tomchilarining birlashib yerga yog'ishi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Yomgir» — bulut tomchilarining birlashib yerga yog'ishi.",
+      "answer": true,
+      "explain": "Yomgir — bulut tomchilarining birlashib yerga yog'ishi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «Kondensat» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "Bug'ning sovib suyuqlikka aylangan qismi",
+        "Havodagi suv bug'i miqdori ko'rsatkichi",
+        "Suyuqlik sirtidan gazga o'tish jarayoni",
+        "Butun hajm bo'ylab bug' hosil bo'lishi"
+      ],
+      "answer": 0,
+      "explain": "Kondensat — bug'ning sovib suyuqlikka aylangan qismi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«Bug'ning sovib suyuqlikka aylangan qismi» izohi qaysi fizik atama yoki kattalikka tegishli?",
+      "options": [
+        "Kondensat",
+        "Qaynash",
+        "Buglanish",
+        "Namlik"
+      ],
+      "answer": 0,
+      "explain": "Kondensat — bug'ning sovib suyuqlikka aylangan qismi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Kondensat» — bug'ning sovib suyuqlikka aylangan qismi.",
+      "answer": true,
+      "explain": "Kondensat — bug'ning sovib suyuqlikka aylangan qismi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «Avtoklav» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "Butun hajm bo'ylab bug' hosil bo'lishi",
+        "Havodagi suv bug'i miqdori ko'rsatkichi",
+        "Yuqori bosimda qaynatish qozoni",
+        "Suyuqlik sirtidan gazga o'tish jarayoni"
+      ],
+      "answer": 2,
+      "explain": "Avtoklav — yuqori bosimda qaynatish qozoni.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«Yuqori bosimda qaynatish qozoni» izohi qaysi fizik atama yoki kattalikka tegishli?",
+      "options": [
+        "Qaynash",
+        "Avtoklav",
+        "Buglanish",
+        "Namlik"
+      ],
+      "answer": 1,
+      "explain": "Avtoklav — yuqori bosimda qaynatish qozoni.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Avtoklav» — yuqori bosimda qaynatish qozoni.",
+      "answer": true,
+      "explain": "Avtoklav — yuqori bosimda qaynatish qozoni.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Bug'lanishda suyuqlikning sovishi», «Bug'lanish tezligiga ta'sir etuvchi omillar» yoki «Solishtirma bug'lanish issiqligi (r)»ga emas, balki «Bug'lanish hodisasi»ga tegishli?",
+      "options": [
+        "O'zgarmas temperaturada 1 kg suyuqlikni bug'ga aylantirish uchun zarur issiqlik miqdori: Q_b = r · m; suv uchun (100 °C) r = 2,3·10^6 J/kg",
+        "Bug'lanishda suyuqlikni eng katta kinetik energiyali molekulalar tark etgani uchun qolgan molekulalarning o'rtacha kinetik energiyasi kamayadi va suyuqlik soviydi",
+        "Bug'lanish tezligi modda turi (spirt, efir tez), temperatura (yuqori bo'lsa tez), erkin sirt yuzasi (katta bo'lsa tez), shamol va tashqi bosimga bog'liq",
+        "Moddaning suyuq (yoki qattiq) holatdan gaz holatiga o'tishi; sirtidan eng tez harakatlanuvchi molekulalarning uchib chiqishi tufayli istalgan temperaturada kechadi"
+      ],
+      "answer": 3,
+      "explain": "Bug'lanish suyuqlik sirtidan tez molekulalarning uchib chiqishi bo'lib, istalgan temperaturada sodir bo'ladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Bug'lanish, kondensatsiya, qaynash va havo namligi» mavzusida qaysi tushuncha «moddaning suyuq (yoki qattiq) holatdan gaz holatiga o'tishi; sirtidan eng tez harakatlanuvchi molekulalarning uchib chiqishi tufayli istalgan temperaturada kechadi» mazmunini ifodalaydi?",
+      "options": [
+        "Bug'lanishda suyuqlikning sovishi",
+        "Solishtirma bug'lanish issiqligi (r)",
+        "Bug'lanish tezligiga ta'sir etuvchi omillar",
+        "Bug'lanish hodisasi"
+      ],
+      "answer": 3,
+      "explain": "Bug'lanish suyuqlik sirtidan tez molekulalarning uchib chiqishi bo'lib, istalgan temperaturada sodir bo'ladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Bug'lanish tezligiga ta'sir etuvchi omillar», «Solishtirma bug'lanish issiqligi (r)» yoki «Kondensatsiya hodisasi»ga emas, balki «Bug'lanishda suyuqlikning sovishi»ga tegishli?",
+      "options": [
+        "Bug'lanish tezligi modda turi (spirt, efir tez), temperatura (yuqori bo'lsa tez), erkin sirt yuzasi (katta bo'lsa tez), shamol va tashqi bosimga bog'liq",
+        "O'zgarmas temperaturada 1 kg suyuqlikni bug'ga aylantirish uchun zarur issiqlik miqdori: Q_b = r · m; suv uchun (100 °C) r = 2,3·10^6 J/kg",
+        "Bug'lanishda suyuqlikni eng katta kinetik energiyali molekulalar tark etgani uchun qolgan molekulalarning o'rtacha kinetik energiyasi kamayadi va suyuqlik soviydi",
+        "Bug'ning suyuqlikka aylanish jarayoni (lotincha condensatio — zichlashish); kondensatsiyada Q_k = -r · m miqdorda issiqlik ajralib chiqadi"
+      ],
+      "answer": 2,
+      "explain": "Bug'lanish vaqtida katta energiyali molekulalar uchib chiqqani sababli suyuqlik soviydi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Bug'lanish, kondensatsiya, qaynash va havo namligi» mavzusida qaysi tushuncha «bug'lanishda suyuqlikni eng katta kinetik energiyali molekulalar tark etgani uchun qolgan molekulalarning o'rtacha kinetik energiyasi kamayadi va suyuqlik soviydi» mazmunini ifodalaydi?",
+      "options": [
+        "Solishtirma bug'lanish issiqligi (r)",
+        "Bug'lanishda suyuqlikning sovishi",
+        "Kondensatsiya hodisasi",
+        "Bug'lanish tezligiga ta'sir etuvchi omillar"
+      ],
+      "answer": 1,
+      "explain": "Bug'lanish vaqtida katta energiyali molekulalar uchib chiqqani sababli suyuqlik soviydi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Solishtirma bug'lanish issiqligi (r)», «Kondensatsiya hodisasi» yoki «To'yingan va to'yinmagan bug'»ga emas, balki «Bug'lanish tezligiga ta'sir etuvchi omillar»ga tegishli?",
+      "options": [
+        "Bug'lanish tezligi modda turi (spirt, efir tez), temperatura (yuqori bo'lsa tez), erkin sirt yuzasi (katta bo'lsa tez), shamol va tashqi bosimga bog'liq",
+        "Yopiq idishda suyuqlikdan chiqayotgan va qaytib tushayotgan molekulalar soni tenglashgan dinamik muvozanat holatidagi bug' to'yingan bug' deyiladi (bosimi hajmga bog'liq emas)",
+        "O'zgarmas temperaturada 1 kg suyuqlikni bug'ga aylantirish uchun zarur issiqlik miqdori: Q_b = r · m; suv uchun (100 °C) r = 2,3·10^6 J/kg",
+        "Bug'ning suyuqlikka aylanish jarayoni (lotincha condensatio — zichlashish); kondensatsiyada Q_k = -r · m miqdorda issiqlik ajralib chiqadi"
+      ],
+      "answer": 0,
+      "explain": "Bug'lanish tezligi temperatura, ochiq sirt yuzasi, shamol va suyuqlik turiga bog'liq.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Bug'lanish, kondensatsiya, qaynash va havo namligi» mavzusida qaysi tushuncha «bug'lanish tezligi modda turi (spirt, efir tez), temperatura (yuqori bo'lsa tez), erkin sirt yuzasi (katta bo'lsa tez), shamol va tashqi bosimga bog'liq» mazmunini ifodalaydi?",
+      "options": [
+        "Bug'lanish tezligiga ta'sir etuvchi omillar",
+        "To'yingan va to'yinmagan bug'",
+        "Kondensatsiya hodisasi",
+        "Solishtirma bug'lanish issiqligi (r)"
+      ],
+      "answer": 0,
+      "explain": "Bug'lanish tezligi temperatura, ochiq sirt yuzasi, shamol va suyuqlik turiga bog'liq.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Kondensatsiya hodisasi», «To'yingan va to'yinmagan bug'» yoki «Qaynash hodisasi va bosim ta'siri»ga emas, balki «Solishtirma bug'lanish issiqligi (r)»ga tegishli?",
+      "options": [
+        "Yopiq idishda suyuqlikdan chiqayotgan va qaytib tushayotgan molekulalar soni tenglashgan dinamik muvozanat holatidagi bug' to'yingan bug' deyiladi (bosimi hajmga bog'liq emas)",
+        "O'zgarmas temperaturada 1 kg suyuqlikni bug'ga aylantirish uchun zarur issiqlik miqdori: Q_b = r · m; suv uchun (100 °C) r = 2,3·10^6 J/kg",
+        "Suyuqlikning nafaqat sirtidan, balki butun hajmi bo'ylab bug' pufakchalari hosil bo'lib chiqishi; normal bosimda suv 100 °C, spirt 78 °C da qaynaydi; bosim oshsa qaynash temperaturasi ko'tariladi",
+        "Bug'ning suyuqlikka aylanish jarayoni (lotincha condensatio — zichlashish); kondensatsiyada Q_k = -r · m miqdorda issiqlik ajralib chiqadi"
+      ],
+      "answer": 1,
+      "explain": "O'zgarmas temperaturada suyuqlikni bug'lantirish issiqligi Q_b = r·m bo'lib, suv uchun r = 2,3·10^6 J/kg.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Bug'lanish, kondensatsiya, qaynash va havo namligi» mavzusida qaysi tushuncha «o'zgarmas temperaturada 1 kg suyuqlikni bug'ga aylantirish uchun zarur issiqlik miqdori: Q_b = r · m; suv uchun (100 °C) r = 2,3·10^6 J/kg» mazmunini ifodalaydi?",
+      "options": [
+        "Qaynash hodisasi va bosim ta'siri",
+        "Kondensatsiya hodisasi",
+        "Solishtirma bug'lanish issiqligi (r)",
+        "To'yingan va to'yinmagan bug'"
+      ],
+      "answer": 2,
+      "explain": "O'zgarmas temperaturada suyuqlikni bug'lantirish issiqligi Q_b = r·m bo'lib, suv uchun r = 2,3·10^6 J/kg.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «To'yingan va to'yinmagan bug'», «Qaynash hodisasi va bosim ta'siri» yoki «Absolyut va nisbiy namlik»ga emas, balki «Kondensatsiya hodisasi»ga tegishli?",
+      "options": [
+        "Absolyut namlik ρ = m/V — 1 m^3 havodagi suv bug'ining massasi (g/m^3); nisbiy namlik φ = (ρ/ρ_0)·100% = (p/p_0)·100%",
+        "Yopiq idishda suyuqlikdan chiqayotgan va qaytib tushayotgan molekulalar soni tenglashgan dinamik muvozanat holatidagi bug' to'yingan bug' deyiladi (bosimi hajmga bog'liq emas)",
+        "Suyuqlikning nafaqat sirtidan, balki butun hajmi bo'ylab bug' pufakchalari hosil bo'lib chiqishi; normal bosimda suv 100 °C, spirt 78 °C da qaynaydi; bosim oshsa qaynash temperaturasi ko'tariladi",
+        "Bug'ning suyuqlikka aylanish jarayoni (lotincha condensatio — zichlashish); kondensatsiyada Q_k = -r · m miqdorda issiqlik ajralib chiqadi"
+      ],
+      "answer": 3,
+      "explain": "Kondensatsiya bug'ning suyuqlikka aylanishi bo'lib, bunda r·m miqdorida issiqlik ajralib chiqadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Bug'lanish, kondensatsiya, qaynash va havo namligi» mavzusida qaysi tushuncha «bug'ning suyuqlikka aylanish jarayoni (lotincha condensatio — zichlashish); kondensatsiyada Q_k = -r · m miqdorda issiqlik ajralib chiqadi» mazmunini ifodalaydi?",
+      "options": [
+        "Kondensatsiya hodisasi",
+        "To'yingan va to'yinmagan bug'",
+        "Qaynash hodisasi va bosim ta'siri",
+        "Absolyut va nisbiy namlik"
+      ],
+      "answer": 0,
+      "explain": "Kondensatsiya bug'ning suyuqlikka aylanishi bo'lib, bunda r·m miqdorida issiqlik ajralib chiqadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Qaynash hodisasi va bosim ta'siri», «Absolyut va nisbiy namlik» yoki «Psixrometr va shudring nuqtasi»ga emas, balki «To'yingan va to'yinmagan bug'»ga tegishli?",
+      "options": [
+        "Absolyut namlik ρ = m/V — 1 m^3 havodagi suv bug'ining massasi (g/m^3); nisbiy namlik φ = (ρ/ρ_0)·100% = (p/p_0)·100%",
+        "Suyuqlikning nafaqat sirtidan, balki butun hajmi bo'ylab bug' pufakchalari hosil bo'lib chiqishi; normal bosimda suv 100 °C, spirt 78 °C da qaynaydi; bosim oshsa qaynash temperaturasi ko'tariladi",
+        "Yopiq idishda suyuqlikdan chiqayotgan va qaytib tushayotgan molekulalar soni tenglashgan dinamik muvozanat holatidagi bug' to'yingan bug' deyiladi (bosimi hajmga bog'liq emas)",
+        "Avgust psixrometri (grekcha psixros — sovuq) quruq va ho'l termometrlar ko'rsatkichi farqi Δt asosida nisbiy namlikni aniqlaydi; shudring nuqtasi t_sh — bug' to'yinadigan temperatura"
+      ],
+      "answer": 2,
+      "explain": "To'yingan bug' o'z suyuqligi bilan dinamik muvozanatda bo'lib, o'zgarmas temperaturada bosimi hajmga bog'liq emas.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Bug'lanish, kondensatsiya, qaynash va havo namligi» mavzusida qaysi tushuncha «yopiq idishda suyuqlikdan chiqayotgan va qaytib tushayotgan molekulalar soni tenglashgan dinamik muvozanat holatidagi bug' to'yingan bug' deyiladi (bosimi hajmga bog'liq emas)» mazmunini ifodalaydi?",
+      "options": [
+        "Psixrometr va shudring nuqtasi",
+        "Absolyut va nisbiy namlik",
+        "Qaynash hodisasi va bosim ta'siri",
+        "To'yingan va to'yinmagan bug'"
+      ],
+      "answer": 3,
+      "explain": "To'yingan bug' o'z suyuqligi bilan dinamik muvozanatda bo'lib, o'zgarmas temperaturada bosimi hajmga bog'liq emas.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Absolyut va nisbiy namlik», «Psixrometr va shudring nuqtasi» yoki «Tabiatdagi namlik hodisalari va ob-havo»ga emas, balki «Qaynash hodisasi va bosim ta'siri»ga tegishli?",
+      "options": [
+        "Absolyut namlik ρ = m/V — 1 m^3 havodagi suv bug'ining massasi (g/m^3); nisbiy namlik φ = (ρ/ρ_0)·100% = (p/p_0)·100%",
+        "Suyuqlikning nafaqat sirtidan, balki butun hajmi bo'ylab bug' pufakchalari hosil bo'lib chiqishi; normal bosimda suv 100 °C, spirt 78 °C da qaynaydi; bosim oshsa qaynash temperaturasi ko'tariladi",
+        "Avgust psixrometri (grekcha psixros — sovuq) quruq va ho'l termometrlar ko'rsatkichi farqi Δt asosida nisbiy namlikni aniqlaydi; shudring nuqtasi t_sh — bug' to'yinadigan temperatura",
+        "Bulut va tuman (mayda tomchilar), shudring (yerga yaqin kondensatsiya), qirov (< 0 °C da muz kristallari), yomg'ir, qor, do'l; ob-havoning uch asosiy elementi: T, namlik va bosim"
+      ],
+      "answer": 1,
+      "explain": "Qaynash suyuqlikning butun hajmi bo'ylab bug' hosil bo'lishi bo'lib, tashqi bosim pasayganda (tog'da) qaynash temperaturasi pasayadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Bug'lanish, kondensatsiya, qaynash va havo namligi» mavzusida qaysi tushuncha «suyuqlikning nafaqat sirtidan, balki butun hajmi bo'ylab bug' pufakchalari hosil bo'lib chiqishi; normal bosimda suv 100 °C, spirt 78 °C da qaynaydi; bosim oshsa qaynash temperaturasi ko'tariladi» mazmunini ifodalaydi?",
+      "options": [
+        "Tabiatdagi namlik hodisalari va ob-havo",
+        "Absolyut va nisbiy namlik",
+        "Psixrometr va shudring nuqtasi",
+        "Qaynash hodisasi va bosim ta'siri"
+      ],
+      "answer": 3,
+      "explain": "Qaynash suyuqlikning butun hajmi bo'ylab bug' hosil bo'lishi bo'lib, tashqi bosim pasayganda (tog'da) qaynash temperaturasi pasayadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Psixrometr va shudring nuqtasi», «Tabiatdagi namlik hodisalari va ob-havo» yoki «Sublimatsiya (qattiq jismning bug'lanishi)»ga emas, balki «Absolyut va nisbiy namlik»ga tegishli?",
+      "options": [
+        "Avgust psixrometri (grekcha psixros — sovuq) quruq va ho'l termometrlar ko'rsatkichi farqi Δt asosida nisbiy namlikni aniqlaydi; shudring nuqtasi t_sh — bug' to'yinadigan temperatura",
+        "Absolyut namlik ρ = m/V — 1 m^3 havodagi suv bug'ining massasi (g/m^3); nisbiy namlik φ = (ρ/ρ_0)·100% = (p/p_0)·100%",
+        "Qattiq jismlarning (muz, naftalin, kamfora) suyuq holatga o'tmasdan to'g'ridan-to'g'ri bug'ga aylanish jarayoni ham bug'lanish (sublimatsiya) dir",
+        "Bulut va tuman (mayda tomchilar), shudring (yerga yaqin kondensatsiya), qirov (< 0 °C da muz kristallari), yomg'ir, qor, do'l; ob-havoning uch asosiy elementi: T, namlik va bosim"
+      ],
+      "answer": 1,
+      "explain": "Absolyut namlik 1 m^3 havodagi suv bug'i massasi (g/m^3), nisbiy namlik esa φ = (ρ/ρ_0)·100% dir.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Bug'lanish, kondensatsiya, qaynash va havo namligi» mavzusida qaysi tushuncha «absolyut namlik ρ = m/V — 1 m^3 havodagi suv bug'ining massasi (g/m^3); nisbiy namlik φ = (ρ/ρ_0)·100% = (p/p_0)·100%» mazmunini ifodalaydi?",
+      "options": [
+        "Psixrometr va shudring nuqtasi",
+        "Sublimatsiya (qattiq jismning bug'lanishi)",
+        "Absolyut va nisbiy namlik",
+        "Tabiatdagi namlik hodisalari va ob-havo"
+      ],
+      "answer": 2,
+      "explain": "Absolyut namlik 1 m^3 havodagi suv bug'i massasi (g/m^3), nisbiy namlik esa φ = (ρ/ρ_0)·100% dir.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Tabiatdagi namlik hodisalari va ob-havo», «Sublimatsiya (qattiq jismning bug'lanishi)» yoki «Qaynash davomida temperatura doimiyligi»ga emas, balki «Psixrometr va shudring nuqtasi»ga tegishli?",
+      "options": [
+        "Avgust psixrometri (grekcha psixros — sovuq) quruq va ho'l termometrlar ko'rsatkichi farqi Δt asosida nisbiy namlikni aniqlaydi; shudring nuqtasi t_sh — bug' to'yinadigan temperatura",
+        "Qattiq jismlarning (muz, naftalin, kamfora) suyuq holatga o'tmasdan to'g'ridan-to'g'ri bug'ga aylanish jarayoni ham bug'lanish (sublimatsiya) dir",
+        "Bulut va tuman (mayda tomchilar), shudring (yerga yaqin kondensatsiya), qirov (< 0 °C da muz kristallari), yomg'ir, qor, do'l; ob-havoning uch asosiy elementi: T, namlik va bosim",
+        "Suyuqlik qaynab turgan paytda tashqaridan berilayotgan issiqlik temperaturani oshirishga emas, bug' hosil qilish va bug' pufakchalari ishiga sarflanadi — temperatura o'zgarmaydi"
+      ],
+      "answer": 0,
+      "explain": "Psixrometr quruq va ho'l termometrlar ko'rsatkichlari farqidan nisbiy namlikni, gigrometr esa shudring nuqtasini aniqlashga yordam beradi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Bug'lanish, kondensatsiya, qaynash va havo namligi» mavzusida qaysi tushuncha «avgust psixrometri (grekcha psixros — sovuq) quruq va ho'l termometrlar ko'rsatkichi farqi Δt asosida nisbiy namlikni aniqlaydi; shudring nuqtasi t_sh — bug' to'yinadigan temperatura» mazmunini ifodalaydi?",
+      "options": [
+        "Psixrometr va shudring nuqtasi",
+        "Sublimatsiya (qattiq jismning bug'lanishi)",
+        "Qaynash davomida temperatura doimiyligi",
+        "Tabiatdagi namlik hodisalari va ob-havo"
+      ],
+      "answer": 0,
+      "explain": "Psixrometr quruq va ho'l termometrlar ko'rsatkichlari farqidan nisbiy namlikni, gigrometr esa shudring nuqtasini aniqlashga yordam beradi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Sublimatsiya (qattiq jismning bug'lanishi)», «Qaynash davomida temperatura doimiyligi» yoki «Inson va hayvonlarda bug'lanishning ahamiyati»ga emas, balki «Tabiatdagi namlik hodisalari va ob-havo»ga tegishli?",
+      "options": [
+        "Inson terisidan ter bug'lanishi tanadan ortiqcha issiqlikni olib ketib tana haroratini 36,6 °C atrofida saqlaydi; quruq havoda issiqqa chidash osonroq",
+        "Suyuqlik qaynab turgan paytda tashqaridan berilayotgan issiqlik temperaturani oshirishga emas, bug' hosil qilish va bug' pufakchalari ishiga sarflanadi — temperatura o'zgarmaydi",
+        "Bulut va tuman (mayda tomchilar), shudring (yerga yaqin kondensatsiya), qirov (< 0 °C da muz kristallari), yomg'ir, qor, do'l; ob-havoning uch asosiy elementi: T, namlik va bosim",
+        "Qattiq jismlarning (muz, naftalin, kamfora) suyuq holatga o'tmasdan to'g'ridan-to'g'ri bug'ga aylanish jarayoni ham bug'lanish (sublimatsiya) dir"
+      ],
+      "answer": 2,
+      "explain": "Ob-havoni belgilovchi uch asosiy omil — havo temperaturasi, namlik va atmosfera bosimi; qirov 0 °C dan pastda hosil bo'ladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Bug'lanish, kondensatsiya, qaynash va havo namligi» mavzusida qaysi tushuncha «bulut va tuman (mayda tomchilar), shudring (yerga yaqin kondensatsiya), qirov (< 0 °C da muz kristallari), yomg'ir, qor, do'l; ob-havoning uch asosiy elementi: T, namlik va bosim» mazmunini ifodalaydi?",
+      "options": [
+        "Qaynash davomida temperatura doimiyligi",
+        "Tabiatdagi namlik hodisalari va ob-havo",
+        "Inson va hayvonlarda bug'lanishning ahamiyati",
+        "Sublimatsiya (qattiq jismning bug'lanishi)"
+      ],
+      "answer": 1,
+      "explain": "Ob-havoni belgilovchi uch asosiy omil — havo temperaturasi, namlik va atmosfera bosimi; qirov 0 °C dan pastda hosil bo'ladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Qaynash davomida temperatura doimiyligi», «Inson va hayvonlarda bug'lanishning ahamiyati» yoki «Qaynayotgan bug'ning kuyishi nega xavfliroq»ga emas, balki «Sublimatsiya (qattiq jismning bug'lanishi)»ga tegishli?",
+      "options": [
+        "Suyuqlik qaynab turgan paytda tashqaridan berilayotgan issiqlik temperaturani oshirishga emas, bug' hosil qilish va bug' pufakchalari ishiga sarflanadi — temperatura o'zgarmaydi",
+        "Inson terisidan ter bug'lanishi tanadan ortiqcha issiqlikni olib ketib tana haroratini 36,6 °C atrofida saqlaydi; quruq havoda issiqqa chidash osonroq",
+        "100 °C li suv bug'i teriga tekkanda avval kondensatsiyalanib r·m (2,3 MJ/kg) juda katta issiqlik ajratadi, keyin esa 100 °C suv kabi soviydi",
+        "Qattiq jismlarning (muz, naftalin, kamfora) suyuq holatga o'tmasdan to'g'ridan-to'g'ri bug'ga aylanish jarayoni ham bug'lanish (sublimatsiya) dir"
+      ],
+      "answer": 3,
+      "explain": "Muz, naftalin va quruq muz kabi qattiq jismlar ham to'g'ridan-to'g'ri bug'lana oladi (qishda ho'l kir quriydi).",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Bug'lanish, kondensatsiya, qaynash va havo namligi» mavzusida qaysi tushuncha «qattiq jismlarning (muz, naftalin, kamfora) suyuq holatga o'tmasdan to'g'ridan-to'g'ri bug'ga aylanish jarayoni ham bug'lanish (sublimatsiya) dir» mazmunini ifodalaydi?",
+      "options": [
+        "Sublimatsiya (qattiq jismning bug'lanishi)",
+        "Qaynayotgan bug'ning kuyishi nega xavfliroq",
+        "Inson va hayvonlarda bug'lanishning ahamiyati",
+        "Qaynash davomida temperatura doimiyligi"
+      ],
+      "answer": 0,
+      "explain": "Muz, naftalin va quruq muz kabi qattiq jismlar ham to'g'ridan-to'g'ri bug'lana oladi (qishda ho'l kir quriydi).",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Inson va hayvonlarda bug'lanishning ahamiyati», «Qaynayotgan bug'ning kuyishi nega xavfliroq» yoki «Bug'lanish hodisasi»ga emas, balki «Qaynash davomida temperatura doimiyligi»ga tegishli?",
+      "options": [
+        "Moddaning suyuq (yoki qattiq) holatdan gaz holatiga o'tishi; sirtidan eng tez harakatlanuvchi molekulalarning uchib chiqishi tufayli istalgan temperaturada kechadi",
+        "100 °C li suv bug'i teriga tekkanda avval kondensatsiyalanib r·m (2,3 MJ/kg) juda katta issiqlik ajratadi, keyin esa 100 °C suv kabi soviydi",
+        "Inson terisidan ter bug'lanishi tanadan ortiqcha issiqlikni olib ketib tana haroratini 36,6 °C atrofida saqlaydi; quruq havoda issiqqa chidash osonroq",
+        "Suyuqlik qaynab turgan paytda tashqaridan berilayotgan issiqlik temperaturani oshirishga emas, bug' hosil qilish va bug' pufakchalari ishiga sarflanadi — temperatura o'zgarmaydi"
+      ],
+      "answer": 3,
+      "explain": "Normal bosimda suv qaynashni boshlagach (100 °C), to'liq bug'lanib ketgunicha uning temperaturasi o'zgarmaydi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Bug'lanish, kondensatsiya, qaynash va havo namligi» mavzusida qaysi tushuncha «suyuqlik qaynab turgan paytda tashqaridan berilayotgan issiqlik temperaturani oshirishga emas, bug' hosil qilish va bug' pufakchalari ishiga sarflanadi — temperatura o'zgarmaydi» mazmunini ifodalaydi?",
+      "options": [
+        "Qaynayotgan bug'ning kuyishi nega xavfliroq",
+        "Qaynash davomida temperatura doimiyligi",
+        "Bug'lanish hodisasi",
+        "Inson va hayvonlarda bug'lanishning ahamiyati"
+      ],
+      "answer": 1,
+      "explain": "Normal bosimda suv qaynashni boshlagach (100 °C), to'liq bug'lanib ketgunicha uning temperaturasi o'zgarmaydi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Qaynayotgan bug'ning kuyishi nega xavfliroq», «Bug'lanish hodisasi» yoki «Bug'lanishda suyuqlikning sovishi»ga emas, balki «Inson va hayvonlarda bug'lanishning ahamiyati»ga tegishli?",
+      "options": [
+        "Bug'lanishda suyuqlikni eng katta kinetik energiyali molekulalar tark etgani uchun qolgan molekulalarning o'rtacha kinetik energiyasi kamayadi va suyuqlik soviydi",
+        "100 °C li suv bug'i teriga tekkanda avval kondensatsiyalanib r·m (2,3 MJ/kg) juda katta issiqlik ajratadi, keyin esa 100 °C suv kabi soviydi",
+        "Inson terisidan ter bug'lanishi tanadan ortiqcha issiqlikni olib ketib tana haroratini 36,6 °C atrofida saqlaydi; quruq havoda issiqqa chidash osonroq",
+        "Moddaning suyuq (yoki qattiq) holatdan gaz holatiga o'tishi; sirtidan eng tez harakatlanuvchi molekulalarning uchib chiqishi tufayli istalgan temperaturada kechadi"
+      ],
+      "answer": 2,
+      "explain": "Ter bug'lanishi organizmni haddan tashqari qizib ketishdan saqlaydi; havo namligi yuqori bo'lsa bug'lanish sekinlashib dimiqish seziladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Bug'lanish, kondensatsiya, qaynash va havo namligi» mavzusida qaysi tushuncha «inson terisidan ter bug'lanishi tanadan ortiqcha issiqlikni olib ketib tana haroratini 36,6 °C atrofida saqlaydi; quruq havoda issiqqa chidash osonroq» mazmunini ifodalaydi?",
+      "options": [
+        "Qaynayotgan bug'ning kuyishi nega xavfliroq",
+        "Bug'lanishda suyuqlikning sovishi",
+        "Bug'lanish hodisasi",
+        "Inson va hayvonlarda bug'lanishning ahamiyati"
+      ],
+      "answer": 3,
+      "explain": "Ter bug'lanishi organizmni haddan tashqari qizib ketishdan saqlaydi; havo namligi yuqori bo'lsa bug'lanish sekinlashib dimiqish seziladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Bug'lanish hodisasi», «Bug'lanishda suyuqlikning sovishi» yoki «Bug'lanish tezligiga ta'sir etuvchi omillar»ga emas, balki «Qaynayotgan bug'ning kuyishi nega xavfliroq»ga tegishli?",
+      "options": [
+        "100 °C li suv bug'i teriga tekkanda avval kondensatsiyalanib r·m (2,3 MJ/kg) juda katta issiqlik ajratadi, keyin esa 100 °C suv kabi soviydi",
+        "Bug'lanishda suyuqlikni eng katta kinetik energiyali molekulalar tark etgani uchun qolgan molekulalarning o'rtacha kinetik energiyasi kamayadi va suyuqlik soviydi",
+        "Bug'lanish tezligi modda turi (spirt, efir tez), temperatura (yuqori bo'lsa tez), erkin sirt yuzasi (katta bo'lsa tez), shamol va tashqi bosimga bog'liq",
+        "Moddaning suyuq (yoki qattiq) holatdan gaz holatiga o'tishi; sirtidan eng tez harakatlanuvchi molekulalarning uchib chiqishi tufayli istalgan temperaturada kechadi"
+      ],
+      "answer": 0,
+      "explain": "100 °C li suv bug'i bir xil massali 100 °C li suvdan kuchliroq kuydiradi, chunki kondensatsiyada qo'shimcha r·m issiqlik chiqaradi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Bug'lanish, kondensatsiya, qaynash va havo namligi» mavzusida qaysi tushuncha «100 °C li suv bug'i teriga tekkanda avval kondensatsiyalanib r·m (2,3 MJ/kg) juda katta issiqlik ajratadi, keyin esa 100 °C suv kabi soviydi» mazmunini ifodalaydi?",
+      "options": [
+        "Bug'lanish hodisasi",
+        "Qaynayotgan bug'ning kuyishi nega xavfliroq",
+        "Bug'lanishda suyuqlikning sovishi",
+        "Bug'lanish tezligiga ta'sir etuvchi omillar"
+      ],
+      "answer": 1,
+      "explain": "100 °C li suv bug'i bir xil massali 100 °C li suvdan kuchliroq kuydiradi, chunki kondensatsiyada qo'shimcha r·m issiqlik chiqaradi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Bug'lanish hodisasi haqida darslikda «moddaning suyuq (yoki qattiq) holatdan gaz holatiga o'tishi; sirtidan eng tez harakatlanuvchi molekulalarning uchib chiqishi tufayli istalgan temperaturada kechadi» deyiladi.",
+      "answer": true,
+      "explain": "Bug'lanish suyuqlik sirtidan tez molekulalarning uchib chiqishi bo'lib, istalgan temperaturada sodir bo'ladi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Bug'lanishda suyuqlikning sovishi haqida darslikda «bug'lanishda suyuqlikni eng katta kinetik energiyali molekulalar tark etgani uchun qolgan molekulalarning o'rtacha kinetik energiyasi kamayadi va suyuqlik soviydi» deyiladi.",
+      "answer": true,
+      "explain": "Bug'lanish vaqtida katta energiyali molekulalar uchib chiqqani sababli suyuqlik soviydi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Bug'lanish tezligiga ta'sir etuvchi omillar haqida darslikda «bug'lanish tezligi modda turi (spirt, efir tez), temperatura (yuqori bo'lsa tez), erkin sirt yuzasi (katta bo'lsa tez), shamol va tashqi bosimga bog'liq» deyiladi.",
+      "answer": true,
+      "explain": "Bug'lanish tezligi temperatura, ochiq sirt yuzasi, shamol va suyuqlik turiga bog'liq.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Solishtirma bug'lanish issiqligi (r) haqida darslikda «o'zgarmas temperaturada 1 kg suyuqlikni bug'ga aylantirish uchun zarur issiqlik miqdori: Q_b = r · m; suv uchun (100 °C) r = 2,3·10^6 J/kg» deyiladi.",
+      "answer": true,
+      "explain": "O'zgarmas temperaturada suyuqlikni bug'lantirish issiqligi Q_b = r·m bo'lib, suv uchun r = 2,3·10^6 J/kg.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Kondensatsiya hodisasi haqida darslikda «bug'ning suyuqlikka aylanish jarayoni (lotincha condensatio — zichlashish); kondensatsiyada Q_k = -r · m miqdorda issiqlik ajralib chiqadi» deyiladi.",
+      "answer": true,
+      "explain": "Kondensatsiya bug'ning suyuqlikka aylanishi bo'lib, bunda r·m miqdorida issiqlik ajralib chiqadi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "To'yingan va to'yinmagan bug' haqida darslikda «yopiq idishda suyuqlikdan chiqayotgan va qaytib tushayotgan molekulalar soni tenglashgan dinamik muvozanat holatidagi bug' to'yingan bug' deyiladi (bosimi hajmga bog'liq emas)» deyiladi.",
+      "answer": true,
+      "explain": "To'yingan bug' o'z suyuqligi bilan dinamik muvozanatda bo'lib, o'zgarmas temperaturada bosimi hajmga bog'liq emas.",
+      "difficulty": "easy"
+    }
+  ],
+  "cards": [
+    [
+      "Istalgan temperaturada",
+      "Moddaning suyuq"
+    ],
+    [
+      "Suyuqlik soviydi",
+      "Bug'lanishda suyuqlikni eng katta kinetik energiyali molekulalar tark"
+    ],
+    [
+      "Harorat, yuza, shamol, bosim",
+      "Bug'lanish tezligi modda turi"
+    ],
+    [
+      "Q_b = r · m",
+      "O'zgarmas temperaturada 1 kg suyuqlikni bug'ga aylantirish uchun zarur"
+    ],
+    [
+      "Bug' -> suyuq (issiqlik chiqadi)",
+      "Bug'ning suyuqlikka aylanish jarayoni"
+    ],
+    [
+      "Dinamik muvozanat bug'i",
+      "Yopiq idishda suyuqlikdan chiqayotgan va qaytib tushayotgan"
+    ],
+    [
+      "Butun hajmda bug'lanish",
+      "Suyuqlikning nafaqat sirtidan"
+    ],
+    [
+      "φ = (ρ / ρ_0)·100%",
+      "Absolyut namlik ρ = m/V — 1 m^3 havodagi suv bug'ining massasi"
+    ],
+    [
+      "Quruq va ho'l termometr",
+      "Avgust psixrometri"
+    ],
+    [
+      "T, namlik va bosim",
+      "Bulut va tuman"
+    ],
+    [
+      "Qattiq -> gaz",
+      "Qattiq jismlarning"
+    ],
+    [
+      "Qaynashda T o'zgarmas",
+      "Suyuqlik qaynab turgan paytda tashqaridan berilayotgan issiqlik"
+    ],
+    [
+      "Ter bug'lanib sovitadi",
+      "Inson terisidan ter bug'lanishi tanadan ortiqcha issiqlikni olib ketib"
+    ],
+    [
+      "Kondensatsiya issiqligi qo'shiladi",
+      "100 °C li suv bug'i teriga tekkanda avval kondensatsiyalanib r·m"
+    ],
+    [
+      "Suvning solishtirma bug'lanish issiqligi (r)",
+      "2,3·10^6 J/kg"
+    ],
+    [
+      "Spirt va suvning normal qaynash temperaturalari",
+      "Spirt 78 °C, Suv 100 °C"
+    ],
+    [
+      "41-§ bosim ta'siri: 16·10^5 Pa qozon va 5 km tog'",
+      "16·10^5 Pa da 200 °C da ham qaynamaydi; 5 km tog'da 84 °C"
+    ],
+    [
+      "121-bet psixrometr misoli (quruq 28 °C, ho'l 21 °C)",
+      "53 %"
+    ],
+    [
+      "Buglanish",
+      "Suyuqlik sirtidan gazga o'tish jarayoni"
+    ],
+    [
+      "Qaynash",
+      "Butun hajm bo'ylab bug' hosil bo'lishi"
+    ],
+    [
+      "Namlik",
+      "Havodagi suv bug'i miqdori ko'rsatkichi"
+    ],
+    [
+      "Psixrometr",
+      "Quruq va ho'l termometrli namlik o'lchagich"
+    ],
+    [
+      "Gigrometr",
+      "Shudring nuqtasidan namlik o'lchovchi asbob"
+    ],
+    [
+      "Shudring",
+      "Havo soviganda o'tga tushadigan suv tomchilari"
+    ],
+    [
+      "Qirov",
+      "0 °C dan pastda hosil bo'luvchi muz kristallari"
+    ],
+    [
+      "Tuman",
+      "Yer yuzasida mayda tomchilardan iborat bulut"
+    ],
+    [
+      "Yomgir",
+      "Bulut tomchilarining birlashib yerga yog'ishi"
+    ],
+    [
+      "Kondensat",
+      "Bug'ning sovib suyuqlikka aylangan qismi"
+    ],
+    [
+      "Avtoklav",
+      "Yuqori bosimda qaynatish qozoni"
+    ]
+  ]
+}

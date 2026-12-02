@@ -1,0 +1,2578 @@
+{
+  "id": "g9-uz-fizika-03-ideal-gaz-bosim-temperatura",
+  "subjectId": "g9-uz-fizika",
+  "grade": "9",
+  "lang": "uz",
+  "subjectName": "Fizika",
+  "topicTitle": "5–6-§. Ideal gaz, gaz bosimi va temperatura shkalalari",
+  "title": "5–6-§. Ideal gaz, gaz bosimi va temperatura shkalalari",
+  "source": "Fizika 9-sinf (2019), I bob, 5–6-§, 18–24-betlar",
+  "questions": [
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Ideal gaz modeli» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Faqat 0 K haroratda mavjud bo'ladigan kristall panjarali modda",
+        "Molekulalari orasida juda kuchli tortishish mavjud bo'lgan siqilgan gaz",
+        "Molekulalari moddiy nuqtalar deb qaraladigan va ular orasidagi o'zaro ta'sir kuchlari e'tiborga olinmaydigan darajada kichik gaz",
+        "Molekulalari bir-biriga zich tegib turadigan va shaklsiz suyuqlik"
+      ],
+      "answer": 2,
+      "explain": "Ideal gaz molekulalari moddiy nuqtalar deb qaralib, ular orasidagi o'zaro ta'sir kuchlari hisobga olinmaydi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Molekulalari moddiy nuqtalar deb qaraladigan va ular orasidagi o'zaro ta'sir kuchlari e'tiborga olinmaydigan darajada kichik gaz»?",
+      "options": [
+        "Ideal gaz",
+        "Real gaz",
+        "Plazma",
+        "Amorf jism"
+      ],
+      "answer": 0,
+      "explain": "Ideal gaz molekulalari moddiy nuqtalar deb qaralib, ular orasidagi o'zaro ta'sir kuchlari hisobga olinmaydi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Ideal gaz molekulalari moddiy nuqtalar deb qaralib, ular orasidagi o'zaro ta'sir kuchlari hisobga olinmaydi.",
+      "answer": true,
+      "explain": "Ideal gaz molekulalari moddiy nuqtalar deb qaralib, ular orasidagi o'zaro ta'sir kuchlari hisobga olinmaydi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Ideal gaz molekulalari o'lchami idish hajmiga teng va ular kuchli tortishadi.",
+      "answer": false,
+      "explain": "Noto'g'ri: ideal gaz modelida molekulalarning xususiy hajmi va o'zaro ta'sir kuchlari e'tiborga olinmaydi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Molekulalari moddiy nuqtalar deb qaraladigan va ular orasidagi o'zaro ta'sir kuchlari e'tiborga olinmaydigan darajada kichik gaz — bu ____.",
+      "answer": "Ideal gaz",
+      "explain": "Ideal gaz molekulalari moddiy nuqtalar deb qaralib, ular orasidagi o'zaro ta'sir kuchlari hisobga olinmaydi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Real gaz» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Molekulalari umuman harakat qilmaydigan muhit",
+        "Xossalari molekulalarning o'lchami hamda ular orasidagi o'zaro ta'sir kuchlariga bog'liq bo'lgan tabiiy gaz",
+        "Bosimi molekulalar konsentratsiyasiga bog'liq bo'lmagan gaz",
+        "Hech qachon suyuqlikka aylanmaydigan nazariy gaz modeli"
+      ],
+      "answer": 1,
+      "explain": "Real gaz xossalari molekulalarning o'zaro ta'siriga bog'liq bo'ladi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Xossalari molekulalarning o'lchami hamda ular orasidagi o'zaro ta'sir kuchlariga bog'liq bo'lgan tabiiy gaz»?",
+      "options": [
+        "Ideal gaz",
+        "Vakuum",
+        "Monokristall",
+        "Real gaz"
+      ],
+      "answer": 3,
+      "explain": "Real gaz xossalari molekulalarning o'zaro ta'siriga bog'liq bo'ladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Real gaz xossalari molekulalarning o'zaro ta'siriga bog'liq bo'ladi.",
+      "answer": true,
+      "explain": "Real gaz xossalari molekulalarning o'zaro ta'siriga bog'liq bo'ladi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Real gaz va ideal gaz orasida hech qanday fizik farq mavjud emas.",
+      "answer": false,
+      "explain": "Noto'g'ri: real gazda molekulalarning xususiy hajmi va o'zaro ta'sir kuchlari mavjud.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Xossalari molekulalarning o'lchami hamda ular orasidagi o'zaro ta'sir kuchlariga bog'liq bo'lgan tabiiy gaz — bu ____.",
+      "answer": "Real gaz",
+      "explain": "Real gaz xossalari molekulalarning o'zaro ta'siriga bog'liq bo'ladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «MKNning asosiy tenglamasi» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "p = m_0 n / v^2 ko'rinishida yoziladi",
+        "Ideal gaz bosimi p = (1/3) n m_0 v^2 = (2/3) n E_k = (1/3) ρ v^2 ko'rinishida aniqlanadi",
+        "p = (1/2) ρ v ko'rinishida ifodalanadi",
+        "p = (3/2) n E_k ko'rinishida aniqlanadi"
+      ],
+      "answer": 1,
+      "explain": "Molekulyar-kinetik nazariyaning asosiy tenglamasi p = (1/3) n m_0 v^2 = (2/3) n E_k dir.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Ideal gaz bosimi p = (1/3) n m_0 v^2 = (2/3) n E_k = (1/3) ρ v^2 ko'rinishida aniqlanadi»?",
+      "options": [
+        "p = n E_k",
+        "p = (1/3) n E_k",
+        "p = (2/3) n E_k",
+        "p = (3/2) n E_k"
+      ],
+      "answer": 2,
+      "explain": "Molekulyar-kinetik nazariyaning asosiy tenglamasi p = (1/3) n m_0 v^2 = (2/3) n E_k dir.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "Molekulyar-kinetik nazariyaning asosiy tenglamasi p = (1/3) n m_0 v^2 = (2/3) n E_k dir.",
+      "answer": true,
+      "explain": "Molekulyar-kinetik nazariyaning asosiy tenglamasi p = (1/3) n m_0 v^2 = (2/3) n E_k dir.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Ideal gaz bosimi molekulalar o'rtacha kinetik energiyasining ikki barobariga teskari proporsional.",
+      "answer": false,
+      "explain": "Noto'g'ri: gaz bosimi konsentratsiya va o'rtacha kinetik energiyaga to'g'ri proporsional: p = (2/3)nE_k.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Ideal gaz bosimi p = (1/3) n m_0 v^2 = (2/3) n E_k = (1/3) ρ v^2 ko'rinishida aniqlanadi — bu ____.",
+      "answer": "p = (2/3) n E_k",
+      "explain": "Molekulyar-kinetik nazariyaning asosiy tenglamasi p = (1/3) n m_0 v^2 = (2/3) n E_k dir.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «O'rtacha kvadratik tezlik» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Barcha N ta molekula tezliklari kvadratlari o'rtacha arifmetik qiymatining kvadrat ildizi: v_kv = sqrt((v_1^2 + ... + v_N^2)/N)",
+        "Molekulalar tezliklari yig'indisining massaga nisbati",
+        "Faqat bitta eng sekin molekulaning tezligi",
+        "Gaz bosimining hajmga ko'paytmasi"
+      ],
+      "answer": 0,
+      "explain": "Molekulalarning o'rtacha kvadratik tezligi MKN asosiy tenglamasi p = (1/3)ρv^2 ga kiradi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Barcha N ta molekula tezliklari kvadratlari o'rtacha arifmetik qiymatining kvadrat ildizi: v_kv = sqrt((v_1^2 + ... + v_N^2)/N)»?",
+      "options": [
+        "Eng kichik",
+        "Nisbiy uzayish",
+        "Chiziqli burchak",
+        "O'rtacha kvadratik"
+      ],
+      "answer": 3,
+      "explain": "Molekulalarning o'rtacha kvadratik tezligi MKN asosiy tenglamasi p = (1/3)ρv^2 ga kiradi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "Molekulalarning o'rtacha kvadratik tezligi MKN asosiy tenglamasi p = (1/3)ρv^2 ga kiradi.",
+      "answer": true,
+      "explain": "Molekulalarning o'rtacha kvadratik tezligi MKN asosiy tenglamasi p = (1/3)ρv^2 ga kiradi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "O'rtacha kvadratik tezlik 2 marta ortsa, gaz bosimi o'zgarmaydi.",
+      "answer": false,
+      "explain": "Noto'g'ri: p ~ v^2 bo'lgani uchun tezlik 2 marta ortsa, bosim 4 marta ortadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Barcha N ta molekula tezliklari kvadratlari o'rtacha arifmetik qiymatining kvadrat ildizi: v_kv = sqrt((v_1^2 + ... + v_N^2)/N) — bu ____.",
+      "answer": "O'rtacha kvadratik",
+      "explain": "Molekulalarning o'rtacha kvadratik tezligi MKN asosiy tenglamasi p = (1/3)ρv^2 ga kiradi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Issiqlik muvozanati» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Suyuqlikning kapillyar nayda ko'tarilish chegarasi",
+        "Bir-biriga tegib turgan jismlarning haroratlari tenglashib, barcha makroskopik parametrlari o'zgarmay qoladigan holat",
+        "Jismlar orasida issiqlik oqimi cheksiz ortib boradigan holat",
+        "Faqat suv qaynash paytidagi noturg'un jarayon"
+      ],
+      "answer": 1,
+      "explain": "Issiqlik muvozanatidagi barcha jismlar bir xil temperaturaga ega bo'ladi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Bir-biriga tegib turgan jismlarning haroratlari tenglashib, barcha makroskopik parametrlari o'zgarmay qoladigan holat»?",
+      "options": [
+        "Adiabatik jarayon",
+        "Erish nuqtasi",
+        "Issiqlik muvozanati",
+        "Qaynash holati"
+      ],
+      "answer": 2,
+      "explain": "Issiqlik muvozanatidagi barcha jismlar bir xil temperaturaga ega bo'ladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Issiqlik muvozanatidagi barcha jismlar bir xil temperaturaga ega bo'ladi.",
+      "answer": true,
+      "explain": "Issiqlik muvozanatidagi barcha jismlar bir xil temperaturaga ega bo'ladi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Issiqlik muvozanati holatida issiqroq jism yana qiziydi, sovug'i esa soviydi.",
+      "answer": false,
+      "explain": "Noto'g'ri: issiqlik muvozanatida barcha jismlar temperaturasi tenglashadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Bir-biriga tegib turgan jismlarning haroratlari tenglashib, barcha makroskopik parametrlari o'zgarmay qoladigan holat — bu ____.",
+      "answer": "Issiqlik muvozanati",
+      "explain": "Issiqlik muvozanatidagi barcha jismlar bir xil temperaturaga ega bo'ladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Selsiy shkalasi» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "1742-yilda shved olimi Anders Selsiy kiritgan shkala: muzning erish temperaturasi 0 °C, suvning qaynash temperaturasi 100 °C",
+        "Muzning erishi 273 °C va qaynashi 373 °C deb olingan shkala",
+        "Absolyut nol temperaturani 100 °C deb belgilagan shkala",
+        "Faqat tibbiyotda 0 dan 42 darajagacha qo'llaniladigan shkala"
+      ],
+      "answer": 0,
+      "explain": "1742-yilda Anders Selsiy normal bosimda muz erishini 0 °C, suv qaynashini 100 °C etib shkala yaratdi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «1742-yilda shved olimi Anders Selsiy kiritgan shkala: muzning erish temperaturasi 0 °C, suvning qaynash temperaturasi 100 °C»?",
+      "options": [
+        "Bolsman shkalasi",
+        "Farengeyt shkalasi",
+        "Kelvin shkalasi",
+        "Selsiy shkalasi"
+      ],
+      "answer": 3,
+      "explain": "1742-yilda Anders Selsiy normal bosimda muz erishini 0 °C, suv qaynashini 100 °C etib shkala yaratdi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "1742-yilda Anders Selsiy normal bosimda muz erishini 0 °C, suv qaynashini 100 °C etib shkala yaratdi.",
+      "answer": true,
+      "explain": "1742-yilda Anders Selsiy normal bosimda muz erishini 0 °C, suv qaynashini 100 °C etib shkala yaratdi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Selsiy shkalasida absolyut nol temperatura 0 °C ga teng deb qabul qilingan.",
+      "answer": false,
+      "explain": "Noto'g'ri: 0 °C muzning erish temperaturasi, absolyut nol esa -273,15 °C dir.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: 1742-yilda shved olimi Anders Selsiy kiritgan shkala: muzning erish temperaturasi 0 °C, suvning qaynash temperaturasi 100 °C — bu ____.",
+      "answer": "Selsiy shkalasi",
+      "explain": "1742-yilda Anders Selsiy normal bosimda muz erishini 0 °C, suv qaynashini 100 °C etib shkala yaratdi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Kelvin absolyut shkalasi» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "1848-yilda ingliz fizigi Uilyam Tomson (Lord Kelvin) kiritgan shkala: T = t + 273 bo'lib, boshlanishi -273,15 °C ga to'g'ri keladi",
+        "T = t - 273 formula bilan bog'langan shkala",
+        "Selsiy shkalasidan 2 barobar kichik bo'laklarga bo'lingan shkala",
+        "Faqat suyuqliklar zichligini o'lchash uchun yaratilgan jadval"
+      ],
+      "answer": 0,
+      "explain": "Selsiy va Kelvin shkalalari o'rtasidagi bog'lanish T = t + 273 formula bilan ifodalanadi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «1848-yilda ingliz fizigi Uilyam Tomson (Lord Kelvin) kiritgan shkala: T = t + 273 bo'lib, boshlanishi -273,15 °C ga to'g'ri keladi»?",
+      "options": [
+        "T = 2t + 100",
+        "T = t + 273",
+        "T = t - 273",
+        "T = 273 - t"
+      ],
+      "answer": 1,
+      "explain": "Selsiy va Kelvin shkalalari o'rtasidagi bog'lanish T = t + 273 formula bilan ifodalanadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Selsiy va Kelvin shkalalari o'rtasidagi bog'lanish T = t + 273 formula bilan ifodalanadi.",
+      "answer": true,
+      "explain": "Selsiy va Kelvin shkalalari o'rtasidagi bog'lanish T = t + 273 formula bilan ifodalanadi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Kelvin va Selsiy shkalalarida bir gradus intervalining kattaligi bir-biridan 2 marta farq qiladi.",
+      "answer": false,
+      "explain": "Noto'g'ri: ΔT = Δt, ya'ni ikkala shkalada temperaturaning o'zgarish birligi bir xil.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: 1848-yilda ingliz fizigi Uilyam Tomson (Lord Kelvin) kiritgan shkala: T = t + 273 bo'lib, boshlanishi -273,15 °C ga to'g'ri keladi — bu ____.",
+      "answer": "T = t + 273",
+      "explain": "Selsiy va Kelvin shkalalari o'rtasidagi bog'lanish T = t + 273 formula bilan ifodalanadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Absolyut nol temperatura» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Suv qaynaydigan eng yuqori chegara harorati",
+        "Odam tana haroratining me'yoriy qiymati",
+        "Tabiatda mumkin bo'lgan eng past chegara temperatura (0 K = -273,15 °C), unda molekulalarning ilgarilanma issiqlik harakati to'xtaydi",
+        "Simob muzlaydigan 0 °C harorati"
+      ],
+      "answer": 2,
+      "explain": "Absolyut nol temperaturada (0 K) ideal gaz molekulalarining ilgarilanma harakati to'xtaydi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Tabiatda mumkin bo'lgan eng past chegara temperatura (0 K = -273,15 °C), unda molekulalarning ilgarilanma issiqlik harakati to'xtaydi»?",
+      "options": [
+        "Kritik bosim",
+        "Shudring nuqtasi",
+        "Qaynash nuqtasi",
+        "Absolyut nol"
+      ],
+      "answer": 3,
+      "explain": "Absolyut nol temperaturada (0 K) ideal gaz molekulalarining ilgarilanma harakati to'xtaydi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "Absolyut nol temperaturada (0 K) ideal gaz molekulalarining ilgarilanma harakati to'xtaydi.",
+      "answer": true,
+      "explain": "Absolyut nol temperaturada (0 K) ideal gaz molekulalarining ilgarilanma harakati to'xtaydi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Kelvin shkalasi bo'yicha temperatura manfiy qiymatlarni ham qabul qilishi mumkin.",
+      "answer": false,
+      "explain": "Noto'g'ri: absolyut nol (0 K) eng past chegara bo'lgani uchun Kelvin temperaturasi manfiy bo'lmaydi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Tabiatda mumkin bo'lgan eng past chegara temperatura (0 K = -273,15 °C), unda molekulalarning ilgarilanma issiqlik harakati to'xtaydi — bu ____.",
+      "answer": "Absolyut nol",
+      "explain": "Absolyut nol temperaturada (0 K) ideal gaz molekulalarining ilgarilanma harakati to'xtaydi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Temperaturaning molekulyar-kinetik talqini» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Temperatura moddaning massasiga to'g'ri proporsional kattalik",
+        "O'rtacha kinetik energiya temperaturaning kvadratiga proporsional",
+        "Absolyut temperatura ideal gaz molekulalari ilgarilanma harakati o'rtacha kinetik energiyasining o'lchovidir: E_k = (3/2) k T",
+        "Temperatura molekulalar sonining hajmga nisbatidir"
+      ],
+      "answer": 2,
+      "explain": "Molekulalar ilgarilanma harakatining o'rtacha kinetik energiyasi E_k = (3/2)kT tenglama bilan aniqlanadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Absolyut temperatura ideal gaz molekulalari ilgarilanma harakati o'rtacha kinetik energiyasining o'lchovidir: E_k = (3/2) k T»?",
+      "options": [
+        "E_k = k T^2",
+        "E_k = (3/2) k T",
+        "E_k = (2/3) k T",
+        "E_k = (1/2) R T"
+      ],
+      "answer": 1,
+      "explain": "Molekulalar ilgarilanma harakatining o'rtacha kinetik energiyasi E_k = (3/2)kT tenglama bilan aniqlanadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "Molekulalar ilgarilanma harakatining o'rtacha kinetik energiyasi E_k = (3/2)kT tenglama bilan aniqlanadi.",
+      "answer": true,
+      "explain": "Molekulalar ilgarilanma harakatining o'rtacha kinetik energiyasi E_k = (3/2)kT tenglama bilan aniqlanadi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Bir xil temperaturada turgan og'ir va yengil gaz molekulalarining o'rtacha kinetik energiyalari turlicha bo'ladi.",
+      "answer": false,
+      "explain": "Noto'g'ri: E_k = (3/2)kT faqat temperaturaga bog'liq bo'lgani uchun teng temperaturada barcha gazlar uchun bir xil.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Absolyut temperatura ideal gaz molekulalari ilgarilanma harakati o'rtacha kinetik energiyasining o'lchovidir: E_k = (3/2) k T — bu ____.",
+      "answer": "E_k = (3/2) k T",
+      "explain": "Molekulalar ilgarilanma harakatining o'rtacha kinetik energiyasi E_k = (3/2)kT tenglama bilan aniqlanadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Bolsman doimiysi (k)» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Sirt taranglik koeffitsiyenti: 0,073 N/m",
+        "Avogadro sonining o'zi: 6,022·10^23 mol^-1",
+        "Universal gaz doimiysi: 8,31 J/(mol·K)",
+        "Molekulalarning o'rtacha kinetik energiyasini temperatura bilan bog'lovchi koeffitsiyent: k = 1,38·10^-23 J/K"
+      ],
+      "answer": 3,
+      "explain": "Bolsman doimiysining qiymati k = 1,38·10^-23 J/K ga teng.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Molekulalarning o'rtacha kinetik energiyasini temperatura bilan bog'lovchi koeffitsiyent: k = 1,38·10^-23 J/K»?",
+      "options": [
+        "1,38·10^-23 J/K",
+        "8,31 J/K",
+        "1,66·10^-27 J/K",
+        "6,022·10^23 J/K"
+      ],
+      "answer": 0,
+      "explain": "Bolsman doimiysining qiymati k = 1,38·10^-23 J/K ga teng.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "Bolsman doimiysining qiymati k = 1,38·10^-23 J/K ga teng.",
+      "answer": true,
+      "explain": "Bolsman doimiysining qiymati k = 1,38·10^-23 J/K ga teng.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Bolsman doimiysining qiymati gazning kimyoviy tarkibiga qarab o'zgaradi.",
+      "answer": false,
+      "explain": "Noto'g'ri: Bolsman doimiysi barcha gazlar uchun bir xil fundamental fizik doimiydir.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Molekulalarning o'rtacha kinetik energiyasini temperatura bilan bog'lovchi koeffitsiyent: k = 1,38·10^-23 J/K — bu ____.",
+      "answer": "1,38·10^-23 J/K",
+      "explain": "Bolsman doimiysining qiymati k = 1,38·10^-23 J/K ga teng.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Ideal gaz bosimining temperatura tenglamasi» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "p = n / (k T) ko'rinishida yoziladi",
+        "Ideal gaz bosimi konsentratsiya va absolyut temperatura ko'paytmasiga proporsional: p = n k T",
+        "p = (3/2) n k T ga teng",
+        "p = R T / n ko'rinishida aniqlanadi"
+      ],
+      "answer": 1,
+      "explain": "Ideal gaz bosimi molekulalar konsentratsiyasi va absolyut temperaturaga proporsional: p = n k T.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Ideal gaz bosimi konsentratsiya va absolyut temperatura ko'paytmasiga proporsional: p = n k T»?",
+      "options": [
+        "p = (3/2) n k T",
+        "p = n / k T",
+        "p = n k T",
+        "p = n R T"
+      ],
+      "answer": 2,
+      "explain": "Ideal gaz bosimi molekulalar konsentratsiyasi va absolyut temperaturaga proporsional: p = n k T.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Ideal gaz bosimi molekulalar konsentratsiyasi va absolyut temperaturaga proporsional: p = n k T.",
+      "answer": true,
+      "explain": "Ideal gaz bosimi molekulalar konsentratsiyasi va absolyut temperaturaga proporsional: p = n k T.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Bir xil bosim va temperaturada turli gazlarning konsentratsiyalari turlicha bo'ladi.",
+      "answer": false,
+      "explain": "Noto'g'ri: n = p/(kT) bo'lgani uchun teng bosim va temperaturada barcha ideal gazlar konsentratsiyasi bir xil.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Ideal gaz bosimi konsentratsiya va absolyut temperatura ko'paytmasiga proporsional: p = n k T — bu ____.",
+      "answer": "p = n k T",
+      "explain": "Ideal gaz bosimi molekulalar konsentratsiyasi va absolyut temperaturaga proporsional: p = n k T.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Bir atomli gazning to'la kinetik energiyasi» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "E_to'la = (2/3) p V",
+        "E_to'la = p / V",
+        "E_to'la = 3 p V",
+        "Hajmi V va bosimi p bo'lgan idishdagi ideal gaz molekulalarining to'la ilgarilanma kinetik energiyasi E_to'la = (3/2) p V"
+      ],
+      "answer": 3,
+      "explain": "Idishdagi gaz molekulalarining ilgarilanma harakat to'la kinetik energiyasi E_to'la = (3/2) p V ga teng.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Hajmi V va bosimi p bo'lgan idishdagi ideal gaz molekulalarining to'la ilgarilanma kinetik energiyasi E_to'la = (3/2) p V»?",
+      "options": [
+        "(3/2) p V",
+        "p V",
+        "3 p V",
+        "(2/3) p V"
+      ],
+      "answer": 0,
+      "explain": "Idishdagi gaz molekulalarining ilgarilanma harakat to'la kinetik energiyasi E_to'la = (3/2) p V ga teng.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Idishdagi gaz molekulalarining ilgarilanma harakat to'la kinetik energiyasi E_to'la = (3/2) p V ga teng.",
+      "answer": true,
+      "explain": "Idishdagi gaz molekulalarining ilgarilanma harakat to'la kinetik energiyasi E_to'la = (3/2) p V ga teng.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Bosimi 4·10^5 Pa, hajmi 2 m^3 bo'lgan gazning kinetik energiyasi 4·10^5 J ga teng.",
+      "answer": false,
+      "explain": "Noto'g'ri: E = 1,5 · p · V = 1,5 · 4·10^5 · 2 = 1,2·10^6 J.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Hajmi V va bosimi p bo'lgan idishdagi ideal gaz molekulalarining to'la ilgarilanma kinetik energiyasi E_to'la = (3/2) p V — bu ____.",
+      "answer": "(3/2) p V",
+      "explain": "Idishdagi gaz molekulalarining ilgarilanma harakat to'la kinetik energiyasi E_to'la = (3/2) p V ga teng.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Gaz bosimining kelib chiqishi» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Gaz bosimi faqat molekulalarning gravitatsion tortishishidan hosil bo'ladi",
+        "Molekulalar to'xtab qolganda bosim eng katta bo'ladi",
+        "Bosim molekulalarning devorga yopishib qolishi sababli yuzaga keladi",
+        "Gazning idish devorlariga ko'rsatadigan bosimi son-sanoqsiz molekulalarning devor yuzasiga tartibsiz urilishlari natijasida vujudga keladi"
+      ],
+      "answer": 3,
+      "explain": "Gaz bosimi molekulalarning tartibsiz harakati davomida idish devorlariga uzluksiz urilishidan kelib chiqadi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Gazning idish devorlariga ko'rsatadigan bosimi son-sanoqsiz molekulalarning devor yuzasiga tartibsiz urilishlari natijasida vujudga keladi»?",
+      "options": [
+        "Sirt tarangligi",
+        "Yopishish kuchi",
+        "Molekulalar urilishi",
+        "Magnit itarilishi"
+      ],
+      "answer": 2,
+      "explain": "Gaz bosimi molekulalarning tartibsiz harakati davomida idish devorlariga uzluksiz urilishidan kelib chiqadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Gaz bosimi molekulalarning tartibsiz harakati davomida idish devorlariga uzluksiz urilishidan kelib chiqadi.",
+      "answer": true,
+      "explain": "Gaz bosimi molekulalarning tartibsiz harakati davomida idish devorlariga uzluksiz urilishidan kelib chiqadi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Gaz bosimi idish devoriga bitta molekulaning bir marta tegishi bilan cheklanadi.",
+      "answer": false,
+      "explain": "Noto'g'ri: gaz bosimi milliardlab molekulalarning birlik yuzaga sekundiga beradigan umumiy zarbalari natijasidir.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Gazning idish devorlariga ko'rsatadigan bosimi son-sanoqsiz molekulalarning devor yuzasiga tartibsiz urilishlari natijasida vujudga keladi — bu ____.",
+      "answer": "Molekulalar urilishi",
+      "explain": "Gaz bosimi molekulalarning tartibsiz harakati davomida idish devorlariga uzluksiz urilishidan kelib chiqadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «MKN asosiy tenglamasining zichlik shakli» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Gaz bosimi zichlik va o'rtacha kvadratik tezlik orqali p = (1/3) ρ <v^2> ko'rinishda ham yoziladi",
+        "p = (1/3) ρ / <v^2> shaklida yoziladi",
+        "p = (2/3) ρ <v^2> shaklida yoziladi",
+        "Gaz bosimi zichlikka bog'liq emas"
+      ],
+      "answer": 0,
+      "explain": "MKN ning asosiy tenglamasi zichlik va o'rtacha kvadratik tezlik orqali p = (1/3)ρ<v^2> ko'rinishida yoziladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Gaz bosimi zichlik va o'rtacha kvadratik tezlik orqali p = (1/3) ρ <v^2> ko'rinishda ham yoziladi»?",
+      "options": [
+        "p = ρ<v^2>",
+        "p = (1/3)ρ<v^2>",
+        "p = (1/2)nT",
+        "p = (3/2)ρ<v^2>"
+      ],
+      "answer": 1,
+      "explain": "MKN ning asosiy tenglamasi zichlik va o'rtacha kvadratik tezlik orqali p = (1/3)ρ<v^2> ko'rinishida yoziladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "MKN ning asosiy tenglamasi zichlik va o'rtacha kvadratik tezlik orqali p = (1/3)ρ<v^2> ko'rinishida yoziladi.",
+      "answer": true,
+      "explain": "MKN ning asosiy tenglamasi zichlik va o'rtacha kvadratik tezlik orqali p = (1/3)ρ<v^2> ko'rinishida yoziladi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "MKN asosiy tenglamasiga ko'ra bosim molekulalar o'rtacha kvadratik tezligining birinchi darajasiga proporsional.",
+      "answer": false,
+      "explain": "Noto'g'ri: bosim tezlik kvadratiga (v^2), ya'ni kinetik energiyaga proporsional.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Gaz bosimi zichlik va o'rtacha kvadratik tezlik orqali p = (1/3) ρ <v^2> ko'rinishda ham yoziladi — bu ____.",
+      "answer": "p = (1/3)ρ<v^2>",
+      "explain": "MKN ning asosiy tenglamasi zichlik va o'rtacha kvadratik tezlik orqali p = (1/3)ρ<v^2> ko'rinishida yoziladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Issiqlik muvozanatining sharti» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Issiqlik muvozanatida bo'lgan barcha jismlarning makroskopik parametrlari vaqt o'tishi bilan o'zgarmaydi hamda ularning temperaturalari bir xil bo'ladi",
+        "Issiqlik muvozanatida molekulalar harakati butunlay to'xtaydi",
+        "Issiqlik muvozanatida jismlarning zichliklari hamisha bir xil bo'ladi",
+        "Jismlarning massalari tenglashganda issiqlik muvozanati qaror topadi"
+      ],
+      "answer": 0,
+      "explain": "Issiqlik muvozanatida turgan barcha jismlar bir xil temperaturaga va o'zgarmas makroskopik holatga ega bo'ladi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Issiqlik muvozanatida bo'lgan barcha jismlarning makroskopik parametrlari vaqt o'tishi bilan o'zgarmaydi hamda ularning temperaturalari bir xil bo'ladi»?",
+      "options": [
+        "Massalar tengligi",
+        "Temperaturalar tengligi",
+        "Hajmlar tengligi",
+        "Zichliklar tengligi"
+      ],
+      "answer": 1,
+      "explain": "Issiqlik muvozanatida turgan barcha jismlar bir xil temperaturaga va o'zgarmas makroskopik holatga ega bo'ladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Issiqlik muvozanatida turgan barcha jismlar bir xil temperaturaga va o'zgarmas makroskopik holatga ega bo'ladi.",
+      "answer": true,
+      "explain": "Issiqlik muvozanatida turgan barcha jismlar bir xil temperaturaga va o'zgarmas makroskopik holatga ega bo'ladi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Issiqlik muvozanati holatida molekulalar o'zaro to'qnashishdan butunlay to'xtaydi.",
+      "answer": false,
+      "explain": "Noto'g'ri: issiqlik muvozanatida ham molekulalarning tartibsiz harakati to'xtamaydi, faqat bir-biriga o'rtacha energiya uzatish tenglashadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Issiqlik muvozanatida bo'lgan barcha jismlarning makroskopik parametrlari vaqt o'tishi bilan o'zgarmaydi hamda ularning temperaturalari bir xil bo'ladi — bu ____.",
+      "answer": "Temperaturalar tengligi",
+      "explain": "Issiqlik muvozanatida turgan barcha jismlar bir xil temperaturaga va o'zgarmas makroskopik holatga ega bo'ladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Termometrlarning ishlash prinsipi» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Termometr jismning massasini o'lchash orqali temperaturani aniqlaydi",
+        "Selsiy shkalasi suvning muzlashini 100 °C, qaynashini 0 °C deb oladi",
+        "Termometrlar jismlarning temperatura o'zgarganda hajmi (suyuqlik — simob, spirt), bosimi yoki elektr qarshiligi kabi fizik kattaliklarining o'zgarishiga asoslanadi",
+        "Termometr ko'rsatkichi o'lchanayotgan jism bilan issiqlik muvozanatiga kelmaydi"
+      ],
+      "answer": 2,
+      "explain": "Suyuqlik termometrlari temperatura o'zgarganda suyuqlik hajmining o'zgarishi va issiqlik muvozanatiga asoslanadi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Termometrlar jismlarning temperatura o'zgarganda hajmi (suyuqlik — simob, spirt), bosimi yoki elektr qarshiligi kabi fizik kattaliklarining o'zgarishiga asoslanadi»?",
+      "options": [
+        "Inertsiya qonuni",
+        "Massa o'zgarishi",
+        "Gravitatsiya",
+        "Issiqlikdan kengayish"
+      ],
+      "answer": 3,
+      "explain": "Suyuqlik termometrlari temperatura o'zgarganda suyuqlik hajmining o'zgarishi va issiqlik muvozanatiga asoslanadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Suyuqlik termometrlari temperatura o'zgarganda suyuqlik hajmining o'zgarishi va issiqlik muvozanatiga asoslanadi.",
+      "answer": true,
+      "explain": "Suyuqlik termometrlari temperatura o'zgarganda suyuqlik hajmining o'zgarishi va issiqlik muvozanatiga asoslanadi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Termometr haroratni o'lchash uchun tekshirilayotgan jism bilan issiqlik muvozanatiga kelmasligi kerak.",
+      "answer": false,
+      "explain": "Noto'g'ri: termometr o'lchanayotgan jism bilan issiqlik muvozanatiga kelgandagina uning haqiqiy temperaturasini ko'rsatadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Termometrlar jismlarning temperatura o'zgarganda hajmi (suyuqlik — simob, spirt), bosimi yoki elektr qarshiligi kabi fizik kattaliklarining o'zgarishiga asoslanadi — bu ____.",
+      "answer": "Issiqlikdan kengayish",
+      "explain": "Suyuqlik termometrlari temperatura o'zgarganda suyuqlik hajmining o'zgarishi va issiqlik muvozanatiga asoslanadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Temperatura farqi (ΔT = Δt)» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "1 K qadam 1 °C dan 273 marta kichik",
+        "Kelvin va Selsiy shkalalari birligining qadami teng (1 K = 1 °C) bo'lgani uchun har qanday isish yoki sovishda temperatura o'zgarishlari teng: ΔT = Δt",
+        "Temperatura 10 °C ga oshsa, Kelvin shkalasida 283 K ga oshadi",
+        "ΔT = Δt + 273 ko'rinishida hisoblanadi"
+      ],
+      "answer": 1,
+      "explain": "Kelvin va Selsiy graduslari o'lchami teng bo'lgani uchun temperatura o'zgarishlari har doim ΔT = Δt ga teng.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Kelvin va Selsiy shkalalari birligining qadami teng (1 K = 1 °C) bo'lgani uchun har qanday isish yoki sovishda temperatura o'zgarishlari teng: ΔT = Δt»?",
+      "options": [
+        "ΔT = Δt",
+        "ΔT = 273·Δt",
+        "ΔT = Δt / 273",
+        "ΔT = Δt + 273"
+      ],
+      "answer": 0,
+      "explain": "Kelvin va Selsiy graduslari o'lchami teng bo'lgani uchun temperatura o'zgarishlari har doim ΔT = Δt ga teng.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Kelvin va Selsiy graduslari o'lchami teng bo'lgani uchun temperatura o'zgarishlari har doim ΔT = Δt ga teng.",
+      "answer": true,
+      "explain": "Kelvin va Selsiy graduslari o'lchami teng bo'lgani uchun temperatura o'zgarishlari har doim ΔT = Δt ga teng.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Gaz harorati 20 °C dan 50 °C gacha ko'tarilsa, Kelvin shkalasida 303 K ga ortadi.",
+      "answer": false,
+      "explain": "Noto'g'ri: 50 - 20 = 30 °C, shuning uchun absolyut temperatura ham ΔT = 30 K ga ortadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Kelvin va Selsiy shkalalari birligining qadami teng (1 K = 1 °C) bo'lgani uchun har qanday isish yoki sovishda temperatura o'zgarishlari teng: ΔT = Δt — bu ____.",
+      "answer": "ΔT = Δt",
+      "explain": "Kelvin va Selsiy graduslari o'lchami teng bo'lgani uchun temperatura o'zgarishlari har doim ΔT = Δt ga teng.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Ideal gaz modeli» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Molekulalarning o'rtacha kvadratik tezligi MKN asosiy tenglamasi p = (1/3)ρv^2 ga kiradi.",
+        "Real gaz xossalari molekulalarning o'zaro ta'siriga bog'liq bo'ladi.",
+        "Molekulyar-kinetik nazariyaning asosiy tenglamasi p = (1/3) n m_0 v^2 = (2/3) n E_k dir.",
+        "Ideal gaz molekulalari o'lchami idish hajmiga teng va ular kuchli tortishadi."
+      ],
+      "answer": 3,
+      "explain": "Noto'g'ri: ideal gaz modelida molekulalarning xususiy hajmi va o'zaro ta'sir kuchlari e'tiborga olinmaydi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Ideal gaz modeli» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Ideal gaz bosimi molekulalar o'rtacha kinetik energiyasining ikki barobariga teskari proporsional.",
+        "Real gaz va ideal gaz orasida hech qanday fizik farq mavjud emas.",
+        "Ideal gaz molekulalari moddiy nuqtalar deb qaralib, ular orasidagi o'zaro ta'sir kuchlari hisobga olinmaydi.",
+        "Ideal gaz molekulalari o'lchami idish hajmiga teng va ular kuchli tortishadi."
+      ],
+      "answer": 2,
+      "explain": "Ideal gaz molekulalari moddiy nuqtalar deb qaralib, ular orasidagi o'zaro ta'sir kuchlari hisobga olinmaydi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Darslik jumlasini to'ldiring: ____ molekulalari moddiy nuqtalar deb qaralib, ular orasidagi o'zaro ta'sir kuchlari hisobga olinmaydi.",
+      "answer": "Ideal gaz",
+      "explain": "Ideal gaz molekulalari moddiy nuqtalar deb qaralib, ular orasidagi o'zaro ta'sir kuchlari hisobga olinmaydi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Real gaz» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Molekulalarning o'rtacha kvadratik tezligi MKN asosiy tenglamasi p = (1/3)ρv^2 ga kiradi.",
+        "Molekulyar-kinetik nazariyaning asosiy tenglamasi p = (1/3) n m_0 v^2 = (2/3) n E_k dir.",
+        "Issiqlik muvozanatidagi barcha jismlar bir xil temperaturaga ega bo'ladi.",
+        "Real gaz va ideal gaz orasida hech qanday fizik farq mavjud emas."
+      ],
+      "answer": 3,
+      "explain": "Noto'g'ri: real gazda molekulalarning xususiy hajmi va o'zaro ta'sir kuchlari mavjud.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Real gaz» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Real gaz va ideal gaz orasida hech qanday fizik farq mavjud emas.",
+        "Real gaz xossalari molekulalarning o'zaro ta'siriga bog'liq bo'ladi.",
+        "O'rtacha kvadratik tezlik 2 marta ortsa, gaz bosimi o'zgarmaydi.",
+        "Ideal gaz bosimi molekulalar o'rtacha kinetik energiyasining ikki barobariga teskari proporsional."
+      ],
+      "answer": 1,
+      "explain": "Real gaz xossalari molekulalarning o'zaro ta'siriga bog'liq bo'ladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Darslik jumlasini to'ldiring: ____ xossalari molekulalarning o'zaro ta'siriga bog'liq bo'ladi.",
+      "answer": "Real gaz",
+      "explain": "Real gaz xossalari molekulalarning o'zaro ta'siriga bog'liq bo'ladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«MKNning asosiy tenglamasi» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "1742-yilda Anders Selsiy normal bosimda muz erishini 0 °C, suv qaynashini 100 °C etib shkala yaratdi.",
+        "Molekulalarning o'rtacha kvadratik tezligi MKN asosiy tenglamasi p = (1/3)ρv^2 ga kiradi.",
+        "Ideal gaz bosimi molekulalar o'rtacha kinetik energiyasining ikki barobariga teskari proporsional.",
+        "Issiqlik muvozanatidagi barcha jismlar bir xil temperaturaga ega bo'ladi."
+      ],
+      "answer": 2,
+      "explain": "Noto'g'ri: gaz bosimi konsentratsiya va o'rtacha kinetik energiyaga to'g'ri proporsional: p = (2/3)nE_k.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«MKNning asosiy tenglamasi» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Molekulyar-kinetik nazariyaning asosiy tenglamasi p = (1/3) n m_0 v^2 = (2/3) n E_k dir.",
+        "Issiqlik muvozanati holatida issiqroq jism yana qiziydi, sovug'i esa soviydi.",
+        "O'rtacha kvadratik tezlik 2 marta ortsa, gaz bosimi o'zgarmaydi.",
+        "Ideal gaz bosimi molekulalar o'rtacha kinetik energiyasining ikki barobariga teskari proporsional."
+      ],
+      "answer": 0,
+      "explain": "Molekulyar-kinetik nazariyaning asosiy tenglamasi p = (1/3) n m_0 v^2 = (2/3) n E_k dir.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«O'rtacha kvadratik tezlik» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "1742-yilda Anders Selsiy normal bosimda muz erishini 0 °C, suv qaynashini 100 °C etib shkala yaratdi.",
+        "Issiqlik muvozanatidagi barcha jismlar bir xil temperaturaga ega bo'ladi.",
+        "O'rtacha kvadratik tezlik 2 marta ortsa, gaz bosimi o'zgarmaydi.",
+        "Selsiy va Kelvin shkalalari o'rtasidagi bog'lanish T = t + 273 formula bilan ifodalanadi."
+      ],
+      "answer": 2,
+      "explain": "Noto'g'ri: p ~ v^2 bo'lgani uchun tezlik 2 marta ortsa, bosim 4 marta ortadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«O'rtacha kvadratik tezlik» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Issiqlik muvozanati holatida issiqroq jism yana qiziydi, sovug'i esa soviydi.",
+        "Molekulalarning o'rtacha kvadratik tezligi MKN asosiy tenglamasi p = (1/3)ρv^2 ga kiradi.",
+        "Selsiy shkalasida absolyut nol temperatura 0 °C ga teng deb qabul qilingan.",
+        "O'rtacha kvadratik tezlik 2 marta ortsa, gaz bosimi o'zgarmaydi."
+      ],
+      "answer": 1,
+      "explain": "Molekulalarning o'rtacha kvadratik tezligi MKN asosiy tenglamasi p = (1/3)ρv^2 ga kiradi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Darslik jumlasini to'ldiring: Molekulalarning ____ tezligi MKN asosiy tenglamasi p = (1/3)ρv^2 ga kiradi.",
+      "answer": "O'rtacha kvadratik",
+      "explain": "Molekulalarning o'rtacha kvadratik tezligi MKN asosiy tenglamasi p = (1/3)ρv^2 ga kiradi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Issiqlik muvozanati» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "1742-yilda Anders Selsiy normal bosimda muz erishini 0 °C, suv qaynashini 100 °C etib shkala yaratdi.",
+        "Selsiy va Kelvin shkalalari o'rtasidagi bog'lanish T = t + 273 formula bilan ifodalanadi.",
+        "Absolyut nol temperaturada (0 K) ideal gaz molekulalarining ilgarilanma harakati to'xtaydi.",
+        "Issiqlik muvozanati holatida issiqroq jism yana qiziydi, sovug'i esa soviydi."
+      ],
+      "answer": 3,
+      "explain": "Noto'g'ri: issiqlik muvozanatida barcha jismlar temperaturasi tenglashadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Issiqlik muvozanati» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Issiqlik muvozanatidagi barcha jismlar bir xil temperaturaga ega bo'ladi.",
+        "Selsiy shkalasida absolyut nol temperatura 0 °C ga teng deb qabul qilingan.",
+        "Issiqlik muvozanati holatida issiqroq jism yana qiziydi, sovug'i esa soviydi.",
+        "Kelvin va Selsiy shkalalarida bir gradus intervalining kattaligi bir-biridan 2 marta farq qiladi."
+      ],
+      "answer": 0,
+      "explain": "Issiqlik muvozanatidagi barcha jismlar bir xil temperaturaga ega bo'ladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Selsiy shkalasi» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Absolyut nol temperaturada (0 K) ideal gaz molekulalarining ilgarilanma harakati to'xtaydi.",
+        "Selsiy va Kelvin shkalalari o'rtasidagi bog'lanish T = t + 273 formula bilan ifodalanadi.",
+        "Molekulalar ilgarilanma harakatining o'rtacha kinetik energiyasi E_k = (3/2)kT tenglama bilan aniqlanadi.",
+        "Selsiy shkalasida absolyut nol temperatura 0 °C ga teng deb qabul qilingan."
+      ],
+      "answer": 3,
+      "explain": "Noto'g'ri: 0 °C muzning erish temperaturasi, absolyut nol esa -273,15 °C dir.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Selsiy shkalasi» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Kelvin shkalasi bo'yicha temperatura manfiy qiymatlarni ham qabul qilishi mumkin.",
+        "1742-yilda Anders Selsiy normal bosimda muz erishini 0 °C, suv qaynashini 100 °C etib shkala yaratdi.",
+        "Kelvin va Selsiy shkalalarida bir gradus intervalining kattaligi bir-biridan 2 marta farq qiladi.",
+        "Selsiy shkalasida absolyut nol temperatura 0 °C ga teng deb qabul qilingan."
+      ],
+      "answer": 1,
+      "explain": "1742-yilda Anders Selsiy normal bosimda muz erishini 0 °C, suv qaynashini 100 °C etib shkala yaratdi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Kelvin absolyut shkalasi» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Kelvin va Selsiy shkalalarida bir gradus intervalining kattaligi bir-biridan 2 marta farq qiladi.",
+        "Bolsman doimiysining qiymati k = 1,38·10^-23 J/K ga teng.",
+        "Absolyut nol temperaturada (0 K) ideal gaz molekulalarining ilgarilanma harakati to'xtaydi.",
+        "Molekulalar ilgarilanma harakatining o'rtacha kinetik energiyasi E_k = (3/2)kT tenglama bilan aniqlanadi."
+      ],
+      "answer": 0,
+      "explain": "Noto'g'ri: ΔT = Δt, ya'ni ikkala shkalada temperaturaning o'zgarish birligi bir xil.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Kelvin absolyut shkalasi» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Kelvin shkalasi bo'yicha temperatura manfiy qiymatlarni ham qabul qilishi mumkin.",
+        "Kelvin va Selsiy shkalalarida bir gradus intervalining kattaligi bir-biridan 2 marta farq qiladi.",
+        "Selsiy va Kelvin shkalalari o'rtasidagi bog'lanish T = t + 273 formula bilan ifodalanadi.",
+        "Bir xil temperaturada turgan og'ir va yengil gaz molekulalarining o'rtacha kinetik energiyalari turlicha bo'ladi."
+      ],
+      "answer": 2,
+      "explain": "Selsiy va Kelvin shkalalari o'rtasidagi bog'lanish T = t + 273 formula bilan ifodalanadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Darslik jumlasini to'ldiring: Selsiy va Kelvin shkalalari o'rtasidagi bog'lanish ____ formula bilan ifodalanadi.",
+      "answer": "T = t + 273",
+      "explain": "Selsiy va Kelvin shkalalari o'rtasidagi bog'lanish T = t + 273 formula bilan ifodalanadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Absolyut nol temperatura» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Ideal gaz bosimi molekulalar konsentratsiyasi va absolyut temperaturaga proporsional: p = n k T.",
+        "Kelvin shkalasi bo'yicha temperatura manfiy qiymatlarni ham qabul qilishi mumkin.",
+        "Molekulalar ilgarilanma harakatining o'rtacha kinetik energiyasi E_k = (3/2)kT tenglama bilan aniqlanadi.",
+        "Bolsman doimiysining qiymati k = 1,38·10^-23 J/K ga teng."
+      ],
+      "answer": 1,
+      "explain": "Noto'g'ri: absolyut nol (0 K) eng past chegara bo'lgani uchun Kelvin temperaturasi manfiy bo'lmaydi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Absolyut nol temperatura» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Bir xil temperaturada turgan og'ir va yengil gaz molekulalarining o'rtacha kinetik energiyalari turlicha bo'ladi.",
+        "Bolsman doimiysining qiymati gazning kimyoviy tarkibiga qarab o'zgaradi.",
+        "Kelvin shkalasi bo'yicha temperatura manfiy qiymatlarni ham qabul qilishi mumkin.",
+        "Absolyut nol temperaturada (0 K) ideal gaz molekulalarining ilgarilanma harakati to'xtaydi."
+      ],
+      "answer": 3,
+      "explain": "Absolyut nol temperaturada (0 K) ideal gaz molekulalarining ilgarilanma harakati to'xtaydi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Darslik jumlasini to'ldiring: ____ temperaturada (0 K) ideal gaz molekulalarining ilgarilanma harakati to'xtaydi.",
+      "answer": "Absolyut nol",
+      "explain": "Absolyut nol temperaturada (0 K) ideal gaz molekulalarining ilgarilanma harakati to'xtaydi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Temperaturaning molekulyar-kinetik talqini» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Bir xil temperaturada turgan og'ir va yengil gaz molekulalarining o'rtacha kinetik energiyalari turlicha bo'ladi.",
+        "Ideal gaz bosimi molekulalar konsentratsiyasi va absolyut temperaturaga proporsional: p = n k T.",
+        "Bolsman doimiysining qiymati k = 1,38·10^-23 J/K ga teng.",
+        "Idishdagi gaz molekulalarining ilgarilanma harakat to'la kinetik energiyasi E_to'la = (3/2) p V ga teng."
+      ],
+      "answer": 0,
+      "explain": "Noto'g'ri: E_k = (3/2)kT faqat temperaturaga bog'liq bo'lgani uchun teng temperaturada barcha gazlar uchun bir xil.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Temperaturaning molekulyar-kinetik talqini» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Bolsman doimiysining qiymati gazning kimyoviy tarkibiga qarab o'zgaradi.",
+        "Bir xil temperaturada turgan og'ir va yengil gaz molekulalarining o'rtacha kinetik energiyalari turlicha bo'ladi.",
+        "Molekulalar ilgarilanma harakatining o'rtacha kinetik energiyasi E_k = (3/2)kT tenglama bilan aniqlanadi.",
+        "Bir xil bosim va temperaturada turli gazlarning konsentratsiyalari turlicha bo'ladi."
+      ],
+      "answer": 2,
+      "explain": "Molekulalar ilgarilanma harakatining o'rtacha kinetik energiyasi E_k = (3/2)kT tenglama bilan aniqlanadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Bolsman doimiysi (k)» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Bolsman doimiysining qiymati gazning kimyoviy tarkibiga qarab o'zgaradi.",
+        "Idishdagi gaz molekulalarining ilgarilanma harakat to'la kinetik energiyasi E_to'la = (3/2) p V ga teng.",
+        "Gaz bosimi molekulalarning tartibsiz harakati davomida idish devorlariga uzluksiz urilishidan kelib chiqadi.",
+        "Ideal gaz bosimi molekulalar konsentratsiyasi va absolyut temperaturaga proporsional: p = n k T."
+      ],
+      "answer": 0,
+      "explain": "Noto'g'ri: Bolsman doimiysi barcha gazlar uchun bir xil fundamental fizik doimiydir.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Bolsman doimiysi (k)» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Bir xil bosim va temperaturada turli gazlarning konsentratsiyalari turlicha bo'ladi.",
+        "Bolsman doimiysining qiymati k = 1,38·10^-23 J/K ga teng.",
+        "Bosimi 4·10^5 Pa, hajmi 2 m^3 bo'lgan gazning kinetik energiyasi 4·10^5 J ga teng.",
+        "Bolsman doimiysining qiymati gazning kimyoviy tarkibiga qarab o'zgaradi."
+      ],
+      "answer": 1,
+      "explain": "Bolsman doimiysining qiymati k = 1,38·10^-23 J/K ga teng.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Ideal gaz bosimining temperatura tenglamasi» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "MKN ning asosiy tenglamasi zichlik va o'rtacha kvadratik tezlik orqali p = (1/3)ρ<v^2> ko'rinishida yoziladi.",
+        "Gaz bosimi molekulalarning tartibsiz harakati davomida idish devorlariga uzluksiz urilishidan kelib chiqadi.",
+        "Idishdagi gaz molekulalarining ilgarilanma harakat to'la kinetik energiyasi E_to'la = (3/2) p V ga teng.",
+        "Bir xil bosim va temperaturada turli gazlarning konsentratsiyalari turlicha bo'ladi."
+      ],
+      "answer": 3,
+      "explain": "Noto'g'ri: n = p/(kT) bo'lgani uchun teng bosim va temperaturada barcha ideal gazlar konsentratsiyasi bir xil.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Ideal gaz bosimining temperatura tenglamasi» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Gaz bosimi idish devoriga bitta molekulaning bir marta tegishi bilan cheklanadi.",
+        "Bosimi 4·10^5 Pa, hajmi 2 m^3 bo'lgan gazning kinetik energiyasi 4·10^5 J ga teng.",
+        "Ideal gaz bosimi molekulalar konsentratsiyasi va absolyut temperaturaga proporsional: p = n k T.",
+        "Bir xil bosim va temperaturada turli gazlarning konsentratsiyalari turlicha bo'ladi."
+      ],
+      "answer": 2,
+      "explain": "Ideal gaz bosimi molekulalar konsentratsiyasi va absolyut temperaturaga proporsional: p = n k T.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Darslik jumlasini to'ldiring: Ideal gaz bosimi molekulalar konsentratsiyasi va absolyut temperaturaga proporsional: ____.",
+      "answer": "p = n k T",
+      "explain": "Ideal gaz bosimi molekulalar konsentratsiyasi va absolyut temperaturaga proporsional: p = n k T.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Bir atomli gazning to'la kinetik energiyasi» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Gaz bosimi molekulalarning tartibsiz harakati davomida idish devorlariga uzluksiz urilishidan kelib chiqadi.",
+        "Bosimi 4·10^5 Pa, hajmi 2 m^3 bo'lgan gazning kinetik energiyasi 4·10^5 J ga teng.",
+        "Issiqlik muvozanatida turgan barcha jismlar bir xil temperaturaga va o'zgarmas makroskopik holatga ega bo'ladi.",
+        "MKN ning asosiy tenglamasi zichlik va o'rtacha kvadratik tezlik orqali p = (1/3)ρ<v^2> ko'rinishida yoziladi."
+      ],
+      "answer": 1,
+      "explain": "Noto'g'ri: E = 1,5 · p · V = 1,5 · 4·10^5 · 2 = 1,2·10^6 J.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Bir atomli gazning to'la kinetik energiyasi» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Gaz bosimi idish devoriga bitta molekulaning bir marta tegishi bilan cheklanadi.",
+        "MKN asosiy tenglamasiga ko'ra bosim molekulalar o'rtacha kvadratik tezligining birinchi darajasiga proporsional.",
+        "Idishdagi gaz molekulalarining ilgarilanma harakat to'la kinetik energiyasi E_to'la = (3/2) p V ga teng.",
+        "Bosimi 4·10^5 Pa, hajmi 2 m^3 bo'lgan gazning kinetik energiyasi 4·10^5 J ga teng."
+      ],
+      "answer": 2,
+      "explain": "Idishdagi gaz molekulalarining ilgarilanma harakat to'la kinetik energiyasi E_to'la = (3/2) p V ga teng.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Gaz bosimining kelib chiqishi» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Suyuqlik termometrlari temperatura o'zgarganda suyuqlik hajmining o'zgarishi va issiqlik muvozanatiga asoslanadi.",
+        "Issiqlik muvozanatida turgan barcha jismlar bir xil temperaturaga va o'zgarmas makroskopik holatga ega bo'ladi.",
+        "MKN ning asosiy tenglamasi zichlik va o'rtacha kvadratik tezlik orqali p = (1/3)ρ<v^2> ko'rinishida yoziladi.",
+        "Gaz bosimi idish devoriga bitta molekulaning bir marta tegishi bilan cheklanadi."
+      ],
+      "answer": 3,
+      "explain": "Noto'g'ri: gaz bosimi milliardlab molekulalarning birlik yuzaga sekundiga beradigan umumiy zarbalari natijasidir.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Gaz bosimining kelib chiqishi» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Gaz bosimi molekulalarning tartibsiz harakati davomida idish devorlariga uzluksiz urilishidan kelib chiqadi.",
+        "Issiqlik muvozanati holatida molekulalar o'zaro to'qnashishdan butunlay to'xtaydi.",
+        "MKN asosiy tenglamasiga ko'ra bosim molekulalar o'rtacha kvadratik tezligining birinchi darajasiga proporsional.",
+        "Gaz bosimi idish devoriga bitta molekulaning bir marta tegishi bilan cheklanadi."
+      ],
+      "answer": 0,
+      "explain": "Gaz bosimi molekulalarning tartibsiz harakati davomida idish devorlariga uzluksiz urilishidan kelib chiqadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«MKN asosiy tenglamasining zichlik shakli» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Suyuqlik termometrlari temperatura o'zgarganda suyuqlik hajmining o'zgarishi va issiqlik muvozanatiga asoslanadi.",
+        "Issiqlik muvozanatida turgan barcha jismlar bir xil temperaturaga va o'zgarmas makroskopik holatga ega bo'ladi.",
+        "Kelvin va Selsiy graduslari o'lchami teng bo'lgani uchun temperatura o'zgarishlari har doim ΔT = Δt ga teng.",
+        "MKN asosiy tenglamasiga ko'ra bosim molekulalar o'rtacha kvadratik tezligining birinchi darajasiga proporsional."
+      ],
+      "answer": 3,
+      "explain": "Noto'g'ri: bosim tezlik kvadratiga (v^2), ya'ni kinetik energiyaga proporsional.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«MKN asosiy tenglamasining zichlik shakli» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Termometr haroratni o'lchash uchun tekshirilayotgan jism bilan issiqlik muvozanatiga kelmasligi kerak.",
+        "MKN asosiy tenglamasiga ko'ra bosim molekulalar o'rtacha kvadratik tezligining birinchi darajasiga proporsional.",
+        "MKN ning asosiy tenglamasi zichlik va o'rtacha kvadratik tezlik orqali p = (1/3)ρ<v^2> ko'rinishida yoziladi.",
+        "Issiqlik muvozanati holatida molekulalar o'zaro to'qnashishdan butunlay to'xtaydi."
+      ],
+      "answer": 2,
+      "explain": "MKN ning asosiy tenglamasi zichlik va o'rtacha kvadratik tezlik orqali p = (1/3)ρ<v^2> ko'rinishida yoziladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Issiqlik muvozanatining sharti» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Issiqlik muvozanati holatida molekulalar o'zaro to'qnashishdan butunlay to'xtaydi.",
+        "Ideal gaz molekulalari moddiy nuqtalar deb qaralib, ular orasidagi o'zaro ta'sir kuchlari hisobga olinmaydi.",
+        "Suyuqlik termometrlari temperatura o'zgarganda suyuqlik hajmining o'zgarishi va issiqlik muvozanatiga asoslanadi.",
+        "Kelvin va Selsiy graduslari o'lchami teng bo'lgani uchun temperatura o'zgarishlari har doim ΔT = Δt ga teng."
+      ],
+      "answer": 0,
+      "explain": "Noto'g'ri: issiqlik muvozanatida ham molekulalarning tartibsiz harakati to'xtamaydi, faqat bir-biriga o'rtacha energiya uzatish tenglashadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Issiqlik muvozanatining sharti» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Issiqlik muvozanati holatida molekulalar o'zaro to'qnashishdan butunlay to'xtaydi.",
+        "Issiqlik muvozanatida turgan barcha jismlar bir xil temperaturaga va o'zgarmas makroskopik holatga ega bo'ladi.",
+        "Termometr haroratni o'lchash uchun tekshirilayotgan jism bilan issiqlik muvozanatiga kelmasligi kerak.",
+        "Gaz harorati 20 °C dan 50 °C gacha ko'tarilsa, Kelvin shkalasida 303 K ga ortadi."
+      ],
+      "answer": 1,
+      "explain": "Issiqlik muvozanatida turgan barcha jismlar bir xil temperaturaga va o'zgarmas makroskopik holatga ega bo'ladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Termometrlarning ishlash prinsipi» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Real gaz xossalari molekulalarning o'zaro ta'siriga bog'liq bo'ladi.",
+        "Kelvin va Selsiy graduslari o'lchami teng bo'lgani uchun temperatura o'zgarishlari har doim ΔT = Δt ga teng.",
+        "Termometr haroratni o'lchash uchun tekshirilayotgan jism bilan issiqlik muvozanatiga kelmasligi kerak.",
+        "Ideal gaz molekulalari moddiy nuqtalar deb qaralib, ular orasidagi o'zaro ta'sir kuchlari hisobga olinmaydi."
+      ],
+      "answer": 2,
+      "explain": "Noto'g'ri: termometr o'lchanayotgan jism bilan issiqlik muvozanatiga kelgandagina uning haqiqiy temperaturasini ko'rsatadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Termometrlarning ishlash prinsipi» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Suyuqlik termometrlari temperatura o'zgarganda suyuqlik hajmining o'zgarishi va issiqlik muvozanatiga asoslanadi.",
+        "Ideal gaz molekulalari o'lchami idish hajmiga teng va ular kuchli tortishadi.",
+        "Termometr haroratni o'lchash uchun tekshirilayotgan jism bilan issiqlik muvozanatiga kelmasligi kerak.",
+        "Gaz harorati 20 °C dan 50 °C gacha ko'tarilsa, Kelvin shkalasida 303 K ga ortadi."
+      ],
+      "answer": 0,
+      "explain": "Suyuqlik termometrlari temperatura o'zgarganda suyuqlik hajmining o'zgarishi va issiqlik muvozanatiga asoslanadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Temperatura farqi (ΔT = Δt)» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Molekulyar-kinetik nazariyaning asosiy tenglamasi p = (1/3) n m_0 v^2 = (2/3) n E_k dir.",
+        "Gaz harorati 20 °C dan 50 °C gacha ko'tarilsa, Kelvin shkalasida 303 K ga ortadi.",
+        "Ideal gaz molekulalari moddiy nuqtalar deb qaralib, ular orasidagi o'zaro ta'sir kuchlari hisobga olinmaydi.",
+        "Real gaz xossalari molekulalarning o'zaro ta'siriga bog'liq bo'ladi."
+      ],
+      "answer": 1,
+      "explain": "Noto'g'ri: 50 - 20 = 30 °C, shuning uchun absolyut temperatura ham ΔT = 30 K ga ortadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Temperatura farqi (ΔT = Δt)» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Real gaz va ideal gaz orasida hech qanday fizik farq mavjud emas.",
+        "Ideal gaz molekulalari o'lchami idish hajmiga teng va ular kuchli tortishadi.",
+        "Gaz harorati 20 °C dan 50 °C gacha ko'tarilsa, Kelvin shkalasida 303 K ga ortadi.",
+        "Kelvin va Selsiy graduslari o'lchami teng bo'lgani uchun temperatura o'zgarishlari har doim ΔT = Δt ga teng."
+      ],
+      "answer": 3,
+      "explain": "Kelvin va Selsiy graduslari o'lchami teng bo'lgani uchun temperatura o'zgarishlari har doim ΔT = Δt ga teng.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Darslik jumlasini to'ldiring: Kelvin va Selsiy graduslari o'lchami teng bo'lgani uchun temperatura o'zgarishlari har doim ____ ga teng.",
+      "answer": "ΔT = Δt",
+      "explain": "Kelvin va Selsiy graduslari o'lchami teng bo'lgani uchun temperatura o'zgarishlari har doim ΔT = Δt ga teng.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Fizika tarixida «Muz erishini 0 °C va suv qaynashini 100 °C qilib olingan harorat shkalasini yaratish» kimning nomi bilan bog'liq?",
+      "options": [
+        "Otto Shtern",
+        "Anders Selsiy",
+        "Lyudvig Bolsman",
+        "Uilyam Tomson (Kelvin)"
+      ],
+      "answer": 1,
+      "explain": "Anders Selsiy (1742-yil) — Muz erishini 0 °C va suv qaynashini 100 °C qilib olingan harorat shkalasini yaratish.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Anders Selsiy (1742-yil) qaysi ilmiy natijasi bilan tanilgan?",
+      "options": [
+        "MKN asosiy tenglamasini kashf etish",
+        "Absolyut nol (-273,15 °C) tushunchasini kiritish",
+        "Universal gaz doimiysini o'lchash",
+        "Muz erishini 0 °C va suv qaynashini 100 °C qilib olingan harorat shkalasini yaratish"
+      ],
+      "answer": 3,
+      "explain": "Anders Selsiy (1742-yil) muz erishini 0 °C va suv qaynashini 100 °C qilib olingan harorat shkalasini yaratish bilan mashhur.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Anders Selsiy tomonidan muz erishini 0 °C va suv qaynashini 100 °C qilib olingan harorat shkalasini yaratish qachon amalga oshirilgan?",
+      "options": [
+        "1742-yil",
+        "1848-yil",
+        "1920-yil",
+        "1662-yil"
+      ],
+      "answer": 0,
+      "explain": "Anders Selsiy 1742-yilda bu kashfiyot yoki tajribani amalga oshirgan.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Anders Selsiy ____ davrida muz erishini 0 °C va suv qaynashini 100 °C qilib olingan harorat shkalasini yaratishni amalga oshirgan.",
+      "answer": [
+        "1742-yil",
+        "1742"
+      ],
+      "explain": "Anders Selsiy (1742-yil) — Muz erishini 0 °C va suv qaynashini 100 °C qilib olingan harorat shkalasini yaratish.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "Anders Selsiy (1742-yil) muz erishini 0 °C va suv qaynashini 100 °C qilib olingan harorat shkalasini yaratishni amalga oshirgan.",
+      "answer": true,
+      "explain": "Anders Selsiy (1742-yil) — Muz erishini 0 °C va suv qaynashini 100 °C qilib olingan harorat shkalasini yaratish.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslikka ko'ra, Uilyam Tomson (Kelvin) «Muz erishini 0 °C va suv qaynashini 100 °C qilib olingan harorat shkalasini yaratish» muallifi hisoblanadi.",
+      "answer": false,
+      "explain": "Noto'g'ri: bu natija Anders Selsiy (1742-yil) nomi bilan bog'liq.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Fizika tarixida «Absolyut temperatura shkalasi (Kelvin shkalasi) ni fanga kiritish» kimning nomi bilan bog'liq?",
+      "options": [
+        "Jak Sharl",
+        "Robert Boyl",
+        "Uilyam Tomson (Lord Kelvin)",
+        "Anders Selsiy"
+      ],
+      "answer": 2,
+      "explain": "Uilyam Tomson (Lord Kelvin) (1848-yil) — Absolyut temperatura shkalasi (Kelvin shkalasi) ni fanga kiritish.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Uilyam Tomson (Lord Kelvin) (1848-yil) qaysi ilmiy natijasi bilan tanilgan?",
+      "options": [
+        "Absolyut temperatura shkalasi (Kelvin shkalasi) ni fanga kiritish",
+        "Kumush bug'lari tezligini o'lchash",
+        "Selsiy shkalasini yaratish",
+        "Tibbiyot termometrini ixtiro qilish"
+      ],
+      "answer": 0,
+      "explain": "Uilyam Tomson (Lord Kelvin) (1848-yil) absolyut temperatura shkalasi (Kelvin shkalasi) ni fanga kiritish bilan mashhur.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Uilyam Tomson (Lord Kelvin) tomonidan absolyut temperatura shkalasi (Kelvin shkalasi) ni fanga kiritish qachon amalga oshirilgan?",
+      "options": [
+        "1787-yil",
+        "1848-yil",
+        "1742-yil",
+        "1802-yil"
+      ],
+      "answer": 1,
+      "explain": "Uilyam Tomson (Lord Kelvin) 1848-yilda bu kashfiyot yoki tajribani amalga oshirgan.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Uilyam Tomson (Lord Kelvin) ____ davrida absolyut temperatura shkalasi (Kelvin shkalasi) ni fanga kiritishni amalga oshirgan.",
+      "answer": [
+        "1848-yil",
+        "1848"
+      ],
+      "explain": "Uilyam Tomson (Lord Kelvin) (1848-yil) — Absolyut temperatura shkalasi (Kelvin shkalasi) ni fanga kiritish.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "Uilyam Tomson (Lord Kelvin) (1848-yil) absolyut temperatura shkalasi (Kelvin shkalasi) ni fanga kiritishni amalga oshirgan.",
+      "answer": true,
+      "explain": "Uilyam Tomson (Lord Kelvin) (1848-yil) — Absolyut temperatura shkalasi (Kelvin shkalasi) ni fanga kiritish.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslikka ko'ra, Anders Selsiy «Absolyut temperatura shkalasi (Kelvin shkalasi) ni fanga kiritish» muallifi hisoblanadi.",
+      "answer": false,
+      "explain": "Noto'g'ri: bu natija Uilyam Tomson (Lord Kelvin) (1848-yil) nomi bilan bog'liq.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Darslik ma'lumotiga ko'ra, Tibbiyot termometrining o'lchash chegarasining shkala diapazoni nechaga teng?",
+      "options": [
+        "-50 °C dan 50 °C gacha",
+        "20 °C dan 80 °C gacha",
+        "0 °C dan 100 °C gacha",
+        "35 °C dan 42 °C gacha"
+      ],
+      "answer": 3,
+      "explain": "Tibbiyot termometri 35 °C dan 42 °C gacha bo'lgan haroratni o'lchaydi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill",
+      "q": "Tibbiyot termometrining o'lchash chegarasi uchun shkala diapazoni — ____.",
+      "answer": "35 °C dan 42 °C gacha",
+      "explain": "Tibbiyot termometri 35 °C dan 42 °C gacha bo'lgan haroratni o'lchaydi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Tibbiyot termometri 35 °C dan 42 °C gacha bo'lgan haroratni o'lchaydi.",
+      "answer": true,
+      "explain": "Tibbiyot termometri 35 °C dan 42 °C gacha bo'lgan haroratni o'lchaydi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Tibbiyot termometri 0 °C dan 100 °C gacha barcha haroratni o'lchash uchun ishlatiladi.",
+      "answer": false,
+      "explain": "Noto'g'ri: tibbiyot termometrlari faqat 35–42 °C oraliqqa mo'ljallangan.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Tibbiyot termometrining o'lchash chegarasi» ko'rsatkichiga oid NOTO'G'RI sonli ma'lumotni aniqlang:",
+      "options": [
+        "Ideal gaz molekulalari moddiy nuqtalar deb qaralib, ular orasidagi o'zaro ta'sir kuchlari hisobga olinmaydi.",
+        "Molekulyar-kinetik nazariyaning asosiy tenglamasi p = (1/3) n m_0 v^2 = (2/3) n E_k dir.",
+        "Tibbiyot termometri 0 °C dan 100 °C gacha barcha haroratni o'lchash uchun ishlatiladi.",
+        "Real gaz xossalari molekulalarning o'zaro ta'siriga bog'liq bo'ladi."
+      ],
+      "answer": 2,
+      "explain": "Noto'g'ri: tibbiyot termometrlari faqat 35–42 °C oraliqqa mo'ljallangan.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslik ma'lumotiga ko'ra, Bolsman doimiysi kning son qiymati nechaga teng?",
+      "options": [
+        "6,022·10^23 mol^-1",
+        "1,66·10^-27 kg",
+        "8,31 J/(mol·K)",
+        "1,38·10^-23 J/K"
+      ],
+      "answer": 3,
+      "explain": "Bolsman doimiysi k = 1,38·10^-23 J/K ga teng.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Bolsman doimiysi k uchun son qiymati — ____.",
+      "answer": "1,38·10^-23 J/K",
+      "explain": "Bolsman doimiysi k = 1,38·10^-23 J/K ga teng.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "Bolsman doimiysi k = 1,38·10^-23 J/K ga teng.",
+      "answer": true,
+      "explain": "Bolsman doimiysi k = 1,38·10^-23 J/K ga teng.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Bolsman doimiysi 8,31·10^-23 J/K ga teng.",
+      "answer": false,
+      "explain": "Noto'g'ri: k = 1,38·10^-23 J/K (8,31 esa R ga tegishli).",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Bolsman doimiysi k» ko'rsatkichiga oid NOTO'G'RI sonli ma'lumotni aniqlang:",
+      "options": [
+        "Molekulyar-kinetik nazariyaning asosiy tenglamasi p = (1/3) n m_0 v^2 = (2/3) n E_k dir.",
+        "Bolsman doimiysi 8,31·10^-23 J/K ga teng.",
+        "Molekulalarning o'rtacha kvadratik tezligi MKN asosiy tenglamasi p = (1/3)ρv^2 ga kiradi.",
+        "Real gaz xossalari molekulalarning o'zaro ta'siriga bog'liq bo'ladi."
+      ],
+      "answer": 1,
+      "explain": "Noto'g'ri: k = 1,38·10^-23 J/K (8,31 esa R ga tegishli).",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "I bob test. Gazning hajmi 2 marta ortib, molekulalarining o'rtacha kvadratik tezligi 2 marta kamaysa, bosimi qanday o'zgaradi?",
+      "options": [
+        "4 marta ortadi",
+        "8 marta ortadi",
+        "8 marta kamayadi",
+        "4 marta kamayadi"
+      ],
+      "answer": 2,
+      "explain": "p = (1/3)(m/V)m_0/m_0 v^2 ~ v^2 / V; v 2 marta kamaysa p 4 marta, V 2 marta ortsa yana 2 marta — jami 8 marta kamayadi (I bob 6-test, B).",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "I bob test. Berk idish ichidagi ideal gaz molekulalarining o'rtacha kvadratik tezligi 30% ga ortsa, gaz bosimi qanday o'zgaradi?",
+      "options": [
+        "69% ga ortadi",
+        "10% ga ortadi",
+        "20% ga ortadi",
+        "25% ga ortadi"
+      ],
+      "answer": 0,
+      "explain": "p ~ v^2; 1,3^2 = 1,69, ya'ni 69% ga ortadi (I bob 7-test, javob B).",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "I bob test. Bosimi 4·10^5 Pa va hajmi 2 m^3 bo'lgan bir atomli ideal gaz molekulalarining kinetik energiyasini hisoblang (J).",
+      "options": [
+        "1,2·10^6",
+        "2,4·10^5",
+        "1,8·10^5",
+        "4·10^5"
+      ],
+      "answer": 0,
+      "explain": "E_to'la = (3/2)pV = 1,5 · 4·10^5 · 2 = 1,2·10^6 J (I bob 8-test, javob B).",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "I bob test. Yopiq ballondagi geliy gazining temperaturasi 27 °C dan 227 °C gacha ko'tarilsa, gaz zichligi qanday o'zgaradi?",
+      "options": [
+        "3 marta ortadi",
+        "2 marta ortadi",
+        "o'zgarmaydi",
+        "4 marta ortadi"
+      ],
+      "answer": 2,
+      "explain": "Ballon yopiq bo'lgani uchun massa va hajm o'zgarmas (ρ = m/V = const) — I bob 9-test, D.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "I bob test. Yopiq ballondagi kislorod temperaturasi 227 °C dan 127 °C gacha pasaysa, gaz molekulalarining konsentratsiyasi qanday o'zgaradi?",
+      "options": [
+        "2 marta ortadi",
+        "o'zgarmaydi",
+        "4 marta kamayadi",
+        "4 marta ortadi"
+      ],
+      "answer": 1,
+      "explain": "Yopiq ballonda N va V o'zgarmaganligi sababli konsentratsiya n = N/V o'zgarmaydi (I bob 10-test, javob D).",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "I bob test. 400 K temperatura va 138 kPa bosimda gaz molekulalarining konsentratsiyasi nimaga teng (m^-3)?",
+      "options": [
+        "1,38·10^7",
+        "2,76·10^6",
+        "5·10^25",
+        "2,5·10^25"
+      ],
+      "answer": 3,
+      "explain": "n = p / (kT) = 138·10^3 / (1,38·10^-23 · 400) = 2,5·10^25 m^-3 (I bob 13-test, A).",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "4-mashq. Ideal gaz molekulalarining o'rtacha kvadratik tezligi 600 m/s va zichligi 0,9 kg/m^3 bo'lsa, idishdagi gaz bosimini aniqlang.",
+      "options": [
+        "54 kPa",
+        "108 kPa",
+        "800 Pa",
+        "324 kPa"
+      ],
+      "answer": 1,
+      "explain": "p = (1/3)ρv^2 = (1/3) · 0,9 · 360000 = 108000 Pa = 108 kPa (4-mashq, 2-masala).",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "4-mashq. Zichligi 1,5 kg/m^3 va bosimi 7,2 kPa bo'lgan gaz molekulalarining o'rtacha kvadratik tezligi nimaga teng?",
+      "options": [
+        "2000 m/s",
+        "600 m/s",
+        "120 m/s",
+        "240 m/s"
+      ],
+      "answer": 2,
+      "explain": "v = sqrt(3p/ρ) = sqrt(3·7200 / 1,5) = sqrt(14400) = 120 m/s (4-mashq, 3-masala).",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "4-mashq. Hajm birligidagi molekulalar soni 3·10^25 m^-3 va bosimi 80 kPa bo'lgan gaz molekulalarining o'rtacha kinetik energiyasini hisoblang.",
+      "options": [
+        "4·10^-21 J",
+        "3,6·10^-22 J",
+        "8·10^-21 J",
+        "1,125·10^-21 J"
+      ],
+      "answer": 0,
+      "explain": "E_k = 3p / (2n) = (3·80·10^3) / (2·3·10^25) = 4·10^-21 J (4-mashq, 4-masala).",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "5-mashq. 127 °C va -73 °C temperaturalar Kelvin shkalasida necha kelvinga teng?",
+      "options": [
+        "500 K va 346 K",
+        "300 K va 100 K",
+        "273 K va 73 K",
+        "400 K va 200 K"
+      ],
+      "answer": 3,
+      "explain": "T = t + 273: 127 + 273 = 400 K; -73 + 273 = 200 K (5-mashq, 1-masala).",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "5-mashq. Yopiq idishdagi gaz 27 °C dan 627 °C gacha qizdirildi. Gaz bosimi necha marta ortadi?",
+      "options": [
+        "2 marta ortadi",
+        "3 marta ortadi",
+        "9 marta ortadi",
+        "23 marta ortadi"
+      ],
+      "answer": 1,
+      "explain": "T_1 = 300 K, T_2 = 900 K; V=const da p_2/p_1 = T_2/T_1 = 900/300 = 3 marta (5-mashq, 3-masala).",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «Ideal gaz» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "O'zaro ta'sir kuchsiz moddiy nuqta modeli",
+        "Molekula ta'siri hisobga olinadigan gaz",
+        "0 va 100 nuqtali harorat shkalasi",
+        "Absolyut harorat shkalasi (T = t + 273)"
+      ],
+      "answer": 0,
+      "explain": "Ideal gaz — o'zaro ta'sir kuchsiz moddiy nuqta modeli.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«O'zaro ta'sir kuchsiz moddiy nuqta modeli» izohi qaysi fizik atama yoki kattalikka tegishli?",
+      "options": [
+        "Selsiy",
+        "Kelvin",
+        "Real gaz",
+        "Ideal gaz"
+      ],
+      "answer": 3,
+      "explain": "Ideal gaz — o'zaro ta'sir kuchsiz moddiy nuqta modeli.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Ideal gaz» — o'zaro ta'sir kuchsiz moddiy nuqta modeli.",
+      "answer": true,
+      "explain": "Ideal gaz — o'zaro ta'sir kuchsiz moddiy nuqta modeli.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «Real gaz» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "O'zaro ta'sir kuchsiz moddiy nuqta modeli",
+        "0 va 100 nuqtali harorat shkalasi",
+        "Molekula ta'siri hisobga olinadigan gaz",
+        "Absolyut harorat shkalasi (T = t + 273)"
+      ],
+      "answer": 2,
+      "explain": "Real gaz — molekula ta'siri hisobga olinadigan gaz.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«Molekula ta'siri hisobga olinadigan gaz» izohi qaysi fizik atama yoki kattalikka tegishli?",
+      "options": [
+        "Selsiy",
+        "Ideal gaz",
+        "Kelvin",
+        "Real gaz"
+      ],
+      "answer": 3,
+      "explain": "Real gaz — molekula ta'siri hisobga olinadigan gaz.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Real gaz» — molekula ta'siri hisobga olinadigan gaz.",
+      "answer": true,
+      "explain": "Real gaz — molekula ta'siri hisobga olinadigan gaz.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «Selsiy» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "Absolyut harorat shkalasi (T = t + 273)",
+        "O'zaro ta'sir kuchsiz moddiy nuqta modeli",
+        "0 va 100 nuqtali harorat shkalasi",
+        "Molekula ta'siri hisobga olinadigan gaz"
+      ],
+      "answer": 2,
+      "explain": "Selsiy — 0 va 100 nuqtali harorat shkalasi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«0 va 100 nuqtali harorat shkalasi» izohi qaysi fizik atama yoki kattalikka tegishli?",
+      "options": [
+        "Real gaz",
+        "Selsiy",
+        "Kelvin",
+        "Ideal gaz"
+      ],
+      "answer": 1,
+      "explain": "Selsiy — 0 va 100 nuqtali harorat shkalasi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Selsiy» — 0 va 100 nuqtali harorat shkalasi.",
+      "answer": true,
+      "explain": "Selsiy — 0 va 100 nuqtali harorat shkalasi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «Kelvin» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "Absolyut harorat shkalasi (T = t + 273)",
+        "Molekula ta'siri hisobga olinadigan gaz",
+        "O'zaro ta'sir kuchsiz moddiy nuqta modeli",
+        "0 va 100 nuqtali harorat shkalasi"
+      ],
+      "answer": 0,
+      "explain": "Kelvin — absolyut harorat shkalasi (T = t + 273).",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«Absolyut harorat shkalasi (T = t + 273)» izohi qaysi fizik atama yoki kattalikka tegishli?",
+      "options": [
+        "Selsiy",
+        "Ideal gaz",
+        "Kelvin",
+        "Real gaz"
+      ],
+      "answer": 2,
+      "explain": "Kelvin — absolyut harorat shkalasi (T = t + 273).",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Kelvin» — absolyut harorat shkalasi (T = t + 273).",
+      "answer": true,
+      "explain": "Kelvin — absolyut harorat shkalasi (T = t + 273).",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «Bolsman» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "Qiymati 1,38·10^-23 J/K doimiy",
+        "0 va 100 nuqtali harorat shkalasi",
+        "Molekula ta'siri hisobga olinadigan gaz",
+        "O'zaro ta'sir kuchsiz moddiy nuqta modeli"
+      ],
+      "answer": 0,
+      "explain": "Bolsman — qiymati 1,38·10^-23 J/K doimiy.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«Qiymati 1,38·10^-23 J/K doimiy» izohi qaysi fizik atama yoki kattalikka tegishli?",
+      "options": [
+        "Real gaz",
+        "Bolsman",
+        "Ideal gaz",
+        "Selsiy"
+      ],
+      "answer": 1,
+      "explain": "Bolsman — qiymati 1,38·10^-23 J/K doimiy.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Bolsman» — qiymati 1,38·10^-23 J/K doimiy.",
+      "answer": true,
+      "explain": "Bolsman — qiymati 1,38·10^-23 J/K doimiy.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «Bosim» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "Molekula ta'siri hisobga olinadigan gaz",
+        "0 va 100 nuqtali harorat shkalasi",
+        "O'zaro ta'sir kuchsiz moddiy nuqta modeli",
+        "Molekulalar urilishidan hosil kattalik"
+      ],
+      "answer": 3,
+      "explain": "Bosim — molekulalar urilishidan hosil kattalik.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«Molekulalar urilishidan hosil kattalik» izohi qaysi fizik atama yoki kattalikka tegishli?",
+      "options": [
+        "Bosim",
+        "Selsiy",
+        "Real gaz",
+        "Ideal gaz"
+      ],
+      "answer": 0,
+      "explain": "Bosim — molekulalar urilishidan hosil kattalik.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Bosim» — molekulalar urilishidan hosil kattalik.",
+      "answer": true,
+      "explain": "Bosim — molekulalar urilishidan hosil kattalik.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «Energiya» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "Molekula ta'siri hisobga olinadigan gaz",
+        "0 va 100 nuqtali harorat shkalasi",
+        "Ilgarilanma harakat o'rtacha qiymati (3/2)kT",
+        "O'zaro ta'sir kuchsiz moddiy nuqta modeli"
+      ],
+      "answer": 2,
+      "explain": "Energiya — ilgarilanma harakat o'rtacha qiymati (3/2)kT.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«Ilgarilanma harakat o'rtacha qiymati (3/2)kT» izohi qaysi fizik atama yoki kattalikka tegishli?",
+      "options": [
+        "Selsiy",
+        "Real gaz",
+        "Ideal gaz",
+        "Energiya"
+      ],
+      "answer": 3,
+      "explain": "Energiya — ilgarilanma harakat o'rtacha qiymati (3/2)kT.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Energiya» — ilgarilanma harakat o'rtacha qiymati (3/2)kT.",
+      "answer": true,
+      "explain": "Energiya — ilgarilanma harakat o'rtacha qiymati (3/2)kT.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «Termometr» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "Molekula ta'siri hisobga olinadigan gaz",
+        "Haroratni o'lchash uchun fizik asbob",
+        "O'zaro ta'sir kuchsiz moddiy nuqta modeli",
+        "0 va 100 nuqtali harorat shkalasi"
+      ],
+      "answer": 1,
+      "explain": "Termometr — haroratni o'lchash uchun fizik asbob.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«Haroratni o'lchash uchun fizik asbob» izohi qaysi fizik atama yoki kattalikka tegishli?",
+      "options": [
+        "Real gaz",
+        "Termometr",
+        "Ideal gaz",
+        "Selsiy"
+      ],
+      "answer": 1,
+      "explain": "Termometr — haroratni o'lchash uchun fizik asbob.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Termometr» — haroratni o'lchash uchun fizik asbob.",
+      "answer": true,
+      "explain": "Termometr — haroratni o'lchash uchun fizik asbob.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «Tibbiyot» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "Molekula ta'siri hisobga olinadigan gaz",
+        "0 va 100 nuqtali harorat shkalasi",
+        "O'zaro ta'sir kuchsiz moddiy nuqta modeli",
+        "35 dan 42 darajagacha termometr"
+      ],
+      "answer": 3,
+      "explain": "Tibbiyot — 35 dan 42 darajagacha termometr.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«35 dan 42 darajagacha termometr» izohi qaysi fizik atama yoki kattalikka tegishli?",
+      "options": [
+        "Ideal gaz",
+        "Selsiy",
+        "Tibbiyot",
+        "Real gaz"
+      ],
+      "answer": 2,
+      "explain": "Tibbiyot — 35 dan 42 darajagacha termometr.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Tibbiyot» — 35 dan 42 darajagacha termometr.",
+      "answer": true,
+      "explain": "Tibbiyot — 35 dan 42 darajagacha termometr.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«Temperaturani o'lchovchi fizik asbob» izohi qaysi fizik atama yoki kattalikka tegishli?",
+      "options": [
+        "Termometr",
+        "Selsiy",
+        "Ideal gaz",
+        "Real gaz"
+      ],
+      "answer": 0,
+      "explain": "Termometr — temperaturani o'lchovchi fizik asbob.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Termometr» — temperaturani o'lchovchi fizik asbob.",
+      "answer": true,
+      "explain": "Termometr — temperaturani o'lchovchi fizik asbob.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«k = 1,38·10^-23 J/K doimiysi muallifi» izohi qaysi fizik atama yoki kattalikka tegishli?",
+      "options": [
+        "Real gaz",
+        "Ideal gaz",
+        "Bolsman",
+        "Selsiy"
+      ],
+      "answer": 2,
+      "explain": "Bolsman — k = 1,38·10^-23 J/K doimiysi muallifi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Bolsman» — k = 1,38·10^-23 J/K doimiysi muallifi.",
+      "answer": true,
+      "explain": "Bolsman — k = 1,38·10^-23 J/K doimiysi muallifi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«Molekulalar urilishidan yuzaga keluvchi kuchlanish» izohi qaysi fizik atama yoki kattalikka tegishli?",
+      "options": [
+        "Real gaz",
+        "Ideal gaz",
+        "Selsiy",
+        "Bosim"
+      ],
+      "answer": 3,
+      "explain": "Bosim — molekulalar urilishidan yuzaga keluvchi kuchlanish.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Bosim» — molekulalar urilishidan yuzaga keluvchi kuchlanish.",
+      "answer": true,
+      "explain": "Bosim — molekulalar urilishidan yuzaga keluvchi kuchlanish.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Real gaz», «MKNning asosiy tenglamasi» yoki «O'rtacha kvadratik tezlik»ga emas, balki «Ideal gaz modeli»ga tegishli?",
+      "options": [
+        "Molekulalari moddiy nuqtalar deb qaraladigan va ular orasidagi o'zaro ta'sir kuchlari e'tiborga olinmaydigan darajada kichik gaz",
+        "Barcha N ta molekula tezliklari kvadratlari o'rtacha arifmetik qiymatining kvadrat ildizi: v_kv = sqrt((v_1^2 + ... + v_N^2)/N)",
+        "Xossalari molekulalarning o'lchami hamda ular orasidagi o'zaro ta'sir kuchlariga bog'liq bo'lgan tabiiy gaz",
+        "Ideal gaz bosimi p = (1/3) n m_0 v^2 = (2/3) n E_k = (1/3) ρ v^2 ko'rinishida aniqlanadi"
+      ],
+      "answer": 0,
+      "explain": "Ideal gaz molekulalari moddiy nuqtalar deb qaralib, ular orasidagi o'zaro ta'sir kuchlari hisobga olinmaydi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Ideal gaz, gaz bosimi va temperatura shkalalari» mavzusida qaysi tushuncha «molekulalari moddiy nuqtalar deb qaraladigan va ular orasidagi o'zaro ta'sir kuchlari e'tiborga olinmaydigan darajada kichik gaz» mazmunini ifodalaydi?",
+      "options": [
+        "Real gaz",
+        "Ideal gaz modeli",
+        "O'rtacha kvadratik tezlik",
+        "MKNning asosiy tenglamasi"
+      ],
+      "answer": 1,
+      "explain": "Ideal gaz molekulalari moddiy nuqtalar deb qaralib, ular orasidagi o'zaro ta'sir kuchlari hisobga olinmaydi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «MKNning asosiy tenglamasi», «O'rtacha kvadratik tezlik» yoki «Issiqlik muvozanati»ga emas, balki «Real gaz»ga tegishli?",
+      "options": [
+        "Bir-biriga tegib turgan jismlarning haroratlari tenglashib, barcha makroskopik parametrlari o'zgarmay qoladigan holat",
+        "Xossalari molekulalarning o'lchami hamda ular orasidagi o'zaro ta'sir kuchlariga bog'liq bo'lgan tabiiy gaz",
+        "Barcha N ta molekula tezliklari kvadratlari o'rtacha arifmetik qiymatining kvadrat ildizi: v_kv = sqrt((v_1^2 + ... + v_N^2)/N)",
+        "Ideal gaz bosimi p = (1/3) n m_0 v^2 = (2/3) n E_k = (1/3) ρ v^2 ko'rinishida aniqlanadi"
+      ],
+      "answer": 1,
+      "explain": "Real gaz xossalari molekulalarning o'zaro ta'siriga bog'liq bo'ladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Ideal gaz, gaz bosimi va temperatura shkalalari» mavzusida qaysi tushuncha «xossalari molekulalarning o'lchami hamda ular orasidagi o'zaro ta'sir kuchlariga bog'liq bo'lgan tabiiy gaz» mazmunini ifodalaydi?",
+      "options": [
+        "Issiqlik muvozanati",
+        "O'rtacha kvadratik tezlik",
+        "MKNning asosiy tenglamasi",
+        "Real gaz"
+      ],
+      "answer": 3,
+      "explain": "Real gaz xossalari molekulalarning o'zaro ta'siriga bog'liq bo'ladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «O'rtacha kvadratik tezlik», «Issiqlik muvozanati» yoki «Selsiy shkalasi»ga emas, balki «MKNning asosiy tenglamasi»ga tegishli?",
+      "options": [
+        "1742-yilda shved olimi Anders Selsiy kiritgan shkala: muzning erish temperaturasi 0 °C, suvning qaynash temperaturasi 100 °C",
+        "Bir-biriga tegib turgan jismlarning haroratlari tenglashib, barcha makroskopik parametrlari o'zgarmay qoladigan holat",
+        "Ideal gaz bosimi p = (1/3) n m_0 v^2 = (2/3) n E_k = (1/3) ρ v^2 ko'rinishida aniqlanadi",
+        "Barcha N ta molekula tezliklari kvadratlari o'rtacha arifmetik qiymatining kvadrat ildizi: v_kv = sqrt((v_1^2 + ... + v_N^2)/N)"
+      ],
+      "answer": 2,
+      "explain": "Molekulyar-kinetik nazariyaning asosiy tenglamasi p = (1/3) n m_0 v^2 = (2/3) n E_k dir.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Ideal gaz, gaz bosimi va temperatura shkalalari» mavzusida qaysi tushuncha «ideal gaz bosimi p = (1/3) n m_0 v^2 = (2/3) n E_k = (1/3) ρ v^2 ko'rinishida aniqlanadi» mazmunini ifodalaydi?",
+      "options": [
+        "MKNning asosiy tenglamasi",
+        "O'rtacha kvadratik tezlik",
+        "Selsiy shkalasi",
+        "Issiqlik muvozanati"
+      ],
+      "answer": 0,
+      "explain": "Molekulyar-kinetik nazariyaning asosiy tenglamasi p = (1/3) n m_0 v^2 = (2/3) n E_k dir.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Issiqlik muvozanati», «Selsiy shkalasi» yoki «Kelvin absolyut shkalasi»ga emas, balki «O'rtacha kvadratik tezlik»ga tegishli?",
+      "options": [
+        "Bir-biriga tegib turgan jismlarning haroratlari tenglashib, barcha makroskopik parametrlari o'zgarmay qoladigan holat",
+        "Barcha N ta molekula tezliklari kvadratlari o'rtacha arifmetik qiymatining kvadrat ildizi: v_kv = sqrt((v_1^2 + ... + v_N^2)/N)",
+        "1742-yilda shved olimi Anders Selsiy kiritgan shkala: muzning erish temperaturasi 0 °C, suvning qaynash temperaturasi 100 °C",
+        "1848-yilda ingliz fizigi Uilyam Tomson (Lord Kelvin) kiritgan shkala: T = t + 273 bo'lib, boshlanishi -273,15 °C ga to'g'ri keladi"
+      ],
+      "answer": 1,
+      "explain": "Molekulalarning o'rtacha kvadratik tezligi MKN asosiy tenglamasi p = (1/3)ρv^2 ga kiradi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Ideal gaz, gaz bosimi va temperatura shkalalari» mavzusida qaysi tushuncha «barcha N ta molekula tezliklari kvadratlari o'rtacha arifmetik qiymatining kvadrat ildizi: v_kv = sqrt((v_1^2 + ... + v_N^2)/N)» mazmunini ifodalaydi?",
+      "options": [
+        "Kelvin absolyut shkalasi",
+        "Selsiy shkalasi",
+        "Issiqlik muvozanati",
+        "O'rtacha kvadratik tezlik"
+      ],
+      "answer": 3,
+      "explain": "Molekulalarning o'rtacha kvadratik tezligi MKN asosiy tenglamasi p = (1/3)ρv^2 ga kiradi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Selsiy shkalasi», «Kelvin absolyut shkalasi» yoki «Absolyut nol temperatura»ga emas, balki «Issiqlik muvozanati»ga tegishli?",
+      "options": [
+        "Bir-biriga tegib turgan jismlarning haroratlari tenglashib, barcha makroskopik parametrlari o'zgarmay qoladigan holat",
+        "1848-yilda ingliz fizigi Uilyam Tomson (Lord Kelvin) kiritgan shkala: T = t + 273 bo'lib, boshlanishi -273,15 °C ga to'g'ri keladi",
+        "1742-yilda shved olimi Anders Selsiy kiritgan shkala: muzning erish temperaturasi 0 °C, suvning qaynash temperaturasi 100 °C",
+        "Tabiatda mumkin bo'lgan eng past chegara temperatura (0 K = -273,15 °C), unda molekulalarning ilgarilanma issiqlik harakati to'xtaydi"
+      ],
+      "answer": 0,
+      "explain": "Issiqlik muvozanatidagi barcha jismlar bir xil temperaturaga ega bo'ladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Ideal gaz, gaz bosimi va temperatura shkalalari» mavzusida qaysi tushuncha «bir-biriga tegib turgan jismlarning haroratlari tenglashib, barcha makroskopik parametrlari o'zgarmay qoladigan holat» mazmunini ifodalaydi?",
+      "options": [
+        "Absolyut nol temperatura",
+        "Selsiy shkalasi",
+        "Issiqlik muvozanati",
+        "Kelvin absolyut shkalasi"
+      ],
+      "answer": 2,
+      "explain": "Issiqlik muvozanatidagi barcha jismlar bir xil temperaturaga ega bo'ladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Kelvin absolyut shkalasi», «Absolyut nol temperatura» yoki «Temperaturaning molekulyar-kinetik talqini»ga emas, balki «Selsiy shkalasi»ga tegishli?",
+      "options": [
+        "1848-yilda ingliz fizigi Uilyam Tomson (Lord Kelvin) kiritgan shkala: T = t + 273 bo'lib, boshlanishi -273,15 °C ga to'g'ri keladi",
+        "Absolyut temperatura ideal gaz molekulalari ilgarilanma harakati o'rtacha kinetik energiyasining o'lchovidir: E_k = (3/2) k T",
+        "1742-yilda shved olimi Anders Selsiy kiritgan shkala: muzning erish temperaturasi 0 °C, suvning qaynash temperaturasi 100 °C",
+        "Tabiatda mumkin bo'lgan eng past chegara temperatura (0 K = -273,15 °C), unda molekulalarning ilgarilanma issiqlik harakati to'xtaydi"
+      ],
+      "answer": 2,
+      "explain": "1742-yilda Anders Selsiy normal bosimda muz erishini 0 °C, suv qaynashini 100 °C etib shkala yaratdi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Ideal gaz, gaz bosimi va temperatura shkalalari» mavzusida qaysi tushuncha «1742-yilda shved olimi Anders Selsiy kiritgan shkala: muzning erish temperaturasi 0 °C, suvning qaynash temperaturasi 100 °C» mazmunini ifodalaydi?",
+      "options": [
+        "Selsiy shkalasi",
+        "Absolyut nol temperatura",
+        "Kelvin absolyut shkalasi",
+        "Temperaturaning molekulyar-kinetik talqini"
+      ],
+      "answer": 0,
+      "explain": "1742-yilda Anders Selsiy normal bosimda muz erishini 0 °C, suv qaynashini 100 °C etib shkala yaratdi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Absolyut nol temperatura», «Temperaturaning molekulyar-kinetik talqini» yoki «Bolsman doimiysi (k)»ga emas, balki «Kelvin absolyut shkalasi»ga tegishli?",
+      "options": [
+        "Tabiatda mumkin bo'lgan eng past chegara temperatura (0 K = -273,15 °C), unda molekulalarning ilgarilanma issiqlik harakati to'xtaydi",
+        "Molekulalarning o'rtacha kinetik energiyasini temperatura bilan bog'lovchi koeffitsiyent: k = 1,38·10^-23 J/K",
+        "Absolyut temperatura ideal gaz molekulalari ilgarilanma harakati o'rtacha kinetik energiyasining o'lchovidir: E_k = (3/2) k T",
+        "1848-yilda ingliz fizigi Uilyam Tomson (Lord Kelvin) kiritgan shkala: T = t + 273 bo'lib, boshlanishi -273,15 °C ga to'g'ri keladi"
+      ],
+      "answer": 3,
+      "explain": "Selsiy va Kelvin shkalalari o'rtasidagi bog'lanish T = t + 273 formula bilan ifodalanadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Ideal gaz, gaz bosimi va temperatura shkalalari» mavzusida qaysi tushuncha «1848-yilda ingliz fizigi Uilyam Tomson (Lord Kelvin) kiritgan shkala: T = t + 273 bo'lib, boshlanishi -273,15 °C ga to'g'ri keladi» mazmunini ifodalaydi?",
+      "options": [
+        "Bolsman doimiysi (k)",
+        "Kelvin absolyut shkalasi",
+        "Absolyut nol temperatura",
+        "Temperaturaning molekulyar-kinetik talqini"
+      ],
+      "answer": 1,
+      "explain": "Selsiy va Kelvin shkalalari o'rtasidagi bog'lanish T = t + 273 formula bilan ifodalanadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Temperaturaning molekulyar-kinetik talqini», «Bolsman doimiysi (k)» yoki «Ideal gaz bosimining temperatura tenglamasi»ga emas, balki «Absolyut nol temperatura»ga tegishli?",
+      "options": [
+        "Absolyut temperatura ideal gaz molekulalari ilgarilanma harakati o'rtacha kinetik energiyasining o'lchovidir: E_k = (3/2) k T",
+        "Ideal gaz bosimi konsentratsiya va absolyut temperatura ko'paytmasiga proporsional: p = n k T",
+        "Molekulalarning o'rtacha kinetik energiyasini temperatura bilan bog'lovchi koeffitsiyent: k = 1,38·10^-23 J/K",
+        "Tabiatda mumkin bo'lgan eng past chegara temperatura (0 K = -273,15 °C), unda molekulalarning ilgarilanma issiqlik harakati to'xtaydi"
+      ],
+      "answer": 3,
+      "explain": "Absolyut nol temperaturada (0 K) ideal gaz molekulalarining ilgarilanma harakati to'xtaydi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Ideal gaz, gaz bosimi va temperatura shkalalari» mavzusida qaysi tushuncha «tabiatda mumkin bo'lgan eng past chegara temperatura (0 K = -273,15 °C), unda molekulalarning ilgarilanma issiqlik harakati to'xtaydi» mazmunini ifodalaydi?",
+      "options": [
+        "Ideal gaz bosimining temperatura tenglamasi",
+        "Absolyut nol temperatura",
+        "Temperaturaning molekulyar-kinetik talqini",
+        "Bolsman doimiysi (k)"
+      ],
+      "answer": 1,
+      "explain": "Absolyut nol temperaturada (0 K) ideal gaz molekulalarining ilgarilanma harakati to'xtaydi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Bolsman doimiysi (k)», «Ideal gaz bosimining temperatura tenglamasi» yoki «Bir atomli gazning to'la kinetik energiyasi»ga emas, balki «Temperaturaning molekulyar-kinetik talqini»ga tegishli?",
+      "options": [
+        "Absolyut temperatura ideal gaz molekulalari ilgarilanma harakati o'rtacha kinetik energiyasining o'lchovidir: E_k = (3/2) k T",
+        "Molekulalarning o'rtacha kinetik energiyasini temperatura bilan bog'lovchi koeffitsiyent: k = 1,38·10^-23 J/K",
+        "Hajmi V va bosimi p bo'lgan idishdagi ideal gaz molekulalarining to'la ilgarilanma kinetik energiyasi E_to'la = (3/2) p V",
+        "Ideal gaz bosimi konsentratsiya va absolyut temperatura ko'paytmasiga proporsional: p = n k T"
+      ],
+      "answer": 0,
+      "explain": "Molekulalar ilgarilanma harakatining o'rtacha kinetik energiyasi E_k = (3/2)kT tenglama bilan aniqlanadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Ideal gaz, gaz bosimi va temperatura shkalalari» mavzusida qaysi tushuncha «absolyut temperatura ideal gaz molekulalari ilgarilanma harakati o'rtacha kinetik energiyasining o'lchovidir: E_k = (3/2) k T» mazmunini ifodalaydi?",
+      "options": [
+        "Bir atomli gazning to'la kinetik energiyasi",
+        "Ideal gaz bosimining temperatura tenglamasi",
+        "Temperaturaning molekulyar-kinetik talqini",
+        "Bolsman doimiysi (k)"
+      ],
+      "answer": 2,
+      "explain": "Molekulalar ilgarilanma harakatining o'rtacha kinetik energiyasi E_k = (3/2)kT tenglama bilan aniqlanadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Ideal gaz bosimining temperatura tenglamasi», «Bir atomli gazning to'la kinetik energiyasi» yoki «Gaz bosimining kelib chiqishi»ga emas, balki «Bolsman doimiysi (k)»ga tegishli?",
+      "options": [
+        "Molekulalarning o'rtacha kinetik energiyasini temperatura bilan bog'lovchi koeffitsiyent: k = 1,38·10^-23 J/K",
+        "Ideal gaz bosimi konsentratsiya va absolyut temperatura ko'paytmasiga proporsional: p = n k T",
+        "Gazning idish devorlariga ko'rsatadigan bosimi son-sanoqsiz molekulalarning devor yuzasiga tartibsiz urilishlari natijasida vujudga keladi",
+        "Hajmi V va bosimi p bo'lgan idishdagi ideal gaz molekulalarining to'la ilgarilanma kinetik energiyasi E_to'la = (3/2) p V"
+      ],
+      "answer": 0,
+      "explain": "Bolsman doimiysining qiymati k = 1,38·10^-23 J/K ga teng.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Ideal gaz, gaz bosimi va temperatura shkalalari» mavzusida qaysi tushuncha «molekulalarning o'rtacha kinetik energiyasini temperatura bilan bog'lovchi koeffitsiyent: k = 1,38·10^-23 J/K» mazmunini ifodalaydi?",
+      "options": [
+        "Bir atomli gazning to'la kinetik energiyasi",
+        "Ideal gaz bosimining temperatura tenglamasi",
+        "Gaz bosimining kelib chiqishi",
+        "Bolsman doimiysi (k)"
+      ],
+      "answer": 3,
+      "explain": "Bolsman doimiysining qiymati k = 1,38·10^-23 J/K ga teng.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Bir atomli gazning to'la kinetik energiyasi», «Gaz bosimining kelib chiqishi» yoki «MKN asosiy tenglamasining zichlik shakli»ga emas, balki «Ideal gaz bosimining temperatura tenglamasi»ga tegishli?",
+      "options": [
+        "Hajmi V va bosimi p bo'lgan idishdagi ideal gaz molekulalarining to'la ilgarilanma kinetik energiyasi E_to'la = (3/2) p V",
+        "Ideal gaz bosimi konsentratsiya va absolyut temperatura ko'paytmasiga proporsional: p = n k T",
+        "Gaz bosimi zichlik va o'rtacha kvadratik tezlik orqali p = (1/3) ρ <v^2> ko'rinishda ham yoziladi",
+        "Gazning idish devorlariga ko'rsatadigan bosimi son-sanoqsiz molekulalarning devor yuzasiga tartibsiz urilishlari natijasida vujudga keladi"
+      ],
+      "answer": 1,
+      "explain": "Ideal gaz bosimi molekulalar konsentratsiyasi va absolyut temperaturaga proporsional: p = n k T.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Ideal gaz, gaz bosimi va temperatura shkalalari» mavzusida qaysi tushuncha «ideal gaz bosimi konsentratsiya va absolyut temperatura ko'paytmasiga proporsional: p = n k T» mazmunini ifodalaydi?",
+      "options": [
+        "MKN asosiy tenglamasining zichlik shakli",
+        "Bir atomli gazning to'la kinetik energiyasi",
+        "Ideal gaz bosimining temperatura tenglamasi",
+        "Gaz bosimining kelib chiqishi"
+      ],
+      "answer": 2,
+      "explain": "Ideal gaz bosimi molekulalar konsentratsiyasi va absolyut temperaturaga proporsional: p = n k T.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Gaz bosimining kelib chiqishi», «MKN asosiy tenglamasining zichlik shakli» yoki «Issiqlik muvozanatining sharti»ga emas, balki «Bir atomli gazning to'la kinetik energiyasi»ga tegishli?",
+      "options": [
+        "Gaz bosimi zichlik va o'rtacha kvadratik tezlik orqali p = (1/3) ρ <v^2> ko'rinishda ham yoziladi",
+        "Hajmi V va bosimi p bo'lgan idishdagi ideal gaz molekulalarining to'la ilgarilanma kinetik energiyasi E_to'la = (3/2) p V",
+        "Gazning idish devorlariga ko'rsatadigan bosimi son-sanoqsiz molekulalarning devor yuzasiga tartibsiz urilishlari natijasida vujudga keladi",
+        "Issiqlik muvozanatida bo'lgan barcha jismlarning makroskopik parametrlari vaqt o'tishi bilan o'zgarmaydi hamda ularning temperaturalari bir xil bo'ladi"
+      ],
+      "answer": 1,
+      "explain": "Idishdagi gaz molekulalarining ilgarilanma harakat to'la kinetik energiyasi E_to'la = (3/2) p V ga teng.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Ideal gaz, gaz bosimi va temperatura shkalalari» mavzusida qaysi tushuncha «hajmi V va bosimi p bo'lgan idishdagi ideal gaz molekulalarining to'la ilgarilanma kinetik energiyasi E_to'la = (3/2) p V» mazmunini ifodalaydi?",
+      "options": [
+        "Gaz bosimining kelib chiqishi",
+        "MKN asosiy tenglamasining zichlik shakli",
+        "Bir atomli gazning to'la kinetik energiyasi",
+        "Issiqlik muvozanatining sharti"
+      ],
+      "answer": 2,
+      "explain": "Idishdagi gaz molekulalarining ilgarilanma harakat to'la kinetik energiyasi E_to'la = (3/2) p V ga teng.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «MKN asosiy tenglamasining zichlik shakli», «Issiqlik muvozanatining sharti» yoki «Termometrlarning ishlash prinsipi»ga emas, balki «Gaz bosimining kelib chiqishi»ga tegishli?",
+      "options": [
+        "Gazning idish devorlariga ko'rsatadigan bosimi son-sanoqsiz molekulalarning devor yuzasiga tartibsiz urilishlari natijasida vujudga keladi",
+        "Issiqlik muvozanatida bo'lgan barcha jismlarning makroskopik parametrlari vaqt o'tishi bilan o'zgarmaydi hamda ularning temperaturalari bir xil bo'ladi",
+        "Gaz bosimi zichlik va o'rtacha kvadratik tezlik orqali p = (1/3) ρ <v^2> ko'rinishda ham yoziladi",
+        "Termometrlar jismlarning temperatura o'zgarganda hajmi (suyuqlik — simob, spirt), bosimi yoki elektr qarshiligi kabi fizik kattaliklarining o'zgarishiga asoslanadi"
+      ],
+      "answer": 0,
+      "explain": "Gaz bosimi molekulalarning tartibsiz harakati davomida idish devorlariga uzluksiz urilishidan kelib chiqadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Ideal gaz, gaz bosimi va temperatura shkalalari» mavzusida qaysi tushuncha «gazning idish devorlariga ko'rsatadigan bosimi son-sanoqsiz molekulalarning devor yuzasiga tartibsiz urilishlari natijasida vujudga keladi» mazmunini ifodalaydi?",
+      "options": [
+        "Issiqlik muvozanatining sharti",
+        "MKN asosiy tenglamasining zichlik shakli",
+        "Termometrlarning ishlash prinsipi",
+        "Gaz bosimining kelib chiqishi"
+      ],
+      "answer": 3,
+      "explain": "Gaz bosimi molekulalarning tartibsiz harakati davomida idish devorlariga uzluksiz urilishidan kelib chiqadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Issiqlik muvozanatining sharti», «Termometrlarning ishlash prinsipi» yoki «Temperatura farqi (ΔT = Δt)»ga emas, balki «MKN asosiy tenglamasining zichlik shakli»ga tegishli?",
+      "options": [
+        "Gaz bosimi zichlik va o'rtacha kvadratik tezlik orqali p = (1/3) ρ <v^2> ko'rinishda ham yoziladi",
+        "Kelvin va Selsiy shkalalari birligining qadami teng (1 K = 1 °C) bo'lgani uchun har qanday isish yoki sovishda temperatura o'zgarishlari teng: ΔT = Δt",
+        "Issiqlik muvozanatida bo'lgan barcha jismlarning makroskopik parametrlari vaqt o'tishi bilan o'zgarmaydi hamda ularning temperaturalari bir xil bo'ladi",
+        "Termometrlar jismlarning temperatura o'zgarganda hajmi (suyuqlik — simob, spirt), bosimi yoki elektr qarshiligi kabi fizik kattaliklarining o'zgarishiga asoslanadi"
+      ],
+      "answer": 0,
+      "explain": "MKN ning asosiy tenglamasi zichlik va o'rtacha kvadratik tezlik orqali p = (1/3)ρ<v^2> ko'rinishida yoziladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Ideal gaz, gaz bosimi va temperatura shkalalari» mavzusida qaysi tushuncha «gaz bosimi zichlik va o'rtacha kvadratik tezlik orqali p = (1/3) ρ <v^2> ko'rinishda ham yoziladi» mazmunini ifodalaydi?",
+      "options": [
+        "Issiqlik muvozanatining sharti",
+        "Termometrlarning ishlash prinsipi",
+        "Temperatura farqi (ΔT = Δt)",
+        "MKN asosiy tenglamasining zichlik shakli"
+      ],
+      "answer": 3,
+      "explain": "MKN ning asosiy tenglamasi zichlik va o'rtacha kvadratik tezlik orqali p = (1/3)ρ<v^2> ko'rinishida yoziladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Termometrlarning ishlash prinsipi», «Temperatura farqi (ΔT = Δt)» yoki «Ideal gaz modeli»ga emas, balki «Issiqlik muvozanatining sharti»ga tegishli?",
+      "options": [
+        "Kelvin va Selsiy shkalalari birligining qadami teng (1 K = 1 °C) bo'lgani uchun har qanday isish yoki sovishda temperatura o'zgarishlari teng: ΔT = Δt",
+        "Issiqlik muvozanatida bo'lgan barcha jismlarning makroskopik parametrlari vaqt o'tishi bilan o'zgarmaydi hamda ularning temperaturalari bir xil bo'ladi",
+        "Termometrlar jismlarning temperatura o'zgarganda hajmi (suyuqlik — simob, spirt), bosimi yoki elektr qarshiligi kabi fizik kattaliklarining o'zgarishiga asoslanadi",
+        "Molekulalari moddiy nuqtalar deb qaraladigan va ular orasidagi o'zaro ta'sir kuchlari e'tiborga olinmaydigan darajada kichik gaz"
+      ],
+      "answer": 1,
+      "explain": "Issiqlik muvozanatida turgan barcha jismlar bir xil temperaturaga va o'zgarmas makroskopik holatga ega bo'ladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Ideal gaz, gaz bosimi va temperatura shkalalari» mavzusida qaysi tushuncha «issiqlik muvozanatida bo'lgan barcha jismlarning makroskopik parametrlari vaqt o'tishi bilan o'zgarmaydi hamda ularning temperaturalari bir xil bo'ladi» mazmunini ifodalaydi?",
+      "options": [
+        "Termometrlarning ishlash prinsipi",
+        "Ideal gaz modeli",
+        "Issiqlik muvozanatining sharti",
+        "Temperatura farqi (ΔT = Δt)"
+      ],
+      "answer": 2,
+      "explain": "Issiqlik muvozanatida turgan barcha jismlar bir xil temperaturaga va o'zgarmas makroskopik holatga ega bo'ladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Temperatura farqi (ΔT = Δt)», «Ideal gaz modeli» yoki «Real gaz»ga emas, balki «Termometrlarning ishlash prinsipi»ga tegishli?",
+      "options": [
+        "Molekulalari moddiy nuqtalar deb qaraladigan va ular orasidagi o'zaro ta'sir kuchlari e'tiborga olinmaydigan darajada kichik gaz",
+        "Xossalari molekulalarning o'lchami hamda ular orasidagi o'zaro ta'sir kuchlariga bog'liq bo'lgan tabiiy gaz",
+        "Termometrlar jismlarning temperatura o'zgarganda hajmi (suyuqlik — simob, spirt), bosimi yoki elektr qarshiligi kabi fizik kattaliklarining o'zgarishiga asoslanadi",
+        "Kelvin va Selsiy shkalalari birligining qadami teng (1 K = 1 °C) bo'lgani uchun har qanday isish yoki sovishda temperatura o'zgarishlari teng: ΔT = Δt"
+      ],
+      "answer": 2,
+      "explain": "Suyuqlik termometrlari temperatura o'zgarganda suyuqlik hajmining o'zgarishi va issiqlik muvozanatiga asoslanadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Ideal gaz, gaz bosimi va temperatura shkalalari» mavzusida qaysi tushuncha «termometrlar jismlarning temperatura o'zgarganda hajmi (suyuqlik — simob, spirt), bosimi yoki elektr qarshiligi kabi fizik kattaliklarining o'zgarishiga asoslanadi» mazmunini ifodalaydi?",
+      "options": [
+        "Temperatura farqi (ΔT = Δt)",
+        "Termometrlarning ishlash prinsipi",
+        "Ideal gaz modeli",
+        "Real gaz"
+      ],
+      "answer": 1,
+      "explain": "Suyuqlik termometrlari temperatura o'zgarganda suyuqlik hajmining o'zgarishi va issiqlik muvozanatiga asoslanadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Ideal gaz modeli», «Real gaz» yoki «MKNning asosiy tenglamasi»ga emas, balki «Temperatura farqi (ΔT = Δt)»ga tegishli?",
+      "options": [
+        "Molekulalari moddiy nuqtalar deb qaraladigan va ular orasidagi o'zaro ta'sir kuchlari e'tiborga olinmaydigan darajada kichik gaz",
+        "Ideal gaz bosimi p = (1/3) n m_0 v^2 = (2/3) n E_k = (1/3) ρ v^2 ko'rinishida aniqlanadi",
+        "Xossalari molekulalarning o'lchami hamda ular orasidagi o'zaro ta'sir kuchlariga bog'liq bo'lgan tabiiy gaz",
+        "Kelvin va Selsiy shkalalari birligining qadami teng (1 K = 1 °C) bo'lgani uchun har qanday isish yoki sovishda temperatura o'zgarishlari teng: ΔT = Δt"
+      ],
+      "answer": 3,
+      "explain": "Kelvin va Selsiy graduslari o'lchami teng bo'lgani uchun temperatura o'zgarishlari har doim ΔT = Δt ga teng.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Ideal gaz, gaz bosimi va temperatura shkalalari» mavzusida qaysi tushuncha «kelvin va Selsiy shkalalari birligining qadami teng (1 K = 1 °C) bo'lgani uchun har qanday isish yoki sovishda temperatura o'zgarishlari teng: ΔT = Δt» mazmunini ifodalaydi?",
+      "options": [
+        "Temperatura farqi (ΔT = Δt)",
+        "Real gaz",
+        "Ideal gaz modeli",
+        "MKNning asosiy tenglamasi"
+      ],
+      "answer": 0,
+      "explain": "Kelvin va Selsiy graduslari o'lchami teng bo'lgani uchun temperatura o'zgarishlari har doim ΔT = Δt ga teng.",
+      "difficulty": "medium"
+    }
+  ],
+  "cards": [
+    [
+      "Ideal gaz",
+      "Molekulalari moddiy nuqtalar deb qaraladigan va ular orasidagi o'zaro"
+    ],
+    [
+      "Real gaz",
+      "Real gaz xossalari molekulalarning o'zaro ta'siriga bog'liq bo'ladi."
+    ],
+    [
+      "p = (2/3) n E_k",
+      "Ideal gaz bosimi p ="
+    ],
+    [
+      "O'rtacha kvadratik",
+      "Barcha N ta molekula tezliklari kvadratlari o'rtacha arifmetik"
+    ],
+    [
+      "Issiqlik muvozanati",
+      "Bir-biriga tegib turgan jismlarning haroratlari tenglashib"
+    ],
+    [
+      "Selsiy shkalasi",
+      "1742-yilda shved olimi Anders Selsiy kiritgan shkala: muzning erish"
+    ],
+    [
+      "T = t + 273",
+      "1848-yilda ingliz fizigi Uilyam Tomson"
+    ],
+    [
+      "Absolyut nol",
+      "Tabiatda mumkin bo'lgan eng past chegara temperatura"
+    ],
+    [
+      "E_k = (3/2) k T",
+      "Absolyut temperatura ideal gaz molekulalari ilgarilanma harakati"
+    ],
+    [
+      "1,38·10^-23 J/K",
+      "Bolsman doimiysining qiymati k = 1,38·10^-23 J/K ga teng."
+    ],
+    [
+      "p = n k T",
+      "Ideal gaz bosimi konsentratsiya va absolyut temperatura ko'paytmasiga"
+    ],
+    [
+      "(3/2) p V",
+      "Hajmi V va bosimi p bo'lgan idishdagi ideal gaz molekulalarining to'la"
+    ],
+    [
+      "Molekulalar urilishi",
+      "Gazning idish devorlariga ko'rsatadigan bosimi son-sanoqsiz"
+    ],
+    [
+      "p = (1/3)ρ<v^2>",
+      "Gaz bosimi zichlik va o'rtacha kvadratik tezlik orqali p ="
+    ],
+    [
+      "Temperaturalar tengligi",
+      "Issiqlik muvozanatida bo'lgan barcha jismlarning makroskopik"
+    ],
+    [
+      "Issiqlikdan kengayish",
+      "Termometrlar jismlarning temperatura o'zgarganda hajmi"
+    ],
+    [
+      "ΔT = Δt",
+      "Kelvin va Selsiy shkalalari birligining qadami teng"
+    ],
+    [
+      "Anders Selsiy",
+      "1742-yil: Muz erishini 0 °C va suv qaynashini 100 °C qilib olingan har"
+    ],
+    [
+      "Uilyam Tomson (Lord Kelvin)",
+      "1848-yil: Absolyut temperatura shkalasi (Kelvin shkalasi) ni fanga kir"
+    ],
+    [
+      "Tibbiyot termometrining o'lchash chegarasi",
+      "35 °C dan 42 °C gacha"
+    ],
+    [
+      "Bolsman doimiysi k",
+      "1,38·10^-23 J/K"
+    ],
+    [
+      "Selsiy",
+      "0 va 100 nuqtali harorat shkalasi"
+    ],
+    [
+      "Kelvin",
+      "Absolyut harorat shkalasi (T = t + 273)"
+    ],
+    [
+      "Bolsman",
+      "Qiymati 1,38·10^-23 J/K doimiy"
+    ],
+    [
+      "Bosim",
+      "Molekulalar urilishidan hosil kattalik"
+    ],
+    [
+      "Energiya",
+      "Ilgarilanma harakat o'rtacha qiymati (3/2)kT"
+    ],
+    [
+      "Termometr",
+      "Haroratni o'lchash uchun fizik asbob"
+    ],
+    [
+      "Tibbiyot",
+      "35 dan 42 darajagacha termometr"
+    ]
+  ]
+}

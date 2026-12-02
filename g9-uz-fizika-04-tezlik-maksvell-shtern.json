@@ -1,0 +1,2320 @@
+{
+  "id": "g9-uz-fizika-04-tezlik-maksvell-shtern",
+  "subjectId": "g9-uz-fizika",
+  "grade": "9",
+  "lang": "uz",
+  "subjectName": "Fizika",
+  "topicTitle": "7–8-§. Gaz molekulalarining tezligi, Maksvell taqsimoti va Shtern tajribasi",
+  "title": "7–8-§. Gaz molekulalarining tezligi, Maksvell taqsimoti va Shtern tajribasi",
+  "source": "Fizika 9-sinf (2019), I bob, 7–8-§, 25–29-betlar",
+  "questions": [
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Universal gaz doimiysi (R)» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Qiymati 6,022·10^23 J/(mol·K) ga teng bo'lgan kattalik",
+        "Faqat vodorod gazi uchun o'rinli bo'lgan bosim koeffitsiyenti",
+        "Bolsman doimiysi k va Avogadro doimiysi N_A ko'paytmasiga teng fundamental kattalik: R = k · N_A = 8,31 J/(mol·K)",
+        "Bolsman doimiysining Avogadro soniga nisbati"
+      ],
+      "answer": 2,
+      "explain": "Universal (molyar) gaz doimiysi R = k · N_A = 8,31 J/(mol·K) ga teng.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Bolsman doimiysi k va Avogadro doimiysi N_A ko'paytmasiga teng fundamental kattalik: R = k · N_A = 8,31 J/(mol·K)»?",
+      "options": [
+        "8,31 J/(mol·K)",
+        "1,38·10^-23 J/K",
+        "6,022·10^23 mol^-1",
+        "4,19 J/(g·K)"
+      ],
+      "answer": 0,
+      "explain": "Universal (molyar) gaz doimiysi R = k · N_A = 8,31 J/(mol·K) ga teng.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Universal (molyar) gaz doimiysi R = k · N_A = 8,31 J/(mol·K) ga teng.",
+      "answer": true,
+      "explain": "Universal (molyar) gaz doimiysi R = k · N_A = 8,31 J/(mol·K) ga teng.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Universal gaz doimiysining qiymati R = 1,38 J/(mol·K) ga teng.",
+      "answer": false,
+      "explain": "Noto'g'ri: R = 1,38·10^-23 · 6,022·10^23 ≈ 8,31 J/(mol·K).",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Bolsman doimiysi k va Avogadro doimiysi N_A ko'paytmasiga teng fundamental kattalik: R = k · N_A = 8,31 J/(mol·K) — bu ____.",
+      "answer": "8,31 J/(mol·K)",
+      "explain": "Universal (molyar) gaz doimiysi R = k · N_A = 8,31 J/(mol·K) ga teng.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «O'rtacha kvadratik tezlik formulasi» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "v = sqrt(R T / 3 M) ko'rinishida aniqlanadi",
+        "Gaz molekulalarining issiqlik harakati o'rtacha kvadratik tezligi v = sqrt(3 k T / m_0) = sqrt(3 R T / M) formuladan topiladi",
+        "Tezlik molekulaning molyar massasiga to'g'ri proporsional",
+        "v = 3 R T / M formula bilan chiziqli hisoblanadi"
+      ],
+      "answer": 1,
+      "explain": "Gaz molekulalarining o'rtacha kvadratik tezligi v = sqrt(3RT/M) formulasi bilan hisoblanadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Gaz molekulalarining issiqlik harakati o'rtacha kvadratik tezligi v = sqrt(3 k T / m_0) = sqrt(3 R T / M) formuladan topiladi»?",
+      "options": [
+        "sqrt(RT/M)",
+        "3RT/M",
+        "sqrt(3RM/T)",
+        "sqrt(3RT/M)"
+      ],
+      "answer": 3,
+      "explain": "Gaz molekulalarining o'rtacha kvadratik tezligi v = sqrt(3RT/M) formulasi bilan hisoblanadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "Gaz molekulalarining o'rtacha kvadratik tezligi v = sqrt(3RT/M) formulasi bilan hisoblanadi.",
+      "answer": true,
+      "explain": "Gaz molekulalarining o'rtacha kvadratik tezligi v = sqrt(3RT/M) formulasi bilan hisoblanadi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Molekulalar o'rtacha kvadratik tezligi absolyut temperaturaga to'g'ri proporsional.",
+      "answer": false,
+      "explain": "Noto'g'ri: tezlik absolyut temperaturaning kvadrat ildiziga (sqrt(T)) proporsional.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Gaz molekulalarining issiqlik harakati o'rtacha kvadratik tezligi v = sqrt(3 k T / m_0) = sqrt(3 R T / M) formuladan topiladi — bu ____.",
+      "answer": "sqrt(3RT/M)",
+      "explain": "Gaz molekulalarining o'rtacha kvadratik tezligi v = sqrt(3RT/M) formulasi bilan hisoblanadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Tezlik va molyar massa bog'lanishi» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Kislorod vodoroddan 16 marta tezroq harakatlanadi",
+        "Bir xil temperaturada barcha gaz molekulalarining tezligi teng",
+        "Bir xil temperaturada yengil gaz molekulalari tezroq harakatlanadi: vodorod (M=2) molekulalari kislorod (M=32) ga qaraganda 4 marta tezroq",
+        "Og'ir gaz molekulalari yengil gazlarnikidan tezroq uchadi"
+      ],
+      "answer": 2,
+      "explain": "Bir xil temperaturada vodorod (M=2) molekulalari kislorod (M=32) molekulalaridan 4 marta tezroq harakatlanadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Bir xil temperaturada yengil gaz molekulalari tezroq harakatlanadi: vodorod (M=2) molekulalari kislorod (M=32) ga qaraganda 4 marta tezroq»?",
+      "options": [
+        "2 marta sekinroq",
+        "4 marta tezroq",
+        "16 marta tezroq",
+        "Bir xil tezlikda"
+      ],
+      "answer": 1,
+      "explain": "Bir xil temperaturada vodorod (M=2) molekulalari kislorod (M=32) molekulalaridan 4 marta tezroq harakatlanadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "Bir xil temperaturada vodorod (M=2) molekulalari kislorod (M=32) molekulalaridan 4 marta tezroq harakatlanadi.",
+      "answer": true,
+      "explain": "Bir xil temperaturada vodorod (M=2) molekulalari kislorod (M=32) molekulalaridan 4 marta tezroq harakatlanadi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Bir xil temperaturada og'ir kislorod molekulalari yengil vodorodnikidan tezroq uchadi.",
+      "answer": false,
+      "explain": "Noto'g'ri: v ~ 1/sqrt(M) bo'lgani uchun yengil vodorod molekulalari 4 marta tezroq.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Bir xil temperaturada yengil gaz molekulalari tezroq harakatlanadi: vodorod (M=2) molekulalari kislorod (M=32) ga qaraganda 4 marta tezroq — bu ____.",
+      "answer": "4 marta tezroq",
+      "explain": "Bir xil temperaturada vodorod (M=2) molekulalari kislorod (M=32) molekulalaridan 4 marta tezroq harakatlanadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Tezlikning temperaturaga bog'lanishi» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Gazning absolyut temperaturasi 4 marta ortganda, molekulalarning o'rtacha kvadratik tezligi 2 marta ortadi",
+        "Tezlik temperaturaning o'zgarishiga bog'liq emas",
+        "Temperatura 4 marta ortsa, tezlik ham 4 marta ortadi",
+        "Temperatura 2 marta ortsa, tezlik 4 marta ortadi"
+      ],
+      "answer": 0,
+      "explain": "Gazning absolyut temperaturasi 4 marta ortganda, molekulalar o'rtacha kvadratik tezligi 2 marta ortadi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Gazning absolyut temperaturasi 4 marta ortganda, molekulalarning o'rtacha kvadratik tezligi 2 marta ortadi»?",
+      "options": [
+        "O'zgarmaydi",
+        "4 marta ortadi",
+        "16 marta ortadi",
+        "2 marta ortadi"
+      ],
+      "answer": 3,
+      "explain": "Gazning absolyut temperaturasi 4 marta ortganda, molekulalar o'rtacha kvadratik tezligi 2 marta ortadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Gazning absolyut temperaturasi 4 marta ortganda, molekulalar o'rtacha kvadratik tezligi 2 marta ortadi.",
+      "answer": true,
+      "explain": "Gazning absolyut temperaturasi 4 marta ortganda, molekulalar o'rtacha kvadratik tezligi 2 marta ortadi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Gazning absolyut temperaturasi 2 marta ortganda, molekulalar tezligi 4 marta ortadi.",
+      "answer": false,
+      "explain": "Noto'g'ri: tezlikni 2 marta oshirish uchun absolyut temperaturani 4 marta oshirish kerak.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Gazning absolyut temperaturasi 4 marta ortganda, molekulalarning o'rtacha kvadratik tezligi 2 marta ortadi — bu ____.",
+      "answer": "2 marta ortadi",
+      "explain": "Gazning absolyut temperaturasi 4 marta ortganda, molekulalar o'rtacha kvadratik tezligi 2 marta ortadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Maksvell taqsimoti» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "1859-yilda ingliz fizigi Jeyms Maksvell nazariy yo'l bilan aniqlagan gaz molekulalarining berilgan temperaturadagi tezliklar bo'yicha taqsimoti",
+        "Barcha molekulalar aynan bir xil tezlikda harakatlanishini isbotlovchi qonun",
+        "Qattiq jismlarning erish va qotish grafigi",
+        "Gaz bosimining hajmga teskari proporsionalligini ko'rsatuvchi grafik"
+      ],
+      "answer": 0,
+      "explain": "J. Maksvell 1859-yilda nazariy yo'l bilan gaz molekulalarining tezliklar bo'yicha taqsimotini aniqladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «1859-yilda ingliz fizigi Jeyms Maksvell nazariy yo'l bilan aniqlagan gaz molekulalarining berilgan temperaturadagi tezliklar bo'yicha taqsimoti»?",
+      "options": [
+        "Boyl qonuni",
+        "Maksvell taqsimoti",
+        "Guk qonuni",
+        "Karno sikli"
+      ],
+      "answer": 1,
+      "explain": "J. Maksvell 1859-yilda nazariy yo'l bilan gaz molekulalarining tezliklar bo'yicha taqsimotini aniqladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "J. Maksvell 1859-yilda nazariy yo'l bilan gaz molekulalarining tezliklar bo'yicha taqsimotini aniqladi.",
+      "answer": true,
+      "explain": "J. Maksvell 1859-yilda nazariy yo'l bilan gaz molekulalarining tezliklar bo'yicha taqsimotini aniqladi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Maksvell taqsimotiga ko'ra berilgan temperaturada barcha molekulalar bir xil tezlikka ega.",
+      "answer": false,
+      "explain": "Noto'g'ri: gaz molekulalari turli tezliklar bilan harakatlanadi va eng ehtimolli tezlik atrofida taqsimlanadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: 1859-yilda ingliz fizigi Jeyms Maksvell nazariy yo'l bilan aniqlagan gaz molekulalarining berilgan temperaturadagi tezliklar bo'yicha taqsimoti — bu ____.",
+      "answer": "Maksvell taqsimoti",
+      "explain": "J. Maksvell 1859-yilda nazariy yo'l bilan gaz molekulalarining tezliklar bo'yicha taqsimotini aniqladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Eng ehtimolli va o'rtacha kvadratik tezlik» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Juda katta va nolga yaqin tezlikli molekulalar soni eng ko'p bo'ladi",
+        "Eng ehtimolli tezlik doimo o'rtacha kvadratik tezlikdan katta bo'ladi",
+        "Maksvell taqsimotida eng ko'p molekulalar ega bo'lgan tezlik eng ehtimolli tezlik (v_m) deyiladi va v_kv > v_m bo'ladi",
+        "Temperatura ortganda taqsimot egri chizig'i chapga siljiydi"
+      ],
+      "answer": 2,
+      "explain": "Maksvell taqsimotida maksimumga mos keluvchi tezlik eng ehtimolli tezlik bo'lib, v_kv > v_m o'rinlidir.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Maksvell taqsimotida eng ko'p molekulalar ega bo'lgan tezlik eng ehtimolli tezlik (v_m) deyiladi va v_kv > v_m bo'ladi»?",
+      "options": [
+        "Yorug'lik tezligi",
+        "Nolga teng tezlik",
+        "Cheksiz tezlik",
+        "Eng ehtimolli tezlik"
+      ],
+      "answer": 3,
+      "explain": "Maksvell taqsimotida maksimumga mos keluvchi tezlik eng ehtimolli tezlik bo'lib, v_kv > v_m o'rinlidir.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Maksvell taqsimotida maksimumga mos keluvchi tezlik eng ehtimolli tezlik bo'lib, v_kv > v_m o'rinlidir.",
+      "answer": true,
+      "explain": "Maksvell taqsimotida maksimumga mos keluvchi tezlik eng ehtimolli tezlik bo'lib, v_kv > v_m o'rinlidir.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Gaz temperaturasi ortganda molekulalarning eng ehtimolli tezligi kamayadi.",
+      "answer": false,
+      "explain": "Noto'g'ri: temperatura ortishi bilan taqsimot egri chizig'i o'ngga — kattaroq tezliklar tomonga siljiydi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Maksvell taqsimotida eng ko'p molekulalar ega bo'lgan tezlik eng ehtimolli tezlik (v_m) deyiladi va v_kv > v_m bo'ladi — bu ____.",
+      "answer": "Eng ehtimolli tezlik",
+      "explain": "Maksvell taqsimotida maksimumga mos keluvchi tezlik eng ehtimolli tezlik bo'lib, v_kv > v_m o'rinlidir.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Otto Shtern tajribasi» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Suv bug'ining kondensatsiyalanish tezligini o'lchagan tajriba",
+        "Osh tuzi kristalining anizotropiyasini isbotlagan tajriba",
+        "1920-yilda nemis fizigi Otto Shtern umumiy o'qda aylanuvchi ikki silindr va kumush atomlari dastasi orqali molekula tezligini ilk bor tajribada o'lchagan",
+        "Tishli g'ildirak yordamida yorug'lik tezligini topgan tajriba"
+      ],
+      "answer": 2,
+      "explain": "1920-yilda O. Shtern tajribasi MKN va Maksvell tezlik taqsimotining to'g'riligini tajribada tasdiqladi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «1920-yilda nemis fizigi Otto Shtern umumiy o'qda aylanuvchi ikki silindr va kumush atomlari dastasi orqali molekula tezligini ilk bor tajribada o'lchagan»?",
+      "options": [
+        "Fizo tajribasi",
+        "Broun tajribasi",
+        "Ryomer tajribasi",
+        "Shtern tajribasi"
+      ],
+      "answer": 3,
+      "explain": "1920-yilda O. Shtern tajribasi MKN va Maksvell tezlik taqsimotining to'g'riligini tajribada tasdiqladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "1920-yilda O. Shtern tajribasi MKN va Maksvell tezlik taqsimotining to'g'riligini tajribada tasdiqladi.",
+      "answer": true,
+      "explain": "1920-yilda O. Shtern tajribasi MKN va Maksvell tezlik taqsimotining to'g'riligini tajribada tasdiqladi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Otto Shtern tajribasida yorug'lik nurining shishadan sinishi o'lchangan.",
+      "answer": false,
+      "explain": "Noto'g'ri: O. Shtern tajribasida kumush atomlarining issiqlik harakati tezligi o'lchangan.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: 1920-yilda nemis fizigi Otto Shtern umumiy o'qda aylanuvchi ikki silindr va kumush atomlari dastasi orqali molekula tezligini ilk bor tajribada o'lchagan — bu ____.",
+      "answer": "Shtern tajribasi",
+      "explain": "1920-yilda O. Shtern tajribasi MKN va Maksvell tezlik taqsimotining to'g'riligini tajribada tasdiqladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Shtern tajribasi qurilmasi» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Quruq va ho'l termometrlardan tuzilgan asbob",
+        "Radiuslari r va R bo'lgan koaksial silindrlar, markazdagi cho'g'lanma platina simga qoplangan kumush qatlami va vakuum nasosidan iborat",
+        "Silindr ichidagi porshen va svechadan iborat mexanizm",
+        "Ikki dona shisha lupa va qavariq linzadan iborat qurilma"
+      ],
+      "answer": 1,
+      "explain": "Shtern tajribasida kumush bilan qoplangan sim qizdirilib, hosil bo'lgan kumush atomlari tirqish orqali tashqi silindrga o'tgan.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Radiuslari r va R bo'lgan koaksial silindrlar, markazdagi cho'g'lanma platina simga qoplangan kumush qatlami va vakuum nasosidan iborat»?",
+      "options": [
+        "Kumush atomlari",
+        "Suv bug'lari",
+        "Simob tomchilari",
+        "Oltin qatlami"
+      ],
+      "answer": 0,
+      "explain": "Shtern tajribasida kumush bilan qoplangan sim qizdirilib, hosil bo'lgan kumush atomlari tirqish orqali tashqi silindrga o'tgan.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "Shtern tajribasida kumush bilan qoplangan sim qizdirilib, hosil bo'lgan kumush atomlari tirqish orqali tashqi silindrga o'tgan.",
+      "answer": true,
+      "explain": "Shtern tajribasida kumush bilan qoplangan sim qizdirilib, hosil bo'lgan kumush atomlari tirqish orqali tashqi silindrga o'tgan.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Shtern tajribasi havo bilan to'ldirilgan oddiy shisha idishda havosizlantirilmay o'tkazilgan.",
+      "answer": false,
+      "explain": "Noto'g'ri: kumush atomlari havo molekulalari bilan to'qnashmasligi uchun silindrlardan havo so'rib olingan.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Radiuslari r va R bo'lgan koaksial silindrlar, markazdagi cho'g'lanma platina simga qoplangan kumush qatlami va vakuum nasosidan iborat — bu ____.",
+      "answer": "Kumush atomlari",
+      "explain": "Shtern tajribasida kumush bilan qoplangan sim qizdirilib, hosil bo'lgan kumush atomlari tirqish orqali tashqi silindrga o'tgan.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Shtern tajribasida tezlikni hisoblash» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Tezlik v = s / (ω R) formula bilan aniqlanadi",
+        "Kumush atomlarining hammasi tashqi silindrning bitta ingichka nuqtasiga tushgan",
+        "Silindrlar aylantirilganda kumush izi markaziy chiziqdan umuman siljimaydi",
+        "Silindr ω burchak tezlik bilan aylanganda kumush izi s masofaga siljiydi, kumush atomlari tezligi v = ω R (R - r) / s formuladan topiladi"
+      ],
+      "answer": 3,
+      "explain": "Shtern tajribasida aylanish vaqtida kumush izi yoyilgan tasma shaklida tushishi tezliklar turlichaligini isbotladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Silindr ω burchak tezlik bilan aylanganda kumush izi s masofaga siljiydi, kumush atomlari tezligi v = ω R (R - r) / s formuladan topiladi»?",
+      "options": [
+        "Umuman iz qoldirmaydi",
+        "Ingichka chiziq qoldiradi",
+        "Tasma shaklida yoyiladi",
+        "Nuqta hosil qiladi"
+      ],
+      "answer": 2,
+      "explain": "Shtern tajribasida aylanish vaqtida kumush izi yoyilgan tasma shaklida tushishi tezliklar turlichaligini isbotladi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Shtern tajribasida aylanish vaqtida kumush izi yoyilgan tasma shaklida tushishi tezliklar turlichaligini isbotladi.",
+      "answer": true,
+      "explain": "Shtern tajribasida aylanish vaqtida kumush izi yoyilgan tasma shaklida tushishi tezliklar turlichaligini isbotladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Shtern tajribasida barcha kumush atomlari bir xil tezlikda uchgani uchun qat'iy bir nuqtaga yig'ilgan.",
+      "answer": false,
+      "explain": "Noto'g'ri: kumush izining keng tasma bo'lishi atomlar tezligi Maksvell taqsimoti kabi turlichaligini tasdiqladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Silindr ω burchak tezlik bilan aylanganda kumush izi s masofaga siljiydi, kumush atomlari tezligi v = ω R (R - r) / s formuladan topiladi — bu ____.",
+      "answer": "Tasma shaklida yoyiladi",
+      "explain": "Shtern tajribasida aylanish vaqtida kumush izi yoyilgan tasma shaklida tushishi tezliklar turlichaligini isbotladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Eng ehtimolli tezlik formulasi» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Maksvell taqsimoti grafigida eng ko'p molekulalar ega bo'lgan eng ehtimolli tezlik v_e = sqrt(2RT/M) = sqrt(2kT/m_0) ga teng",
+        "Eng ehtimolli tezlik temperaturaga bog'liq emas",
+        "v_e = sqrt(3RT/M) formula bilan aniqlanadi",
+        "Eng ehtimolli tezlik o'rtacha kvadratik tezlikdan katta bo'ladi"
+      ],
+      "answer": 0,
+      "explain": "Molekulalarning eng ehtimolli tezligi v_e = sqrt(2RT/M) bo'lib, o'rtacha kvadratik tezlikdan kichikroq.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Maksvell taqsimoti grafigida eng ko'p molekulalar ega bo'lgan eng ehtimolli tezlik v_e = sqrt(2RT/M) = sqrt(2kT/m_0) ga teng»?",
+      "options": [
+        "sqrt(RT/M)",
+        "sqrt(2RT/M)",
+        "sqrt(3RT/M)",
+        "3RT/M"
+      ],
+      "answer": 1,
+      "explain": "Molekulalarning eng ehtimolli tezligi v_e = sqrt(2RT/M) bo'lib, o'rtacha kvadratik tezlikdan kichikroq.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Molekulalarning eng ehtimolli tezligi v_e = sqrt(2RT/M) bo'lib, o'rtacha kvadratik tezlikdan kichikroq.",
+      "answer": true,
+      "explain": "Molekulalarning eng ehtimolli tezligi v_e = sqrt(2RT/M) bo'lib, o'rtacha kvadratik tezlikdan kichikroq.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Eng ehtimolli tezlik o'rtacha kvadratik tezlikdan katta bo'ladi: v_e > v_kv.",
+      "answer": false,
+      "explain": "Noto'g'ri: sqrt(2RT/M) < sqrt(8RT/(πM)) < sqrt(3RT/M), ya'ni v_e < v_o'rt < v_kv.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Maksvell taqsimoti grafigida eng ko'p molekulalar ega bo'lgan eng ehtimolli tezlik v_e = sqrt(2RT/M) = sqrt(2kT/m_0) ga teng — bu ____.",
+      "answer": "sqrt(2RT/M)",
+      "explain": "Molekulalarning eng ehtimolli tezligi v_e = sqrt(2RT/M) bo'lib, o'rtacha kvadratik tezlikdan kichikroq.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «O'rtacha arifmetik tezlik tartibi» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "v_kv < v_o'rt < v_e munosabat bajariladi",
+        "Gaz molekulalari tezliklari orasida v_e < v_o'rt < v_kv munosabat bajariladi (o'rtacha arifmetik sqrt(8RT/(πM)))",
+        "Barcha molekulalar bir xil v_kv tezlikda harakatlanadi",
+        "Eng tez molekulalar ulushi doimo 100 % ni tashkil qiladi"
+      ],
+      "answer": 1,
+      "explain": "Maksvell taqsimotida tezliklar v_e < v_o'rt < v_kv tartibida joylashadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Gaz molekulalari tezliklari orasida v_e < v_o'rt < v_kv munosabat bajariladi (o'rtacha arifmetik sqrt(8RT/(πM)))»?",
+      "options": [
+        "v_e < v_o'rt < v_kv",
+        "v_o'rt > v_kv",
+        "v_e = v_kv",
+        "v_kv < v_e"
+      ],
+      "answer": 0,
+      "explain": "Maksvell taqsimotida tezliklar v_e < v_o'rt < v_kv tartibida joylashadi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Maksvell taqsimotida tezliklar v_e < v_o'rt < v_kv tartibida joylashadi.",
+      "answer": true,
+      "explain": "Maksvell taqsimotida tezliklar v_e < v_o'rt < v_kv tartibida joylashadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Gazdagi barcha molekulalar aynan bir xil o'rtacha kvadratik tezlik bilan uchadi.",
+      "answer": false,
+      "explain": "Noto'g'ri: molekulalar to'qnashuvi tufayli tezliklari 0 dan juda katta qiymatlargacha turlicha taqsimlangan.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Gaz molekulalari tezliklari orasida v_e < v_o'rt < v_kv munosabat bajariladi (o'rtacha arifmetik sqrt(8RT/(πM))) — bu ____.",
+      "answer": "v_e < v_o'rt < v_kv",
+      "explain": "Maksvell taqsimotida tezliklar v_e < v_o'rt < v_kv tartibida joylashadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Temperatura ortganda Maksvell egri chizig'ining o'zgarishi» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Egri chiziq ostidagi yuza temperatura oshishi bilan ikki barobar kattalashadi",
+        "Temperatura ortganda egri chiziq chapga va yuqoriga siljiydi",
+        "Temperatura o'zgarsa ham Maksvell grafigi shakli o'zgarmaydi",
+        "Gaz temperaturasi ko'tarilganda Maksvell taqsimoti egri chizig'ining maksimumi pastga tushib o'ngga (katta tezliklar tomonga) siljiydi, egri osti yuzasi o'zgarmaydi"
+      ],
+      "answer": 3,
+      "explain": "Temperatura ortganda Maksvell taqsimoti egri chizig'ining cho'qqisi pastroq tushib o'ng tomonga siljiydi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Gaz temperaturasi ko'tarilganda Maksvell taqsimoti egri chizig'ining maksimumi pastga tushib o'ngga (katta tezliklar tomonga) siljiydi, egri osti yuzasi o'zgarmaydi»?",
+      "options": [
+        "Maksimum chapga siljiydi",
+        "Chiziq tekis bo'ladi",
+        "Maksimum o'ngga siljiydi",
+        "Yuza o'zgaradi"
+      ],
+      "answer": 2,
+      "explain": "Temperatura ortganda Maksvell taqsimoti egri chizig'ining cho'qqisi pastroq tushib o'ng tomonga siljiydi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Temperatura ortganda Maksvell taqsimoti egri chizig'ining cho'qqisi pastroq tushib o'ng tomonga siljiydi.",
+      "answer": true,
+      "explain": "Temperatura ortganda Maksvell taqsimoti egri chizig'ining cho'qqisi pastroq tushib o'ng tomonga siljiydi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Gaz isitilganda Maksvell grafigi ostidagi yuza kengayib ketadi.",
+      "answer": false,
+      "explain": "Noto'g'ri: taqsimot egri chizig'i ostidagi yuza barcha molekulalarning to'liq ehtimolligini (100 % ni) bildirgani uchun o'zgarmas qoladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Gaz temperaturasi ko'tarilganda Maksvell taqsimoti egri chizig'ining maksimumi pastga tushib o'ngga (katta tezliklar tomonga) siljiydi, egri osti yuzasi o'zgarmaydi — bu ____.",
+      "answer": "Maksimum o'ngga siljiydi",
+      "explain": "Temperatura ortganda Maksvell taqsimoti egri chizig'ining cho'qqisi pastroq tushib o'ng tomonga siljiydi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Vakuumda gaz oqimi va Shtern tajribasining ahamiyati» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Otto Shtern tajribasida silindrlar ichidan havo so'rib olingani uchun kumush atomlari to'qnashmasdan to'g'ri chiziq bo'ylab tashqi silindrga borib o'tiradi",
+        "Shtern silindrlarni aylantirmasdan tinch holatda ushlab turgan",
+        "Tajribada kumush o'rniga qattiq muz bo'laklari ishlatilgan",
+        "Shtern tajribasi yuqori bosimli suv bug'i ichida o'tkazilgan"
+      ],
+      "answer": 0,
+      "explain": "Otto Shtern tajribasida vakuum ichidagi ikkita umumiy o'qli aylanuvchi silindr yordamida kumush atomlari tezligi bevosita o'lchangan.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Otto Shtern tajribasida silindrlar ichidan havo so'rib olingani uchun kumush atomlari to'qnashmasdan to'g'ri chiziq bo'ylab tashqi silindrga borib o'tiradi»?",
+      "options": [
+        "Suv to'ldirilgan trubka",
+        "Tinch shisha kolba",
+        "Vakuumda aylanuvchi silindrlar",
+        "Kalorimetr"
+      ],
+      "answer": 2,
+      "explain": "Otto Shtern tajribasida vakuum ichidagi ikkita umumiy o'qli aylanuvchi silindr yordamida kumush atomlari tezligi bevosita o'lchangan.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "Otto Shtern tajribasida vakuum ichidagi ikkita umumiy o'qli aylanuvchi silindr yordamida kumush atomlari tezligi bevosita o'lchangan.",
+      "answer": true,
+      "explain": "Otto Shtern tajribasida vakuum ichidagi ikkita umumiy o'qli aylanuvchi silindr yordamida kumush atomlari tezligi bevosita o'lchangan.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Shtern tajribasida silindrlar harakatsiz bo'lsa ham kumush tasmasining siljishini o'lchash mumkin.",
+      "answer": false,
+      "explain": "Noto'g'ri: silindrlar burchak tezlik ω bilan aylangandagina atom uchish vaqtida tashqi silindr s burchakka siljiydi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Otto Shtern tajribasida silindrlar ichidan havo so'rib olingani uchun kumush atomlari to'qnashmasdan to'g'ri chiziq bo'ylab tashqi silindrga borib o'tiradi — bu ____.",
+      "answer": "Vakuumda aylanuvchi silindrlar",
+      "explain": "Otto Shtern tajribasida vakuum ichidagi ikkita umumiy o'qli aylanuvchi silindr yordamida kumush atomlari tezligi bevosita o'lchangan.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Universal gaz doimiysi R, N_A va k bog'lanishi» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "R = N_A / k formula bilan topiladi",
+        "R ning qiymati gazning molyar massasiga bog'liq",
+        "R = k / N_A ga teng",
+        "Universal gaz doimiysi Avogadro va Bolsman doimiylari ko'paytmasiga teng: R = k · N_A ≈ 1,38·10^-23 · 6,022·10^23 ≈ 8,31 J/(mol·K)"
+      ],
+      "answer": 3,
+      "explain": "Universal gaz doimiysi R = k · N_A formula orqali Bolsman va Avogadro doimiylari bilan bog'langan.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Universal gaz doimiysi Avogadro va Bolsman doimiylari ko'paytmasiga teng: R = k · N_A ≈ 1,38·10^-23 · 6,022·10^23 ≈ 8,31 J/(mol·K)»?",
+      "options": [
+        "R = M · k",
+        "R = k · N_A",
+        "R = N_A / k",
+        "R = k / N_A"
+      ],
+      "answer": 1,
+      "explain": "Universal gaz doimiysi R = k · N_A formula orqali Bolsman va Avogadro doimiylari bilan bog'langan.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Universal gaz doimiysi R = k · N_A formula orqali Bolsman va Avogadro doimiylari bilan bog'langan.",
+      "answer": true,
+      "explain": "Universal gaz doimiysi R = k · N_A formula orqali Bolsman va Avogadro doimiylari bilan bog'langan.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Universal gaz doimiysi R gaz turiga qarab 8,31 dan 44 gacha o'zgaradi.",
+      "answer": false,
+      "explain": "Noto'g'ri: R barcha ideal gazlar uchun bir xil universal doimiy — 8,31 J/(mol·K) dir.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Universal gaz doimiysi Avogadro va Bolsman doimiylari ko'paytmasiga teng: R = k · N_A ≈ 1,38·10^-23 · 6,022·10^23 ≈ 8,31 J/(mol·K) — bu ____.",
+      "answer": "R = k · N_A",
+      "explain": "Universal gaz doimiysi R = k · N_A formula orqali Bolsman va Avogadro doimiylari bilan bog'langan.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Shtern tajribasida kumush atomlari izining kengligi» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Tasma shakli atomlar harakatlanmasligini isbotlagan",
+        "Kumushning yoyilib tushishi qurilma nuqsoni tufayli yuz bergan",
+        "Tashqi silindrda kumush qatlamining ingichka chiziq emas, balki keng tasma bo'lib tushishi gaz atomlarining tezliklari har xil ekanligini (Maksvell taqsimotini) tasdiqladi",
+        "Barcha atomlar aynan bitta nuqtaga yig'ilib tushgan"
+      ],
+      "answer": 2,
+      "explain": "Tashqi silindrda kumush izining keng tasma shaklida yoyilishi atomlarning turli tezliklarga ega ekanligini isbotladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Tashqi silindrda kumush qatlamining ingichka chiziq emas, balki keng tasma bo'lib tushishi gaz atomlarining tezliklari har xil ekanligini (Maksvell taqsimotini) tasdiqladi»?",
+      "options": [
+        "Tezliklar turlicha taqsimlangan",
+        "Silindr sinib ketgan",
+        "Atomlar to'xtab qolgan",
+        "Tezliklar mutlaqo teng"
+      ],
+      "answer": 0,
+      "explain": "Tashqi silindrda kumush izining keng tasma shaklida yoyilishi atomlarning turli tezliklarga ega ekanligini isbotladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "Tashqi silindrda kumush izining keng tasma shaklida yoyilishi atomlarning turli tezliklarga ega ekanligini isbotladi.",
+      "answer": true,
+      "explain": "Tashqi silindrda kumush izining keng tasma shaklida yoyilishi atomlarning turli tezliklarga ega ekanligini isbotladi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Shtern tajribasi barcha gaz atomlari bir xil tezlikda uchishini tasdiqladi.",
+      "answer": false,
+      "explain": "Noto'g'ri: tezroq atomlar kamroq siljigan joyga, sekinroq atomlar uzoqroqqa tushib keng tasma hosil qilgan.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Tashqi silindrda kumush qatlamining ingichka chiziq emas, balki keng tasma bo'lib tushishi gaz atomlarining tezliklari har xil ekanligini (Maksvell taqsimotini) tasdiqladi — bu ____.",
+      "answer": "Tezliklar turlicha taqsimlangan",
+      "explain": "Tashqi silindrda kumush izining keng tasma shaklida yoyilishi atomlarning turli tezliklarga ega ekanligini isbotladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Universal gaz doimiysi (R)» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Gaz molekulalarining o'rtacha kvadratik tezligi v = sqrt(3RT/M) formulasi bilan hisoblanadi.",
+        "Universal gaz doimiysining qiymati R = 1,38 J/(mol·K) ga teng.",
+        "Bir xil temperaturada vodorod (M=2) molekulalari kislorod (M=32) molekulalaridan 4 marta tezroq harakatlanadi.",
+        "Gazning absolyut temperaturasi 4 marta ortganda, molekulalar o'rtacha kvadratik tezligi 2 marta ortadi."
+      ],
+      "answer": 1,
+      "explain": "Noto'g'ri: R = 1,38·10^-23 · 6,022·10^23 ≈ 8,31 J/(mol·K).",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Universal gaz doimiysi (R)» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Molekulalar o'rtacha kvadratik tezligi absolyut temperaturaga to'g'ri proporsional.",
+        "Universal gaz doimiysining qiymati R = 1,38 J/(mol·K) ga teng.",
+        "Bir xil temperaturada og'ir kislorod molekulalari yengil vodorodnikidan tezroq uchadi.",
+        "Universal (molyar) gaz doimiysi R = k · N_A = 8,31 J/(mol·K) ga teng."
+      ],
+      "answer": 3,
+      "explain": "Universal (molyar) gaz doimiysi R = k · N_A = 8,31 J/(mol·K) ga teng.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«O'rtacha kvadratik tezlik formulasi» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "J. Maksvell 1859-yilda nazariy yo'l bilan gaz molekulalarining tezliklar bo'yicha taqsimotini aniqladi.",
+        "Molekulalar o'rtacha kvadratik tezligi absolyut temperaturaga to'g'ri proporsional.",
+        "Gazning absolyut temperaturasi 4 marta ortganda, molekulalar o'rtacha kvadratik tezligi 2 marta ortadi.",
+        "Bir xil temperaturada vodorod (M=2) molekulalari kislorod (M=32) molekulalaridan 4 marta tezroq harakatlanadi."
+      ],
+      "answer": 1,
+      "explain": "Noto'g'ri: tezlik absolyut temperaturaning kvadrat ildiziga (sqrt(T)) proporsional.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«O'rtacha kvadratik tezlik formulasi» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Gaz molekulalarining o'rtacha kvadratik tezligi v = sqrt(3RT/M) formulasi bilan hisoblanadi.",
+        "Bir xil temperaturada og'ir kislorod molekulalari yengil vodorodnikidan tezroq uchadi.",
+        "Molekulalar o'rtacha kvadratik tezligi absolyut temperaturaga to'g'ri proporsional.",
+        "Gazning absolyut temperaturasi 2 marta ortganda, molekulalar tezligi 4 marta ortadi."
+      ],
+      "answer": 0,
+      "explain": "Gaz molekulalarining o'rtacha kvadratik tezligi v = sqrt(3RT/M) formulasi bilan hisoblanadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Tezlik va molyar massa bog'lanishi» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Maksvell taqsimotida maksimumga mos keluvchi tezlik eng ehtimolli tezlik bo'lib, v_kv > v_m o'rinlidir.",
+        "J. Maksvell 1859-yilda nazariy yo'l bilan gaz molekulalarining tezliklar bo'yicha taqsimotini aniqladi.",
+        "Gazning absolyut temperaturasi 4 marta ortganda, molekulalar o'rtacha kvadratik tezligi 2 marta ortadi.",
+        "Bir xil temperaturada og'ir kislorod molekulalari yengil vodorodnikidan tezroq uchadi."
+      ],
+      "answer": 3,
+      "explain": "Noto'g'ri: v ~ 1/sqrt(M) bo'lgani uchun yengil vodorod molekulalari 4 marta tezroq.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Tezlik va molyar massa bog'lanishi» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Gazning absolyut temperaturasi 2 marta ortganda, molekulalar tezligi 4 marta ortadi.",
+        "Bir xil temperaturada og'ir kislorod molekulalari yengil vodorodnikidan tezroq uchadi.",
+        "Bir xil temperaturada vodorod (M=2) molekulalari kislorod (M=32) molekulalaridan 4 marta tezroq harakatlanadi.",
+        "Maksvell taqsimotiga ko'ra berilgan temperaturada barcha molekulalar bir xil tezlikka ega."
+      ],
+      "answer": 2,
+      "explain": "Bir xil temperaturada vodorod (M=2) molekulalari kislorod (M=32) molekulalaridan 4 marta tezroq harakatlanadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Darslik jumlasini to'ldiring: Bir xil temperaturada vodorod (M=2) molekulalari kislorod (M=32) molekulalaridan ____ harakatlanadi.",
+      "answer": "4 marta tezroq",
+      "explain": "Bir xil temperaturada vodorod (M=2) molekulalari kislorod (M=32) molekulalaridan 4 marta tezroq harakatlanadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Tezlikning temperaturaga bog'lanishi» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Maksvell taqsimotida maksimumga mos keluvchi tezlik eng ehtimolli tezlik bo'lib, v_kv > v_m o'rinlidir.",
+        "J. Maksvell 1859-yilda nazariy yo'l bilan gaz molekulalarining tezliklar bo'yicha taqsimotini aniqladi.",
+        "Gazning absolyut temperaturasi 2 marta ortganda, molekulalar tezligi 4 marta ortadi.",
+        "1920-yilda O. Shtern tajribasi MKN va Maksvell tezlik taqsimotining to'g'riligini tajribada tasdiqladi."
+      ],
+      "answer": 2,
+      "explain": "Noto'g'ri: tezlikni 2 marta oshirish uchun absolyut temperaturani 4 marta oshirish kerak.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Tezlikning temperaturaga bog'lanishi» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Gazning absolyut temperaturasi 4 marta ortganda, molekulalar o'rtacha kvadratik tezligi 2 marta ortadi.",
+        "Maksvell taqsimotiga ko'ra berilgan temperaturada barcha molekulalar bir xil tezlikka ega.",
+        "Gaz temperaturasi ortganda molekulalarning eng ehtimolli tezligi kamayadi.",
+        "Gazning absolyut temperaturasi 2 marta ortganda, molekulalar tezligi 4 marta ortadi."
+      ],
+      "answer": 0,
+      "explain": "Gazning absolyut temperaturasi 4 marta ortganda, molekulalar o'rtacha kvadratik tezligi 2 marta ortadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Darslik jumlasini to'ldiring: Gazning absolyut temperaturasi 4 marta ortganda, molekulalar o'rtacha kvadratik tezligi ____.",
+      "answer": "2 marta ortadi",
+      "explain": "Gazning absolyut temperaturasi 4 marta ortganda, molekulalar o'rtacha kvadratik tezligi 2 marta ortadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Maksvell taqsimoti» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Shtern tajribasida kumush bilan qoplangan sim qizdirilib, hosil bo'lgan kumush atomlari tirqish orqali tashqi silindrga o'tgan.",
+        "1920-yilda O. Shtern tajribasi MKN va Maksvell tezlik taqsimotining to'g'riligini tajribada tasdiqladi.",
+        "Maksvell taqsimotida maksimumga mos keluvchi tezlik eng ehtimolli tezlik bo'lib, v_kv > v_m o'rinlidir.",
+        "Maksvell taqsimotiga ko'ra berilgan temperaturada barcha molekulalar bir xil tezlikka ega."
+      ],
+      "answer": 3,
+      "explain": "Noto'g'ri: gaz molekulalari turli tezliklar bilan harakatlanadi va eng ehtimolli tezlik atrofida taqsimlanadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Maksvell taqsimoti» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Otto Shtern tajribasida yorug'lik nurining shishadan sinishi o'lchangan.",
+        "J. Maksvell 1859-yilda nazariy yo'l bilan gaz molekulalarining tezliklar bo'yicha taqsimotini aniqladi.",
+        "Gaz temperaturasi ortganda molekulalarning eng ehtimolli tezligi kamayadi.",
+        "Maksvell taqsimotiga ko'ra berilgan temperaturada barcha molekulalar bir xil tezlikka ega."
+      ],
+      "answer": 1,
+      "explain": "J. Maksvell 1859-yilda nazariy yo'l bilan gaz molekulalarining tezliklar bo'yicha taqsimotini aniqladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Eng ehtimolli va o'rtacha kvadratik tezlik» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Shtern tajribasida aylanish vaqtida kumush izi yoyilgan tasma shaklida tushishi tezliklar turlichaligini isbotladi.",
+        "Shtern tajribasida kumush bilan qoplangan sim qizdirilib, hosil bo'lgan kumush atomlari tirqish orqali tashqi silindrga o'tgan.",
+        "1920-yilda O. Shtern tajribasi MKN va Maksvell tezlik taqsimotining to'g'riligini tajribada tasdiqladi.",
+        "Gaz temperaturasi ortganda molekulalarning eng ehtimolli tezligi kamayadi."
+      ],
+      "answer": 3,
+      "explain": "Noto'g'ri: temperatura ortishi bilan taqsimot egri chizig'i o'ngga — kattaroq tezliklar tomonga siljiydi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Eng ehtimolli va o'rtacha kvadratik tezlik» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Gaz temperaturasi ortganda molekulalarning eng ehtimolli tezligi kamayadi.",
+        "Maksvell taqsimotida maksimumga mos keluvchi tezlik eng ehtimolli tezlik bo'lib, v_kv > v_m o'rinlidir.",
+        "Otto Shtern tajribasida yorug'lik nurining shishadan sinishi o'lchangan.",
+        "Shtern tajribasi havo bilan to'ldirilgan oddiy shisha idishda havosizlantirilmay o'tkazilgan."
+      ],
+      "answer": 1,
+      "explain": "Maksvell taqsimotida maksimumga mos keluvchi tezlik eng ehtimolli tezlik bo'lib, v_kv > v_m o'rinlidir.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Darslik jumlasini to'ldiring: Maksvell taqsimotida maksimumga mos keluvchi tezlik ____ bo'lib, v_kv > v_m o'rinlidir.",
+      "answer": "Eng ehtimolli tezlik",
+      "explain": "Maksvell taqsimotida maksimumga mos keluvchi tezlik eng ehtimolli tezlik bo'lib, v_kv > v_m o'rinlidir.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Otto Shtern tajribasi» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Otto Shtern tajribasida yorug'lik nurining shishadan sinishi o'lchangan.",
+        "Shtern tajribasida aylanish vaqtida kumush izi yoyilgan tasma shaklida tushishi tezliklar turlichaligini isbotladi.",
+        "Shtern tajribasida kumush bilan qoplangan sim qizdirilib, hosil bo'lgan kumush atomlari tirqish orqali tashqi silindrga o'tgan.",
+        "Molekulalarning eng ehtimolli tezligi v_e = sqrt(2RT/M) bo'lib, o'rtacha kvadratik tezlikdan kichikroq."
+      ],
+      "answer": 0,
+      "explain": "Noto'g'ri: O. Shtern tajribasida kumush atomlarining issiqlik harakati tezligi o'lchangan.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Otto Shtern tajribasi» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Otto Shtern tajribasida yorug'lik nurining shishadan sinishi o'lchangan.",
+        "Shtern tajribasi havo bilan to'ldirilgan oddiy shisha idishda havosizlantirilmay o'tkazilgan.",
+        "1920-yilda O. Shtern tajribasi MKN va Maksvell tezlik taqsimotining to'g'riligini tajribada tasdiqladi.",
+        "Shtern tajribasida barcha kumush atomlari bir xil tezlikda uchgani uchun qat'iy bir nuqtaga yig'ilgan."
+      ],
+      "answer": 2,
+      "explain": "1920-yilda O. Shtern tajribasi MKN va Maksvell tezlik taqsimotining to'g'riligini tajribada tasdiqladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Darslik jumlasini to'ldiring: 1920-yilda O. ____ MKN va Maksvell tezlik taqsimotining to'g'riligini tajribada tasdiqladi.",
+      "answer": "Shtern tajribasi",
+      "explain": "1920-yilda O. Shtern tajribasi MKN va Maksvell tezlik taqsimotining to'g'riligini tajribada tasdiqladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Shtern tajribasi qurilmasi» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Maksvell taqsimotida tezliklar v_e < v_o'rt < v_kv tartibida joylashadi.",
+        "Shtern tajribasi havo bilan to'ldirilgan oddiy shisha idishda havosizlantirilmay o'tkazilgan.",
+        "Shtern tajribasida aylanish vaqtida kumush izi yoyilgan tasma shaklida tushishi tezliklar turlichaligini isbotladi.",
+        "Molekulalarning eng ehtimolli tezligi v_e = sqrt(2RT/M) bo'lib, o'rtacha kvadratik tezlikdan kichikroq."
+      ],
+      "answer": 1,
+      "explain": "Noto'g'ri: kumush atomlari havo molekulalari bilan to'qnashmasligi uchun silindrlardan havo so'rib olingan.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Shtern tajribasi qurilmasi» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Shtern tajribasida kumush bilan qoplangan sim qizdirilib, hosil bo'lgan kumush atomlari tirqish orqali tashqi silindrga o'tgan.",
+        "Eng ehtimolli tezlik o'rtacha kvadratik tezlikdan katta bo'ladi: v_e > v_kv.",
+        "Shtern tajribasi havo bilan to'ldirilgan oddiy shisha idishda havosizlantirilmay o'tkazilgan.",
+        "Shtern tajribasida barcha kumush atomlari bir xil tezlikda uchgani uchun qat'iy bir nuqtaga yig'ilgan."
+      ],
+      "answer": 0,
+      "explain": "Shtern tajribasida kumush bilan qoplangan sim qizdirilib, hosil bo'lgan kumush atomlari tirqish orqali tashqi silindrga o'tgan.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Darslik jumlasini to'ldiring: Shtern tajribasida kumush bilan qoplangan sim qizdirilib, hosil bo'lgan ____ tirqish orqali tashqi silindrga o'tgan.",
+      "answer": "Kumush atomlari",
+      "explain": "Shtern tajribasida kumush bilan qoplangan sim qizdirilib, hosil bo'lgan kumush atomlari tirqish orqali tashqi silindrga o'tgan.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Shtern tajribasida tezlikni hisoblash» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Molekulalarning eng ehtimolli tezligi v_e = sqrt(2RT/M) bo'lib, o'rtacha kvadratik tezlikdan kichikroq.",
+        "Temperatura ortganda Maksvell taqsimoti egri chizig'ining cho'qqisi pastroq tushib o'ng tomonga siljiydi.",
+        "Maksvell taqsimotida tezliklar v_e < v_o'rt < v_kv tartibida joylashadi.",
+        "Shtern tajribasida barcha kumush atomlari bir xil tezlikda uchgani uchun qat'iy bir nuqtaga yig'ilgan."
+      ],
+      "answer": 3,
+      "explain": "Noto'g'ri: kumush izining keng tasma bo'lishi atomlar tezligi Maksvell taqsimoti kabi turlichaligini tasdiqladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Shtern tajribasida tezlikni hisoblash» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Eng ehtimolli tezlik o'rtacha kvadratik tezlikdan katta bo'ladi: v_e > v_kv.",
+        "Shtern tajribasida barcha kumush atomlari bir xil tezlikda uchgani uchun qat'iy bir nuqtaga yig'ilgan.",
+        "Shtern tajribasida aylanish vaqtida kumush izi yoyilgan tasma shaklida tushishi tezliklar turlichaligini isbotladi.",
+        "Gazdagi barcha molekulalar aynan bir xil o'rtacha kvadratik tezlik bilan uchadi."
+      ],
+      "answer": 2,
+      "explain": "Shtern tajribasida aylanish vaqtida kumush izi yoyilgan tasma shaklida tushishi tezliklar turlichaligini isbotladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Eng ehtimolli tezlik formulasi» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Eng ehtimolli tezlik o'rtacha kvadratik tezlikdan katta bo'ladi: v_e > v_kv.",
+        "Maksvell taqsimotida tezliklar v_e < v_o'rt < v_kv tartibida joylashadi.",
+        "Temperatura ortganda Maksvell taqsimoti egri chizig'ining cho'qqisi pastroq tushib o'ng tomonga siljiydi.",
+        "Otto Shtern tajribasida vakuum ichidagi ikkita umumiy o'qli aylanuvchi silindr yordamida kumush atomlari tezligi bevosita o'lchangan."
+      ],
+      "answer": 0,
+      "explain": "Noto'g'ri: sqrt(2RT/M) < sqrt(8RT/(πM)) < sqrt(3RT/M), ya'ni v_e < v_o'rt < v_kv.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Eng ehtimolli tezlik formulasi» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Eng ehtimolli tezlik o'rtacha kvadratik tezlikdan katta bo'ladi: v_e > v_kv.",
+        "Molekulalarning eng ehtimolli tezligi v_e = sqrt(2RT/M) bo'lib, o'rtacha kvadratik tezlikdan kichikroq.",
+        "Gaz isitilganda Maksvell grafigi ostidagi yuza kengayib ketadi.",
+        "Gazdagi barcha molekulalar aynan bir xil o'rtacha kvadratik tezlik bilan uchadi."
+      ],
+      "answer": 1,
+      "explain": "Molekulalarning eng ehtimolli tezligi v_e = sqrt(2RT/M) bo'lib, o'rtacha kvadratik tezlikdan kichikroq.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«O'rtacha arifmetik tezlik tartibi» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Otto Shtern tajribasida vakuum ichidagi ikkita umumiy o'qli aylanuvchi silindr yordamida kumush atomlari tezligi bevosita o'lchangan.",
+        "Temperatura ortganda Maksvell taqsimoti egri chizig'ining cho'qqisi pastroq tushib o'ng tomonga siljiydi.",
+        "Universal gaz doimiysi R = k · N_A formula orqali Bolsman va Avogadro doimiylari bilan bog'langan.",
+        "Gazdagi barcha molekulalar aynan bir xil o'rtacha kvadratik tezlik bilan uchadi."
+      ],
+      "answer": 3,
+      "explain": "Noto'g'ri: molekulalar to'qnashuvi tufayli tezliklari 0 dan juda katta qiymatlargacha turlicha taqsimlangan.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«O'rtacha arifmetik tezlik tartibi» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Gaz isitilganda Maksvell grafigi ostidagi yuza kengayib ketadi.",
+        "Shtern tajribasida silindrlar harakatsiz bo'lsa ham kumush tasmasining siljishini o'lchash mumkin.",
+        "Maksvell taqsimotida tezliklar v_e < v_o'rt < v_kv tartibida joylashadi.",
+        "Gazdagi barcha molekulalar aynan bir xil o'rtacha kvadratik tezlik bilan uchadi."
+      ],
+      "answer": 2,
+      "explain": "Maksvell taqsimotida tezliklar v_e < v_o'rt < v_kv tartibida joylashadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Darslik jumlasini to'ldiring: Maksvell taqsimotida tezliklar ____ tartibida joylashadi.",
+      "answer": "v_e < v_o'rt < v_kv",
+      "explain": "Maksvell taqsimotida tezliklar v_e < v_o'rt < v_kv tartibida joylashadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Temperatura ortganda Maksvell egri chizig'ining o'zgarishi» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Universal gaz doimiysi R = k · N_A formula orqali Bolsman va Avogadro doimiylari bilan bog'langan.",
+        "Tashqi silindrda kumush izining keng tasma shaklida yoyilishi atomlarning turli tezliklarga ega ekanligini isbotladi.",
+        "Otto Shtern tajribasida vakuum ichidagi ikkita umumiy o'qli aylanuvchi silindr yordamida kumush atomlari tezligi bevosita o'lchangan.",
+        "Gaz isitilganda Maksvell grafigi ostidagi yuza kengayib ketadi."
+      ],
+      "answer": 3,
+      "explain": "Noto'g'ri: taqsimot egri chizig'i ostidagi yuza barcha molekulalarning to'liq ehtimolligini (100 % ni) bildirgani uchun o'zgarmas qoladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Temperatura ortganda Maksvell egri chizig'ining o'zgarishi» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Temperatura ortganda Maksvell taqsimoti egri chizig'ining cho'qqisi pastroq tushib o'ng tomonga siljiydi.",
+        "Shtern tajribasida silindrlar harakatsiz bo'lsa ham kumush tasmasining siljishini o'lchash mumkin.",
+        "Gaz isitilganda Maksvell grafigi ostidagi yuza kengayib ketadi.",
+        "Universal gaz doimiysi R gaz turiga qarab 8,31 dan 44 gacha o'zgaradi."
+      ],
+      "answer": 0,
+      "explain": "Temperatura ortganda Maksvell taqsimoti egri chizig'ining cho'qqisi pastroq tushib o'ng tomonga siljiydi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Vakuumda gaz oqimi va Shtern tajribasining ahamiyati» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Universal (molyar) gaz doimiysi R = k · N_A = 8,31 J/(mol·K) ga teng.",
+        "Shtern tajribasida silindrlar harakatsiz bo'lsa ham kumush tasmasining siljishini o'lchash mumkin.",
+        "Tashqi silindrda kumush izining keng tasma shaklida yoyilishi atomlarning turli tezliklarga ega ekanligini isbotladi.",
+        "Universal gaz doimiysi R = k · N_A formula orqali Bolsman va Avogadro doimiylari bilan bog'langan."
+      ],
+      "answer": 1,
+      "explain": "Noto'g'ri: silindrlar burchak tezlik ω bilan aylangandagina atom uchish vaqtida tashqi silindr s burchakka siljiydi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Vakuumda gaz oqimi va Shtern tajribasining ahamiyati» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Shtern tajribasida silindrlar harakatsiz bo'lsa ham kumush tasmasining siljishini o'lchash mumkin.",
+        "Shtern tajribasi barcha gaz atomlari bir xil tezlikda uchishini tasdiqladi.",
+        "Otto Shtern tajribasida vakuum ichidagi ikkita umumiy o'qli aylanuvchi silindr yordamida kumush atomlari tezligi bevosita o'lchangan.",
+        "Universal gaz doimiysi R gaz turiga qarab 8,31 dan 44 gacha o'zgaradi."
+      ],
+      "answer": 2,
+      "explain": "Otto Shtern tajribasida vakuum ichidagi ikkita umumiy o'qli aylanuvchi silindr yordamida kumush atomlari tezligi bevosita o'lchangan.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Universal gaz doimiysi R, N_A va k bog'lanishi» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Tashqi silindrda kumush izining keng tasma shaklida yoyilishi atomlarning turli tezliklarga ega ekanligini isbotladi.",
+        "Universal (molyar) gaz doimiysi R = k · N_A = 8,31 J/(mol·K) ga teng.",
+        "Universal gaz doimiysi R gaz turiga qarab 8,31 dan 44 gacha o'zgaradi.",
+        "Gaz molekulalarining o'rtacha kvadratik tezligi v = sqrt(3RT/M) formulasi bilan hisoblanadi."
+      ],
+      "answer": 2,
+      "explain": "Noto'g'ri: R barcha ideal gazlar uchun bir xil universal doimiy — 8,31 J/(mol·K) dir.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Universal gaz doimiysi R, N_A va k bog'lanishi» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Shtern tajribasi barcha gaz atomlari bir xil tezlikda uchishini tasdiqladi.",
+        "Universal gaz doimiysi R = k · N_A formula orqali Bolsman va Avogadro doimiylari bilan bog'langan.",
+        "Universal gaz doimiysi R gaz turiga qarab 8,31 dan 44 gacha o'zgaradi.",
+        "Universal gaz doimiysining qiymati R = 1,38 J/(mol·K) ga teng."
+      ],
+      "answer": 1,
+      "explain": "Universal gaz doimiysi R = k · N_A formula orqali Bolsman va Avogadro doimiylari bilan bog'langan.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Darslik jumlasini to'ldiring: Universal gaz doimiysi ____ formula orqali Bolsman va Avogadro doimiylari bilan bog'langan.",
+      "answer": "R = k · N_A",
+      "explain": "Universal gaz doimiysi R = k · N_A formula orqali Bolsman va Avogadro doimiylari bilan bog'langan.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Shtern tajribasida kumush atomlari izining kengligi» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Shtern tajribasi barcha gaz atomlari bir xil tezlikda uchishini tasdiqladi.",
+        "Bir xil temperaturada vodorod (M=2) molekulalari kislorod (M=32) molekulalaridan 4 marta tezroq harakatlanadi.",
+        "Universal (molyar) gaz doimiysi R = k · N_A = 8,31 J/(mol·K) ga teng.",
+        "Gaz molekulalarining o'rtacha kvadratik tezligi v = sqrt(3RT/M) formulasi bilan hisoblanadi."
+      ],
+      "answer": 0,
+      "explain": "Noto'g'ri: tezroq atomlar kamroq siljigan joyga, sekinroq atomlar uzoqroqqa tushib keng tasma hosil qilgan.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Shtern tajribasida kumush atomlari izining kengligi» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Universal gaz doimiysining qiymati R = 1,38 J/(mol·K) ga teng.",
+        "Shtern tajribasi barcha gaz atomlari bir xil tezlikda uchishini tasdiqladi.",
+        "Molekulalar o'rtacha kvadratik tezligi absolyut temperaturaga to'g'ri proporsional.",
+        "Tashqi silindrda kumush izining keng tasma shaklida yoyilishi atomlarning turli tezliklarga ega ekanligini isbotladi."
+      ],
+      "answer": 3,
+      "explain": "Tashqi silindrda kumush izining keng tasma shaklida yoyilishi atomlarning turli tezliklarga ega ekanligini isbotladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Fizika tarixida «Gaz molekulalarining tezliklar bo'yicha statistik taqsimot qonunini nazariy yaratish» kimning nomi bilan bog'liq?",
+      "options": [
+        "Anders Selsiy",
+        "Otto Shtern",
+        "Robert Broun",
+        "Jeyms Klerk Maksvell"
+      ],
+      "answer": 3,
+      "explain": "Jeyms Klerk Maksvell (1859-yil) — Gaz molekulalarining tezliklar bo'yicha statistik taqsimot qonunini nazariy yaratish.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Jeyms Klerk Maksvell (1859-yil) qaysi ilmiy natijasi bilan tanilgan?",
+      "options": [
+        "Selsiy termometrini yaratish",
+        "Gaz molekulalarining tezliklar bo'yicha statistik taqsimot qonunini nazariy yaratish",
+        "Kumush atomlari tezligini tajribada o'lchash",
+        "Tunnelli mikroskop qurish"
+      ],
+      "answer": 1,
+      "explain": "Jeyms Klerk Maksvell (1859-yil) gaz molekulalarining tezliklar bo'yicha statistik taqsimot qonunini nazariy yaratish bilan mashhur.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Jeyms Klerk Maksvell tomonidan gaz molekulalarining tezliklar bo'yicha statistik taqsimot qonunini nazariy yaratish qachon amalga oshirilgan?",
+      "options": [
+        "1859-yil",
+        "1905-yil",
+        "1827-yil",
+        "1920-yil"
+      ],
+      "answer": 0,
+      "explain": "Jeyms Klerk Maksvell 1859-yilda bu kashfiyot yoki tajribani amalga oshirgan.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Jeyms Klerk Maksvell ____ davrida gaz molekulalarining tezliklar bo'yicha statistik taqsimot qonunini nazariy yaratishni amalga oshirgan.",
+      "answer": [
+        "1859-yil",
+        "1859"
+      ],
+      "explain": "Jeyms Klerk Maksvell (1859-yil) — Gaz molekulalarining tezliklar bo'yicha statistik taqsimot qonunini nazariy yaratish.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "Jeyms Klerk Maksvell (1859-yil) gaz molekulalarining tezliklar bo'yicha statistik taqsimot qonunini nazariy yaratishni amalga oshirgan.",
+      "answer": true,
+      "explain": "Jeyms Klerk Maksvell (1859-yil) — Gaz molekulalarining tezliklar bo'yicha statistik taqsimot qonunini nazariy yaratish.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslikka ko'ra, Otto Shtern «Gaz molekulalarining tezliklar bo'yicha statistik taqsimot qonunini nazariy yaratish» muallifi hisoblanadi.",
+      "answer": false,
+      "explain": "Noto'g'ri: bu natija Jeyms Klerk Maksvell (1859-yil) nomi bilan bog'liq.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Fizika tarixida «Aylanuvchi silindrlar yordamida gaz (kumush) molekulalarining harakat tezligini tajribada o'lchash» kimning nomi bilan bog'liq?",
+      "options": [
+        "Jeyms Maksvell",
+        "Jan Perren",
+        "Otto Shtern",
+        "Uilyam Tomson"
+      ],
+      "answer": 2,
+      "explain": "Otto Shtern (1920-yil) — Aylanuvchi silindrlar yordamida gaz (kumush) molekulalarining harakat tezligini tajribada o'lchash.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Otto Shtern (1920-yil) qaysi ilmiy natijasi bilan tanilgan?",
+      "options": [
+        "Broun harakati nazariyasini tuzish",
+        "Aylanuvchi silindrlar yordamida gaz (kumush) molekulalarining harakat tezligini tajribada o'lchash",
+        "Yorug'lik tezligini 1676-yilda o'lchash",
+        "Kelvin harorat shkalasini yaratish"
+      ],
+      "answer": 1,
+      "explain": "Otto Shtern (1920-yil) aylanuvchi silindrlar yordamida gaz (kumush) molekulalarining harakat tezligini tajribada o'lchash bilan mashhur.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Otto Shtern tomonidan aylanuvchi silindrlar yordamida gaz (kumush) molekulalarining harakat tezligini tajribada o'lchash qachon amalga oshirilgan?",
+      "options": [
+        "1905-yil",
+        "1859-yil",
+        "1920-yil",
+        "1848-yil"
+      ],
+      "answer": 2,
+      "explain": "Otto Shtern 1920-yilda bu kashfiyot yoki tajribani amalga oshirgan.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Otto Shtern ____ davrida aylanuvchi silindrlar yordamida gaz (kumush) molekulalarining harakat tezligini tajribada o'lchashni amalga oshirgan.",
+      "answer": [
+        "1920-yil",
+        "1920"
+      ],
+      "explain": "Otto Shtern (1920-yil) — Aylanuvchi silindrlar yordamida gaz (kumush) molekulalarining harakat tezligini tajribada o'lchash.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "Otto Shtern (1920-yil) aylanuvchi silindrlar yordamida gaz (kumush) molekulalarining harakat tezligini tajribada o'lchashni amalga oshirgan.",
+      "answer": true,
+      "explain": "Otto Shtern (1920-yil) — Aylanuvchi silindrlar yordamida gaz (kumush) molekulalarining harakat tezligini tajribada o'lchash.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslikka ko'ra, Jeyms Maksvell «Aylanuvchi silindrlar yordamida gaz (kumush) molekulalarining harakat tezligini tajribada o'lchash» muallifi hisoblanadi.",
+      "answer": false,
+      "explain": "Noto'g'ri: bu natija Otto Shtern (1920-yil) nomi bilan bog'liq.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Darslik ma'lumotiga ko'ra, Universal gaz doimiysi Rning son qiymati va birligi nechaga teng?",
+      "options": [
+        "8,31 J/(mol·K)",
+        "1,38·10^-23 J/K",
+        "4,19 J/(kg·K)",
+        "6,022·10^23 mol^-1"
+      ],
+      "answer": 0,
+      "explain": "Universal gaz doimiysining qiymati R = 8,31 J/(mol·K) ga teng.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill",
+      "q": "Universal gaz doimiysi R uchun son qiymati va birligi — ____.",
+      "answer": "8,31 J/(mol·K)",
+      "explain": "Universal gaz doimiysining qiymati R = 8,31 J/(mol·K) ga teng.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Universal gaz doimiysining qiymati R = 8,31 J/(mol·K) ga teng.",
+      "answer": true,
+      "explain": "Universal gaz doimiysining qiymati R = 8,31 J/(mol·K) ga teng.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Universal gaz doimiysi R = 83,1 J/(mol·K) ga teng.",
+      "answer": false,
+      "explain": "Noto'g'ri: R = 8,31 J/(mol·K).",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Universal gaz doimiysi R» ko'rsatkichiga oid NOTO'G'RI sonli ma'lumotni aniqlang:",
+      "options": [
+        "Bir xil temperaturada vodorod (M=2) molekulalari kislorod (M=32) molekulalaridan 4 marta tezroq harakatlanadi.",
+        "Universal (molyar) gaz doimiysi R = k · N_A = 8,31 J/(mol·K) ga teng.",
+        "Gaz molekulalarining o'rtacha kvadratik tezligi v = sqrt(3RT/M) formulasi bilan hisoblanadi.",
+        "Universal gaz doimiysi R = 83,1 J/(mol·K) ga teng."
+      ],
+      "answer": 3,
+      "explain": "Noto'g'ri: R = 8,31 J/(mol·K).",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "I bob test. Gazning absolyut temperaturasi 4 marta ortganida, molekulalarning o'rtacha kvadratik tezligi necha marta ortadi?",
+      "options": [
+        "2",
+        "4",
+        "3",
+        "sqrt(3)"
+      ],
+      "answer": 0,
+      "explain": "v ~ sqrt(T) bo'lgani uchun T 4 marta ortsa, v 2 marta ortadi (I bob 11-test, A).",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "I bob test. Molekulalarning o'rtacha kvadratik tezligi ikki marta ortishi uchun gazning absolyut temperaturasini necha marta ko'tarish kerak?",
+      "options": [
+        "8 marta",
+        "2 marta",
+        "4 marta",
+        "16 marta"
+      ],
+      "answer": 2,
+      "explain": "T ~ v^2 bo'lgani uchun tezlik 2 marta ortganda temperatura 4 marta ortadi (I bob 12-test, D).",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "6-mashq. Vodorod molekulasining (M = 2 g/mol) -23 °C temperaturadagi o'rtacha kvadratik tezligini aniqlang.",
+      "options": [
+        "882 m/s",
+        "1765 m/s",
+        "500 m/s",
+        "321 m/s"
+      ],
+      "answer": 1,
+      "explain": "T = 250 K; v = sqrt(3 · 8,31 · 250 / 0,002) ≈ 1765 m/s (6-mashq, 1-masala, 168-bet).",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "6-mashq. Qanday temperaturada kislorod molekulasining (M = 32 g/mol) o'rtacha kvadratik tezligi 500 m/s ga teng bo'ladi?",
+      "options": [
+        "50 K",
+        "700 K",
+        "460 K",
+        "321 K"
+      ],
+      "answer": 3,
+      "explain": "T = M v^2 / (3R) = 0,032 · 250000 / (3 · 8,31) ≈ 321 K (6-mashq, 2-masala).",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "8-§ 3-masala (29-bet). Gaz temperaturasi 150 K ga oshirilganda, molekulalarning o'rtacha kvadratik tezligi 250 m/s dan 500 m/s gacha ortdi. Dastlabki temperatura qanday bo'lgan?",
+      "options": [
+        "200 K",
+        "150 K",
+        "50 K",
+        "100 K"
+      ],
+      "answer": 2,
+      "explain": "T_1 = ΔT / ((v_2/v_1)^2 - 1) = 150 / (4 - 1) = 50 K (29-bet namuna masala).",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "6-mashq. Qanday temperaturadagi geliy (M = 4 g/mol) molekulalarining o'rtacha kvadratik tezligi 350 K dagi vodorod (M = 2 g/mol) molekulalarining tezligiga teng bo'ladi?",
+      "options": [
+        "175 K",
+        "700 K",
+        "1400 K",
+        "350 K"
+      ],
+      "answer": 1,
+      "explain": "T_He / M_He = T_H2 / M_H2 => T_He = 350 · (4/2) = 700 K (6-mashq, 7-masala).",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "6-mashq. Gaz molekulalarining o'rtacha kinetik energiyasi 9,52·10^-21 J bo'lsa, gazning temperaturasi necha kelvinga teng?",
+      "options": [
+        "460 K",
+        "230 K",
+        "700 K",
+        "321 K"
+      ],
+      "answer": 0,
+      "explain": "T = 2 E_k / (3 k) = (2 · 9,52·10^-21) / (3 · 1,38·10^-23) ≈ 460 K (6-mashq, 3-masala).",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «Maksvell» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "1920-yil molekula tezligini o'lchagan",
+        "Eng kichik molyar massali gaz",
+        "Universal gaz doimiysi 8,31 J/(mol·K)",
+        "Tezliklar bo'yicha taqsimot qonuni muallifi"
+      ],
+      "answer": 3,
+      "explain": "Maksvell — tezliklar bo'yicha taqsimot qonuni muallifi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«Tezliklar bo'yicha taqsimot qonuni muallifi» izohi qaysi fizik atama yoki kattalikka tegishli?",
+      "options": [
+        "Shtern",
+        "Vodorod",
+        "Doimiy",
+        "Maksvell"
+      ],
+      "answer": 3,
+      "explain": "Maksvell — tezliklar bo'yicha taqsimot qonuni muallifi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Maksvell» — tezliklar bo'yicha taqsimot qonuni muallifi.",
+      "answer": true,
+      "explain": "Maksvell — tezliklar bo'yicha taqsimot qonuni muallifi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «Shtern» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "Universal gaz doimiysi 8,31 J/(mol·K)",
+        "1920-yil molekula tezligini o'lchagan",
+        "Tezliklar bo'yicha taqsimot qonuni muallifi",
+        "Eng kichik molyar massali gaz"
+      ],
+      "answer": 1,
+      "explain": "Shtern — 1920-yil molekula tezligini o'lchagan.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«1920-yil molekula tezligini o'lchagan» izohi qaysi fizik atama yoki kattalikka tegishli?",
+      "options": [
+        "Shtern",
+        "Vodorod",
+        "Maksvell",
+        "Doimiy"
+      ],
+      "answer": 0,
+      "explain": "Shtern — 1920-yil molekula tezligini o'lchagan.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Shtern» — 1920-yil molekula tezligini o'lchagan.",
+      "answer": true,
+      "explain": "Shtern — 1920-yil molekula tezligini o'lchagan.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «Doimiy» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "Eng kichik molyar massali gaz",
+        "1920-yil molekula tezligini o'lchagan",
+        "Universal gaz doimiysi 8,31 J/(mol·K)",
+        "Tezliklar bo'yicha taqsimot qonuni muallifi"
+      ],
+      "answer": 2,
+      "explain": "Doimiy — universal gaz doimiysi 8,31 J/(mol·K).",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«Universal gaz doimiysi 8,31 J/(mol·K)» izohi qaysi fizik atama yoki kattalikka tegishli?",
+      "options": [
+        "Vodorod",
+        "Maksvell",
+        "Doimiy",
+        "Shtern"
+      ],
+      "answer": 2,
+      "explain": "Doimiy — universal gaz doimiysi 8,31 J/(mol·K).",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Doimiy» — universal gaz doimiysi 8,31 J/(mol·K).",
+      "answer": true,
+      "explain": "Doimiy — universal gaz doimiysi 8,31 J/(mol·K).",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «Vodorod» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "Universal gaz doimiysi 8,31 J/(mol·K)",
+        "Eng kichik molyar massali gaz",
+        "Tezliklar bo'yicha taqsimot qonuni muallifi",
+        "1920-yil molekula tezligini o'lchagan"
+      ],
+      "answer": 1,
+      "explain": "Vodorod — eng kichik molyar massali gaz.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«Eng kichik molyar massali gaz» izohi qaysi fizik atama yoki kattalikka tegishli?",
+      "options": [
+        "Vodorod",
+        "Shtern",
+        "Maksvell",
+        "Doimiy"
+      ],
+      "answer": 0,
+      "explain": "Vodorod — eng kichik molyar massali gaz.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Vodorod» — eng kichik molyar massali gaz.",
+      "answer": true,
+      "explain": "Vodorod — eng kichik molyar massali gaz.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «Kumush» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "Tezliklar bo'yicha taqsimot qonuni muallifi",
+        "Universal gaz doimiysi 8,31 J/(mol·K)",
+        "1920-yil molekula tezligini o'lchagan",
+        "Shtern tajribasida ishlatilgan metall"
+      ],
+      "answer": 3,
+      "explain": "Kumush — shtern tajribasida ishlatilgan metall.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«Shtern tajribasida ishlatilgan metall» izohi qaysi fizik atama yoki kattalikka tegishli?",
+      "options": [
+        "Kumush",
+        "Maksvell",
+        "Shtern",
+        "Doimiy"
+      ],
+      "answer": 0,
+      "explain": "Kumush — shtern tajribasida ishlatilgan metall.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Kumush» — shtern tajribasida ishlatilgan metall.",
+      "answer": true,
+      "explain": "Kumush — shtern tajribasida ishlatilgan metall.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «Silindr» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "1920-yil molekula tezligini o'lchagan",
+        "Shtern qurilmasining aylanuvchi qismi",
+        "Tezliklar bo'yicha taqsimot qonuni muallifi",
+        "Universal gaz doimiysi 8,31 J/(mol·K)"
+      ],
+      "answer": 1,
+      "explain": "Silindr — shtern qurilmasining aylanuvchi qismi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«Shtern qurilmasining aylanuvchi qismi» izohi qaysi fizik atama yoki kattalikka tegishli?",
+      "options": [
+        "Doimiy",
+        "Maksvell",
+        "Silindr",
+        "Shtern"
+      ],
+      "answer": 2,
+      "explain": "Silindr — shtern qurilmasining aylanuvchi qismi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Silindr» — shtern qurilmasining aylanuvchi qismi.",
+      "answer": true,
+      "explain": "Silindr — shtern qurilmasining aylanuvchi qismi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «Platina» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "Universal gaz doimiysi 8,31 J/(mol·K)",
+        "Tezliklar bo'yicha taqsimot qonuni muallifi",
+        "1920-yil molekula tezligini o'lchagan",
+        "Shtern tajribasidagi qizdiruvchi sim"
+      ],
+      "answer": 3,
+      "explain": "Platina — shtern tajribasidagi qizdiruvchi sim.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«Shtern tajribasidagi qizdiruvchi sim» izohi qaysi fizik atama yoki kattalikka tegishli?",
+      "options": [
+        "Maksvell",
+        "Shtern",
+        "Platina",
+        "Doimiy"
+      ],
+      "answer": 2,
+      "explain": "Platina — shtern tajribasidagi qizdiruvchi sim.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Platina» — shtern tajribasidagi qizdiruvchi sim.",
+      "answer": true,
+      "explain": "Platina — shtern tajribasidagi qizdiruvchi sim.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «Taqsimot» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "1920-yil molekula tezligini o'lchagan",
+        "Tezliklar bo'yicha taqsimot qonuni muallifi",
+        "Universal gaz doimiysi 8,31 J/(mol·K)",
+        "Tezliklar bo'yicha molekulalar ulushi"
+      ],
+      "answer": 3,
+      "explain": "Taqsimot — tezliklar bo'yicha molekulalar ulushi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«Tezliklar bo'yicha molekulalar ulushi» izohi qaysi fizik atama yoki kattalikka tegishli?",
+      "options": [
+        "Shtern",
+        "Taqsimot",
+        "Doimiy",
+        "Maksvell"
+      ],
+      "answer": 1,
+      "explain": "Taqsimot — tezliklar bo'yicha molekulalar ulushi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Taqsimot» — tezliklar bo'yicha molekulalar ulushi.",
+      "answer": true,
+      "explain": "Taqsimot — tezliklar bo'yicha molekulalar ulushi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«Tezliklar taqsimoti qonuni muallifi» izohi qaysi fizik atama yoki kattalikka tegishli?",
+      "options": [
+        "Maksvell",
+        "Doimiy",
+        "Shtern",
+        "Vodorod"
+      ],
+      "answer": 0,
+      "explain": "Maksvell — tezliklar taqsimoti qonuni muallifi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Maksvell» — tezliklar taqsimoti qonuni muallifi.",
+      "answer": true,
+      "explain": "Maksvell — tezliklar taqsimoti qonuni muallifi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«Atomlar tezligini tajribada o'lchagan olim» izohi qaysi fizik atama yoki kattalikka tegishli?",
+      "options": [
+        "Vodorod",
+        "Maksvell",
+        "Shtern",
+        "Doimiy"
+      ],
+      "answer": 2,
+      "explain": "Shtern — atomlar tezligini tajribada o'lchagan olim.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Shtern» — atomlar tezligini tajribada o'lchagan olim.",
+      "answer": true,
+      "explain": "Shtern — atomlar tezligini tajribada o'lchagan olim.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «Vakuum» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "Shtern silindrlaridagi havosiz muhit",
+        "Tezliklar bo'yicha taqsimot qonuni muallifi",
+        "1920-yil molekula tezligini o'lchagan",
+        "Universal gaz doimiysi 8,31 J/(mol·K)"
+      ],
+      "answer": 0,
+      "explain": "Vakuum — shtern silindrlaridagi havosiz muhit.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«Shtern silindrlaridagi havosiz muhit» izohi qaysi fizik atama yoki kattalikka tegishli?",
+      "options": [
+        "Shtern",
+        "Doimiy",
+        "Maksvell",
+        "Vakuum"
+      ],
+      "answer": 3,
+      "explain": "Vakuum — shtern silindrlaridagi havosiz muhit.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Vakuum» — shtern silindrlaridagi havosiz muhit.",
+      "answer": true,
+      "explain": "Vakuum — shtern silindrlaridagi havosiz muhit.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «O'rtacha kvadratik tezlik formulasi», «Tezlik va molyar massa bog'lanishi» yoki «Tezlikning temperaturaga bog'lanishi»ga emas, balki «Universal gaz doimiysi (R)»ga tegishli?",
+      "options": [
+        "Gaz molekulalarining issiqlik harakati o'rtacha kvadratik tezligi v = sqrt(3 k T / m_0) = sqrt(3 R T / M) formuladan topiladi",
+        "Bolsman doimiysi k va Avogadro doimiysi N_A ko'paytmasiga teng fundamental kattalik: R = k · N_A = 8,31 J/(mol·K)",
+        "Bir xil temperaturada yengil gaz molekulalari tezroq harakatlanadi: vodorod (M=2) molekulalari kislorod (M=32) ga qaraganda 4 marta tezroq",
+        "Gazning absolyut temperaturasi 4 marta ortganda, molekulalarning o'rtacha kvadratik tezligi 2 marta ortadi"
+      ],
+      "answer": 1,
+      "explain": "Universal (molyar) gaz doimiysi R = k · N_A = 8,31 J/(mol·K) ga teng.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Gaz molekulalarining tezligi, Maksvell taqsimoti va Shtern tajribasi» mavzusida qaysi tushuncha «bolsman doimiysi k va Avogadro doimiysi N_A ko'paytmasiga teng fundamental kattalik: R = k · N_A = 8,31 J/(mol·K)» mazmunini ifodalaydi?",
+      "options": [
+        "Tezlik va molyar massa bog'lanishi",
+        "Universal gaz doimiysi (R)",
+        "Tezlikning temperaturaga bog'lanishi",
+        "O'rtacha kvadratik tezlik formulasi"
+      ],
+      "answer": 1,
+      "explain": "Universal (molyar) gaz doimiysi R = k · N_A = 8,31 J/(mol·K) ga teng.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Tezlik va molyar massa bog'lanishi», «Tezlikning temperaturaga bog'lanishi» yoki «Maksvell taqsimoti»ga emas, balki «O'rtacha kvadratik tezlik formulasi»ga tegishli?",
+      "options": [
+        "1859-yilda ingliz fizigi Jeyms Maksvell nazariy yo'l bilan aniqlagan gaz molekulalarining berilgan temperaturadagi tezliklar bo'yicha taqsimoti",
+        "Bir xil temperaturada yengil gaz molekulalari tezroq harakatlanadi: vodorod (M=2) molekulalari kislorod (M=32) ga qaraganda 4 marta tezroq",
+        "Gaz molekulalarining issiqlik harakati o'rtacha kvadratik tezligi v = sqrt(3 k T / m_0) = sqrt(3 R T / M) formuladan topiladi",
+        "Gazning absolyut temperaturasi 4 marta ortganda, molekulalarning o'rtacha kvadratik tezligi 2 marta ortadi"
+      ],
+      "answer": 2,
+      "explain": "Gaz molekulalarining o'rtacha kvadratik tezligi v = sqrt(3RT/M) formulasi bilan hisoblanadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Gaz molekulalarining tezligi, Maksvell taqsimoti va Shtern tajribasi» mavzusida qaysi tushuncha «gaz molekulalarining issiqlik harakati o'rtacha kvadratik tezligi v = sqrt(3 k T / m_0) = sqrt(3 R T / M) formuladan topiladi» mazmunini ifodalaydi?",
+      "options": [
+        "O'rtacha kvadratik tezlik formulasi",
+        "Maksvell taqsimoti",
+        "Tezlik va molyar massa bog'lanishi",
+        "Tezlikning temperaturaga bog'lanishi"
+      ],
+      "answer": 0,
+      "explain": "Gaz molekulalarining o'rtacha kvadratik tezligi v = sqrt(3RT/M) formulasi bilan hisoblanadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Tezlikning temperaturaga bog'lanishi», «Maksvell taqsimoti» yoki «Eng ehtimolli va o'rtacha kvadratik tezlik»ga emas, balki «Tezlik va molyar massa bog'lanishi»ga tegishli?",
+      "options": [
+        "1859-yilda ingliz fizigi Jeyms Maksvell nazariy yo'l bilan aniqlagan gaz molekulalarining berilgan temperaturadagi tezliklar bo'yicha taqsimoti",
+        "Gazning absolyut temperaturasi 4 marta ortganda, molekulalarning o'rtacha kvadratik tezligi 2 marta ortadi",
+        "Maksvell taqsimotida eng ko'p molekulalar ega bo'lgan tezlik eng ehtimolli tezlik (v_m) deyiladi va v_kv > v_m bo'ladi",
+        "Bir xil temperaturada yengil gaz molekulalari tezroq harakatlanadi: vodorod (M=2) molekulalari kislorod (M=32) ga qaraganda 4 marta tezroq"
+      ],
+      "answer": 3,
+      "explain": "Bir xil temperaturada vodorod (M=2) molekulalari kislorod (M=32) molekulalaridan 4 marta tezroq harakatlanadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Gaz molekulalarining tezligi, Maksvell taqsimoti va Shtern tajribasi» mavzusida qaysi tushuncha «bir xil temperaturada yengil gaz molekulalari tezroq harakatlanadi: vodorod (M=2) molekulalari kislorod (M=32) ga qaraganda 4 marta tezroq» mazmunini ifodalaydi?",
+      "options": [
+        "Maksvell taqsimoti",
+        "Eng ehtimolli va o'rtacha kvadratik tezlik",
+        "Tezlikning temperaturaga bog'lanishi",
+        "Tezlik va molyar massa bog'lanishi"
+      ],
+      "answer": 3,
+      "explain": "Bir xil temperaturada vodorod (M=2) molekulalari kislorod (M=32) molekulalaridan 4 marta tezroq harakatlanadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Maksvell taqsimoti», «Eng ehtimolli va o'rtacha kvadratik tezlik» yoki «Otto Shtern tajribasi»ga emas, balki «Tezlikning temperaturaga bog'lanishi»ga tegishli?",
+      "options": [
+        "Gazning absolyut temperaturasi 4 marta ortganda, molekulalarning o'rtacha kvadratik tezligi 2 marta ortadi",
+        "1920-yilda nemis fizigi Otto Shtern umumiy o'qda aylanuvchi ikki silindr va kumush atomlari dastasi orqali molekula tezligini ilk bor tajribada o'lchagan",
+        "1859-yilda ingliz fizigi Jeyms Maksvell nazariy yo'l bilan aniqlagan gaz molekulalarining berilgan temperaturadagi tezliklar bo'yicha taqsimoti",
+        "Maksvell taqsimotida eng ko'p molekulalar ega bo'lgan tezlik eng ehtimolli tezlik (v_m) deyiladi va v_kv > v_m bo'ladi"
+      ],
+      "answer": 0,
+      "explain": "Gazning absolyut temperaturasi 4 marta ortganda, molekulalar o'rtacha kvadratik tezligi 2 marta ortadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Gaz molekulalarining tezligi, Maksvell taqsimoti va Shtern tajribasi» mavzusida qaysi tushuncha «gazning absolyut temperaturasi 4 marta ortganda, molekulalarning o'rtacha kvadratik tezligi 2 marta ortadi» mazmunini ifodalaydi?",
+      "options": [
+        "Eng ehtimolli va o'rtacha kvadratik tezlik",
+        "Maksvell taqsimoti",
+        "Tezlikning temperaturaga bog'lanishi",
+        "Otto Shtern tajribasi"
+      ],
+      "answer": 2,
+      "explain": "Gazning absolyut temperaturasi 4 marta ortganda, molekulalar o'rtacha kvadratik tezligi 2 marta ortadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Eng ehtimolli va o'rtacha kvadratik tezlik», «Otto Shtern tajribasi» yoki «Shtern tajribasi qurilmasi»ga emas, balki «Maksvell taqsimoti»ga tegishli?",
+      "options": [
+        "1920-yilda nemis fizigi Otto Shtern umumiy o'qda aylanuvchi ikki silindr va kumush atomlari dastasi orqali molekula tezligini ilk bor tajribada o'lchagan",
+        "1859-yilda ingliz fizigi Jeyms Maksvell nazariy yo'l bilan aniqlagan gaz molekulalarining berilgan temperaturadagi tezliklar bo'yicha taqsimoti",
+        "Radiuslari r va R bo'lgan koaksial silindrlar, markazdagi cho'g'lanma platina simga qoplangan kumush qatlami va vakuum nasosidan iborat",
+        "Maksvell taqsimotida eng ko'p molekulalar ega bo'lgan tezlik eng ehtimolli tezlik (v_m) deyiladi va v_kv > v_m bo'ladi"
+      ],
+      "answer": 1,
+      "explain": "J. Maksvell 1859-yilda nazariy yo'l bilan gaz molekulalarining tezliklar bo'yicha taqsimotini aniqladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Gaz molekulalarining tezligi, Maksvell taqsimoti va Shtern tajribasi» mavzusida qaysi tushuncha «1859-yilda ingliz fizigi Jeyms Maksvell nazariy yo'l bilan aniqlagan gaz molekulalarining berilgan temperaturadagi tezliklar bo'yicha taqsimoti» mazmunini ifodalaydi?",
+      "options": [
+        "Maksvell taqsimoti",
+        "Eng ehtimolli va o'rtacha kvadratik tezlik",
+        "Otto Shtern tajribasi",
+        "Shtern tajribasi qurilmasi"
+      ],
+      "answer": 0,
+      "explain": "J. Maksvell 1859-yilda nazariy yo'l bilan gaz molekulalarining tezliklar bo'yicha taqsimotini aniqladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Otto Shtern tajribasi», «Shtern tajribasi qurilmasi» yoki «Shtern tajribasida tezlikni hisoblash»ga emas, balki «Eng ehtimolli va o'rtacha kvadratik tezlik»ga tegishli?",
+      "options": [
+        "Silindr ω burchak tezlik bilan aylanganda kumush izi s masofaga siljiydi, kumush atomlari tezligi v = ω R (R - r) / s formuladan topiladi",
+        "Radiuslari r va R bo'lgan koaksial silindrlar, markazdagi cho'g'lanma platina simga qoplangan kumush qatlami va vakuum nasosidan iborat",
+        "1920-yilda nemis fizigi Otto Shtern umumiy o'qda aylanuvchi ikki silindr va kumush atomlari dastasi orqali molekula tezligini ilk bor tajribada o'lchagan",
+        "Maksvell taqsimotida eng ko'p molekulalar ega bo'lgan tezlik eng ehtimolli tezlik (v_m) deyiladi va v_kv > v_m bo'ladi"
+      ],
+      "answer": 3,
+      "explain": "Maksvell taqsimotida maksimumga mos keluvchi tezlik eng ehtimolli tezlik bo'lib, v_kv > v_m o'rinlidir.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Gaz molekulalarining tezligi, Maksvell taqsimoti va Shtern tajribasi» mavzusida qaysi tushuncha «maksvell taqsimotida eng ko'p molekulalar ega bo'lgan tezlik eng ehtimolli tezlik (v_m) deyiladi va v_kv > v_m bo'ladi» mazmunini ifodalaydi?",
+      "options": [
+        "Shtern tajribasi qurilmasi",
+        "Shtern tajribasida tezlikni hisoblash",
+        "Eng ehtimolli va o'rtacha kvadratik tezlik",
+        "Otto Shtern tajribasi"
+      ],
+      "answer": 2,
+      "explain": "Maksvell taqsimotida maksimumga mos keluvchi tezlik eng ehtimolli tezlik bo'lib, v_kv > v_m o'rinlidir.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Shtern tajribasi qurilmasi», «Shtern tajribasida tezlikni hisoblash» yoki «Eng ehtimolli tezlik formulasi»ga emas, balki «Otto Shtern tajribasi»ga tegishli?",
+      "options": [
+        "Silindr ω burchak tezlik bilan aylanganda kumush izi s masofaga siljiydi, kumush atomlari tezligi v = ω R (R - r) / s formuladan topiladi",
+        "1920-yilda nemis fizigi Otto Shtern umumiy o'qda aylanuvchi ikki silindr va kumush atomlari dastasi orqali molekula tezligini ilk bor tajribada o'lchagan",
+        "Radiuslari r va R bo'lgan koaksial silindrlar, markazdagi cho'g'lanma platina simga qoplangan kumush qatlami va vakuum nasosidan iborat",
+        "Maksvell taqsimoti grafigida eng ko'p molekulalar ega bo'lgan eng ehtimolli tezlik v_e = sqrt(2RT/M) = sqrt(2kT/m_0) ga teng"
+      ],
+      "answer": 1,
+      "explain": "1920-yilda O. Shtern tajribasi MKN va Maksvell tezlik taqsimotining to'g'riligini tajribada tasdiqladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Gaz molekulalarining tezligi, Maksvell taqsimoti va Shtern tajribasi» mavzusida qaysi tushuncha «1920-yilda nemis fizigi Otto Shtern umumiy o'qda aylanuvchi ikki silindr va kumush atomlari dastasi orqali molekula tezligini ilk bor tajribada o'lchagan» mazmunini ifodalaydi?",
+      "options": [
+        "Shtern tajribasi qurilmasi",
+        "Otto Shtern tajribasi",
+        "Eng ehtimolli tezlik formulasi",
+        "Shtern tajribasida tezlikni hisoblash"
+      ],
+      "answer": 1,
+      "explain": "1920-yilda O. Shtern tajribasi MKN va Maksvell tezlik taqsimotining to'g'riligini tajribada tasdiqladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Shtern tajribasida tezlikni hisoblash», «Eng ehtimolli tezlik formulasi» yoki «O'rtacha arifmetik tezlik tartibi»ga emas, balki «Shtern tajribasi qurilmasi»ga tegishli?",
+      "options": [
+        "Silindr ω burchak tezlik bilan aylanganda kumush izi s masofaga siljiydi, kumush atomlari tezligi v = ω R (R - r) / s formuladan topiladi",
+        "Maksvell taqsimoti grafigida eng ko'p molekulalar ega bo'lgan eng ehtimolli tezlik v_e = sqrt(2RT/M) = sqrt(2kT/m_0) ga teng",
+        "Gaz molekulalari tezliklari orasida v_e < v_o'rt < v_kv munosabat bajariladi (o'rtacha arifmetik sqrt(8RT/(πM)))",
+        "Radiuslari r va R bo'lgan koaksial silindrlar, markazdagi cho'g'lanma platina simga qoplangan kumush qatlami va vakuum nasosidan iborat"
+      ],
+      "answer": 3,
+      "explain": "Shtern tajribasida kumush bilan qoplangan sim qizdirilib, hosil bo'lgan kumush atomlari tirqish orqali tashqi silindrga o'tgan.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Gaz molekulalarining tezligi, Maksvell taqsimoti va Shtern tajribasi» mavzusida qaysi tushuncha «radiuslari r va R bo'lgan koaksial silindrlar, markazdagi cho'g'lanma platina simga qoplangan kumush qatlami va vakuum nasosidan iborat» mazmunini ifodalaydi?",
+      "options": [
+        "Eng ehtimolli tezlik formulasi",
+        "Shtern tajribasida tezlikni hisoblash",
+        "Shtern tajribasi qurilmasi",
+        "O'rtacha arifmetik tezlik tartibi"
+      ],
+      "answer": 2,
+      "explain": "Shtern tajribasida kumush bilan qoplangan sim qizdirilib, hosil bo'lgan kumush atomlari tirqish orqali tashqi silindrga o'tgan.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Eng ehtimolli tezlik formulasi», «O'rtacha arifmetik tezlik tartibi» yoki «Temperatura ortganda Maksvell egri chizig'ining o'zgarishi»ga emas, balki «Shtern tajribasida tezlikni hisoblash»ga tegishli?",
+      "options": [
+        "Silindr ω burchak tezlik bilan aylanganda kumush izi s masofaga siljiydi, kumush atomlari tezligi v = ω R (R - r) / s formuladan topiladi",
+        "Maksvell taqsimoti grafigida eng ko'p molekulalar ega bo'lgan eng ehtimolli tezlik v_e = sqrt(2RT/M) = sqrt(2kT/m_0) ga teng",
+        "Gaz temperaturasi ko'tarilganda Maksvell taqsimoti egri chizig'ining maksimumi pastga tushib o'ngga (katta tezliklar tomonga) siljiydi, egri osti yuzasi o'zgarmaydi",
+        "Gaz molekulalari tezliklari orasida v_e < v_o'rt < v_kv munosabat bajariladi (o'rtacha arifmetik sqrt(8RT/(πM)))"
+      ],
+      "answer": 0,
+      "explain": "Shtern tajribasida aylanish vaqtida kumush izi yoyilgan tasma shaklida tushishi tezliklar turlichaligini isbotladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Gaz molekulalarining tezligi, Maksvell taqsimoti va Shtern tajribasi» mavzusida qaysi tushuncha «silindr ω burchak tezlik bilan aylanganda kumush izi s masofaga siljiydi, kumush atomlari tezligi v = ω R (R - r) / s formuladan topiladi» mazmunini ifodalaydi?",
+      "options": [
+        "Shtern tajribasida tezlikni hisoblash",
+        "O'rtacha arifmetik tezlik tartibi",
+        "Eng ehtimolli tezlik formulasi",
+        "Temperatura ortganda Maksvell egri chizig'ining o'zgarishi"
+      ],
+      "answer": 0,
+      "explain": "Shtern tajribasida aylanish vaqtida kumush izi yoyilgan tasma shaklida tushishi tezliklar turlichaligini isbotladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «O'rtacha arifmetik tezlik tartibi», «Temperatura ortganda Maksvell egri chizig'ining o'zgarishi» yoki «Vakuumda gaz oqimi va Shtern tajribasining ahamiyati»ga emas, balki «Eng ehtimolli tezlik formulasi»ga tegishli?",
+      "options": [
+        "Otto Shtern tajribasida silindrlar ichidan havo so'rib olingani uchun kumush atomlari to'qnashmasdan to'g'ri chiziq bo'ylab tashqi silindrga borib o'tiradi",
+        "Gaz molekulalari tezliklari orasida v_e < v_o'rt < v_kv munosabat bajariladi (o'rtacha arifmetik sqrt(8RT/(πM)))",
+        "Gaz temperaturasi ko'tarilganda Maksvell taqsimoti egri chizig'ining maksimumi pastga tushib o'ngga (katta tezliklar tomonga) siljiydi, egri osti yuzasi o'zgarmaydi",
+        "Maksvell taqsimoti grafigida eng ko'p molekulalar ega bo'lgan eng ehtimolli tezlik v_e = sqrt(2RT/M) = sqrt(2kT/m_0) ga teng"
+      ],
+      "answer": 3,
+      "explain": "Molekulalarning eng ehtimolli tezligi v_e = sqrt(2RT/M) bo'lib, o'rtacha kvadratik tezlikdan kichikroq.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Gaz molekulalarining tezligi, Maksvell taqsimoti va Shtern tajribasi» mavzusida qaysi tushuncha «maksvell taqsimoti grafigida eng ko'p molekulalar ega bo'lgan eng ehtimolli tezlik v_e = sqrt(2RT/M) = sqrt(2kT/m_0) ga teng» mazmunini ifodalaydi?",
+      "options": [
+        "O'rtacha arifmetik tezlik tartibi",
+        "Vakuumda gaz oqimi va Shtern tajribasining ahamiyati",
+        "Eng ehtimolli tezlik formulasi",
+        "Temperatura ortganda Maksvell egri chizig'ining o'zgarishi"
+      ],
+      "answer": 2,
+      "explain": "Molekulalarning eng ehtimolli tezligi v_e = sqrt(2RT/M) bo'lib, o'rtacha kvadratik tezlikdan kichikroq.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Temperatura ortganda Maksvell egri chizig'ining o'zgarishi», «Vakuumda gaz oqimi va Shtern tajribasining ahamiyati» yoki «Universal gaz doimiysi R, N_A va k bog'lanishi»ga emas, balki «O'rtacha arifmetik tezlik tartibi»ga tegishli?",
+      "options": [
+        "Gaz temperaturasi ko'tarilganda Maksvell taqsimoti egri chizig'ining maksimumi pastga tushib o'ngga (katta tezliklar tomonga) siljiydi, egri osti yuzasi o'zgarmaydi",
+        "Gaz molekulalari tezliklari orasida v_e < v_o'rt < v_kv munosabat bajariladi (o'rtacha arifmetik sqrt(8RT/(πM)))",
+        "Otto Shtern tajribasida silindrlar ichidan havo so'rib olingani uchun kumush atomlari to'qnashmasdan to'g'ri chiziq bo'ylab tashqi silindrga borib o'tiradi",
+        "Universal gaz doimiysi Avogadro va Bolsman doimiylari ko'paytmasiga teng: R = k · N_A ≈ 1,38·10^-23 · 6,022·10^23 ≈ 8,31 J/(mol·K)"
+      ],
+      "answer": 1,
+      "explain": "Maksvell taqsimotida tezliklar v_e < v_o'rt < v_kv tartibida joylashadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Gaz molekulalarining tezligi, Maksvell taqsimoti va Shtern tajribasi» mavzusida qaysi tushuncha «gaz molekulalari tezliklari orasida v_e < v_o'rt < v_kv munosabat bajariladi (o'rtacha arifmetik sqrt(8RT/(πM)))» mazmunini ifodalaydi?",
+      "options": [
+        "Temperatura ortganda Maksvell egri chizig'ining o'zgarishi",
+        "Universal gaz doimiysi R, N_A va k bog'lanishi",
+        "Vakuumda gaz oqimi va Shtern tajribasining ahamiyati",
+        "O'rtacha arifmetik tezlik tartibi"
+      ],
+      "answer": 3,
+      "explain": "Maksvell taqsimotida tezliklar v_e < v_o'rt < v_kv tartibida joylashadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Vakuumda gaz oqimi va Shtern tajribasining ahamiyati», «Universal gaz doimiysi R, N_A va k bog'lanishi» yoki «Shtern tajribasida kumush atomlari izining kengligi»ga emas, balki «Temperatura ortganda Maksvell egri chizig'ining o'zgarishi»ga tegishli?",
+      "options": [
+        "Otto Shtern tajribasida silindrlar ichidan havo so'rib olingani uchun kumush atomlari to'qnashmasdan to'g'ri chiziq bo'ylab tashqi silindrga borib o'tiradi",
+        "Universal gaz doimiysi Avogadro va Bolsman doimiylari ko'paytmasiga teng: R = k · N_A ≈ 1,38·10^-23 · 6,022·10^23 ≈ 8,31 J/(mol·K)",
+        "Gaz temperaturasi ko'tarilganda Maksvell taqsimoti egri chizig'ining maksimumi pastga tushib o'ngga (katta tezliklar tomonga) siljiydi, egri osti yuzasi o'zgarmaydi",
+        "Tashqi silindrda kumush qatlamining ingichka chiziq emas, balki keng tasma bo'lib tushishi gaz atomlarining tezliklari har xil ekanligini (Maksvell taqsimotini) tasdiqladi"
+      ],
+      "answer": 2,
+      "explain": "Temperatura ortganda Maksvell taqsimoti egri chizig'ining cho'qqisi pastroq tushib o'ng tomonga siljiydi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Gaz molekulalarining tezligi, Maksvell taqsimoti va Shtern tajribasi» mavzusida qaysi tushuncha «gaz temperaturasi ko'tarilganda Maksvell taqsimoti egri chizig'ining maksimumi pastga tushib o'ngga (katta tezliklar tomonga) siljiydi, egri osti yuzasi o'zgarmaydi» mazmunini ifodalaydi?",
+      "options": [
+        "Shtern tajribasida kumush atomlari izining kengligi",
+        "Temperatura ortganda Maksvell egri chizig'ining o'zgarishi",
+        "Vakuumda gaz oqimi va Shtern tajribasining ahamiyati",
+        "Universal gaz doimiysi R, N_A va k bog'lanishi"
+      ],
+      "answer": 1,
+      "explain": "Temperatura ortganda Maksvell taqsimoti egri chizig'ining cho'qqisi pastroq tushib o'ng tomonga siljiydi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Universal gaz doimiysi R, N_A va k bog'lanishi», «Shtern tajribasida kumush atomlari izining kengligi» yoki «Universal gaz doimiysi (R)»ga emas, balki «Vakuumda gaz oqimi va Shtern tajribasining ahamiyati»ga tegishli?",
+      "options": [
+        "Otto Shtern tajribasida silindrlar ichidan havo so'rib olingani uchun kumush atomlari to'qnashmasdan to'g'ri chiziq bo'ylab tashqi silindrga borib o'tiradi",
+        "Bolsman doimiysi k va Avogadro doimiysi N_A ko'paytmasiga teng fundamental kattalik: R = k · N_A = 8,31 J/(mol·K)",
+        "Tashqi silindrda kumush qatlamining ingichka chiziq emas, balki keng tasma bo'lib tushishi gaz atomlarining tezliklari har xil ekanligini (Maksvell taqsimotini) tasdiqladi",
+        "Universal gaz doimiysi Avogadro va Bolsman doimiylari ko'paytmasiga teng: R = k · N_A ≈ 1,38·10^-23 · 6,022·10^23 ≈ 8,31 J/(mol·K)"
+      ],
+      "answer": 0,
+      "explain": "Otto Shtern tajribasida vakuum ichidagi ikkita umumiy o'qli aylanuvchi silindr yordamida kumush atomlari tezligi bevosita o'lchangan.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Gaz molekulalarining tezligi, Maksvell taqsimoti va Shtern tajribasi» mavzusida qaysi tushuncha «otto Shtern tajribasida silindrlar ichidan havo so'rib olingani uchun kumush atomlari to'qnashmasdan to'g'ri chiziq bo'ylab tashqi silindrga borib o'tiradi» mazmunini ifodalaydi?",
+      "options": [
+        "Universal gaz doimiysi R, N_A va k bog'lanishi",
+        "Vakuumda gaz oqimi va Shtern tajribasining ahamiyati",
+        "Shtern tajribasida kumush atomlari izining kengligi",
+        "Universal gaz doimiysi (R)"
+      ],
+      "answer": 1,
+      "explain": "Otto Shtern tajribasida vakuum ichidagi ikkita umumiy o'qli aylanuvchi silindr yordamida kumush atomlari tezligi bevosita o'lchangan.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Shtern tajribasida kumush atomlari izining kengligi», «Universal gaz doimiysi (R)» yoki «O'rtacha kvadratik tezlik formulasi»ga emas, balki «Universal gaz doimiysi R, N_A va k bog'lanishi»ga tegishli?",
+      "options": [
+        "Bolsman doimiysi k va Avogadro doimiysi N_A ko'paytmasiga teng fundamental kattalik: R = k · N_A = 8,31 J/(mol·K)",
+        "Tashqi silindrda kumush qatlamining ingichka chiziq emas, balki keng tasma bo'lib tushishi gaz atomlarining tezliklari har xil ekanligini (Maksvell taqsimotini) tasdiqladi",
+        "Gaz molekulalarining issiqlik harakati o'rtacha kvadratik tezligi v = sqrt(3 k T / m_0) = sqrt(3 R T / M) formuladan topiladi",
+        "Universal gaz doimiysi Avogadro va Bolsman doimiylari ko'paytmasiga teng: R = k · N_A ≈ 1,38·10^-23 · 6,022·10^23 ≈ 8,31 J/(mol·K)"
+      ],
+      "answer": 3,
+      "explain": "Universal gaz doimiysi R = k · N_A formula orqali Bolsman va Avogadro doimiylari bilan bog'langan.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Gaz molekulalarining tezligi, Maksvell taqsimoti va Shtern tajribasi» mavzusida qaysi tushuncha «universal gaz doimiysi Avogadro va Bolsman doimiylari ko'paytmasiga teng: R = k · N_A ≈ 1,38·10^-23 · 6,022·10^23 ≈ 8,31 J/(mol·K)» mazmunini ifodalaydi?",
+      "options": [
+        "Universal gaz doimiysi R, N_A va k bog'lanishi",
+        "Shtern tajribasida kumush atomlari izining kengligi",
+        "Universal gaz doimiysi (R)",
+        "O'rtacha kvadratik tezlik formulasi"
+      ],
+      "answer": 0,
+      "explain": "Universal gaz doimiysi R = k · N_A formula orqali Bolsman va Avogadro doimiylari bilan bog'langan.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Universal gaz doimiysi (R)», «O'rtacha kvadratik tezlik formulasi» yoki «Tezlik va molyar massa bog'lanishi»ga emas, balki «Shtern tajribasida kumush atomlari izining kengligi»ga tegishli?",
+      "options": [
+        "Bolsman doimiysi k va Avogadro doimiysi N_A ko'paytmasiga teng fundamental kattalik: R = k · N_A = 8,31 J/(mol·K)",
+        "Bir xil temperaturada yengil gaz molekulalari tezroq harakatlanadi: vodorod (M=2) molekulalari kislorod (M=32) ga qaraganda 4 marta tezroq",
+        "Tashqi silindrda kumush qatlamining ingichka chiziq emas, balki keng tasma bo'lib tushishi gaz atomlarining tezliklari har xil ekanligini (Maksvell taqsimotini) tasdiqladi",
+        "Gaz molekulalarining issiqlik harakati o'rtacha kvadratik tezligi v = sqrt(3 k T / m_0) = sqrt(3 R T / M) formuladan topiladi"
+      ],
+      "answer": 2,
+      "explain": "Tashqi silindrda kumush izining keng tasma shaklida yoyilishi atomlarning turli tezliklarga ega ekanligini isbotladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Gaz molekulalarining tezligi, Maksvell taqsimoti va Shtern tajribasi» mavzusida qaysi tushuncha «tashqi silindrda kumush qatlamining ingichka chiziq emas, balki keng tasma bo'lib tushishi gaz atomlarining tezliklari har xil ekanligini (Maksvell taqsimotini) tasdiqladi» mazmunini ifodalaydi?",
+      "options": [
+        "O'rtacha kvadratik tezlik formulasi",
+        "Shtern tajribasida kumush atomlari izining kengligi",
+        "Tezlik va molyar massa bog'lanishi",
+        "Universal gaz doimiysi (R)"
+      ],
+      "answer": 1,
+      "explain": "Tashqi silindrda kumush izining keng tasma shaklida yoyilishi atomlarning turli tezliklarga ega ekanligini isbotladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Universal gaz doimiysi (R) haqida darslikda «bolsman doimiysi k va Avogadro doimiysi N_A ko'paytmasiga teng fundamental kattalik: R = k · N_A = 8,31 J/(mol·K)» deyiladi.",
+      "answer": true,
+      "explain": "Universal (molyar) gaz doimiysi R = k · N_A = 8,31 J/(mol·K) ga teng.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "O'rtacha kvadratik tezlik formulasi haqida darslikda «gaz molekulalarining issiqlik harakati o'rtacha kvadratik tezligi v = sqrt(3 k T / m_0) = sqrt(3 R T / M) formuladan topiladi» deyiladi.",
+      "answer": true,
+      "explain": "Gaz molekulalarining o'rtacha kvadratik tezligi v = sqrt(3RT/M) formulasi bilan hisoblanadi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Tezlik va molyar massa bog'lanishi haqida darslikda «bir xil temperaturada yengil gaz molekulalari tezroq harakatlanadi: vodorod (M=2) molekulalari kislorod (M=32) ga qaraganda 4 marta tezroq» deyiladi.",
+      "answer": true,
+      "explain": "Bir xil temperaturada vodorod (M=2) molekulalari kislorod (M=32) molekulalaridan 4 marta tezroq harakatlanadi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Tezlikning temperaturaga bog'lanishi haqida darslikda «gazning absolyut temperaturasi 4 marta ortganda, molekulalarning o'rtacha kvadratik tezligi 2 marta ortadi» deyiladi.",
+      "answer": true,
+      "explain": "Gazning absolyut temperaturasi 4 marta ortganda, molekulalar o'rtacha kvadratik tezligi 2 marta ortadi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Maksvell taqsimoti haqida darslikda «1859-yilda ingliz fizigi Jeyms Maksvell nazariy yo'l bilan aniqlagan gaz molekulalarining berilgan temperaturadagi tezliklar bo'yicha taqsimoti» deyiladi.",
+      "answer": true,
+      "explain": "J. Maksvell 1859-yilda nazariy yo'l bilan gaz molekulalarining tezliklar bo'yicha taqsimotini aniqladi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Eng ehtimolli va o'rtacha kvadratik tezlik haqida darslikda «maksvell taqsimotida eng ko'p molekulalar ega bo'lgan tezlik eng ehtimolli tezlik (v_m) deyiladi va v_kv > v_m bo'ladi» deyiladi.",
+      "answer": true,
+      "explain": "Maksvell taqsimotida maksimumga mos keluvchi tezlik eng ehtimolli tezlik bo'lib, v_kv > v_m o'rinlidir.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Otto Shtern tajribasi haqida darslikda «1920-yilda nemis fizigi Otto Shtern umumiy o'qda aylanuvchi ikki silindr va kumush atomlari dastasi orqali molekula tezligini ilk bor tajribada o'lchagan» deyiladi.",
+      "answer": true,
+      "explain": "1920-yilda O. Shtern tajribasi MKN va Maksvell tezlik taqsimotining to'g'riligini tajribada tasdiqladi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Shtern tajribasi qurilmasi haqida darslikda «radiuslari r va R bo'lgan koaksial silindrlar, markazdagi cho'g'lanma platina simga qoplangan kumush qatlami va vakuum nasosidan iborat» deyiladi.",
+      "answer": true,
+      "explain": "Shtern tajribasida kumush bilan qoplangan sim qizdirilib, hosil bo'lgan kumush atomlari tirqish orqali tashqi silindrga o'tgan.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Shtern tajribasida tezlikni hisoblash haqida darslikda «silindr ω burchak tezlik bilan aylanganda kumush izi s masofaga siljiydi, kumush atomlari tezligi v = ω R (R - r) / s formuladan topiladi» deyiladi.",
+      "answer": true,
+      "explain": "Shtern tajribasida aylanish vaqtida kumush izi yoyilgan tasma shaklida tushishi tezliklar turlichaligini isbotladi.",
+      "difficulty": "easy"
+    }
+  ],
+  "cards": [
+    [
+      "8,31 J/(mol·K)",
+      "Universal (molyar) gaz doimiysi R = k · N_A = 8,31 J/(mol·K) ga teng."
+    ],
+    [
+      "sqrt(3RT/M)",
+      "Gaz molekulalarining issiqlik harakati o'rtacha kvadratik tezligi v ="
+    ],
+    [
+      "4 marta tezroq",
+      "Bir xil temperaturada yengil gaz molekulalari tezroq harakatlanadi:"
+    ],
+    [
+      "2 marta ortadi",
+      "Gazning absolyut temperaturasi 4 marta ortganda"
+    ],
+    [
+      "Maksvell taqsimoti",
+      "1859-yilda ingliz fizigi Jeyms Maksvell nazariy yo'l bilan aniqlagan"
+    ],
+    [
+      "Eng ehtimolli tezlik",
+      "Maksvell taqsimotida eng ko'p molekulalar ega bo'lgan tezlik eng"
+    ],
+    [
+      "Shtern tajribasi",
+      "1920-yilda nemis fizigi Otto Shtern umumiy o'qda aylanuvchi ikki"
+    ],
+    [
+      "Kumush atomlari",
+      "Radiuslari r va R bo'lgan koaksial silindrlar"
+    ],
+    [
+      "Tasma shaklida yoyiladi",
+      "Silindr ω burchak tezlik bilan aylanganda kumush izi s masofaga"
+    ],
+    [
+      "sqrt(2RT/M)",
+      "Maksvell taqsimoti grafigida eng ko'p molekulalar ega bo'lgan eng"
+    ],
+    [
+      "v_e < v_o'rt < v_kv",
+      "Gaz molekulalari tezliklari orasida v_e < v_o'rt < v_kv munosabat"
+    ],
+    [
+      "Maksimum o'ngga siljiydi",
+      "Gaz temperaturasi ko'tarilganda Maksvell taqsimoti egri chizig'ining"
+    ],
+    [
+      "Vakuumda aylanuvchi silindrlar",
+      "Otto Shtern tajribasida silindrlar ichidan havo so'rib olingani uchun"
+    ],
+    [
+      "R = k · N_A",
+      "Universal gaz doimiysi Avogadro va Bolsman doimiylari ko'paytmasiga"
+    ],
+    [
+      "Tezliklar turlicha taqsimlangan",
+      "Tashqi silindrda kumush qatlamining ingichka chiziq emas"
+    ],
+    [
+      "Jeyms Klerk Maksvell",
+      "1859-yil: Gaz molekulalarining tezliklar bo'yicha statistik taqsimot q"
+    ],
+    [
+      "Otto Shtern",
+      "1920-yil: Aylanuvchi silindrlar yordamida gaz (kumush) molekulalarinin"
+    ],
+    [
+      "Universal gaz doimiysi R",
+      "8,31 J/(mol·K)"
+    ],
+    [
+      "Maksvell",
+      "Tezliklar bo'yicha taqsimot qonuni muallifi"
+    ],
+    [
+      "Shtern",
+      "1920-yil molekula tezligini o'lchagan"
+    ],
+    [
+      "Doimiy",
+      "Universal gaz doimiysi 8,31 J/(mol·K)"
+    ],
+    [
+      "Vodorod",
+      "Eng kichik molyar massali gaz"
+    ],
+    [
+      "Kumush",
+      "Shtern tajribasida ishlatilgan metall"
+    ],
+    [
+      "Silindr",
+      "Shtern qurilmasining aylanuvchi qismi"
+    ],
+    [
+      "Platina",
+      "Shtern tajribasidagi qizdiruvchi sim"
+    ],
+    [
+      "Taqsimot",
+      "Tezliklar bo'yicha molekulalar ulushi"
+    ],
+    [
+      "Vakuum",
+      "Shtern silindrlaridagi havosiz muhit"
+    ]
+  ]
+}

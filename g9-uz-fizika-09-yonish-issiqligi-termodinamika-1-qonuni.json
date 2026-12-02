@@ -1,0 +1,2340 @@
+{
+  "id": "g9-uz-fizika-09-yonish-issiqligi-termodinamika-1-qonuni",
+  "subjectId": "g9-uz-fizika",
+  "grade": "9",
+  "lang": "uz",
+  "subjectName": "Fizika",
+  "topicTitle": "21–22-§. Yoqilg'i energiyasi va termodinamikaning I qonuni",
+  "title": "21–22-§. Yoqilg'i energiyasi va termodinamikaning I qonuni",
+  "source": "Fizika 9-sinf (2019), II bob, 21–22-§, 65–71-betlar",
+  "questions": [
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Yoqilg'ining solishtirma yonish issiqligi (q)» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Solishtirma yonish issiqligining birligi J/(kg·K)",
+        "1 kg moddani eritish uchun zarur bo'lgan issiqlik miqdori",
+        "1 kg massali yoqilg'i to'liq yonganda ajraladigan issiqlik miqdori; formulasi q = Q / m, SI birligi J/kg",
+        "Yoqilg'i yonganda yutiladigan elektr energiyasi"
+      ],
+      "answer": 2,
+      "explain": "Yoqilg'ining solishtirma yonish issiqligi q 1 kg yoqilg'i to'liq yonganda ajraladigan issiqlik miqdoridir.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «1 kg massali yoqilg'i to'liq yonganda ajraladigan issiqlik miqdori; formulasi q = Q / m, SI birligi J/kg»?",
+      "options": [
+        "p = F / S",
+        "λ = Q / m",
+        "c = Q / (mΔt)",
+        "q = Q / m"
+      ],
+      "answer": 3,
+      "explain": "Yoqilg'ining solishtirma yonish issiqligi q 1 kg yoqilg'i to'liq yonganda ajraladigan issiqlik miqdoridir.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Yoqilg'ining solishtirma yonish issiqligi q 1 kg yoqilg'i to'liq yonganda ajraladigan issiqlik miqdoridir.",
+      "answer": true,
+      "explain": "Yoqilg'ining solishtirma yonish issiqligi q 1 kg yoqilg'i to'liq yonganda ajraladigan issiqlik miqdoridir.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Solishtirma yonish issiqligi birligi joul taqsim kelvinga teng.",
+      "answer": false,
+      "explain": "Noto'g'ri: solishtirma yonish issiqligining SI birligi J/kg ga teng.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: 1 kg massali yoqilg'i to'liq yonganda ajraladigan issiqlik miqdori; formulasi q = Q / m, SI birligi J/kg — bu ____.",
+      "answer": "q = Q / m",
+      "explain": "Yoqilg'ining solishtirma yonish issiqligi q 1 kg yoqilg'i to'liq yonganda ajraladigan issiqlik miqdoridir.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Yoqilg'i yonganda ajraladigan issiqlik formulasi» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "m massali yoqilg'i to'liq yonganda ajraladigan issiqlik miqdori Q = q · m formula bilan aniqlanadi",
+        "Q = q / m formula bilan hisoblanadi",
+        "Ajraladigan issiqlik yoqilg'i massasiga bog'liq emas",
+        "Q = q · m · Δt formula bilan hisoblanadi"
+      ],
+      "answer": 0,
+      "explain": "m massali yoqilg'i to'liq yonganda ajraladigan issiqlik miqdori Q = q · m ga teng.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «m massali yoqilg'i to'liq yonganda ajraladigan issiqlik miqdori Q = q · m formula bilan aniqlanadi»?",
+      "options": [
+        "Q = p · ΔV",
+        "Q = q · m",
+        "Q = m · c",
+        "Q = q / m"
+      ],
+      "answer": 1,
+      "explain": "m massali yoqilg'i to'liq yonganda ajraladigan issiqlik miqdori Q = q · m ga teng.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "m massali yoqilg'i to'liq yonganda ajraladigan issiqlik miqdori Q = q · m ga teng.",
+      "answer": true,
+      "explain": "m massali yoqilg'i to'liq yonganda ajraladigan issiqlik miqdori Q = q · m ga teng.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Yoqilg'i to'liq yonganda ajraladigan issiqlik miqdori Q = q / m ga teng.",
+      "answer": false,
+      "explain": "Noto'g'ri: yoqilg'i massasi ortishi bilan issiqlik miqdori ham ortadi, ya'ni Q = q · m.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: m massali yoqilg'i to'liq yonganda ajraladigan issiqlik miqdori Q = q · m formula bilan aniqlanadi — bu ____.",
+      "answer": "Q = q · m",
+      "explain": "m massali yoqilg'i to'liq yonganda ajraladigan issiqlik miqdori Q = q · m ga teng.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Termodinamikaning I qonuni ta'rifi» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Birinchi tur abadiy dvigatel qurish mumkinligini isbotlaydi",
+        "Sistemaning bir holatdan ikkinchi holatga o'tishidagi ichki energiyasi o'zgarishi tashqi kuchlar bajargan ish va sistemaga berilgan issiqlik miqdori yig'indisiga teng: Q = ΔU + A",
+        "Sistemaga berilgan barcha issiqlik faqat uning massasini oshiradi",
+        "Q = ΔU - A ko'rinishida yoziladi"
+      ],
+      "answer": 1,
+      "explain": "Termodinamikaning birinchi qonuniga ko'ra sistemaga berilgan issiqlik ichki energiya o'zgarishi va ish bajarishga sarflanadi: Q = ΔU + A.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Sistemaning bir holatdan ikkinchi holatga o'tishidagi ichki energiyasi o'zgarishi tashqi kuchlar bajargan ish va sistemaga berilgan issiqlik miqdori yig'indisiga teng: Q = ΔU + A»?",
+      "options": [
+        "Q = ΔU + A",
+        "Q = pV",
+        "Q = A - ΔU",
+        "Q = ΔU / A"
+      ],
+      "answer": 0,
+      "explain": "Termodinamikaning birinchi qonuniga ko'ra sistemaga berilgan issiqlik ichki energiya o'zgarishi va ish bajarishga sarflanadi: Q = ΔU + A.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Termodinamikaning birinchi qonuniga ko'ra sistemaga berilgan issiqlik ichki energiya o'zgarishi va ish bajarishga sarflanadi: Q = ΔU + A.",
+      "answer": true,
+      "explain": "Termodinamikaning birinchi qonuniga ko'ra sistemaga berilgan issiqlik ichki energiya o'zgarishi va ish bajarishga sarflanadi: Q = ΔU + A.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Termodinamikaning I qonuniga ko'ra issiqlik olmasdan cheksiz ish bajaruvchi abadiy dvigatel qurish mumkin.",
+      "answer": false,
+      "explain": "Noto'g'ri: energiya saqlanish qonuniga binoan hech qanday energiya manbaisiz ishlaydigan I tur abadiy dvigatel qurish mumkin emas.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Sistemaning bir holatdan ikkinchi holatga o'tishidagi ichki energiyasi o'zgarishi tashqi kuchlar bajargan ish va sistemaga berilgan issiqlik miqdori yig'indisiga teng: Q = ΔU + A — bu ____.",
+      "answer": "Q = ΔU + A",
+      "explain": "Termodinamikaning birinchi qonuniga ko'ra sistemaga berilgan issiqlik ichki energiya o'zgarishi va ish bajarishga sarflanadi: Q = ΔU + A.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Birinchi tur abadiy dvigatel (perpetuum mobile)» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Faqat quyosh energiyasida ishlaydigan paraboloid qurilma",
+        "Yoqilg'i sarflamasdan cheksiz elektr toki ishlab chiqaruvchi haqiqiy dvigatel",
+        "Tashqaridan energiya olmasdan yoki o'z ichki energiyasini kamaytirmasdan cheksiz uzoq vaqt ish bajaradigan xayoliy qurilma; yaratish mumkin emas",
+        "Zamonaviy avtomobil injektorli dvigatelining rasmiy nomi"
+      ],
+      "answer": 2,
+      "explain": "Termodinamikaning birinchi qonuni birinchi tur abadiy dvigatel yaratish mumkin emasligini ta'kidlaydi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Tashqaridan energiya olmasdan yoki o'z ichki energiyasini kamaytirmasdan cheksiz uzoq vaqt ish bajaradigan xayoliy qurilma; yaratish mumkin emas»?",
+      "options": [
+        "Avtomobillarda ishlatiladi",
+        "1893-yilda ixtiro qilingan",
+        "Faqat dizelda ishlaydi",
+        "Qurish mumkin emas"
+      ],
+      "answer": 3,
+      "explain": "Termodinamikaning birinchi qonuni birinchi tur abadiy dvigatel yaratish mumkin emasligini ta'kidlaydi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "Termodinamikaning birinchi qonuni birinchi tur abadiy dvigatel yaratish mumkin emasligini ta'kidlaydi.",
+      "answer": true,
+      "explain": "Termodinamikaning birinchi qonuni birinchi tur abadiy dvigatel yaratish mumkin emasligini ta'kidlaydi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Sadi Karno birinchi tur abadiy dvigatelning amaliy namunasini qurib ko'rsatgan.",
+      "answer": false,
+      "explain": "Noto'g'ri: energiyaning saqlanish qonuni tufayli birinchi tur abadiy dvigatel qurish imkonsiz.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Tashqaridan energiya olmasdan yoki o'z ichki energiyasini kamaytirmasdan cheksiz uzoq vaqt ish bajaradigan xayoliy qurilma; yaratish mumkin emas — bu ____.",
+      "answer": "Qurish mumkin emas",
+      "explain": "Termodinamikaning birinchi qonuni birinchi tur abadiy dvigatel yaratish mumkin emasligini ta'kidlaydi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Izotermik jarayonda termodinamikaning I qonuni» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Izotermik jarayonda Q = 0 bo'ladi",
+        "Izotermik jarayonda A = 0 va Q = ΔU bo'ladi",
+        "T = const bo'lgani uchun ΔU = 0 va Q = A: sistemaga berilgan barcha issiqlik tashqi kuchlarga qarshi ish bajarishga sarflanadi",
+        "Izotermik jarayonda Q = ΔU + pV^2 bo'ladi"
+      ],
+      "answer": 2,
+      "explain": "Izotermik jarayonda ideal gaz ichki energiyasi o'zgarmas (ΔU = 0) bo'lib, berilgan issiqlik to'liq ishga aylanadi: Q = A.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «T = const bo'lgani uchun ΔU = 0 va Q = A: sistemaga berilgan barcha issiqlik tashqi kuchlarga qarshi ish bajarishga sarflanadi»?",
+      "options": [
+        "Q = A",
+        "Q = ΔU",
+        "ΔU = -A",
+        "Q = 0"
+      ],
+      "answer": 0,
+      "explain": "Izotermik jarayonda ideal gaz ichki energiyasi o'zgarmas (ΔU = 0) bo'lib, berilgan issiqlik to'liq ishga aylanadi: Q = A.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "Izotermik jarayonda ideal gaz ichki energiyasi o'zgarmas (ΔU = 0) bo'lib, berilgan issiqlik to'liq ishga aylanadi: Q = A.",
+      "answer": true,
+      "explain": "Izotermik jarayonda ideal gaz ichki energiyasi o'zgarmas (ΔU = 0) bo'lib, berilgan issiqlik to'liq ishga aylanadi: Q = A.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Izotermik jarayonda gazga berilgan barcha issiqlik faqat ichki energiyani oshirishga ketadi.",
+      "answer": false,
+      "explain": "Noto'g'ri: izotermik jarayonda temperatura o'zgarmagani uchun ΔU = 0, issiqlik to'liq ish A ga ketadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: T = const bo'lgani uchun ΔU = 0 va Q = A: sistemaga berilgan barcha issiqlik tashqi kuchlarga qarshi ish bajarishga sarflanadi — bu ____.",
+      "answer": "Q = A",
+      "explain": "Izotermik jarayonda ideal gaz ichki energiyasi o'zgarmas (ΔU = 0) bo'lib, berilgan issiqlik to'liq ishga aylanadi: Q = A.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Izoxorik jarayonda termodinamikaning I qonuni» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Izoxorik jarayonda Q = 0 bo'ladi",
+        "Izoxorik jarayonda ΔU = 0 va Q = A bo'ladi",
+        "Izoxorik qizdirishda gaz katta mexanik ish bajaradi",
+        "V = const bo'lgani uchun A = 0 va Q = ΔU: berilgan barcha issiqlik gazning ichki energiyasini o'zgartirishga sarflanadi"
+      ],
+      "answer": 3,
+      "explain": "Izoxorik jarayonda hajm o'zgarmas (A = 0) bo'lib, berilgan issiqlik to'liq ichki energiya o'zgarishiga teng: Q = ΔU.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «V = const bo'lgani uchun A = 0 va Q = ΔU: berilgan barcha issiqlik gazning ichki energiyasini o'zgartirishga sarflanadi»?",
+      "options": [
+        "Q = 0",
+        "Q = ΔU",
+        "A = -ΔU",
+        "Q = A"
+      ],
+      "answer": 1,
+      "explain": "Izoxorik jarayonda hajm o'zgarmas (A = 0) bo'lib, berilgan issiqlik to'liq ichki energiya o'zgarishiga teng: Q = ΔU.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "Izoxorik jarayonda hajm o'zgarmas (A = 0) bo'lib, berilgan issiqlik to'liq ichki energiya o'zgarishiga teng: Q = ΔU.",
+      "answer": true,
+      "explain": "Izoxorik jarayonda hajm o'zgarmas (A = 0) bo'lib, berilgan issiqlik to'liq ichki energiya o'zgarishiga teng: Q = ΔU.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Izoxorik jarayonda sistemaning ichki energiyasi o'zgarmas qoladi.",
+      "answer": false,
+      "explain": "Noto'g'ri: izoxorik jarayonda A = 0 bo'lgani uchun Q = ΔU — issiqlik ichki energiyani o'zgartiradi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: V = const bo'lgani uchun A = 0 va Q = ΔU: berilgan barcha issiqlik gazning ichki energiyasini o'zgartirishga sarflanadi — bu ____.",
+      "answer": "Q = ΔU",
+      "explain": "Izoxorik jarayonda hajm o'zgarmas (A = 0) bo'lib, berilgan issiqlik to'liq ichki energiya o'zgarishiga teng: Q = ΔU.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Izobarik jarayonda termodinamikaning I qonuni» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Bir atomli gazning izobarik issiqligi Q = (3/2)νRΔT ga teng",
+        "Izobarik jarayonda berilgan issiqlikning hammasi ishga ketadi (ΔU = 0)",
+        "Izobarik kengayishda A = 0,6 Q va ΔU = 0,4 Q bo'ladi",
+        "p = const da berilgan issiqlik ham ichki energiyani oshirishga, ham ish bajarishga sarflanadi: bir atomli gazda Q = (5/2)νRΔT, A = 0,4 Q, ΔU = 0,6 Q"
+      ],
+      "answer": 3,
+      "explain": "Bir atomli ideal gaz izobarik kengayganda berilgan issiqlikning 0,4 qismi ishga, 0,6 qismi ichki energiyani oshirishga ketadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «p = const da berilgan issiqlik ham ichki energiyani oshirishga, ham ish bajarishga sarflanadi: bir atomli gazda Q = (5/2)νRΔT, A = 0,4 Q, ΔU = 0,6 Q»?",
+      "options": [
+        "Q = (5/2)νRΔT",
+        "Q = 0",
+        "Q = (3/2)νRΔT",
+        "Q = νRΔT"
+      ],
+      "answer": 0,
+      "explain": "Bir atomli ideal gaz izobarik kengayganda berilgan issiqlikning 0,4 qismi ishga, 0,6 qismi ichki energiyani oshirishga ketadi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Bir atomli ideal gaz izobarik kengayganda berilgan issiqlikning 0,4 qismi ishga, 0,6 qismi ichki energiyani oshirishga ketadi.",
+      "answer": true,
+      "explain": "Bir atomli ideal gaz izobarik kengayganda berilgan issiqlikning 0,4 qismi ishga, 0,6 qismi ichki energiyani oshirishga ketadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Bir atomli ideal gazning izobarik kengayishida bajarilgan ish ΔU dan katta bo'ladi.",
+      "answer": false,
+      "explain": "Noto'g'ri: A = νRΔT (0,4 Q) bo'lsa, ΔU = 1,5 νRΔT (0,6 Q) ga teng bo'ladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: p = const da berilgan issiqlik ham ichki energiyani oshirishga, ham ish bajarishga sarflanadi: bir atomli gazda Q = (5/2)νRΔT, A = 0,4 Q, ΔU = 0,6 Q — bu ____.",
+      "answer": "Q = (5/2)νRΔT",
+      "explain": "Bir atomli ideal gaz izobarik kengayganda berilgan issiqlikning 0,4 qismi ishga, 0,6 qismi ichki energiyani oshirishga ketadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Yoqilg'i turlari va energiyasi» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Yoqilg'i yonganda yadroviy bo'linish issiqligi chiqadi",
+        "Yoqilg'i yonganda kimyoviy bog'lanish energiyasi issiqlik (ichki) energiyaga aylanadi; qattiq (ko'mir, o'tin), suyuq (benzin, kerosin) va gazsimon (tabiiy gaz) yoqilg'ilar bor",
+        "Tabiiy gazning yonish issiqligi o'tinnikidan kichik",
+        "Barcha yoqilg'ilarning solishtirma yonish issiqligi bir xil"
+      ],
+      "answer": 1,
+      "explain": "Yoqilg'i yonganda uglerod va kislorod birikishidan kimyoviy energiya issiqlik energiyasiga aylanadi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Yoqilg'i yonganda kimyoviy bog'lanish energiyasi issiqlik (ichki) energiyaga aylanadi; qattiq (ko'mir, o'tin), suyuq (benzin, kerosin) va gazsimon (tabiiy gaz) yoqilg'ilar bor»?",
+      "options": [
+        "Yadro -> mexanik",
+        "Q = m·c·t",
+        "Kimyoviy -> ichki energiya",
+        "Optik -> elektr"
+      ],
+      "answer": 2,
+      "explain": "Yoqilg'i yonganda uglerod va kislorod birikishidan kimyoviy energiya issiqlik energiyasiga aylanadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Yoqilg'i yonganda uglerod va kislorod birikishidan kimyoviy energiya issiqlik energiyasiga aylanadi.",
+      "answer": true,
+      "explain": "Yoqilg'i yonganda uglerod va kislorod birikishidan kimyoviy energiya issiqlik energiyasiga aylanadi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Quruq o'tin (10 MJ/kg) bir xil massadagi tabiiy gazdan (44 MJ/kg) ko'proq issiqlik beradi.",
+      "answer": false,
+      "explain": "Noto'g'ri: 1 kg tabiiy gaz 44 MJ, 1 kg quruq o'tin esa atigi 10 MJ issiqlik ajratadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Yoqilg'i yonganda kimyoviy bog'lanish energiyasi issiqlik (ichki) energiyaga aylanadi; qattiq (ko'mir, o'tin), suyuq (benzin, kerosin) va gazsimon (tabiiy gaz) yoqilg'ilar bor — bu ____.",
+      "answer": "Kimyoviy -> ichki energiya",
+      "explain": "Yoqilg'i yonganda uglerod va kislorod birikishidan kimyoviy energiya issiqlik energiyasiga aylanadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Termodinamikaning I qonunida A_tashqi bilan ifoda» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Agar gaz ustida tashqi kuchlar A' = -A ish bajarsa, ichki energiya o'zgarishi ΔU = Q + A' ga teng bo'ladi",
+        "ΔU = Q - A' formula doimo tashqi kuchlar ishi uchun yoziladi",
+        "Tashqi kuchlar gazni siqqanda A' manfiy bo'ladi",
+        "ΔU faqat A' ga bog'liq, Q ga bog'liq emas"
+      ],
+      "answer": 0,
+      "explain": "Sistemaning ichki energiyasi o'zgarishi unga berilgan issiqlik va tashqi kuchlar bajargan ish yig'indisiga teng: ΔU = Q + A'.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Agar gaz ustida tashqi kuchlar A' = -A ish bajarsa, ichki energiya o'zgarishi ΔU = Q + A' ga teng bo'ladi»?",
+      "options": [
+        "ΔU = 0 har doim",
+        "ΔU = A_tashqi - Q",
+        "ΔU = Q + A_tashqi",
+        "Q = ΔU - A"
+      ],
+      "answer": 2,
+      "explain": "Sistemaning ichki energiyasi o'zgarishi unga berilgan issiqlik va tashqi kuchlar bajargan ish yig'indisiga teng: ΔU = Q + A'.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Sistemaning ichki energiyasi o'zgarishi unga berilgan issiqlik va tashqi kuchlar bajargan ish yig'indisiga teng: ΔU = Q + A'.",
+      "answer": true,
+      "explain": "Sistemaning ichki energiyasi o'zgarishi unga berilgan issiqlik va tashqi kuchlar bajargan ish yig'indisiga teng: ΔU = Q + A'.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Gaz tashqi kuchlar ta'sirida siqilganda uning ichki energiyasi ΔU = Q - A' formula bilan kamayadi.",
+      "answer": false,
+      "explain": "Noto'g'ri: tashqi kuchlar siqganda A' > 0 bo'lib, ΔU = Q + A' ortadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Agar gaz ustida tashqi kuchlar A' = -A ish bajarsa, ichki energiya o'zgarishi ΔU = Q + A' ga teng bo'ladi — bu ____.",
+      "answer": "ΔU = Q + A_tashqi",
+      "explain": "Sistemaning ichki energiyasi o'zgarishi unga berilgan issiqlik va tashqi kuchlar bajargan ish yig'indisiga teng: ΔU = Q + A'.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Bir atomli gazning izobarik kengayish nisbati» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Gaz bajargan ish ichki energiya ortishidan katta",
+        "Bir atomli gaz izobarik kengayganda ΔU : A : Q = 1 : 1 : 2",
+        "Berilgan issiqlikning 80 % i ishga aylanadi",
+        "Bir atomli ideal gaz izobarik kengayganda ΔU = (3/2)pΔV, A = pΔV, demak Q = (5/2)pΔV va ΔU : A : Q = 3 : 2 : 5 nisbatda bo'ladi"
+      ],
+      "answer": 3,
+      "explain": "Bir atomli ideal gazning izobarik kengayishida ΔU : A : Q nisbat 3 : 2 : 5 ga (ya'ni 60 % : 40 % : 100 %) teng.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Bir atomli ideal gaz izobarik kengayganda ΔU = (3/2)pΔV, A = pΔV, demak Q = (5/2)pΔV va ΔU : A : Q = 3 : 2 : 5 nisbatda bo'ladi»?",
+      "options": [
+        "5 : 3 : 2",
+        "3 : 2 : 5 nisbat",
+        "2 : 3 : 5",
+        "1 : 1 : 2"
+      ],
+      "answer": 1,
+      "explain": "Bir atomli ideal gazning izobarik kengayishida ΔU : A : Q nisbat 3 : 2 : 5 ga (ya'ni 60 % : 40 % : 100 %) teng.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Bir atomli ideal gazning izobarik kengayishida ΔU : A : Q nisbat 3 : 2 : 5 ga (ya'ni 60 % : 40 % : 100 %) teng.",
+      "answer": true,
+      "explain": "Bir atomli ideal gazning izobarik kengayishida ΔU : A : Q nisbat 3 : 2 : 5 ga (ya'ni 60 % : 40 % : 100 %) teng.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Bir atomli gaz izobarik kengayganda berilgan issiqlikning 60 % i mexanik ishga aylanadi.",
+      "answer": false,
+      "explain": "Noto'g'ri: 40 % i (A = 0,4 Q) mexanik ishga, 60 % i (ΔU = 0,6 Q) ichki energiyani oshirishga ketadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Bir atomli ideal gaz izobarik kengayganda ΔU = (3/2)pΔV, A = pΔV, demak Q = (5/2)pΔV va ΔU : A : Q = 3 : 2 : 5 nisbatda bo'ladi — bu ____.",
+      "answer": "3 : 2 : 5 nisbat",
+      "explain": "Bir atomli ideal gazning izobarik kengayishida ΔU : A : Q nisbat 3 : 2 : 5 ga (ya'ni 60 % : 40 % : 100 %) teng.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Issiqlik dvigateliga energiya uzatish» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Pechni qizdirishda yonish issiqligining 100 % i doimo suvga o'tadi",
+        "Yoqilg'i nam bo'lsa yonish issiqligi ortadi",
+        "Q = qm formula faqat FIK 100 % bo'lgandagina ishlatiladi",
+        "Yoqilg'i to'liq yonmasligi va havo bilan noto'liq aralashishi amalda ajraladigan issiqlikni nazariy Q = qm dan kamaytirishi mumkin; FIK η = Q_foy / (qm)"
+      ],
+      "answer": 3,
+      "explain": "Foydali ishga yoki isitishga sarflanadigan foydali issiqlik miqdori Q_foy = η · q · m formula bilan topiladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Yoqilg'i to'liq yonmasligi va havo bilan noto'liq aralashishi amalda ajraladigan issiqlikni nazariy Q = qm dan kamaytirishi mumkin; FIK η = Q_foy / (qm)»?",
+      "options": [
+        "Q_foy = η · q · m",
+        "Q_foy = q · m / η",
+        "Q_foy = 100% qm",
+        "Q_foy = q / m"
+      ],
+      "answer": 0,
+      "explain": "Foydali ishga yoki isitishga sarflanadigan foydali issiqlik miqdori Q_foy = η · q · m formula bilan topiladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "Foydali ishga yoki isitishga sarflanadigan foydali issiqlik miqdori Q_foy = η · q · m formula bilan topiladi.",
+      "answer": true,
+      "explain": "Foydali ishga yoki isitishga sarflanadigan foydali issiqlik miqdori Q_foy = η · q · m formula bilan topiladi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "O'tin nam bo'lsa uning solishtirma yonish issiqligi quruq o'tinnikidan ikki barobar katta bo'ladi.",
+      "answer": false,
+      "explain": "Noto'g'ri: namlikni bug'lantirishga qo'shimcha energiya ketgani uchun quruq o'tin ko'proq foydali issiqlik beradi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Yoqilg'i to'liq yonmasligi va havo bilan noto'liq aralashishi amalda ajraladigan issiqlikni nazariy Q = qm dan kamaytirishi mumkin; FIK η = Q_foy / (qm) — bu ____.",
+      "answer": "Q_foy = η · q · m",
+      "explain": "Foydali ishga yoki isitishga sarflanadigan foydali issiqlik miqdori Q_foy = η · q · m formula bilan topiladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «O'zgaruvchan jarayonda Q = 0 bo'lmagan holatlar» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Ishchi jism siqilganda A > 0 bo'ladi",
+        "Agar sistemaga issiqlik berilmasa ham tashqariga issiqlik chiqarsa Q < 0 bo'ladi; gaz tashqi kuchga qarshi ish bajarsa A > 0",
+        "Sistemadan issiqlik olinganda Q > 0 yoziladi",
+        "Q har doim faqat musbat bo'lishi mumkin"
+      ],
+      "answer": 1,
+      "explain": "Termodinamikaning I qonunida sistemaga issiqlik berilsa Q > 0, sistemadan issiqlik olib ketilsa Q < 0 hisoblanadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Agar sistemaga issiqlik berilmasa ham tashqariga issiqlik chiqarsa Q < 0 bo'ladi; gaz tashqi kuchga qarshi ish bajarsa A > 0»?",
+      "options": [
+        "ΔU doimo nol",
+        "A > 0 siqilish",
+        "Q < 0 issiqlik chiqishi",
+        "Q < 0 issiqlik yutilishi"
+      ],
+      "answer": 2,
+      "explain": "Termodinamikaning I qonunida sistemaga issiqlik berilsa Q > 0, sistemadan issiqlik olib ketilsa Q < 0 hisoblanadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "Termodinamikaning I qonunida sistemaga issiqlik berilsa Q > 0, sistemadan issiqlik olib ketilsa Q < 0 hisoblanadi.",
+      "answer": true,
+      "explain": "Termodinamikaning I qonunida sistemaga issiqlik berilsa Q > 0, sistemadan issiqlik olib ketilsa Q < 0 hisoblanadi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Gaz atrof-muhitga issiqlik uzatganida Q musbat (+) ishora bilan olinadi.",
+      "answer": false,
+      "explain": "Noto'g'ri: sistema issiqlik yo'qotganda Q < 0 (manfiy) bo'ladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Agar sistemaga issiqlik berilmasa ham tashqariga issiqlik chiqarsa Q < 0 bo'ladi; gaz tashqi kuchga qarshi ish bajarsa A > 0 — bu ____.",
+      "answer": "Q < 0 issiqlik chiqishi",
+      "explain": "Termodinamikaning I qonunida sistemaga issiqlik berilsa Q > 0, sistemadan issiqlik olib ketilsa Q < 0 hisoblanadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «22-§ namuna: 20 g geliyning izoxorik qizishi» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Temperatura atigi 4 K ga ortadi",
+        "O'zgarmas hajmda berilgan 2500 J issiqlikning yarmi tashqi ishga sarflanadi",
+        "O'zgarmas hajmli 20 g geliy (M = 4 g/mol, ν = 5 mol) 2500 J issiqlik olganda barcha issiqlik ichki energiyaga o'tadi va ΔT = 40 K ga ortadi",
+        "20 g geliy modda miqdori 20 mol ga teng"
+      ],
+      "answer": 2,
+      "explain": "22-§ namuna masalasida 20 g geliy (5 mol) izoxorik 2500 J issiqlik olganda temperaturasi 40 K ga ko'tariladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «O'zgarmas hajmli 20 g geliy (M = 4 g/mol, ν = 5 mol) 2500 J issiqlik olganda barcha issiqlik ichki energiyaga o'tadi va ΔT = 40 K ga ortadi»?",
+      "options": [
+        "A = 2500 J",
+        "ν = 20 mol",
+        "ΔT = 4 K",
+        "ν = 5 mol, ΔT = 40 K"
+      ],
+      "answer": 3,
+      "explain": "22-§ namuna masalasida 20 g geliy (5 mol) izoxorik 2500 J issiqlik olganda temperaturasi 40 K ga ko'tariladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "22-§ namuna masalasida 20 g geliy (5 mol) izoxorik 2500 J issiqlik olganda temperaturasi 40 K ga ko'tariladi.",
+      "answer": true,
+      "explain": "22-§ namuna masalasida 20 g geliy (5 mol) izoxorik 2500 J issiqlik olganda temperaturasi 40 K ga ko'tariladi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "20 g geliy izoxorik qizdirilganda tashqi kuchlarga qarshi 1000 J ish bajaradi.",
+      "answer": false,
+      "explain": "Noto'g'ri: hajm o'zgarmas (izoxorik) jarayonda ish A = 0 ga teng.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: O'zgarmas hajmli 20 g geliy (M = 4 g/mol, ν = 5 mol) 2500 J issiqlik olganda barcha issiqlik ichki energiyaga o'tadi va ΔT = 40 K ga ortadi — bu ____.",
+      "answer": "ν = 5 mol, ΔT = 40 K",
+      "explain": "22-§ namuna masalasida 20 g geliy (5 mol) izoxorik 2500 J issiqlik olganda temperaturasi 40 K ga ko'tariladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Yoqilg'ining solishtirma yonish issiqligi (q)» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Solishtirma yonish issiqligi birligi joul taqsim kelvinga teng.",
+        "Termodinamikaning birinchi qonuniga ko'ra sistemaga berilgan issiqlik ichki energiya o'zgarishi va ish bajarishga sarflanadi: Q = ΔU + A.",
+        "m massali yoqilg'i to'liq yonganda ajraladigan issiqlik miqdori Q = q · m ga teng.",
+        "Termodinamikaning birinchi qonuni birinchi tur abadiy dvigatel yaratish mumkin emasligini ta'kidlaydi."
+      ],
+      "answer": 0,
+      "explain": "Noto'g'ri: solishtirma yonish issiqligining SI birligi J/kg ga teng.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Yoqilg'ining solishtirma yonish issiqligi (q)» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Solishtirma yonish issiqligi birligi joul taqsim kelvinga teng.",
+        "Yoqilg'ining solishtirma yonish issiqligi q 1 kg yoqilg'i to'liq yonganda ajraladigan issiqlik miqdoridir.",
+        "Yoqilg'i to'liq yonganda ajraladigan issiqlik miqdori Q = q / m ga teng.",
+        "Termodinamikaning I qonuniga ko'ra issiqlik olmasdan cheksiz ish bajaruvchi abadiy dvigatel qurish mumkin."
+      ],
+      "answer": 1,
+      "explain": "Yoqilg'ining solishtirma yonish issiqligi q 1 kg yoqilg'i to'liq yonganda ajraladigan issiqlik miqdoridir.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Yoqilg'i yonganda ajraladigan issiqlik formulasi» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Izotermik jarayonda ideal gaz ichki energiyasi o'zgarmas (ΔU = 0) bo'lib, berilgan issiqlik to'liq ishga aylanadi: Q = A.",
+        "Yoqilg'i to'liq yonganda ajraladigan issiqlik miqdori Q = q / m ga teng.",
+        "Termodinamikaning birinchi qonuni birinchi tur abadiy dvigatel yaratish mumkin emasligini ta'kidlaydi.",
+        "Termodinamikaning birinchi qonuniga ko'ra sistemaga berilgan issiqlik ichki energiya o'zgarishi va ish bajarishga sarflanadi: Q = ΔU + A."
+      ],
+      "answer": 1,
+      "explain": "Noto'g'ri: yoqilg'i massasi ortishi bilan issiqlik miqdori ham ortadi, ya'ni Q = q · m.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Yoqilg'i yonganda ajraladigan issiqlik formulasi» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Sadi Karno birinchi tur abadiy dvigatelning amaliy namunasini qurib ko'rsatgan.",
+        "Yoqilg'i to'liq yonganda ajraladigan issiqlik miqdori Q = q / m ga teng.",
+        "Termodinamikaning I qonuniga ko'ra issiqlik olmasdan cheksiz ish bajaruvchi abadiy dvigatel qurish mumkin.",
+        "m massali yoqilg'i to'liq yonganda ajraladigan issiqlik miqdori Q = q · m ga teng."
+      ],
+      "answer": 3,
+      "explain": "m massali yoqilg'i to'liq yonganda ajraladigan issiqlik miqdori Q = q · m ga teng.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Darslik jumlasini to'ldiring: m massali yoqilg'i to'liq yonganda ajraladigan issiqlik miqdori ____ ga teng.",
+      "answer": "Q = q · m",
+      "explain": "m massali yoqilg'i to'liq yonganda ajraladigan issiqlik miqdori Q = q · m ga teng.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Termodinamikaning I qonuni ta'rifi» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Termodinamikaning I qonuniga ko'ra issiqlik olmasdan cheksiz ish bajaruvchi abadiy dvigatel qurish mumkin.",
+        "Izoxorik jarayonda hajm o'zgarmas (A = 0) bo'lib, berilgan issiqlik to'liq ichki energiya o'zgarishiga teng: Q = ΔU.",
+        "Termodinamikaning birinchi qonuni birinchi tur abadiy dvigatel yaratish mumkin emasligini ta'kidlaydi.",
+        "Izotermik jarayonda ideal gaz ichki energiyasi o'zgarmas (ΔU = 0) bo'lib, berilgan issiqlik to'liq ishga aylanadi: Q = A."
+      ],
+      "answer": 0,
+      "explain": "Noto'g'ri: energiya saqlanish qonuniga binoan hech qanday energiya manbaisiz ishlaydigan I tur abadiy dvigatel qurish mumkin emas.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Termodinamikaning I qonuni ta'rifi» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Sadi Karno birinchi tur abadiy dvigatelning amaliy namunasini qurib ko'rsatgan.",
+        "Izotermik jarayonda gazga berilgan barcha issiqlik faqat ichki energiyani oshirishga ketadi.",
+        "Termodinamikaning birinchi qonuniga ko'ra sistemaga berilgan issiqlik ichki energiya o'zgarishi va ish bajarishga sarflanadi: Q = ΔU + A.",
+        "Termodinamikaning I qonuniga ko'ra issiqlik olmasdan cheksiz ish bajaruvchi abadiy dvigatel qurish mumkin."
+      ],
+      "answer": 2,
+      "explain": "Termodinamikaning birinchi qonuniga ko'ra sistemaga berilgan issiqlik ichki energiya o'zgarishi va ish bajarishga sarflanadi: Q = ΔU + A.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Darslik jumlasini to'ldiring: Termodinamikaning birinchi qonuniga ko'ra sistemaga berilgan issiqlik ichki energiya o'zgarishi va ish bajarishga sarflanadi: ____.",
+      "answer": "Q = ΔU + A",
+      "explain": "Termodinamikaning birinchi qonuniga ko'ra sistemaga berilgan issiqlik ichki energiya o'zgarishi va ish bajarishga sarflanadi: Q = ΔU + A.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Birinchi tur abadiy dvigatel (perpetuum mobile)» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Izoxorik jarayonda hajm o'zgarmas (A = 0) bo'lib, berilgan issiqlik to'liq ichki energiya o'zgarishiga teng: Q = ΔU.",
+        "Bir atomli ideal gaz izobarik kengayganda berilgan issiqlikning 0,4 qismi ishga, 0,6 qismi ichki energiyani oshirishga ketadi.",
+        "Sadi Karno birinchi tur abadiy dvigatelning amaliy namunasini qurib ko'rsatgan.",
+        "Izotermik jarayonda ideal gaz ichki energiyasi o'zgarmas (ΔU = 0) bo'lib, berilgan issiqlik to'liq ishga aylanadi: Q = A."
+      ],
+      "answer": 2,
+      "explain": "Noto'g'ri: energiyaning saqlanish qonuni tufayli birinchi tur abadiy dvigatel qurish imkonsiz.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Birinchi tur abadiy dvigatel (perpetuum mobile)» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Izoxorik jarayonda sistemaning ichki energiyasi o'zgarmas qoladi.",
+        "Termodinamikaning birinchi qonuni birinchi tur abadiy dvigatel yaratish mumkin emasligini ta'kidlaydi.",
+        "Sadi Karno birinchi tur abadiy dvigatelning amaliy namunasini qurib ko'rsatgan.",
+        "Izotermik jarayonda gazga berilgan barcha issiqlik faqat ichki energiyani oshirishga ketadi."
+      ],
+      "answer": 1,
+      "explain": "Termodinamikaning birinchi qonuni birinchi tur abadiy dvigatel yaratish mumkin emasligini ta'kidlaydi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Izotermik jarayonda termodinamikaning I qonuni» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Izotermik jarayonda gazga berilgan barcha issiqlik faqat ichki energiyani oshirishga ketadi.",
+        "Bir atomli ideal gaz izobarik kengayganda berilgan issiqlikning 0,4 qismi ishga, 0,6 qismi ichki energiyani oshirishga ketadi.",
+        "Yoqilg'i yonganda uglerod va kislorod birikishidan kimyoviy energiya issiqlik energiyasiga aylanadi.",
+        "Izoxorik jarayonda hajm o'zgarmas (A = 0) bo'lib, berilgan issiqlik to'liq ichki energiya o'zgarishiga teng: Q = ΔU."
+      ],
+      "answer": 0,
+      "explain": "Noto'g'ri: izotermik jarayonda temperatura o'zgarmagani uchun ΔU = 0, issiqlik to'liq ish A ga ketadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Izotermik jarayonda termodinamikaning I qonuni» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Izoxorik jarayonda sistemaning ichki energiyasi o'zgarmas qoladi.",
+        "Izotermik jarayonda gazga berilgan barcha issiqlik faqat ichki energiyani oshirishga ketadi.",
+        "Bir atomli ideal gazning izobarik kengayishida bajarilgan ish ΔU dan katta bo'ladi.",
+        "Izotermik jarayonda ideal gaz ichki energiyasi o'zgarmas (ΔU = 0) bo'lib, berilgan issiqlik to'liq ishga aylanadi: Q = A."
+      ],
+      "answer": 3,
+      "explain": "Izotermik jarayonda ideal gaz ichki energiyasi o'zgarmas (ΔU = 0) bo'lib, berilgan issiqlik to'liq ishga aylanadi: Q = A.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Darslik jumlasini to'ldiring: Izotermik jarayonda ideal gaz ichki energiyasi o'zgarmas (ΔU = 0) bo'lib, berilgan issiqlik to'liq ishga aylanadi: ____.",
+      "answer": "Q = A",
+      "explain": "Izotermik jarayonda ideal gaz ichki energiyasi o'zgarmas (ΔU = 0) bo'lib, berilgan issiqlik to'liq ishga aylanadi: Q = A.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Izoxorik jarayonda termodinamikaning I qonuni» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Bir atomli ideal gaz izobarik kengayganda berilgan issiqlikning 0,4 qismi ishga, 0,6 qismi ichki energiyani oshirishga ketadi.",
+        "Yoqilg'i yonganda uglerod va kislorod birikishidan kimyoviy energiya issiqlik energiyasiga aylanadi.",
+        "Sistemaning ichki energiyasi o'zgarishi unga berilgan issiqlik va tashqi kuchlar bajargan ish yig'indisiga teng: ΔU = Q + A'.",
+        "Izoxorik jarayonda sistemaning ichki energiyasi o'zgarmas qoladi."
+      ],
+      "answer": 3,
+      "explain": "Noto'g'ri: izoxorik jarayonda A = 0 bo'lgani uchun Q = ΔU — issiqlik ichki energiyani o'zgartiradi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Izoxorik jarayonda termodinamikaning I qonuni» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Izoxorik jarayonda hajm o'zgarmas (A = 0) bo'lib, berilgan issiqlik to'liq ichki energiya o'zgarishiga teng: Q = ΔU.",
+        "Izoxorik jarayonda sistemaning ichki energiyasi o'zgarmas qoladi.",
+        "Quruq o'tin (10 MJ/kg) bir xil massadagi tabiiy gazdan (44 MJ/kg) ko'proq issiqlik beradi.",
+        "Bir atomli ideal gazning izobarik kengayishida bajarilgan ish ΔU dan katta bo'ladi."
+      ],
+      "answer": 0,
+      "explain": "Izoxorik jarayonda hajm o'zgarmas (A = 0) bo'lib, berilgan issiqlik to'liq ichki energiya o'zgarishiga teng: Q = ΔU.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Darslik jumlasini to'ldiring: Izoxorik jarayonda hajm o'zgarmas (A = 0) bo'lib, berilgan issiqlik to'liq ichki energiya o'zgarishiga teng: ____.",
+      "answer": "Q = ΔU",
+      "explain": "Izoxorik jarayonda hajm o'zgarmas (A = 0) bo'lib, berilgan issiqlik to'liq ichki energiya o'zgarishiga teng: Q = ΔU.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Izobarik jarayonda termodinamikaning I qonuni» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Yoqilg'i yonganda uglerod va kislorod birikishidan kimyoviy energiya issiqlik energiyasiga aylanadi.",
+        "Sistemaning ichki energiyasi o'zgarishi unga berilgan issiqlik va tashqi kuchlar bajargan ish yig'indisiga teng: ΔU = Q + A'.",
+        "Bir atomli ideal gazning izobarik kengayishida bajarilgan ish ΔU dan katta bo'ladi.",
+        "Bir atomli ideal gazning izobarik kengayishida ΔU : A : Q nisbat 3 : 2 : 5 ga (ya'ni 60 % : 40 % : 100 %) teng."
+      ],
+      "answer": 2,
+      "explain": "Noto'g'ri: A = νRΔT (0,4 Q) bo'lsa, ΔU = 1,5 νRΔT (0,6 Q) ga teng bo'ladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Izobarik jarayonda termodinamikaning I qonuni» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Bir atomli ideal gazning izobarik kengayishida bajarilgan ish ΔU dan katta bo'ladi.",
+        "Bir atomli ideal gaz izobarik kengayganda berilgan issiqlikning 0,4 qismi ishga, 0,6 qismi ichki energiyani oshirishga ketadi.",
+        "Quruq o'tin (10 MJ/kg) bir xil massadagi tabiiy gazdan (44 MJ/kg) ko'proq issiqlik beradi.",
+        "Gaz tashqi kuchlar ta'sirida siqilganda uning ichki energiyasi ΔU = Q - A' formula bilan kamayadi."
+      ],
+      "answer": 1,
+      "explain": "Bir atomli ideal gaz izobarik kengayganda berilgan issiqlikning 0,4 qismi ishga, 0,6 qismi ichki energiyani oshirishga ketadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Yoqilg'i turlari va energiyasi» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Quruq o'tin (10 MJ/kg) bir xil massadagi tabiiy gazdan (44 MJ/kg) ko'proq issiqlik beradi.",
+        "Bir atomli ideal gazning izobarik kengayishida ΔU : A : Q nisbat 3 : 2 : 5 ga (ya'ni 60 % : 40 % : 100 %) teng.",
+        "Foydali ishga yoki isitishga sarflanadigan foydali issiqlik miqdori Q_foy = η · q · m formula bilan topiladi.",
+        "Sistemaning ichki energiyasi o'zgarishi unga berilgan issiqlik va tashqi kuchlar bajargan ish yig'indisiga teng: ΔU = Q + A'."
+      ],
+      "answer": 0,
+      "explain": "Noto'g'ri: 1 kg tabiiy gaz 44 MJ, 1 kg quruq o'tin esa atigi 10 MJ issiqlik ajratadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Yoqilg'i turlari va energiyasi» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Quruq o'tin (10 MJ/kg) bir xil massadagi tabiiy gazdan (44 MJ/kg) ko'proq issiqlik beradi.",
+        "Bir atomli gaz izobarik kengayganda berilgan issiqlikning 60 % i mexanik ishga aylanadi.",
+        "Gaz tashqi kuchlar ta'sirida siqilganda uning ichki energiyasi ΔU = Q - A' formula bilan kamayadi.",
+        "Yoqilg'i yonganda uglerod va kislorod birikishidan kimyoviy energiya issiqlik energiyasiga aylanadi."
+      ],
+      "answer": 3,
+      "explain": "Yoqilg'i yonganda uglerod va kislorod birikishidan kimyoviy energiya issiqlik energiyasiga aylanadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Termodinamikaning I qonunida A_tashqi bilan ifoda» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Bir atomli ideal gazning izobarik kengayishida ΔU : A : Q nisbat 3 : 2 : 5 ga (ya'ni 60 % : 40 % : 100 %) teng.",
+        "Gaz tashqi kuchlar ta'sirida siqilganda uning ichki energiyasi ΔU = Q - A' formula bilan kamayadi.",
+        "Foydali ishga yoki isitishga sarflanadigan foydali issiqlik miqdori Q_foy = η · q · m formula bilan topiladi.",
+        "Termodinamikaning I qonunida sistemaga issiqlik berilsa Q > 0, sistemadan issiqlik olib ketilsa Q < 0 hisoblanadi."
+      ],
+      "answer": 1,
+      "explain": "Noto'g'ri: tashqi kuchlar siqganda A' > 0 bo'lib, ΔU = Q + A' ortadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Termodinamikaning I qonunida A_tashqi bilan ifoda» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "O'tin nam bo'lsa uning solishtirma yonish issiqligi quruq o'tinnikidan ikki barobar katta bo'ladi.",
+        "Gaz tashqi kuchlar ta'sirida siqilganda uning ichki energiyasi ΔU = Q - A' formula bilan kamayadi.",
+        "Sistemaning ichki energiyasi o'zgarishi unga berilgan issiqlik va tashqi kuchlar bajargan ish yig'indisiga teng: ΔU = Q + A'.",
+        "Bir atomli gaz izobarik kengayganda berilgan issiqlikning 60 % i mexanik ishga aylanadi."
+      ],
+      "answer": 2,
+      "explain": "Sistemaning ichki energiyasi o'zgarishi unga berilgan issiqlik va tashqi kuchlar bajargan ish yig'indisiga teng: ΔU = Q + A'.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Bir atomli gazning izobarik kengayish nisbati» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Termodinamikaning I qonunida sistemaga issiqlik berilsa Q > 0, sistemadan issiqlik olib ketilsa Q < 0 hisoblanadi.",
+        "Foydali ishga yoki isitishga sarflanadigan foydali issiqlik miqdori Q_foy = η · q · m formula bilan topiladi.",
+        "Bir atomli gaz izobarik kengayganda berilgan issiqlikning 60 % i mexanik ishga aylanadi.",
+        "22-§ namuna masalasida 20 g geliy (5 mol) izoxorik 2500 J issiqlik olganda temperaturasi 40 K ga ko'tariladi."
+      ],
+      "answer": 2,
+      "explain": "Noto'g'ri: 40 % i (A = 0,4 Q) mexanik ishga, 60 % i (ΔU = 0,6 Q) ichki energiyani oshirishga ketadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Bir atomli gazning izobarik kengayish nisbati» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Bir atomli ideal gazning izobarik kengayishida ΔU : A : Q nisbat 3 : 2 : 5 ga (ya'ni 60 % : 40 % : 100 %) teng.",
+        "O'tin nam bo'lsa uning solishtirma yonish issiqligi quruq o'tinnikidan ikki barobar katta bo'ladi.",
+        "Gaz atrof-muhitga issiqlik uzatganida Q musbat (+) ishora bilan olinadi.",
+        "Bir atomli gaz izobarik kengayganda berilgan issiqlikning 60 % i mexanik ishga aylanadi."
+      ],
+      "answer": 0,
+      "explain": "Bir atomli ideal gazning izobarik kengayishida ΔU : A : Q nisbat 3 : 2 : 5 ga (ya'ni 60 % : 40 % : 100 %) teng.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Issiqlik dvigateliga energiya uzatish» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Termodinamikaning I qonunida sistemaga issiqlik berilsa Q > 0, sistemadan issiqlik olib ketilsa Q < 0 hisoblanadi.",
+        "O'tin nam bo'lsa uning solishtirma yonish issiqligi quruq o'tinnikidan ikki barobar katta bo'ladi.",
+        "Yoqilg'ining solishtirma yonish issiqligi q 1 kg yoqilg'i to'liq yonganda ajraladigan issiqlik miqdoridir.",
+        "22-§ namuna masalasida 20 g geliy (5 mol) izoxorik 2500 J issiqlik olganda temperaturasi 40 K ga ko'tariladi."
+      ],
+      "answer": 1,
+      "explain": "Noto'g'ri: namlikni bug'lantirishga qo'shimcha energiya ketgani uchun quruq o'tin ko'proq foydali issiqlik beradi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Issiqlik dvigateliga energiya uzatish» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Gaz atrof-muhitga issiqlik uzatganida Q musbat (+) ishora bilan olinadi.",
+        "20 g geliy izoxorik qizdirilganda tashqi kuchlarga qarshi 1000 J ish bajaradi.",
+        "O'tin nam bo'lsa uning solishtirma yonish issiqligi quruq o'tinnikidan ikki barobar katta bo'ladi.",
+        "Foydali ishga yoki isitishga sarflanadigan foydali issiqlik miqdori Q_foy = η · q · m formula bilan topiladi."
+      ],
+      "answer": 3,
+      "explain": "Foydali ishga yoki isitishga sarflanadigan foydali issiqlik miqdori Q_foy = η · q · m formula bilan topiladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Darslik jumlasini to'ldiring: Foydali ishga yoki isitishga sarflanadigan foydali issiqlik miqdori ____ formula bilan topiladi.",
+      "answer": "Q_foy = η · q · m",
+      "explain": "Foydali ishga yoki isitishga sarflanadigan foydali issiqlik miqdori Q_foy = η · q · m formula bilan topiladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«O'zgaruvchan jarayonda Q = 0 bo'lmagan holatlar» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "m massali yoqilg'i to'liq yonganda ajraladigan issiqlik miqdori Q = q · m ga teng.",
+        "22-§ namuna masalasida 20 g geliy (5 mol) izoxorik 2500 J issiqlik olganda temperaturasi 40 K ga ko'tariladi.",
+        "Yoqilg'ining solishtirma yonish issiqligi q 1 kg yoqilg'i to'liq yonganda ajraladigan issiqlik miqdoridir.",
+        "Gaz atrof-muhitga issiqlik uzatganida Q musbat (+) ishora bilan olinadi."
+      ],
+      "answer": 3,
+      "explain": "Noto'g'ri: sistema issiqlik yo'qotganda Q < 0 (manfiy) bo'ladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«O'zgaruvchan jarayonda Q = 0 bo'lmagan holatlar» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "20 g geliy izoxorik qizdirilganda tashqi kuchlarga qarshi 1000 J ish bajaradi.",
+        "Gaz atrof-muhitga issiqlik uzatganida Q musbat (+) ishora bilan olinadi.",
+        "Termodinamikaning I qonunida sistemaga issiqlik berilsa Q > 0, sistemadan issiqlik olib ketilsa Q < 0 hisoblanadi.",
+        "Solishtirma yonish issiqligi birligi joul taqsim kelvinga teng."
+      ],
+      "answer": 2,
+      "explain": "Termodinamikaning I qonunida sistemaga issiqlik berilsa Q > 0, sistemadan issiqlik olib ketilsa Q < 0 hisoblanadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«22-§ namuna: 20 g geliyning izoxorik qizishi» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "20 g geliy izoxorik qizdirilganda tashqi kuchlarga qarshi 1000 J ish bajaradi.",
+        "m massali yoqilg'i to'liq yonganda ajraladigan issiqlik miqdori Q = q · m ga teng.",
+        "Termodinamikaning birinchi qonuniga ko'ra sistemaga berilgan issiqlik ichki energiya o'zgarishi va ish bajarishga sarflanadi: Q = ΔU + A.",
+        "Yoqilg'ining solishtirma yonish issiqligi q 1 kg yoqilg'i to'liq yonganda ajraladigan issiqlik miqdoridir."
+      ],
+      "answer": 0,
+      "explain": "Noto'g'ri: hajm o'zgarmas (izoxorik) jarayonda ish A = 0 ga teng.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«22-§ namuna: 20 g geliyning izoxorik qizishi» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Solishtirma yonish issiqligi birligi joul taqsim kelvinga teng.",
+        "22-§ namuna masalasida 20 g geliy (5 mol) izoxorik 2500 J issiqlik olganda temperaturasi 40 K ga ko'tariladi.",
+        "Yoqilg'i to'liq yonganda ajraladigan issiqlik miqdori Q = q / m ga teng.",
+        "20 g geliy izoxorik qizdirilganda tashqi kuchlarga qarshi 1000 J ish bajaradi."
+      ],
+      "answer": 1,
+      "explain": "22-§ namuna masalasida 20 g geliy (5 mol) izoxorik 2500 J issiqlik olganda temperaturasi 40 K ga ko'tariladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Fizika tarixida «Issiqlik jarayonlari uchun energiyaning saqlanish qonuni (termodinamikaning birinchi qonuni)ni kashf etish» kimning nomi bilan bog'liq?",
+      "options": [
+        "R. Mayer, G. Gelmgols va J. Joul",
+        "E. Torrichelli",
+        "R. Klauzius",
+        "S. Karno"
+      ],
+      "answer": 0,
+      "explain": "R. Mayer, G. Gelmgols va J. Joul (XIX asr o'rtalari) — Issiqlik jarayonlari uchun energiyaning saqlanish qonuni (termodinamikaning birinchi qonuni)ni kashf etish.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "R. Mayer, G. Gelmgols va J. Joul (XIX asr o'rtalari) qaysi ilmiy natijasi bilan tanilgan?",
+      "options": [
+        "Suyuqliklarning kapillyar ko'tarilishini ochish",
+        "Dizel dvigatelini yaratish",
+        "Issiqlik jarayonlari uchun energiyaning saqlanish qonuni (termodinamikaning birinchi qonuni)ni kashf etish",
+        "Yorug'lik tezligini aylanuvchi ko'zgular bilan o'lchash"
+      ],
+      "answer": 2,
+      "explain": "R. Mayer, G. Gelmgols va J. Joul (XIX asr o'rtalari) issiqlik jarayonlari uchun energiyaning saqlanish qonuni (termodinamikaning birinchi qonuni)ni kashf etish bilan mashhur.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "«Issiqlik jarayonlari uchun energiyaning saqlanish qonuni (termodinamikaning birinchi qonuni)ni kashf etish» kashfiyoti yoki tajribasi muallifi — ____.",
+      "answer": "R. Mayer, G. Gelmgols va J. Joul",
+      "explain": "R. Mayer, G. Gelmgols va J. Joul (XIX asr o'rtalari) — Issiqlik jarayonlari uchun energiyaning saqlanish qonuni (termodinamikaning birinchi qonuni)ni kashf etish.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "R. Mayer, G. Gelmgols va J. Joul (XIX asr o'rtalari) issiqlik jarayonlari uchun energiyaning saqlanish qonuni (termodinamikaning birinchi qonuni)ni kashf etishni amalga oshirgan.",
+      "answer": true,
+      "explain": "R. Mayer, G. Gelmgols va J. Joul (XIX asr o'rtalari) — Issiqlik jarayonlari uchun energiyaning saqlanish qonuni (termodinamikaning birinchi qonuni)ni kashf etish.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslikka ko'ra, S. Karno «Issiqlik jarayonlari uchun energiyaning saqlanish qonuni (termodinamikaning birinchi qonuni)ni kashf etish» muallifi hisoblanadi.",
+      "answer": false,
+      "explain": "Noto'g'ri: bu natija R. Mayer, G. Gelmgols va J. Joul (XIX asr o'rtalari) nomi bilan bog'liq.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Darslik ma'lumotiga ko'ra, Benzin va tabiiy gazning q qiymatlarining solishtirma yonish issiqligi nechaga teng?",
+      "options": [
+        "Benzin 10 MJ/kg, Tabiiy gaz 46 MJ/kg",
+        "Benzin 42 MJ/kg, Tabiiy gaz 29 MJ/kg",
+        "Benzin 29 MJ/kg, Tabiiy gaz 10 MJ/kg",
+        "Benzin 46 MJ/kg, Tabiiy gaz 44 MJ/kg"
+      ],
+      "answer": 3,
+      "explain": "66-bet jadvaliga ko'ra benzinning solishtirma yonish issiqligi 46 MJ/kg, tabiiy gazniki esa 44 MJ/kg.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Benzin va tabiiy gazning q qiymatlari uchun solishtirma yonish issiqligi — ____.",
+      "answer": [
+        "Benzin 46 MJ/kg, Tabiiy gaz 44 MJ/kg",
+        "46 MJ/kg, 44 MJ/kg"
+      ],
+      "explain": "66-bet jadvaliga ko'ra benzinning solishtirma yonish issiqligi 46 MJ/kg, tabiiy gazniki esa 44 MJ/kg.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "66-bet jadvaliga ko'ra benzinning solishtirma yonish issiqligi 46 MJ/kg, tabiiy gazniki esa 44 MJ/kg.",
+      "answer": true,
+      "explain": "66-bet jadvaliga ko'ra benzinning solishtirma yonish issiqligi 46 MJ/kg, tabiiy gazniki esa 44 MJ/kg.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "66-bet jadvaliga ko'ra benzinning solishtirma yonish issiqligi 10 MJ/kg ga teng.",
+      "answer": false,
+      "explain": "Noto'g'ri: 10 MJ/kg quruq o'tinniki, benzinning yonish issiqligi 46 MJ/kg.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Benzin va tabiiy gazning q qiymatlari» ko'rsatkichiga oid NOTO'G'RI sonli ma'lumotni aniqlang:",
+      "options": [
+        "Termodinamikaning birinchi qonuniga ko'ra sistemaga berilgan issiqlik ichki energiya o'zgarishi va ish bajarishga sarflanadi: Q = ΔU + A.",
+        "66-bet jadvaliga ko'ra benzinning solishtirma yonish issiqligi 10 MJ/kg ga teng.",
+        "Yoqilg'ining solishtirma yonish issiqligi q 1 kg yoqilg'i to'liq yonganda ajraladigan issiqlik miqdoridir.",
+        "m massali yoqilg'i to'liq yonganda ajraladigan issiqlik miqdori Q = q · m ga teng."
+      ],
+      "answer": 1,
+      "explain": "Noto'g'ri: 10 MJ/kg quruq o'tinniki, benzinning yonish issiqligi 46 MJ/kg.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslik ma'lumotiga ko'ra, Kerosin, toshko'mir, spirt va quruq o'tin (q)ning solishtirma yonish issiqligi nechaga teng?",
+      "options": [
+        "Kerosin 42, Toshko'mir 29, Spirt 29, Quruq o'tin 10 MJ/kg",
+        "Kerosin 15, Toshko'mir 10, Spirt 20, O'tin 42 MJ/kg",
+        "Kerosin 46, Toshko'mir 10, Spirt 44, O'tin 29 MJ/kg",
+        "Kerosin 29, Toshko'mir 42, Spirt 46, O'tin 20 MJ/kg"
+      ],
+      "answer": 0,
+      "explain": "66-bet jadvalida kerosin — 42, toshko'mir va spirt — 29, quruq o'tin — 10 MJ/kg deb berilgan.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Kerosin, toshko'mir, spirt va quruq o'tin (q) uchun solishtirma yonish issiqligi — ____.",
+      "answer": [
+        "Kerosin 42, Toshko'mir 29, Spirt 29, Quruq o'tin 10 MJ/kg",
+        "42, 29, 29, 10 MJ/kg"
+      ],
+      "explain": "66-bet jadvalida kerosin — 42, toshko'mir va spirt — 29, quruq o'tin — 10 MJ/kg deb berilgan.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "66-bet jadvalida kerosin — 42, toshko'mir va spirt — 29, quruq o'tin — 10 MJ/kg deb berilgan.",
+      "answer": true,
+      "explain": "66-bet jadvalida kerosin — 42, toshko'mir va spirt — 29, quruq o'tin — 10 MJ/kg deb berilgan.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Quruq o'tinning solishtirma yonish issiqligi toshko'mirnikidan katta.",
+      "answer": false,
+      "explain": "Noto'g'ri: quruq o'tin 10 MJ/kg, toshko'mir esa 29 MJ/kg issiqlik beradi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Kerosin, toshko'mir, spirt va quruq o'tin (q)» ko'rsatkichiga oid NOTO'G'RI sonli ma'lumotni aniqlang:",
+      "options": [
+        "Termodinamikaning birinchi qonuniga ko'ra sistemaga berilgan issiqlik ichki energiya o'zgarishi va ish bajarishga sarflanadi: Q = ΔU + A.",
+        "m massali yoqilg'i to'liq yonganda ajraladigan issiqlik miqdori Q = q · m ga teng.",
+        "Termodinamikaning birinchi qonuni birinchi tur abadiy dvigatel yaratish mumkin emasligini ta'kidlaydi.",
+        "Quruq o'tinning solishtirma yonish issiqligi toshko'mirnikidan katta."
+      ],
+      "answer": 3,
+      "explain": "Noto'g'ri: quruq o'tin 10 MJ/kg, toshko'mir esa 29 MJ/kg issiqlik beradi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslik ma'lumotiga ko'ra, 66-bet namuna: 20 kg toshko'mirning teng issiqlik beradigan quruq o'tin massasi nechaga teng?",
+      "options": [
+        "20 kg",
+        "29 kg",
+        "58 kg",
+        "40 kg"
+      ],
+      "answer": 2,
+      "explain": "20 kg toshko'mir yonganda beradigan issiqlikni olish uchun 58 kg quruq o'tin yoqish kerak.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "66-bet namuna: 20 kg toshko'mir uchun teng issiqlik beradigan quruq o'tin massasi — ____.",
+      "answer": [
+        "58 kg",
+        "58"
+      ],
+      "explain": "20 kg toshko'mir yonganda beradigan issiqlikni olish uchun 58 kg quruq o'tin yoqish kerak.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "20 kg toshko'mir yonganda beradigan issiqlikni olish uchun 58 kg quruq o'tin yoqish kerak.",
+      "answer": true,
+      "explain": "20 kg toshko'mir yonganda beradigan issiqlikni olish uchun 58 kg quruq o'tin yoqish kerak.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "20 kg toshko'mirga teng issiqlik olish uchun 29 kg quruq o'tin yetarli.",
+      "answer": false,
+      "explain": "Noto'g'ri: m_o = (29·20)/10 = 58 kg quruq o'tin kerak.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«66-bet namuna: 20 kg toshko'mir» ko'rsatkichiga oid NOTO'G'RI sonli ma'lumotni aniqlang:",
+      "options": [
+        "Termodinamikaning birinchi qonuniga ko'ra sistemaga berilgan issiqlik ichki energiya o'zgarishi va ish bajarishga sarflanadi: Q = ΔU + A.",
+        "20 kg toshko'mirga teng issiqlik olish uchun 29 kg quruq o'tin yetarli.",
+        "Izotermik jarayonda ideal gaz ichki energiyasi o'zgarmas (ΔU = 0) bo'lib, berilgan issiqlik to'liq ishga aylanadi: Q = A.",
+        "Termodinamikaning birinchi qonuni birinchi tur abadiy dvigatel yaratish mumkin emasligini ta'kidlaydi."
+      ],
+      "answer": 1,
+      "explain": "Noto'g'ri: m_o = (29·20)/10 = 58 kg quruq o'tin kerak.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslik ma'lumotiga ko'ra, 71-bet namuna: 20 g geliy (V = const, Q = 2500 J)ning temperatura o'zgarishi ΔT nechaga teng?",
+      "options": [
+        "40 K",
+        "100 K",
+        "80 K",
+        "20 K"
+      ],
+      "answer": 0,
+      "explain": "O'zgarmas hajmli 20 g geliyga 2500 J issiqlik berilganda temperaturasi 40 K ga ortadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "71-bet namuna: 20 g geliy (V = const, Q = 2500 J) uchun temperatura o'zgarishi ΔT — ____.",
+      "answer": [
+        "40 K",
+        "40"
+      ],
+      "explain": "O'zgarmas hajmli 20 g geliyga 2500 J issiqlik berilganda temperaturasi 40 K ga ortadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "O'zgarmas hajmli 20 g geliyga 2500 J issiqlik berilganda temperaturasi 40 K ga ortadi.",
+      "answer": true,
+      "explain": "O'zgarmas hajmli 20 g geliyga 2500 J issiqlik berilganda temperaturasi 40 K ga ortadi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "O'zgarmas hajmli 20 g geliyga 2500 J issiqlik berilganda temperaturasi 10 K ga ortadi.",
+      "answer": false,
+      "explain": "Noto'g'ri: ΔT = 2QM/(3mR) = 2·2500·0,004 / (3·0,02·8,31) ≈ 40 K.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«71-bet namuna: 20 g geliy (V = const, Q = 2500 J)» ko'rsatkichiga oid NOTO'G'RI sonli ma'lumotni aniqlang:",
+      "options": [
+        "Termodinamikaning birinchi qonuni birinchi tur abadiy dvigatel yaratish mumkin emasligini ta'kidlaydi.",
+        "Izotermik jarayonda ideal gaz ichki energiyasi o'zgarmas (ΔU = 0) bo'lib, berilgan issiqlik to'liq ishga aylanadi: Q = A.",
+        "O'zgarmas hajmli 20 g geliyga 2500 J issiqlik berilganda temperaturasi 10 K ga ortadi.",
+        "Izoxorik jarayonda hajm o'zgarmas (A = 0) bo'lib, berilgan issiqlik to'liq ichki energiya o'zgarishiga teng: Q = ΔU."
+      ],
+      "answer": 2,
+      "explain": "Noto'g'ri: ΔT = 2QM/(3mR) = 2·2500·0,004 / (3·0,02·8,31) ≈ 40 K.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Izotermik jarayon va Izoxorik jarayon o'rtasidagi umumiy belgi qaysi?",
+      "options": [
+        "Har ikkisida ham bosim o'zgarmaydi",
+        "Har ikkisida ham termodinamikaning I qonuni Q = ΔU + A bajariladi",
+        "Har ikkisida ham Q = 0 bo'ladi",
+        "Har ikkisida ham A = 0 bo'ladi"
+      ],
+      "answer": 1,
+      "explain": "Izotermik jarayon va Izoxorik jarayon uchun umumiy xususiyat: har ikkisida ham termodinamikaning I qonuni Q = ΔU + A bajariladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagilardan qaysi belgi Izoxorik jarayondan farqli ravishda aynan Izotermik jarayonga xos?",
+      "options": [
+        "Q = (5/2)νRΔT ga teng bo'ladi",
+        "Hech qanday issiqlik almashinuvi bo'lmaydi",
+        "Hajm o'zgarmas (A = 0), berilgan issiqlik to'liq ichki energiyaga ketadi (Q = ΔU)",
+        "Temperatura o'zgarmas (ΔU = 0), berilgan issiqlik to'liq ishga ketadi (Q = A)"
+      ],
+      "answer": 3,
+      "explain": "Izotermik jarayonga xos xususiyat: temperatura o'zgarmas (ΔU = 0), berilgan issiqlik to'liq ishga ketadi (Q = A).",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagilardan qaysi xususiyat Izotermik jarayondan farqli ravishda Izoxorik jarayonga xos?",
+      "options": [
+        "Hajm o'zgarmas (A = 0), berilgan issiqlik to'liq ichki energiyaga ketadi (Q = ΔU)",
+        "Q = (5/2)νRΔT ga teng bo'ladi",
+        "Temperatura o'zgarmas (ΔU = 0), berilgan issiqlik to'liq ishga ketadi (Q = A)",
+        "Hech qanday issiqlik almashinuvi bo'lmaydi"
+      ],
+      "answer": 0,
+      "explain": "Izoxorik jarayonga xos xususiyat: hajm o'zgarmas (A = 0), berilgan issiqlik to'liq ichki energiyaga ketadi (Q = ΔU).",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Izotermik jarayon» va «Izoxorik jarayon» juftligiga TEGISHLI BO'LMAGAN fikr qaysi?",
+      "options": [
+        "Izotermik jarayon: temperatura o'zgarmas (ΔU = 0), berilgan issiqlik to'liq ishga ketadi (Q = A)",
+        "Har ikkisida ham A = 0 bo'ladi",
+        "Har ikkisida ham termodinamikaning I qonuni Q = ΔU + A bajariladi",
+        "Izoxorik jarayon: hajm o'zgarmas (A = 0), berilgan issiqlik to'liq ichki energiyaga ketadi (Q = ΔU)"
+      ],
+      "answer": 1,
+      "explain": "Noto'g'ri fikr: «Har ikkisida ham A = 0 bo'ladi» ularning hech biriga mos emas.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "Izotermik jarayon uchun xos xususiyat: temperatura o'zgarmas (ΔU = 0), berilgan issiqlik to'liq ishga ketadi (Q = A).",
+      "answer": true,
+      "explain": "Izotermik jarayon — temperatura o'zgarmas (ΔU = 0), berilgan issiqlik to'liq ishga ketadi (Q = A).",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Izoxorik jarayon uchun xos xususiyat: hajm o'zgarmas (A = 0), berilgan issiqlik to'liq ichki energiyaga ketadi (Q = ΔU).",
+      "answer": true,
+      "explain": "Izoxorik jarayon — hajm o'zgarmas (A = 0), berilgan issiqlik to'liq ichki energiyaga ketadi (Q = ΔU).",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Izoxorik jarayon uchun xos belgi aynan «temperatura o'zgarmas (ΔU = 0), berilgan issiqlik to'liq ishga ketadi (Q = A)» hisoblanadi.",
+      "answer": false,
+      "explain": "Noto'g'ri: bu xususiyat Izotermik jarayonga xos, Izoxorik jarayonga esa «hajm o'zgarmas (A = 0), berilgan issiqlik to'liq ichki energiyaga ketadi (Q = ΔU)» xos.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "16-mashq (1). 8,4 MJ issiqlik olish uchun necha gramm kerosin yoqish kerak (q = 42 MJ/kg)?",
+      "options": [
+        "420 g",
+        "500 g",
+        "100 g",
+        "200 g"
+      ],
+      "answer": 3,
+      "explain": "m = Q/q = 8,4 / 42 = 0,2 kg = 200 g (16-mashq, 1-masala).",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "16-mashq (2). 50 kg quruq o'tin va toshko'mir birga yonganda ajraladigan issiqlikka teng issiqlik beruvchi tabiiy gaz massasi (darslik javobi) qancha?",
+      "options": [
+        "100 kg",
+        "44 kg",
+        "72,5 kg",
+        "25 kg"
+      ],
+      "answer": 2,
+      "explain": "Darslik 168-bet javobida 16-mashq 2-masala kaliti m = 72,5 kg berilgan.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "16-mashq (3). Avtomobil 100 km yo'lda 10 l benzin sarflasa (ρ = 700 kg/m^3, q = 46 MJ/kg), to'liq yonganda qancha issiqlik ajraladi?",
+      "options": [
+        "161 MJ",
+        "322 MJ",
+        "32,2 MJ",
+        "460 MJ"
+      ],
+      "answer": 1,
+      "explain": "m = 700·0,01 = 7 kg; Q = 46·7 = 322 MJ (16-mashq, 3-masala, 168-bet).",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "16-mashq (4). 1 kg benzin yongandagi issiqlikning 65 % i sarflansa, taxminan qancha issiqlik foydali ishlatiladi (≈ 46·0,65 MJ)?",
+      "options": [
+        "6·10^7 J",
+        "4,6·10^7 J",
+        "3·10^7 J (30 MJ)",
+        "1,5·10^7 J"
+      ],
+      "answer": 2,
+      "explain": "Q = 0,65 · 46·10^6 ≈ 3·10^7 J (16-mashq, 4-masala).",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "II bob test (19). Yoqilg'ining solishtirma yonish issiqligi qaysi birlikda o'lchanadi?",
+      "options": [
+        "J/K",
+        "N/m",
+        "J/(kg·K)",
+        "J/kg"
+      ],
+      "answer": 3,
+      "explain": "q = Q/m bo'lgani uchun SI birligi J/kg (II bob 19-test, D).",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "II bob test (20). Termodinamikaning I qonuni qaysi tenglama bilan ifodalanadi?",
+      "options": [
+        "Q = ΔU + A",
+        "Q = ΔU - A",
+        "Q = A - ΔU",
+        "Q = U·A"
+      ],
+      "answer": 0,
+      "explain": "Sistemaga berilgan issiqlik miqdori ichki energiya o'zgarishi va ish yig'indisiga teng: Q = ΔU + A (II bob 20-test, C).",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "II bob test (22). Gazga 450 J issiqlik berilib, ichki energiyasi 300 J ga ortgan bo'lsa, gaz bajargan ish qancha?",
+      "options": [
+        "300 J",
+        "750 J",
+        "150 J",
+        "450 J"
+      ],
+      "answer": 2,
+      "explain": "A = Q - ΔU = 450 - 300 = 150 J (II bob 22-test, D).",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "II bob test (23). Gazga 600 J issiqlik berilganda u 150 J ish bajarsa, ichki energiyasi qanchaga ortadi?",
+      "options": [
+        "450 J",
+        "150 J",
+        "600 J",
+        "750 J"
+      ],
+      "answer": 0,
+      "explain": "ΔU = Q - A = 600 - 150 = 450 J (II bob 23-test, B).",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "II bob test (24). Gazning ichki energiyasi 500 J ga ortishi va 250 J ish bajarishi uchun unga qancha issiqlik miqdori berish kerak?",
+      "options": [
+        "250 J",
+        "750 J",
+        "500 J",
+        "1000 J"
+      ],
+      "answer": 1,
+      "explain": "Q = ΔU + A = 500 + 250 = 750 J (II bob 24-test, C).",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "II bob test (27). Bir atomli ideal gaz izobarik kengayib 3 kJ ish bajargan bo'lsa, unga berilgan issiqlik miqdori qancha?",
+      "options": [
+        "3 kJ",
+        "1,5 kJ",
+        "4,5 kJ",
+        "7,5 kJ"
+      ],
+      "answer": 3,
+      "explain": "Q = 2,5 A = 2,5 · 3 = 7,5 kJ (II bob 27-test, A).",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "II bob test (28). 2 mol bir atomli gaz izobarik 160 K ga qizdirilganda unga qancha issiqlik miqdori berilgan?",
+      "options": [
+        "3989 J",
+        "2659 J",
+        "6648 J",
+        "1329 J"
+      ],
+      "answer": 2,
+      "explain": "Q = (5/2)νRΔT = 2,5 · 2 · 8,31 · 160 = 6648 J (II bob 28-test, A).",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "II bob test (29). 2 mol bir atomli gazni izoxorik 100 K ga qizdirish uchun qancha issiqlik miqdori kerak?",
+      "options": [
+        "1662 J",
+        "2493 J",
+        "4986 J",
+        "3324 J"
+      ],
+      "answer": 1,
+      "explain": "2 mol bir atomli gazni 100 K izoxorik qizdirishda Q = 1,5·2·8,31·100 = 2493 J (II bob 29-test, D).",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «Benzin» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "Yonish issiqligi 46 MJ/kg bo'lgan yoqilg'i",
+        "Yonish issiqligi 29 MJ/kg bo'lgan yoqilg'i",
+        "Yonganda issiqlik ajratadigan energiya manbai",
+        "Yonish issiqligi 42 MJ/kg bo'lgan yoqilg'i"
+      ],
+      "answer": 0,
+      "explain": "Benzin — yonish issiqligi 46 MJ/kg bo'lgan yoqilg'i.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«Yonish issiqligi 46 MJ/kg bo'lgan yoqilg'i» izohi qaysi fizik atama yoki kattalikka tegishli?",
+      "options": [
+        "Spirt",
+        "Kerosin",
+        "Yoqilgi",
+        "Benzin"
+      ],
+      "answer": 3,
+      "explain": "Benzin — yonish issiqligi 46 MJ/kg bo'lgan yoqilg'i.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Benzin» — yonish issiqligi 46 MJ/kg bo'lgan yoqilg'i.",
+      "answer": true,
+      "explain": "Benzin — yonish issiqligi 46 MJ/kg bo'lgan yoqilg'i.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «Kerosin» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "Yonish issiqligi 46 MJ/kg bo'lgan yoqilg'i",
+        "Yonganda issiqlik ajratadigan energiya manbai",
+        "Yonish issiqligi 42 MJ/kg bo'lgan yoqilg'i",
+        "Yonish issiqligi 29 MJ/kg bo'lgan yoqilg'i"
+      ],
+      "answer": 2,
+      "explain": "Kerosin — yonish issiqligi 42 MJ/kg bo'lgan yoqilg'i.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«Yonish issiqligi 42 MJ/kg bo'lgan yoqilg'i» izohi qaysi fizik atama yoki kattalikka tegishli?",
+      "options": [
+        "Yoqilgi",
+        "Spirt",
+        "Benzin",
+        "Kerosin"
+      ],
+      "answer": 3,
+      "explain": "Kerosin — yonish issiqligi 42 MJ/kg bo'lgan yoqilg'i.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Kerosin» — yonish issiqligi 42 MJ/kg bo'lgan yoqilg'i.",
+      "answer": true,
+      "explain": "Kerosin — yonish issiqligi 42 MJ/kg bo'lgan yoqilg'i.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «Spirt» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "Yonish issiqligi 29 MJ/kg bo'lgan yoqilg'i",
+        "Yonganda issiqlik ajratadigan energiya manbai",
+        "Yonish issiqligi 42 MJ/kg bo'lgan yoqilg'i",
+        "Yonish issiqligi 46 MJ/kg bo'lgan yoqilg'i"
+      ],
+      "answer": 0,
+      "explain": "Spirt — yonish issiqligi 29 MJ/kg bo'lgan yoqilg'i.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«Yonish issiqligi 29 MJ/kg bo'lgan yoqilg'i» izohi qaysi fizik atama yoki kattalikka tegishli?",
+      "options": [
+        "Benzin",
+        "Spirt",
+        "Kerosin",
+        "Yoqilgi"
+      ],
+      "answer": 1,
+      "explain": "Spirt — yonish issiqligi 29 MJ/kg bo'lgan yoqilg'i.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Spirt» — yonish issiqligi 29 MJ/kg bo'lgan yoqilg'i.",
+      "answer": true,
+      "explain": "Spirt — yonish issiqligi 29 MJ/kg bo'lgan yoqilg'i.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «Yoqilgi» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "Yonganda issiqlik ajratadigan energiya manbai",
+        "Yonish issiqligi 29 MJ/kg bo'lgan yoqilg'i",
+        "Yonish issiqligi 46 MJ/kg bo'lgan yoqilg'i",
+        "Yonish issiqligi 42 MJ/kg bo'lgan yoqilg'i"
+      ],
+      "answer": 0,
+      "explain": "Yoqilgi — yonganda issiqlik ajratadigan energiya manbai.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«Yonganda issiqlik ajratadigan energiya manbai» izohi qaysi fizik atama yoki kattalikka tegishli?",
+      "options": [
+        "Spirt",
+        "Yoqilgi",
+        "Benzin",
+        "Kerosin"
+      ],
+      "answer": 1,
+      "explain": "Yoqilgi — yonganda issiqlik ajratadigan energiya manbai.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Yoqilgi» — yonganda issiqlik ajratadigan energiya manbai.",
+      "answer": true,
+      "explain": "Yoqilgi — yonganda issiqlik ajratadigan energiya manbai.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «Abadiy» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "Yonish issiqligi 46 MJ/kg bo'lgan yoqilg'i",
+        "Yonish issiqligi 29 MJ/kg bo'lgan yoqilg'i",
+        "Yonish issiqligi 42 MJ/kg bo'lgan yoqilg'i",
+        "Energiyasiz ishlay olmaydigan xayoliy dvigatel"
+      ],
+      "answer": 3,
+      "explain": "Abadiy — energiyasiz ishlay olmaydigan xayoliy dvigatel.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«Energiyasiz ishlay olmaydigan xayoliy dvigatel» izohi qaysi fizik atama yoki kattalikka tegishli?",
+      "options": [
+        "Kerosin",
+        "Benzin",
+        "Abadiy",
+        "Spirt"
+      ],
+      "answer": 2,
+      "explain": "Abadiy — energiyasiz ishlay olmaydigan xayoliy dvigatel.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Abadiy» — energiyasiz ishlay olmaydigan xayoliy dvigatel.",
+      "answer": true,
+      "explain": "Abadiy — energiyasiz ishlay olmaydigan xayoliy dvigatel.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «Izoxorik» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "Yonish issiqligi 46 MJ/kg bo'lgan yoqilg'i",
+        "Yonish issiqligi 42 MJ/kg bo'lgan yoqilg'i",
+        "Hajm o'zgarmasdan issiqlik ΔU ga teng jarayon",
+        "Yonish issiqligi 29 MJ/kg bo'lgan yoqilg'i"
+      ],
+      "answer": 2,
+      "explain": "Izoxorik — hajm o'zgarmasdan issiqlik ΔU ga teng jarayon.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«Hajm o'zgarmasdan issiqlik ΔU ga teng jarayon» izohi qaysi fizik atama yoki kattalikka tegishli?",
+      "options": [
+        "Spirt",
+        "Izoxorik",
+        "Kerosin",
+        "Benzin"
+      ],
+      "answer": 1,
+      "explain": "Izoxorik — hajm o'zgarmasdan issiqlik ΔU ga teng jarayon.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Izoxorik» — hajm o'zgarmasdan issiqlik ΔU ga teng jarayon.",
+      "answer": true,
+      "explain": "Izoxorik — hajm o'zgarmasdan issiqlik ΔU ga teng jarayon.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «Izotermik» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "Berilgan issiqlik to'liq ishga ketadigan jarayon",
+        "Yonish issiqligi 42 MJ/kg bo'lgan yoqilg'i",
+        "Yonish issiqligi 29 MJ/kg bo'lgan yoqilg'i",
+        "Yonish issiqligi 46 MJ/kg bo'lgan yoqilg'i"
+      ],
+      "answer": 0,
+      "explain": "Izotermik — berilgan issiqlik to'liq ishga ketadigan jarayon.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«Berilgan issiqlik to'liq ishga ketadigan jarayon» izohi qaysi fizik atama yoki kattalikka tegishli?",
+      "options": [
+        "Spirt",
+        "Benzin",
+        "Kerosin",
+        "Izotermik"
+      ],
+      "answer": 3,
+      "explain": "Izotermik — berilgan issiqlik to'liq ishga ketadigan jarayon.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Izotermik» — berilgan issiqlik to'liq ishga ketadigan jarayon.",
+      "answer": true,
+      "explain": "Izotermik — berilgan issiqlik to'liq ishga ketadigan jarayon.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «Qonun» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "Yonish issiqligi 42 MJ/kg bo'lgan yoqilg'i",
+        "Energiyaning saqlanish va aylanish qoidasi",
+        "Yonish issiqligi 46 MJ/kg bo'lgan yoqilg'i",
+        "Yonish issiqligi 29 MJ/kg bo'lgan yoqilg'i"
+      ],
+      "answer": 1,
+      "explain": "Qonun — energiyaning saqlanish va aylanish qoidasi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«Energiyaning saqlanish va aylanish qoidasi» izohi qaysi fizik atama yoki kattalikka tegishli?",
+      "options": [
+        "Kerosin",
+        "Benzin",
+        "Spirt",
+        "Qonun"
+      ],
+      "answer": 3,
+      "explain": "Qonun — energiyaning saqlanish va aylanish qoidasi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Qonun» — energiyaning saqlanish va aylanish qoidasi.",
+      "answer": true,
+      "explain": "Qonun — energiyaning saqlanish va aylanish qoidasi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «Toshkomir» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "Yonish issiqligi 29 MJ/kg qattiq yoqilg'i",
+        "Yonish issiqligi 29 MJ/kg bo'lgan yoqilg'i",
+        "Yonish issiqligi 42 MJ/kg bo'lgan yoqilg'i",
+        "Yonish issiqligi 46 MJ/kg bo'lgan yoqilg'i"
+      ],
+      "answer": 0,
+      "explain": "Toshkomir — yonish issiqligi 29 MJ/kg qattiq yoqilg'i.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«Yonish issiqligi 29 MJ/kg qattiq yoqilg'i» izohi qaysi fizik atama yoki kattalikka tegishli?",
+      "options": [
+        "Spirt",
+        "Benzin",
+        "Toshkomir",
+        "Kerosin"
+      ],
+      "answer": 2,
+      "explain": "Toshkomir — yonish issiqligi 29 MJ/kg qattiq yoqilg'i.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Toshkomir» — yonish issiqligi 29 MJ/kg qattiq yoqilg'i.",
+      "answer": true,
+      "explain": "Toshkomir — yonish issiqligi 29 MJ/kg qattiq yoqilg'i.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «Otin» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "Yonish issiqligi 10 MJ/kg bo'lgan yoqilg'i",
+        "Yonish issiqligi 42 MJ/kg bo'lgan yoqilg'i",
+        "Yonish issiqligi 46 MJ/kg bo'lgan yoqilg'i",
+        "Yonish issiqligi 29 MJ/kg bo'lgan yoqilg'i"
+      ],
+      "answer": 0,
+      "explain": "Otin — yonish issiqligi 10 MJ/kg bo'lgan yoqilg'i.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«Yonish issiqligi 10 MJ/kg bo'lgan yoqilg'i» izohi qaysi fizik atama yoki kattalikka tegishli?",
+      "options": [
+        "Kerosin",
+        "Benzin",
+        "Otin",
+        "Spirt"
+      ],
+      "answer": 2,
+      "explain": "Otin — yonish issiqligi 10 MJ/kg bo'lgan yoqilg'i.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Otin» — yonish issiqligi 10 MJ/kg bo'lgan yoqilg'i.",
+      "answer": true,
+      "explain": "Otin — yonish issiqligi 10 MJ/kg bo'lgan yoqilg'i.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «Mayer» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "Yonish issiqligi 46 MJ/kg bo'lgan yoqilg'i",
+        "Yonish issiqligi 42 MJ/kg bo'lgan yoqilg'i",
+        "Yonish issiqligi 29 MJ/kg bo'lgan yoqilg'i",
+        "Energiya saqlanish qonuni asoschilaridan biri"
+      ],
+      "answer": 3,
+      "explain": "Mayer — energiya saqlanish qonuni asoschilaridan biri.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«Energiya saqlanish qonuni asoschilaridan biri» izohi qaysi fizik atama yoki kattalikka tegishli?",
+      "options": [
+        "Benzin",
+        "Mayer",
+        "Spirt",
+        "Kerosin"
+      ],
+      "answer": 1,
+      "explain": "Mayer — energiya saqlanish qonuni asoschilaridan biri.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Mayer» — energiya saqlanish qonuni asoschilaridan biri.",
+      "answer": true,
+      "explain": "Mayer — energiya saqlanish qonuni asoschilaridan biri.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Yoqilg'i yonganda ajraladigan issiqlik formulasi», «Termodinamikaning I qonuni ta'rifi» yoki «Birinchi tur abadiy dvigatel (perpetuum mobile)»ga emas, balki «Yoqilg'ining solishtirma yonish issiqligi (q)»ga tegishli?",
+      "options": [
+        "m massali yoqilg'i to'liq yonganda ajraladigan issiqlik miqdori Q = q · m formula bilan aniqlanadi",
+        "Tashqaridan energiya olmasdan yoki o'z ichki energiyasini kamaytirmasdan cheksiz uzoq vaqt ish bajaradigan xayoliy qurilma; yaratish mumkin emas",
+        "1 kg massali yoqilg'i to'liq yonganda ajraladigan issiqlik miqdori; formulasi q = Q / m, SI birligi J/kg",
+        "Sistemaning bir holatdan ikkinchi holatga o'tishidagi ichki energiyasi o'zgarishi tashqi kuchlar bajargan ish va sistemaga berilgan issiqlik miqdori yig'indisiga teng: Q = ΔU + A"
+      ],
+      "answer": 2,
+      "explain": "Yoqilg'ining solishtirma yonish issiqligi q 1 kg yoqilg'i to'liq yonganda ajraladigan issiqlik miqdoridir.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Yoqilg'i energiyasi va termodinamikaning I qonuni» mavzusida qaysi tushuncha «1 kg massali yoqilg'i to'liq yonganda ajraladigan issiqlik miqdori; formulasi q = Q / m, SI birligi J/kg» mazmunini ifodalaydi?",
+      "options": [
+        "Yoqilg'ining solishtirma yonish issiqligi (q)",
+        "Birinchi tur abadiy dvigatel (perpetuum mobile)",
+        "Termodinamikaning I qonuni ta'rifi",
+        "Yoqilg'i yonganda ajraladigan issiqlik formulasi"
+      ],
+      "answer": 0,
+      "explain": "Yoqilg'ining solishtirma yonish issiqligi q 1 kg yoqilg'i to'liq yonganda ajraladigan issiqlik miqdoridir.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Termodinamikaning I qonuni ta'rifi», «Birinchi tur abadiy dvigatel (perpetuum mobile)» yoki «Izotermik jarayonda termodinamikaning I qonuni»ga emas, balki «Yoqilg'i yonganda ajraladigan issiqlik formulasi»ga tegishli?",
+      "options": [
+        "Sistemaning bir holatdan ikkinchi holatga o'tishidagi ichki energiyasi o'zgarishi tashqi kuchlar bajargan ish va sistemaga berilgan issiqlik miqdori yig'indisiga teng: Q = ΔU + A",
+        "m massali yoqilg'i to'liq yonganda ajraladigan issiqlik miqdori Q = q · m formula bilan aniqlanadi",
+        "T = const bo'lgani uchun ΔU = 0 va Q = A: sistemaga berilgan barcha issiqlik tashqi kuchlarga qarshi ish bajarishga sarflanadi",
+        "Tashqaridan energiya olmasdan yoki o'z ichki energiyasini kamaytirmasdan cheksiz uzoq vaqt ish bajaradigan xayoliy qurilma; yaratish mumkin emas"
+      ],
+      "answer": 1,
+      "explain": "m massali yoqilg'i to'liq yonganda ajraladigan issiqlik miqdori Q = q · m ga teng.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Yoqilg'i energiyasi va termodinamikaning I qonuni» mavzusida qaysi tushuncha «m massali yoqilg'i to'liq yonganda ajraladigan issiqlik miqdori Q = q · m formula bilan aniqlanadi» mazmunini ifodalaydi?",
+      "options": [
+        "Birinchi tur abadiy dvigatel (perpetuum mobile)",
+        "Izotermik jarayonda termodinamikaning I qonuni",
+        "Termodinamikaning I qonuni ta'rifi",
+        "Yoqilg'i yonganda ajraladigan issiqlik formulasi"
+      ],
+      "answer": 3,
+      "explain": "m massali yoqilg'i to'liq yonganda ajraladigan issiqlik miqdori Q = q · m ga teng.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Birinchi tur abadiy dvigatel (perpetuum mobile)», «Izotermik jarayonda termodinamikaning I qonuni» yoki «Izoxorik jarayonda termodinamikaning I qonuni»ga emas, balki «Termodinamikaning I qonuni ta'rifi»ga tegishli?",
+      "options": [
+        "Sistemaning bir holatdan ikkinchi holatga o'tishidagi ichki energiyasi o'zgarishi tashqi kuchlar bajargan ish va sistemaga berilgan issiqlik miqdori yig'indisiga teng: Q = ΔU + A",
+        "Tashqaridan energiya olmasdan yoki o'z ichki energiyasini kamaytirmasdan cheksiz uzoq vaqt ish bajaradigan xayoliy qurilma; yaratish mumkin emas",
+        "T = const bo'lgani uchun ΔU = 0 va Q = A: sistemaga berilgan barcha issiqlik tashqi kuchlarga qarshi ish bajarishga sarflanadi",
+        "V = const bo'lgani uchun A = 0 va Q = ΔU: berilgan barcha issiqlik gazning ichki energiyasini o'zgartirishga sarflanadi"
+      ],
+      "answer": 0,
+      "explain": "Termodinamikaning birinchi qonuniga ko'ra sistemaga berilgan issiqlik ichki energiya o'zgarishi va ish bajarishga sarflanadi: Q = ΔU + A.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Yoqilg'i energiyasi va termodinamikaning I qonuni» mavzusida qaysi tushuncha «sistemaning bir holatdan ikkinchi holatga o'tishidagi ichki energiyasi o'zgarishi tashqi kuchlar bajargan ish va sistemaga berilgan issiqlik miqdori yig'indisiga teng: Q = ΔU + A» mazmunini ifodalaydi?",
+      "options": [
+        "Izoxorik jarayonda termodinamikaning I qonuni",
+        "Birinchi tur abadiy dvigatel (perpetuum mobile)",
+        "Izotermik jarayonda termodinamikaning I qonuni",
+        "Termodinamikaning I qonuni ta'rifi"
+      ],
+      "answer": 3,
+      "explain": "Termodinamikaning birinchi qonuniga ko'ra sistemaga berilgan issiqlik ichki energiya o'zgarishi va ish bajarishga sarflanadi: Q = ΔU + A.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Izotermik jarayonda termodinamikaning I qonuni», «Izoxorik jarayonda termodinamikaning I qonuni» yoki «Izobarik jarayonda termodinamikaning I qonuni»ga emas, balki «Birinchi tur abadiy dvigatel (perpetuum mobile)»ga tegishli?",
+      "options": [
+        "T = const bo'lgani uchun ΔU = 0 va Q = A: sistemaga berilgan barcha issiqlik tashqi kuchlarga qarshi ish bajarishga sarflanadi",
+        "Tashqaridan energiya olmasdan yoki o'z ichki energiyasini kamaytirmasdan cheksiz uzoq vaqt ish bajaradigan xayoliy qurilma; yaratish mumkin emas",
+        "V = const bo'lgani uchun A = 0 va Q = ΔU: berilgan barcha issiqlik gazning ichki energiyasini o'zgartirishga sarflanadi",
+        "p = const da berilgan issiqlik ham ichki energiyani oshirishga, ham ish bajarishga sarflanadi: bir atomli gazda Q = (5/2)νRΔT, A = 0,4 Q, ΔU = 0,6 Q"
+      ],
+      "answer": 1,
+      "explain": "Termodinamikaning birinchi qonuni birinchi tur abadiy dvigatel yaratish mumkin emasligini ta'kidlaydi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Yoqilg'i energiyasi va termodinamikaning I qonuni» mavzusida qaysi tushuncha «tashqaridan energiya olmasdan yoki o'z ichki energiyasini kamaytirmasdan cheksiz uzoq vaqt ish bajaradigan xayoliy qurilma; yaratish mumkin emas» mazmunini ifodalaydi?",
+      "options": [
+        "Izobarik jarayonda termodinamikaning I qonuni",
+        "Izotermik jarayonda termodinamikaning I qonuni",
+        "Birinchi tur abadiy dvigatel (perpetuum mobile)",
+        "Izoxorik jarayonda termodinamikaning I qonuni"
+      ],
+      "answer": 2,
+      "explain": "Termodinamikaning birinchi qonuni birinchi tur abadiy dvigatel yaratish mumkin emasligini ta'kidlaydi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Izoxorik jarayonda termodinamikaning I qonuni», «Izobarik jarayonda termodinamikaning I qonuni» yoki «Yoqilg'i turlari va energiyasi»ga emas, balki «Izotermik jarayonda termodinamikaning I qonuni»ga tegishli?",
+      "options": [
+        "T = const bo'lgani uchun ΔU = 0 va Q = A: sistemaga berilgan barcha issiqlik tashqi kuchlarga qarshi ish bajarishga sarflanadi",
+        "V = const bo'lgani uchun A = 0 va Q = ΔU: berilgan barcha issiqlik gazning ichki energiyasini o'zgartirishga sarflanadi",
+        "p = const da berilgan issiqlik ham ichki energiyani oshirishga, ham ish bajarishga sarflanadi: bir atomli gazda Q = (5/2)νRΔT, A = 0,4 Q, ΔU = 0,6 Q",
+        "Yoqilg'i yonganda kimyoviy bog'lanish energiyasi issiqlik (ichki) energiyaga aylanadi; qattiq (ko'mir, o'tin), suyuq (benzin, kerosin) va gazsimon (tabiiy gaz) yoqilg'ilar bor"
+      ],
+      "answer": 0,
+      "explain": "Izotermik jarayonda ideal gaz ichki energiyasi o'zgarmas (ΔU = 0) bo'lib, berilgan issiqlik to'liq ishga aylanadi: Q = A.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Yoqilg'i energiyasi va termodinamikaning I qonuni» mavzusida qaysi tushuncha «t = const bo'lgani uchun ΔU = 0 va Q = A: sistemaga berilgan barcha issiqlik tashqi kuchlarga qarshi ish bajarishga sarflanadi» mazmunini ifodalaydi?",
+      "options": [
+        "Yoqilg'i turlari va energiyasi",
+        "Izobarik jarayonda termodinamikaning I qonuni",
+        "Izoxorik jarayonda termodinamikaning I qonuni",
+        "Izotermik jarayonda termodinamikaning I qonuni"
+      ],
+      "answer": 3,
+      "explain": "Izotermik jarayonda ideal gaz ichki energiyasi o'zgarmas (ΔU = 0) bo'lib, berilgan issiqlik to'liq ishga aylanadi: Q = A.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Izobarik jarayonda termodinamikaning I qonuni», «Yoqilg'i turlari va energiyasi» yoki «Termodinamikaning I qonunida A_tashqi bilan ifoda»ga emas, balki «Izoxorik jarayonda termodinamikaning I qonuni»ga tegishli?",
+      "options": [
+        "Agar gaz ustida tashqi kuchlar A' = -A ish bajarsa, ichki energiya o'zgarishi ΔU = Q + A' ga teng bo'ladi",
+        "Yoqilg'i yonganda kimyoviy bog'lanish energiyasi issiqlik (ichki) energiyaga aylanadi; qattiq (ko'mir, o'tin), suyuq (benzin, kerosin) va gazsimon (tabiiy gaz) yoqilg'ilar bor",
+        "V = const bo'lgani uchun A = 0 va Q = ΔU: berilgan barcha issiqlik gazning ichki energiyasini o'zgartirishga sarflanadi",
+        "p = const da berilgan issiqlik ham ichki energiyani oshirishga, ham ish bajarishga sarflanadi: bir atomli gazda Q = (5/2)νRΔT, A = 0,4 Q, ΔU = 0,6 Q"
+      ],
+      "answer": 2,
+      "explain": "Izoxorik jarayonda hajm o'zgarmas (A = 0) bo'lib, berilgan issiqlik to'liq ichki energiya o'zgarishiga teng: Q = ΔU.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Yoqilg'i energiyasi va termodinamikaning I qonuni» mavzusida qaysi tushuncha «v = const bo'lgani uchun A = 0 va Q = ΔU: berilgan barcha issiqlik gazning ichki energiyasini o'zgartirishga sarflanadi» mazmunini ifodalaydi?",
+      "options": [
+        "Termodinamikaning I qonunida A_tashqi bilan ifoda",
+        "Izoxorik jarayonda termodinamikaning I qonuni",
+        "Izobarik jarayonda termodinamikaning I qonuni",
+        "Yoqilg'i turlari va energiyasi"
+      ],
+      "answer": 1,
+      "explain": "Izoxorik jarayonda hajm o'zgarmas (A = 0) bo'lib, berilgan issiqlik to'liq ichki energiya o'zgarishiga teng: Q = ΔU.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Yoqilg'i turlari va energiyasi», «Termodinamikaning I qonunida A_tashqi bilan ifoda» yoki «Bir atomli gazning izobarik kengayish nisbati»ga emas, balki «Izobarik jarayonda termodinamikaning I qonuni»ga tegishli?",
+      "options": [
+        "p = const da berilgan issiqlik ham ichki energiyani oshirishga, ham ish bajarishga sarflanadi: bir atomli gazda Q = (5/2)νRΔT, A = 0,4 Q, ΔU = 0,6 Q",
+        "Yoqilg'i yonganda kimyoviy bog'lanish energiyasi issiqlik (ichki) energiyaga aylanadi; qattiq (ko'mir, o'tin), suyuq (benzin, kerosin) va gazsimon (tabiiy gaz) yoqilg'ilar bor",
+        "Bir atomli ideal gaz izobarik kengayganda ΔU = (3/2)pΔV, A = pΔV, demak Q = (5/2)pΔV va ΔU : A : Q = 3 : 2 : 5 nisbatda bo'ladi",
+        "Agar gaz ustida tashqi kuchlar A' = -A ish bajarsa, ichki energiya o'zgarishi ΔU = Q + A' ga teng bo'ladi"
+      ],
+      "answer": 0,
+      "explain": "Bir atomli ideal gaz izobarik kengayganda berilgan issiqlikning 0,4 qismi ishga, 0,6 qismi ichki energiyani oshirishga ketadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Yoqilg'i energiyasi va termodinamikaning I qonuni» mavzusida qaysi tushuncha «p = const da berilgan issiqlik ham ichki energiyani oshirishga, ham ish bajarishga sarflanadi: bir atomli gazda Q = (5/2)νRΔT, A = 0,4 Q, ΔU = 0,6 Q» mazmunini ifodalaydi?",
+      "options": [
+        "Termodinamikaning I qonunida A_tashqi bilan ifoda",
+        "Bir atomli gazning izobarik kengayish nisbati",
+        "Yoqilg'i turlari va energiyasi",
+        "Izobarik jarayonda termodinamikaning I qonuni"
+      ],
+      "answer": 3,
+      "explain": "Bir atomli ideal gaz izobarik kengayganda berilgan issiqlikning 0,4 qismi ishga, 0,6 qismi ichki energiyani oshirishga ketadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Termodinamikaning I qonunida A_tashqi bilan ifoda», «Bir atomli gazning izobarik kengayish nisbati» yoki «Issiqlik dvigateliga energiya uzatish»ga emas, balki «Yoqilg'i turlari va energiyasi»ga tegishli?",
+      "options": [
+        "Bir atomli ideal gaz izobarik kengayganda ΔU = (3/2)pΔV, A = pΔV, demak Q = (5/2)pΔV va ΔU : A : Q = 3 : 2 : 5 nisbatda bo'ladi",
+        "Yoqilg'i yonganda kimyoviy bog'lanish energiyasi issiqlik (ichki) energiyaga aylanadi; qattiq (ko'mir, o'tin), suyuq (benzin, kerosin) va gazsimon (tabiiy gaz) yoqilg'ilar bor",
+        "Yoqilg'i to'liq yonmasligi va havo bilan noto'liq aralashishi amalda ajraladigan issiqlikni nazariy Q = qm dan kamaytirishi mumkin; FIK η = Q_foy / (qm)",
+        "Agar gaz ustida tashqi kuchlar A' = -A ish bajarsa, ichki energiya o'zgarishi ΔU = Q + A' ga teng bo'ladi"
+      ],
+      "answer": 1,
+      "explain": "Yoqilg'i yonganda uglerod va kislorod birikishidan kimyoviy energiya issiqlik energiyasiga aylanadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Yoqilg'i energiyasi va termodinamikaning I qonuni» mavzusida qaysi tushuncha «yoqilg'i yonganda kimyoviy bog'lanish energiyasi issiqlik (ichki) energiyaga aylanadi; qattiq (ko'mir, o'tin), suyuq (benzin, kerosin) va gazsimon (tabiiy gaz) yoqilg'ilar bor» mazmunini ifodalaydi?",
+      "options": [
+        "Issiqlik dvigateliga energiya uzatish",
+        "Termodinamikaning I qonunida A_tashqi bilan ifoda",
+        "Yoqilg'i turlari va energiyasi",
+        "Bir atomli gazning izobarik kengayish nisbati"
+      ],
+      "answer": 2,
+      "explain": "Yoqilg'i yonganda uglerod va kislorod birikishidan kimyoviy energiya issiqlik energiyasiga aylanadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Bir atomli gazning izobarik kengayish nisbati», «Issiqlik dvigateliga energiya uzatish» yoki «O'zgaruvchan jarayonda Q = 0 bo'lmagan holatlar»ga emas, balki «Termodinamikaning I qonunida A_tashqi bilan ifoda»ga tegishli?",
+      "options": [
+        "Agar sistemaga issiqlik berilmasa ham tashqariga issiqlik chiqarsa Q < 0 bo'ladi; gaz tashqi kuchga qarshi ish bajarsa A > 0",
+        "Bir atomli ideal gaz izobarik kengayganda ΔU = (3/2)pΔV, A = pΔV, demak Q = (5/2)pΔV va ΔU : A : Q = 3 : 2 : 5 nisbatda bo'ladi",
+        "Yoqilg'i to'liq yonmasligi va havo bilan noto'liq aralashishi amalda ajraladigan issiqlikni nazariy Q = qm dan kamaytirishi mumkin; FIK η = Q_foy / (qm)",
+        "Agar gaz ustida tashqi kuchlar A' = -A ish bajarsa, ichki energiya o'zgarishi ΔU = Q + A' ga teng bo'ladi"
+      ],
+      "answer": 3,
+      "explain": "Sistemaning ichki energiyasi o'zgarishi unga berilgan issiqlik va tashqi kuchlar bajargan ish yig'indisiga teng: ΔU = Q + A'.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Yoqilg'i energiyasi va termodinamikaning I qonuni» mavzusida qaysi tushuncha «agar gaz ustida tashqi kuchlar A' = -A ish bajarsa, ichki energiya o'zgarishi ΔU = Q + A' ga teng bo'ladi» mazmunini ifodalaydi?",
+      "options": [
+        "O'zgaruvchan jarayonda Q = 0 bo'lmagan holatlar",
+        "Issiqlik dvigateliga energiya uzatish",
+        "Termodinamikaning I qonunida A_tashqi bilan ifoda",
+        "Bir atomli gazning izobarik kengayish nisbati"
+      ],
+      "answer": 2,
+      "explain": "Sistemaning ichki energiyasi o'zgarishi unga berilgan issiqlik va tashqi kuchlar bajargan ish yig'indisiga teng: ΔU = Q + A'.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Issiqlik dvigateliga energiya uzatish», «O'zgaruvchan jarayonda Q = 0 bo'lmagan holatlar» yoki «22-§ namuna: 20 g geliyning izoxorik qizishi»ga emas, balki «Bir atomli gazning izobarik kengayish nisbati»ga tegishli?",
+      "options": [
+        "Bir atomli ideal gaz izobarik kengayganda ΔU = (3/2)pΔV, A = pΔV, demak Q = (5/2)pΔV va ΔU : A : Q = 3 : 2 : 5 nisbatda bo'ladi",
+        "Agar sistemaga issiqlik berilmasa ham tashqariga issiqlik chiqarsa Q < 0 bo'ladi; gaz tashqi kuchga qarshi ish bajarsa A > 0",
+        "Yoqilg'i to'liq yonmasligi va havo bilan noto'liq aralashishi amalda ajraladigan issiqlikni nazariy Q = qm dan kamaytirishi mumkin; FIK η = Q_foy / (qm)",
+        "O'zgarmas hajmli 20 g geliy (M = 4 g/mol, ν = 5 mol) 2500 J issiqlik olganda barcha issiqlik ichki energiyaga o'tadi va ΔT = 40 K ga ortadi"
+      ],
+      "answer": 0,
+      "explain": "Bir atomli ideal gazning izobarik kengayishida ΔU : A : Q nisbat 3 : 2 : 5 ga (ya'ni 60 % : 40 % : 100 %) teng.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Yoqilg'i energiyasi va termodinamikaning I qonuni» mavzusida qaysi tushuncha «bir atomli ideal gaz izobarik kengayganda ΔU = (3/2)pΔV, A = pΔV, demak Q = (5/2)pΔV va ΔU : A : Q = 3 : 2 : 5 nisbatda bo'ladi» mazmunini ifodalaydi?",
+      "options": [
+        "Issiqlik dvigateliga energiya uzatish",
+        "Bir atomli gazning izobarik kengayish nisbati",
+        "22-§ namuna: 20 g geliyning izoxorik qizishi",
+        "O'zgaruvchan jarayonda Q = 0 bo'lmagan holatlar"
+      ],
+      "answer": 1,
+      "explain": "Bir atomli ideal gazning izobarik kengayishida ΔU : A : Q nisbat 3 : 2 : 5 ga (ya'ni 60 % : 40 % : 100 %) teng.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «O'zgaruvchan jarayonda Q = 0 bo'lmagan holatlar», «22-§ namuna: 20 g geliyning izoxorik qizishi» yoki «Yoqilg'ining solishtirma yonish issiqligi (q)»ga emas, balki «Issiqlik dvigateliga energiya uzatish»ga tegishli?",
+      "options": [
+        "1 kg massali yoqilg'i to'liq yonganda ajraladigan issiqlik miqdori; formulasi q = Q / m, SI birligi J/kg",
+        "Yoqilg'i to'liq yonmasligi va havo bilan noto'liq aralashishi amalda ajraladigan issiqlikni nazariy Q = qm dan kamaytirishi mumkin; FIK η = Q_foy / (qm)",
+        "Agar sistemaga issiqlik berilmasa ham tashqariga issiqlik chiqarsa Q < 0 bo'ladi; gaz tashqi kuchga qarshi ish bajarsa A > 0",
+        "O'zgarmas hajmli 20 g geliy (M = 4 g/mol, ν = 5 mol) 2500 J issiqlik olganda barcha issiqlik ichki energiyaga o'tadi va ΔT = 40 K ga ortadi"
+      ],
+      "answer": 1,
+      "explain": "Foydali ishga yoki isitishga sarflanadigan foydali issiqlik miqdori Q_foy = η · q · m formula bilan topiladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Yoqilg'i energiyasi va termodinamikaning I qonuni» mavzusida qaysi tushuncha «yoqilg'i to'liq yonmasligi va havo bilan noto'liq aralashishi amalda ajraladigan issiqlikni nazariy Q = qm dan kamaytirishi mumkin; FIK η = Q_foy / (qm)» mazmunini ifodalaydi?",
+      "options": [
+        "Yoqilg'ining solishtirma yonish issiqligi (q)",
+        "22-§ namuna: 20 g geliyning izoxorik qizishi",
+        "O'zgaruvchan jarayonda Q = 0 bo'lmagan holatlar",
+        "Issiqlik dvigateliga energiya uzatish"
+      ],
+      "answer": 3,
+      "explain": "Foydali ishga yoki isitishga sarflanadigan foydali issiqlik miqdori Q_foy = η · q · m formula bilan topiladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «22-§ namuna: 20 g geliyning izoxorik qizishi», «Yoqilg'ining solishtirma yonish issiqligi (q)» yoki «Yoqilg'i yonganda ajraladigan issiqlik formulasi»ga emas, balki «O'zgaruvchan jarayonda Q = 0 bo'lmagan holatlar»ga tegishli?",
+      "options": [
+        "Agar sistemaga issiqlik berilmasa ham tashqariga issiqlik chiqarsa Q < 0 bo'ladi; gaz tashqi kuchga qarshi ish bajarsa A > 0",
+        "m massali yoqilg'i to'liq yonganda ajraladigan issiqlik miqdori Q = q · m formula bilan aniqlanadi",
+        "O'zgarmas hajmli 20 g geliy (M = 4 g/mol, ν = 5 mol) 2500 J issiqlik olganda barcha issiqlik ichki energiyaga o'tadi va ΔT = 40 K ga ortadi",
+        "1 kg massali yoqilg'i to'liq yonganda ajraladigan issiqlik miqdori; formulasi q = Q / m, SI birligi J/kg"
+      ],
+      "answer": 0,
+      "explain": "Termodinamikaning I qonunida sistemaga issiqlik berilsa Q > 0, sistemadan issiqlik olib ketilsa Q < 0 hisoblanadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Yoqilg'i energiyasi va termodinamikaning I qonuni» mavzusida qaysi tushuncha «agar sistemaga issiqlik berilmasa ham tashqariga issiqlik chiqarsa Q < 0 bo'ladi; gaz tashqi kuchga qarshi ish bajarsa A > 0» mazmunini ifodalaydi?",
+      "options": [
+        "Yoqilg'i yonganda ajraladigan issiqlik formulasi",
+        "22-§ namuna: 20 g geliyning izoxorik qizishi",
+        "O'zgaruvchan jarayonda Q = 0 bo'lmagan holatlar",
+        "Yoqilg'ining solishtirma yonish issiqligi (q)"
+      ],
+      "answer": 2,
+      "explain": "Termodinamikaning I qonunida sistemaga issiqlik berilsa Q > 0, sistemadan issiqlik olib ketilsa Q < 0 hisoblanadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Yoqilg'ining solishtirma yonish issiqligi (q)», «Yoqilg'i yonganda ajraladigan issiqlik formulasi» yoki «Termodinamikaning I qonuni ta'rifi»ga emas, balki «22-§ namuna: 20 g geliyning izoxorik qizishi»ga tegishli?",
+      "options": [
+        "Sistemaning bir holatdan ikkinchi holatga o'tishidagi ichki energiyasi o'zgarishi tashqi kuchlar bajargan ish va sistemaga berilgan issiqlik miqdori yig'indisiga teng: Q = ΔU + A",
+        "1 kg massali yoqilg'i to'liq yonganda ajraladigan issiqlik miqdori; formulasi q = Q / m, SI birligi J/kg",
+        "m massali yoqilg'i to'liq yonganda ajraladigan issiqlik miqdori Q = q · m formula bilan aniqlanadi",
+        "O'zgarmas hajmli 20 g geliy (M = 4 g/mol, ν = 5 mol) 2500 J issiqlik olganda barcha issiqlik ichki energiyaga o'tadi va ΔT = 40 K ga ortadi"
+      ],
+      "answer": 3,
+      "explain": "22-§ namuna masalasida 20 g geliy (5 mol) izoxorik 2500 J issiqlik olganda temperaturasi 40 K ga ko'tariladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Yoqilg'i energiyasi va termodinamikaning I qonuni» mavzusida qaysi tushuncha «o'zgarmas hajmli 20 g geliy (M = 4 g/mol, ν = 5 mol) 2500 J issiqlik olganda barcha issiqlik ichki energiyaga o'tadi va ΔT = 40 K ga ortadi» mazmunini ifodalaydi?",
+      "options": [
+        "Termodinamikaning I qonuni ta'rifi",
+        "Yoqilg'ining solishtirma yonish issiqligi (q)",
+        "22-§ namuna: 20 g geliyning izoxorik qizishi",
+        "Yoqilg'i yonganda ajraladigan issiqlik formulasi"
+      ],
+      "answer": 2,
+      "explain": "22-§ namuna masalasida 20 g geliy (5 mol) izoxorik 2500 J issiqlik olganda temperaturasi 40 K ga ko'tariladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Yoqilg'ining solishtirma yonish issiqligi (q) haqida darslikda «1 kg massali yoqilg'i to'liq yonganda ajraladigan issiqlik miqdori; formulasi q = Q / m, SI birligi J/kg» deyiladi.",
+      "answer": true,
+      "explain": "Yoqilg'ining solishtirma yonish issiqligi q 1 kg yoqilg'i to'liq yonganda ajraladigan issiqlik miqdoridir.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Yoqilg'i yonganda ajraladigan issiqlik formulasi haqida darslikda «m massali yoqilg'i to'liq yonganda ajraladigan issiqlik miqdori Q = q · m formula bilan aniqlanadi» deyiladi.",
+      "answer": true,
+      "explain": "m massali yoqilg'i to'liq yonganda ajraladigan issiqlik miqdori Q = q · m ga teng.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Termodinamikaning I qonuni ta'rifi haqida darslikda «sistemaning bir holatdan ikkinchi holatga o'tishidagi ichki energiyasi o'zgarishi tashqi kuchlar bajargan ish va sistemaga berilgan issiqlik miqdori yig'indisiga teng: Q = ΔU + A» deyiladi.",
+      "answer": true,
+      "explain": "Termodinamikaning birinchi qonuniga ko'ra sistemaga berilgan issiqlik ichki energiya o'zgarishi va ish bajarishga sarflanadi: Q = ΔU + A.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Birinchi tur abadiy dvigatel (perpetuum mobile) haqida darslikda «tashqaridan energiya olmasdan yoki o'z ichki energiyasini kamaytirmasdan cheksiz uzoq vaqt ish bajaradigan xayoliy qurilma; yaratish mumkin emas» deyiladi.",
+      "answer": true,
+      "explain": "Termodinamikaning birinchi qonuni birinchi tur abadiy dvigatel yaratish mumkin emasligini ta'kidlaydi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Izotermik jarayonda termodinamikaning I qonuni haqida darslikda «t = const bo'lgani uchun ΔU = 0 va Q = A: sistemaga berilgan barcha issiqlik tashqi kuchlarga qarshi ish bajarishga sarflanadi» deyiladi.",
+      "answer": true,
+      "explain": "Izotermik jarayonda ideal gaz ichki energiyasi o'zgarmas (ΔU = 0) bo'lib, berilgan issiqlik to'liq ishga aylanadi: Q = A.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Izoxorik jarayonda termodinamikaning I qonuni haqida darslikda «v = const bo'lgani uchun A = 0 va Q = ΔU: berilgan barcha issiqlik gazning ichki energiyasini o'zgartirishga sarflanadi» deyiladi.",
+      "answer": true,
+      "explain": "Izoxorik jarayonda hajm o'zgarmas (A = 0) bo'lib, berilgan issiqlik to'liq ichki energiya o'zgarishiga teng: Q = ΔU.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Izobarik jarayonda termodinamikaning I qonuni haqida darslikda «p = const da berilgan issiqlik ham ichki energiyani oshirishga, ham ish bajarishga sarflanadi: bir atomli gazda Q = (5/2)νRΔT, A = 0,4 Q, ΔU = 0,6 Q» deyiladi.",
+      "answer": true,
+      "explain": "Bir atomli ideal gaz izobarik kengayganda berilgan issiqlikning 0,4 qismi ishga, 0,6 qismi ichki energiyani oshirishga ketadi.",
+      "difficulty": "easy"
+    }
+  ],
+  "cards": [
+    [
+      "q = Q / m",
+      "1 kg massali yoqilg'i to'liq yonganda ajraladigan issiqlik miqdori"
+    ],
+    [
+      "Q = q · m",
+      "m massali yoqilg'i to'liq yonganda ajraladigan issiqlik miqdori Q = q"
+    ],
+    [
+      "Q = ΔU + A",
+      "Sistemaning bir holatdan ikkinchi holatga o'tishidagi ichki energiyasi"
+    ],
+    [
+      "Qurish mumkin emas",
+      "Tashqaridan energiya olmasdan yoki o'z ichki energiyasini"
+    ],
+    [
+      "Q = A",
+      "T = const bo'lgani uchun ΔU = 0 va Q = A: sistemaga berilgan barcha"
+    ],
+    [
+      "Q = ΔU",
+      "V = const bo'lgani uchun A = 0 va Q = ΔU: berilgan barcha issiqlik"
+    ],
+    [
+      "Q = (5/2)νRΔT",
+      "p = const da berilgan issiqlik ham ichki energiyani oshirishga"
+    ],
+    [
+      "Kimyoviy -> ichki energiya",
+      "Yoqilg'i yonganda kimyoviy bog'lanish energiyasi issiqlik"
+    ],
+    [
+      "ΔU = Q + A_tashqi",
+      "Agar gaz ustida tashqi kuchlar A' = -A ish bajarsa"
+    ],
+    [
+      "3 : 2 : 5 nisbat",
+      "Bir atomli ideal gaz izobarik kengayganda ΔU ="
+    ],
+    [
+      "Q_foy = η · q · m",
+      "Yoqilg'i to'liq yonmasligi va havo bilan noto'liq aralashishi amalda"
+    ],
+    [
+      "Q < 0 issiqlik chiqishi",
+      "Agar sistemaga issiqlik berilmasa ham tashqariga issiqlik chiqarsa Q <"
+    ],
+    [
+      "ν = 5 mol, ΔT = 40 K",
+      "O'zgarmas hajmli 20 g geliy"
+    ],
+    [
+      "R. Mayer, G. Gelmgols va J. Joul",
+      "XIX asr o'rtalari: Issiqlik jarayonlari uchun energiyaning saqlanish q"
+    ],
+    [
+      "Benzin va tabiiy gazning q qiymatlari",
+      "Benzin 46 MJ/kg, Tabiiy gaz 44 MJ/kg"
+    ],
+    [
+      "Kerosin, toshko'mir, spirt va quruq o'tin (q)",
+      "Kerosin 42, Toshko'mir 29, Spirt 29, Quruq o'tin 10 MJ/kg"
+    ],
+    [
+      "66-bet namuna: 20 kg toshko'mir",
+      "58 kg"
+    ],
+    [
+      "71-bet namuna: 20 g geliy (V = const, Q = 2500 J)",
+      "40 K"
+    ],
+    [
+      "Benzin",
+      "Yonish issiqligi 46 MJ/kg bo'lgan yoqilg'i"
+    ],
+    [
+      "Kerosin",
+      "Yonish issiqligi 42 MJ/kg bo'lgan yoqilg'i"
+    ],
+    [
+      "Spirt",
+      "Yonish issiqligi 29 MJ/kg bo'lgan yoqilg'i"
+    ],
+    [
+      "Yoqilgi",
+      "Yonganda issiqlik ajratadigan energiya manbai"
+    ],
+    [
+      "Abadiy",
+      "Energiyasiz ishlay olmaydigan xayoliy dvigatel"
+    ],
+    [
+      "Izoxorik",
+      "Hajm o'zgarmasdan issiqlik ΔU ga teng jarayon"
+    ],
+    [
+      "Izotermik",
+      "Berilgan issiqlik to'liq ishga ketadigan jarayon"
+    ],
+    [
+      "Qonun",
+      "Energiyaning saqlanish va aylanish qoidasi"
+    ],
+    [
+      "Toshkomir",
+      "Yonish issiqligi 29 MJ/kg qattiq yoqilg'i"
+    ],
+    [
+      "Otin",
+      "Yonish issiqligi 10 MJ/kg bo'lgan yoqilg'i"
+    ],
+    [
+      "Mayer",
+      "Energiya saqlanish qonuni asoschilaridan biri"
+    ]
+  ]
+}

@@ -1,0 +1,2529 @@
+{
+  "id": "g9-uz-fizika-07-ichki-energiya-va-ish",
+  "subjectId": "g9-uz-fizika",
+  "grade": "9",
+  "lang": "uz",
+  "subjectName": "Fizika",
+  "topicTitle": "15–16-§. Ichki energiya va termodinamikada ish",
+  "title": "15–16-§. Ichki energiya va termodinamikada ish",
+  "source": "Fizika 9-sinf (2019), II bob, 15–16-§, 50–55-betlar",
+  "questions": [
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Ichki energiya» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Elektr tokining zanjirda ajratadigan yorug'lik energiyasi",
+        "Jismni tashkil etuvchi barcha zarralarning kinetik va o'zaro ta'sir potensial energiyalari yig'indisi",
+        "Jismning Yer sirtidan balandligiga bog'liq potensial energiyasi",
+        "Jismning faqat tashqi kuch ta'sirida olgan mexanik kinetik energiyasi"
+      ],
+      "answer": 1,
+      "explain": "Ichki energiya jismni tashkil etuvchi barcha zarralarning kinetik va potensial energiyalari yig'indisiga teng.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Jismni tashkil etuvchi barcha zarralarning kinetik va o'zaro ta'sir potensial energiyalari yig'indisi»?",
+      "options": [
+        "Optik energiya",
+        "Mexanik energiya",
+        "Yadro energiyasi",
+        "Ichki energiya"
+      ],
+      "answer": 3,
+      "explain": "Ichki energiya jismni tashkil etuvchi barcha zarralarning kinetik va potensial energiyalari yig'indisiga teng.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Ichki energiya jismni tashkil etuvchi barcha zarralarning kinetik va potensial energiyalari yig'indisiga teng.",
+      "answer": true,
+      "explain": "Ichki energiya jismni tashkil etuvchi barcha zarralarning kinetik va potensial energiyalari yig'indisiga teng.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Ichki energiya jismning boshqa jismlarga nisbatan ko'chish tezligiga bog'liq bo'ladi.",
+      "answer": false,
+      "explain": "Noto'g'ri: ichki energiya jismning mexanik harakatiga bog'liq emas, balki ichki zarralar energiyasidan iborat.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Jismni tashkil etuvchi barcha zarralarning kinetik va o'zaro ta'sir potensial energiyalari yig'indisi — bu ____.",
+      "answer": "Ichki energiya",
+      "explain": "Ichki energiya jismni tashkil etuvchi barcha zarralarning kinetik va potensial energiyalari yig'indisiga teng.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Ideal gazning ichki energiyasi» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Ideal gaz zarralari orasida o'zaro ta'sir potensial energiyasi nolga teng bo'lgani uchun faqat issiqlik harakati kinetik energiyasidan iborat",
+        "Ideal gazda molekulalar to'qnashmagani uchun ichki energiya nolga teng",
+        "Ideal gazning ichki energiyasi faqat molekulalarning potensial energiyasiga teng",
+        "Ideal gaz ichki energiyasi idish devori qalinligiga to'g'ri proporsional"
+      ],
+      "answer": 0,
+      "explain": "Ideal gazning ichki energiyasi faqat molekulalarning issiqlik harakati kinetik energiyalari yig'indisidan iborat.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Ideal gaz zarralari orasida o'zaro ta'sir potensial energiyasi nolga teng bo'lgani uchun faqat issiqlik harakati kinetik energiyasidan iborat»?",
+      "options": [
+        "Nolga teng energiya",
+        "Faqat potensial energiya",
+        "Faqat kinetik energiya",
+        "Magnit energiya"
+      ],
+      "answer": 2,
+      "explain": "Ideal gazning ichki energiyasi faqat molekulalarning issiqlik harakati kinetik energiyalari yig'indisidan iborat.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "Ideal gazning ichki energiyasi faqat molekulalarning issiqlik harakati kinetik energiyalari yig'indisidan iborat.",
+      "answer": true,
+      "explain": "Ideal gazning ichki energiyasi faqat molekulalarning issiqlik harakati kinetik energiyalari yig'indisidan iborat.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Ideal gazning ichki energiyasi faqat molekulalar orasidagi tortishish potensial energiyasiga teng.",
+      "answer": false,
+      "explain": "Noto'g'ri: ideal gaz modelida molekulalarning o'zaro ta'sir potensial energiyasi e'tiborga olinmaydi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Ideal gaz zarralari orasida o'zaro ta'sir potensial energiyasi nolga teng bo'lgani uchun faqat issiqlik harakati kinetik energiyasidan iborat — bu ____.",
+      "answer": "Faqat kinetik energiya",
+      "explain": "Ideal gazning ichki energiyasi faqat molekulalarning issiqlik harakati kinetik energiyalari yig'indisidan iborat.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Bir atomli ideal gaz ichki energiyasi formulasi» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "U = (5/2)mgh bo'lib, gravitatsiyaga bog'liq",
+        "U = (1/2)m v^2 bo'lib, faqat idish shakliga bog'liq",
+        "U = (3/2)(m/M)RT = (3/2)pV bo'lib, faqat gaz massasi va absolyut temperaturaga bog'liq",
+        "U = pV^2/T bo'lib, bosimga teskari proporsional"
+      ],
+      "answer": 2,
+      "explain": "Bir atomli ideal gazning ichki energiyasi U = (3/2)(m/M)RT = (3/2)pV formula bilan hisoblanadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «U = (3/2)(m/M)RT = (3/2)pV bo'lib, faqat gaz massasi va absolyut temperaturaga bog'liq»?",
+      "options": [
+        "U = (3/2)νRT",
+        "U = pΔV",
+        "U = cmΔt",
+        "U = qm"
+      ],
+      "answer": 0,
+      "explain": "Bir atomli ideal gazning ichki energiyasi U = (3/2)(m/M)RT = (3/2)pV formula bilan hisoblanadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "Bir atomli ideal gazning ichki energiyasi U = (3/2)(m/M)RT = (3/2)pV formula bilan hisoblanadi.",
+      "answer": true,
+      "explain": "Bir atomli ideal gazning ichki energiyasi U = (3/2)(m/M)RT = (3/2)pV formula bilan hisoblanadi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Bir atomli ideal gazning ichki energiyasi mutlaqo temperaturaga bog'liq emas.",
+      "answer": false,
+      "explain": "Noto'g'ri: ideal gaz ichki energiyasi absolyut temperatura T ga to'g'ri proporsional.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: U = (3/2)(m/M)RT = (3/2)pV bo'lib, faqat gaz massasi va absolyut temperaturaga bog'liq — bu ____.",
+      "answer": "U = (3/2)νRT",
+      "explain": "Bir atomli ideal gazning ichki energiyasi U = (3/2)(m/M)RT = (3/2)pV formula bilan hisoblanadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Ichki energiyaning o'zgarishi (ΔU)» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "ΔU jarayon yo'nalishiga bog'liq bo'lib, boshlang'ich holatga bog'liq emas",
+        "ΔU = (3/2)(m/M)RΔT bo'lib, gaz isiganda ortadi, soviganda kamayadi, izotermik jarayonda o'zgarmaydi",
+        "ΔU faqat izotermik jarayonda eng katta musbat qiymatga erishadi",
+        "Gaz soviganda uning ichki energiyasi ikki barobar ortadi"
+      ],
+      "answer": 1,
+      "explain": "Ideal gaz ichki energiyasining o'zgarishi ΔU = (3/2)νRΔT faqat temperatura o'zgarishiga bog'liq.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «ΔU = (3/2)(m/M)RΔT bo'lib, gaz isiganda ortadi, soviganda kamayadi, izotermik jarayonda o'zgarmaydi»?",
+      "options": [
+        "Doimiy nol",
+        "Vektor kattalik",
+        "Jarayon funksiyasi",
+        "Holat funksiyasi"
+      ],
+      "answer": 3,
+      "explain": "Ideal gaz ichki energiyasining o'zgarishi ΔU = (3/2)νRΔT faqat temperatura o'zgarishiga bog'liq.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "Ideal gaz ichki energiyasining o'zgarishi ΔU = (3/2)νRΔT faqat temperatura o'zgarishiga bog'liq.",
+      "answer": true,
+      "explain": "Ideal gaz ichki energiyasining o'zgarishi ΔU = (3/2)νRΔT faqat temperatura o'zgarishiga bog'liq.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Izotermik jarayonda ideal gazning ichki energiyasi keskin ortib boradi.",
+      "answer": false,
+      "explain": "Noto'g'ri: izotermik jarayonda T = const bo'lgani uchun ΔU = 0 bo'ladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: ΔU = (3/2)(m/M)RΔT bo'lib, gaz isiganda ortadi, soviganda kamayadi, izotermik jarayonda o'zgarmaydi — bu ____.",
+      "answer": "Holat funksiyasi",
+      "explain": "Ideal gaz ichki energiyasining o'zgarishi ΔU = (3/2)νRΔT faqat temperatura o'zgarishiga bog'liq.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Ichki energiyani o'zgartirish usullari» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Ichki energiya hech qanday tashqi ta'sir bilan o'zgarmaydi",
+        "Jismning ichki energiyasini ikki xil usulda — mexanik ish bajarish va issiqlik uzatish yo'li bilan o'zgartirish mumkin",
+        "Mexanik ish bajarish ichki energiyani o'zgartira olmaydi",
+        "Jism ichki energiyasini faqat quyosh nuriga tutish orqali o'zgartirish mumkin"
+      ],
+      "answer": 1,
+      "explain": "Jismning ichki energiyasini ish bajarish yoki issiqlik uzatish orqali o'zgartirish mumkin.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Jismning ichki energiyasini ikki xil usulda — mexanik ish bajarish va issiqlik uzatish yo'li bilan o'zgartirish mumkin»?",
+      "options": [
+        "Faqat ishqalanish",
+        "Faqat muzlatish",
+        "Ish va issiqlik uzatish",
+        "Faqat magnitlash"
+      ],
+      "answer": 2,
+      "explain": "Jismning ichki energiyasini ish bajarish yoki issiqlik uzatish orqali o'zgartirish mumkin.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Jismning ichki energiyasini ish bajarish yoki issiqlik uzatish orqali o'zgartirish mumkin.",
+      "answer": true,
+      "explain": "Jismning ichki energiyasini ish bajarish yoki issiqlik uzatish orqali o'zgartirish mumkin.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Gazni siqishda bajarilgan mexanik ish uning ichki energiyasini o'zgartira olmaydi.",
+      "answer": false,
+      "explain": "Noto'g'ri: silindrdagi havoni tez siqqanda ish bajarilib, ichki energiya va temperatura ortadi (paxta alangalanadi).",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Jismning ichki energiyasini ikki xil usulda — mexanik ish bajarish va issiqlik uzatish yo'li bilan o'zgartirish mumkin — bu ____.",
+      "answer": "Ish va issiqlik uzatish",
+      "explain": "Jismning ichki energiyasini ish bajarish yoki issiqlik uzatish orqali o'zgartirish mumkin.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Termodinamikada ish formulasi» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "O'zgarmas bosimda gaz kengayganda bajariladigan ish A = pΔV = (m/M)RΔT ga teng",
+        "Gaz kengayganda bajarilgan ish A = Δp / V formula bilan topiladi",
+        "Izoxorik jarayonda hajm o'zgarmasa ham gaz eng katta ish bajaradi",
+        "Termodinamik ish birligi vattda o'lchanadi"
+      ],
+      "answer": 0,
+      "explain": "Izobarik jarayonda gaz kengayishida bajarilgan ish A = pΔV = (m/M)RΔT formula bilan topiladi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «O'zgarmas bosimda gaz kengayganda bajariladigan ish A = pΔV = (m/M)RΔT ga teng»?",
+      "options": [
+        "A = cΔt",
+        "A = p/ΔV",
+        "A = U/T",
+        "A = pΔV"
+      ],
+      "answer": 3,
+      "explain": "Izobarik jarayonda gaz kengayishida bajarilgan ish A = pΔV = (m/M)RΔT formula bilan topiladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Izobarik jarayonda gaz kengayishida bajarilgan ish A = pΔV = (m/M)RΔT formula bilan topiladi.",
+      "answer": true,
+      "explain": "Izobarik jarayonda gaz kengayishida bajarilgan ish A = pΔV = (m/M)RΔT formula bilan topiladi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Izoxorik jarayonda (ΔV = 0) gaz musbat mexanik ish bajaradi.",
+      "answer": false,
+      "explain": "Noto'g'ri: hajm o'zgarmaganda (ΔV = 0) termodinamik ish nolga teng (A = 0).",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: O'zgarmas bosimda gaz kengayganda bajariladigan ish A = pΔV = (m/M)RΔT ga teng — bu ____.",
+      "answer": "A = pΔV",
+      "explain": "Izobarik jarayonda gaz kengayishida bajarilgan ish A = pΔV = (m/M)RΔT formula bilan topiladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Gaz kengayishi va siqilishida ish ishorasi» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Kengayish va siqilishda ish doimo nolga teng",
+        "Ish ishorasi faqat gaz rangiga bog'liq bo'ladi",
+        "Gaz kengayganda (V_2 > V_1) musbat ish bajaradi (A > 0), tashqi kuchlar gazni siqqanda (V_2 < V_1) gaz manfiy ish bajaradi (A < 0)",
+        "Gaz kengayganda doimo manfiy ish bajaradi, siqilganda esa musbat ish bajaradi"
+      ],
+      "answer": 2,
+      "explain": "Gaz kengayishida gazning bajargan ishi musbat, siqilishida esa manfiy bo'ladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Gaz kengayganda (V_2 > V_1) musbat ish bajaradi (A > 0), tashqi kuchlar gazni siqqanda (V_2 < V_1) gaz manfiy ish bajaradi (A < 0)»?",
+      "options": [
+        "Kengayishda musbat",
+        "Kengayishda manfiy",
+        "Siqilishda musbat",
+        "Doimo nol"
+      ],
+      "answer": 0,
+      "explain": "Gaz kengayishida gazning bajargan ishi musbat, siqilishida esa manfiy bo'ladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "Gaz kengayishida gazning bajargan ishi musbat, siqilishida esa manfiy bo'ladi.",
+      "answer": true,
+      "explain": "Gaz kengayishida gazning bajargan ishi musbat, siqilishida esa manfiy bo'ladi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Gazni tashqi kuch siqqanda gazning o'zi bajaradigan ish musbat bo'ladi.",
+      "answer": false,
+      "explain": "Noto'g'ri: siqilishda hajm kamayadi (ΔV < 0), shuning uchun gazning bajargan ishi manfiy (A < 0), tashqi kuchlar ishi esa musbat.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Gaz kengayganda (V_2 > V_1) musbat ish bajaradi (A > 0), tashqi kuchlar gazni siqqanda (V_2 < V_1) gaz manfiy ish bajaradi (A < 0) — bu ____.",
+      "answer": "Kengayishda musbat",
+      "explain": "Gaz kengayishida gazning bajargan ishi musbat, siqilishida esa manfiy bo'ladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Universal gaz doimiysi R ning fizik ma'nosi» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "R gazning 0 °C dagi zichligini ifodalaydi",
+        "R son jihatdan 1 mol gazning izoxorik qizishdagi ichki energiyasiga teng",
+        "R son jihatdan 1 kg suvni 1 °C isitish uchun zarur issiqlik miqdoriga teng",
+        "R = 8,31 J/(mol·K) son jihatdan 1 mol gazni o'zgarmas bosimda 1 K ga qizdirganda bajariladigan ishga teng"
+      ],
+      "answer": 3,
+      "explain": "Universal gaz doimiysi R son jihatdan 1 mol gazni izobarik 1 K ga qizdirishda bajarilgan ishga teng.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «R = 8,31 J/(mol·K) son jihatdan 1 mol gazni o'zgarmas bosimda 1 K ga qizdirganda bajariladigan ishga teng»?",
+      "options": [
+        "Solishtirma issiqlik",
+        "1 molni 1 K isitish ishi",
+        "1 kg suv issiqligi",
+        "Molekula massasi"
+      ],
+      "answer": 1,
+      "explain": "Universal gaz doimiysi R son jihatdan 1 mol gazni izobarik 1 K ga qizdirishda bajarilgan ishga teng.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Universal gaz doimiysi R son jihatdan 1 mol gazni izobarik 1 K ga qizdirishda bajarilgan ishga teng.",
+      "answer": true,
+      "explain": "Universal gaz doimiysi R son jihatdan 1 mol gazni izobarik 1 K ga qizdirishda bajarilgan ishga teng.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Universal gaz doimiysi R 1 mol gazning izoxorik jarayonda bajargan ishiga teng.",
+      "answer": false,
+      "explain": "Noto'g'ri: izoxorik jarayonda ish bajarilmaydi; R izobarik jarayonda 1 mol gazni 1 K isitishdagi ishdir.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: R = 8,31 J/(mol·K) son jihatdan 1 mol gazni o'zgarmas bosimda 1 K ga qizdirganda bajariladigan ishga teng — bu ____.",
+      "answer": "1 molni 1 K isitish ishi",
+      "explain": "Universal gaz doimiysi R son jihatdan 1 mol gazni izobarik 1 K ga qizdirishda bajarilgan ishga teng.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Ishning geometrik talqini» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "p–V grafikda yopiq sikl yuzasi har doim nolga teng",
+        "p–V diagrammada gazning bajargan ishi jarayon grafigi ostidagi egri chiziqli trapetsiya (izobarikda to'g'ri to'rtburchak) yuzasiga son jihatdan teng",
+        "p–V diagrammadagi egri chiziq ostidagi yuza gazning ichki energiyasini bildiradi",
+        "p–T grafik ostidagi yuza gaz bajargan ishga teng"
+      ],
+      "answer": 1,
+      "explain": "p–V koordinata tekisligida jarayon chizig'i ostidagi yuza son jihatdan gaz bajargan ishga teng.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «p–V diagrammada gazning bajargan ishi jarayon grafigi ostidagi egri chiziqli trapetsiya (izobarikda to'g'ri to'rtburchak) yuzasiga son jihatdan teng»?",
+      "options": [
+        "V–T grafik yuzasi",
+        "Koordinata burchagi",
+        "p–V grafik osti yuzasi",
+        "p–T grafik yuzasi"
+      ],
+      "answer": 2,
+      "explain": "p–V koordinata tekisligida jarayon chizig'i ostidagi yuza son jihatdan gaz bajargan ishga teng.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "p–V koordinata tekisligida jarayon chizig'i ostidagi yuza son jihatdan gaz bajargan ishga teng.",
+      "answer": true,
+      "explain": "p–V koordinata tekisligida jarayon chizig'i ostidagi yuza son jihatdan gaz bajargan ishga teng.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "p–V grafikda jarayon chizig'i ostidagi yuza bosimning o'zgarish tezligini beradi.",
+      "answer": false,
+      "explain": "Noto'g'ri: p–V diagrammada grafik va V o'qi orasidagi yuza bajarilgan ish A ni ifodalaydi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: p–V diagrammada gazning bajargan ishi jarayon grafigi ostidagi egri chiziqli trapetsiya (izobarikda to'g'ri to'rtburchak) yuzasiga son jihatdan teng — bu ____.",
+      "answer": "p–V grafik osti yuzasi",
+      "explain": "p–V koordinata tekisligida jarayon chizig'i ostidagi yuza son jihatdan gaz bajargan ishga teng.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Yopiq siklda gaz bajargan ish» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Sikl ichidagi kontur yuzasi sikl davomiyligini ko'rsatadi",
+        "Yopiq siklda ichki energiya o'zgarishi cheksizga teng",
+        "Yopiq sikl bo'ylab gaz bajargan ish doimo nolga teng",
+        "p–V diagrammada yopiq sikl bo'ylab bajarilgan to'liq ish sikl ichidagi kontur yuzasiga teng (soat strelkasi bo'yicha musbat)"
+      ],
+      "answer": 3,
+      "explain": "p–V diagrammada yopiq sikl natijasida gaz bajargan ish sikl ichidagi yuzaga teng.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «p–V diagrammada yopiq sikl bo'ylab bajarilgan to'liq ish sikl ichidagi kontur yuzasiga teng (soat strelkasi bo'yicha musbat)»?",
+      "options": [
+        "Yopiq kontur yuzasi",
+        "Har doim nol",
+        "Diagonal uzunligi",
+        "Kontur perimetri"
+      ],
+      "answer": 0,
+      "explain": "p–V diagrammada yopiq sikl natijasida gaz bajargan ish sikl ichidagi yuzaga teng.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "p–V diagrammada yopiq sikl natijasida gaz bajargan ish sikl ichidagi yuzaga teng.",
+      "answer": true,
+      "explain": "p–V diagrammada yopiq sikl natijasida gaz bajargan ish sikl ichidagi yuzaga teng.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Yopiq sikl davomida gaz bajargan ish emas, balki ΔU sikl yuzasiga teng.",
+      "answer": false,
+      "explain": "Noto'g'ri: yopiq siklda boshlang'ich va oxirgi holat bir xil bo'lgani uchun ΔU = 0, bajargan ish A esa sikl konturi yuzasiga teng.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: p–V diagrammada yopiq sikl bo'ylab bajarilgan to'liq ish sikl ichidagi kontur yuzasiga teng (soat strelkasi bo'yicha musbat) — bu ____.",
+      "answer": "Yopiq kontur yuzasi",
+      "explain": "p–V diagrammada yopiq sikl natijasida gaz bajargan ish sikl ichidagi yuzaga teng.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Ichki energiyani oshirishga doir tajriba» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Siqilish natijasida gaz temperaturasi keskin pasayib muzlaydi",
+        "Bu tajriba faqat vakuumda amalga oshiriladi",
+        "Shisha silindr tubiga efirga ho'llangan paxta qo'yib porshen keskin tushirilsa, havo siqilib qiziydi va paxta alangalanadi",
+        "Silindrdagi porshen keskin tortilganda havo qizib paxtani yoqadi"
+      ],
+      "answer": 2,
+      "explain": "Silindrdagi havo porshen bilan tez siqilganda tashqi ish hisobiga havo qiziydi va efirli paxta alangalanadi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Shisha silindr tubiga efirga ho'llangan paxta qo'yib porshen keskin tushirilsa, havo siqilib qiziydi va paxta alangalanadi»?",
+      "options": [
+        "Izoxorik muzlash",
+        "Siqilishda qizish",
+        "Siqilishda sovish",
+        "Kengayishda yonish"
+      ],
+      "answer": 1,
+      "explain": "Silindrdagi havo porshen bilan tez siqilganda tashqi ish hisobiga havo qiziydi va efirli paxta alangalanadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Silindrdagi havo porshen bilan tez siqilganda tashqi ish hisobiga havo qiziydi va efirli paxta alangalanadi.",
+      "answer": true,
+      "explain": "Silindrdagi havo porshen bilan tez siqilganda tashqi ish hisobiga havo qiziydi va efirli paxta alangalanadi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Porshen bilan havoni tez siqish uning temperaturasini pasaytiradi.",
+      "answer": false,
+      "explain": "Noto'g'ri: gazni tez siqqanda bajarilgan ish ichki energiyaga aylanib temperaturani keskin oshiradi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Shisha silindr tubiga efirga ho'llangan paxta qo'yib porshen keskin tushirilsa, havo siqilib qiziydi va paxta alangalanadi — bu ____.",
+      "answer": "Siqilishda qizish",
+      "explain": "Silindrdagi havo porshen bilan tez siqilganda tashqi ish hisobiga havo qiziydi va efirli paxta alangalanadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Mexanik va ichki energiya birligi» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Xalqaro SI sistemasida ichki energiya U hamda termodinamik ish A joul (J) birligida o'lchanadi",
+        "Ichki energiyaning SI birligi vatt hisoblanadi",
+        "Termodinamik ish faqat Kelvin graduslarida o'lchanadi",
+        "Ichki energiya Nyutonda, termodinamik ish esa Paskalda o'lchanadi"
+      ],
+      "answer": 0,
+      "explain": "SI sistemasida ichki energiya va termodinamik ish joul (J) da o'lchanadi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Xalqaro SI sistemasida ichki energiya U hamda termodinamik ish A joul (J) birligida o'lchanadi»?",
+      "options": [
+        "Paskal (Pa)",
+        "Nyuton (N)",
+        "Vatt (W)",
+        "Joul (J)"
+      ],
+      "answer": 3,
+      "explain": "SI sistemasida ichki energiya va termodinamik ish joul (J) da o'lchanadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "SI sistemasida ichki energiya va termodinamik ish joul (J) da o'lchanadi.",
+      "answer": true,
+      "explain": "SI sistemasida ichki energiya va termodinamik ish joul (J) da o'lchanadi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "SI sistemasida termodinamik ish vattda o'lchanadi.",
+      "answer": false,
+      "explain": "Noto'g'ri: vatt — quvvat birligi; ish va energiya SI da joul (J) da o'lchanadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Xalqaro SI sistemasida ichki energiya U hamda termodinamik ish A joul (J) birligida o'lchanadi — bu ____.",
+      "answer": "Joul (J)",
+      "explain": "SI sistemasida ichki energiya va termodinamik ish joul (J) da o'lchanadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Ko'p atomli gaz va qattiq jismlarda ichki energiya» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Qattiq va suyuq jismlarda zarralar o'zaro yaqin bo'lgani uchun ularning ichki energiyasi ham kinetik, ham kuchli potensial o'zaro ta'sir energiyalaridan tashkil topadi",
+        "Jism ichki energiyasiga jismning Yer sirtidan balandlik potensial energiyasi kiradi",
+        "Molekulalarning o'zaro ta'siri faqat gazlarda mavjud",
+        "Qattiq jismlarning ichki energiyasi faqat kinetik energiyadan iborat"
+      ],
+      "answer": 0,
+      "explain": "Qattiq va suyuq jismlar ichki energiyasi zarralar issiqlik harakati kinetik energiyasi va o'zaro ta'sir potensial energiyalaridan iborat.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Qattiq va suyuq jismlarda zarralar o'zaro yaqin bo'lgani uchun ularning ichki energiyasi ham kinetik, ham kuchli potensial o'zaro ta'sir energiyalaridan tashkil topadi»?",
+      "options": [
+        "Faqat harakat tezligi",
+        "Faqat potensial",
+        "Mexanik balandlik energiyasi",
+        "Kinetik va potensial yig'indi"
+      ],
+      "answer": 3,
+      "explain": "Qattiq va suyuq jismlar ichki energiyasi zarralar issiqlik harakati kinetik energiyasi va o'zaro ta'sir potensial energiyalaridan iborat.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Qattiq va suyuq jismlar ichki energiyasi zarralar issiqlik harakati kinetik energiyasi va o'zaro ta'sir potensial energiyalaridan iborat.",
+      "answer": true,
+      "explain": "Qattiq va suyuq jismlar ichki energiyasi zarralar issiqlik harakati kinetik energiyasi va o'zaro ta'sir potensial energiyalaridan iborat.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Tog' cho'qqisiga olib chiqilgan toshning ichki energiyasi mexanik potensial energiya hisobiga keskin ortadi.",
+      "answer": false,
+      "explain": "Noto'g'ri: jismning tashqi jismlarga nisbatan mexanik energiyasi (E_k, E_p) uning ichki energiyasiga kirmaydi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Qattiq va suyuq jismlarda zarralar o'zaro yaqin bo'lgani uchun ularning ichki energiyasi ham kinetik, ham kuchli potensial o'zaro ta'sir energiyalaridan tashkil topadi — bu ____.",
+      "answer": "Kinetik va potensial yig'indi",
+      "explain": "Qattiq va suyuq jismlar ichki energiyasi zarralar issiqlik harakati kinetik energiyasi va o'zaro ta'sir potensial energiyalaridan iborat.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Mexanik energiyaning ichki energiyaga aylanishi» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Ishqalanishda mexanik energiya butunlay yo'q bo'lib ketadi",
+        "Mexanik energiya hech qachon issiqlik energiyasiga aylanmaydi",
+        "Ishqalanish va noelastik urilishlarda jismlarning mexanik energiyasi yo'qolmaydi, balki jismlarni tashkil etuvchi zarralarning tartibsiz harakati — ichki energiyasiga aylanadi",
+        "Qo'llarni bir-biriga ishqalaganda qo'l harorati pasayadi"
+      ],
+      "answer": 2,
+      "explain": "Ishqalanish va noelastik to'qnashuvlarda mexanik energiya jismlarning ichki energiyasiga aylanib, ularni qizdiradi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Ishqalanish va noelastik urilishlarda jismlarning mexanik energiyasi yo'qolmaydi, balki jismlarni tashkil etuvchi zarralarning tartibsiz harakati — ichki energiyasiga aylanadi»?",
+      "options": [
+        "Energiya yo'qoladi",
+        "Ishqalanishda U ortadi",
+        "U kamayadi",
+        "Qo'l soviydi"
+      ],
+      "answer": 1,
+      "explain": "Ishqalanish va noelastik to'qnashuvlarda mexanik energiya jismlarning ichki energiyasiga aylanib, ularni qizdiradi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Ishqalanish va noelastik to'qnashuvlarda mexanik energiya jismlarning ichki energiyasiga aylanib, ularni qizdiradi.",
+      "answer": true,
+      "explain": "Ishqalanish va noelastik to'qnashuvlarda mexanik energiya jismlarning ichki energiyasiga aylanib, ularni qizdiradi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Tormozlangan avtomobil g'ildiragida mexanik energiya hech qayerga aylanmasdan yo'qoladi.",
+      "answer": false,
+      "explain": "Noto'g'ri: tormoz kolodkalari va disklarining ichki energiyasi ortib qiziydi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Ishqalanish va noelastik urilishlarda jismlarning mexanik energiyasi yo'qolmaydi, balki jismlarni tashkil etuvchi zarralarning tartibsiz harakati — ichki energiyasiga aylanadi — bu ____.",
+      "answer": "Ishqalanishda U ortadi",
+      "explain": "Ishqalanish va noelastik to'qnashuvlarda mexanik energiya jismlarning ichki energiyasiga aylanib, ularni qizdiradi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Izoxorik jarayonda ish (A = 0)» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Izoxorik jarayonda bosim oshsa, gaz ish bajaradi",
+        "Izoxorik jarayonda gaz hajmi o'zgarmagani (ΔV = 0) uchun gazning bajargan mexanik ishi nolga teng: A = 0",
+        "Izoxorik jarayonda A = VΔp ga teng",
+        "Izoxorik jarayonda gaz faqat musbat ish bajaradi"
+      ],
+      "answer": 1,
+      "explain": "Hajm o'zgarmas (izoxorik) jarayonda porshen ko'chmagani uchun termodinamik ish A = 0 bo'ladi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Izoxorik jarayonda gaz hajmi o'zgarmagani (ΔV = 0) uchun gazning bajargan mexanik ishi nolga teng: A = 0»?",
+      "options": [
+        "A = (3/2)pV",
+        "A = p/ΔV",
+        "ΔV = 0 bo'lganda A = 0",
+        "A = VΔp"
+      ],
+      "answer": 2,
+      "explain": "Hajm o'zgarmas (izoxorik) jarayonda porshen ko'chmagani uchun termodinamik ish A = 0 bo'ladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Hajm o'zgarmas (izoxorik) jarayonda porshen ko'chmagani uchun termodinamik ish A = 0 bo'ladi.",
+      "answer": true,
+      "explain": "Hajm o'zgarmas (izoxorik) jarayonda porshen ko'chmagani uchun termodinamik ish A = 0 bo'ladi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Yopiq po'lat ballondagi gaz qizdirilganda bosimi ortgani uchun katta mexanik ish bajaradi.",
+      "answer": false,
+      "explain": "Noto'g'ri: po'lat ballonda gaz hajmi o'zgarmaydi (ΔV = 0), shuning uchun A = 0.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Izoxorik jarayonda gaz hajmi o'zgarmagani (ΔV = 0) uchun gazning bajargan mexanik ishi nolga teng: A = 0 — bu ____.",
+      "answer": "ΔV = 0 bo'lganda A = 0",
+      "explain": "Hajm o'zgarmas (izoxorik) jarayonda porshen ko'chmagani uchun termodinamik ish A = 0 bo'ladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Ichki energiya» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Ichki energiya jismning boshqa jismlarga nisbatan ko'chish tezligiga bog'liq bo'ladi.",
+        "Bir atomli ideal gazning ichki energiyasi U = (3/2)(m/M)RT = (3/2)pV formula bilan hisoblanadi.",
+        "Ideal gazning ichki energiyasi faqat molekulalarning issiqlik harakati kinetik energiyalari yig'indisidan iborat.",
+        "Ideal gaz ichki energiyasining o'zgarishi ΔU = (3/2)νRΔT faqat temperatura o'zgarishiga bog'liq."
+      ],
+      "answer": 0,
+      "explain": "Noto'g'ri: ichki energiya jismning mexanik harakatiga bog'liq emas, balki ichki zarralar energiyasidan iborat.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Ichki energiya» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Ideal gazning ichki energiyasi faqat molekulalar orasidagi tortishish potensial energiyasiga teng.",
+        "Bir atomli ideal gazning ichki energiyasi mutlaqo temperaturaga bog'liq emas.",
+        "Ichki energiya jismning boshqa jismlarga nisbatan ko'chish tezligiga bog'liq bo'ladi.",
+        "Ichki energiya jismni tashkil etuvchi barcha zarralarning kinetik va potensial energiyalari yig'indisiga teng."
+      ],
+      "answer": 3,
+      "explain": "Ichki energiya jismni tashkil etuvchi barcha zarralarning kinetik va potensial energiyalari yig'indisiga teng.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Darslik jumlasini to'ldiring: ____ jismni tashkil etuvchi barcha zarralarning kinetik va potensial energiyalari yig'indisiga teng.",
+      "answer": "Ichki energiya",
+      "explain": "Ichki energiya jismni tashkil etuvchi barcha zarralarning kinetik va potensial energiyalari yig'indisiga teng.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Ideal gazning ichki energiyasi» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Ideal gaz ichki energiyasining o'zgarishi ΔU = (3/2)νRΔT faqat temperatura o'zgarishiga bog'liq.",
+        "Bir atomli ideal gazning ichki energiyasi U = (3/2)(m/M)RT = (3/2)pV formula bilan hisoblanadi.",
+        "Jismning ichki energiyasini ish bajarish yoki issiqlik uzatish orqali o'zgartirish mumkin.",
+        "Ideal gazning ichki energiyasi faqat molekulalar orasidagi tortishish potensial energiyasiga teng."
+      ],
+      "answer": 3,
+      "explain": "Noto'g'ri: ideal gaz modelida molekulalarning o'zaro ta'sir potensial energiyasi e'tiborga olinmaydi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Ideal gazning ichki energiyasi» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Izotermik jarayonda ideal gazning ichki energiyasi keskin ortib boradi.",
+        "Ideal gazning ichki energiyasi faqat molekulalarning issiqlik harakati kinetik energiyalari yig'indisidan iborat.",
+        "Bir atomli ideal gazning ichki energiyasi mutlaqo temperaturaga bog'liq emas.",
+        "Ideal gazning ichki energiyasi faqat molekulalar orasidagi tortishish potensial energiyasiga teng."
+      ],
+      "answer": 1,
+      "explain": "Ideal gazning ichki energiyasi faqat molekulalarning issiqlik harakati kinetik energiyalari yig'indisidan iborat.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Bir atomli ideal gaz ichki energiyasi formulasi» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Bir atomli ideal gazning ichki energiyasi mutlaqo temperaturaga bog'liq emas.",
+        "Izobarik jarayonda gaz kengayishida bajarilgan ish A = pΔV = (m/M)RΔT formula bilan topiladi.",
+        "Jismning ichki energiyasini ish bajarish yoki issiqlik uzatish orqali o'zgartirish mumkin.",
+        "Ideal gaz ichki energiyasining o'zgarishi ΔU = (3/2)νRΔT faqat temperatura o'zgarishiga bog'liq."
+      ],
+      "answer": 0,
+      "explain": "Noto'g'ri: ideal gaz ichki energiyasi absolyut temperatura T ga to'g'ri proporsional.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Bir atomli ideal gaz ichki energiyasi formulasi» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Bir atomli ideal gazning ichki energiyasi mutlaqo temperaturaga bog'liq emas.",
+        "Gazni siqishda bajarilgan mexanik ish uning ichki energiyasini o'zgartira olmaydi.",
+        "Bir atomli ideal gazning ichki energiyasi U = (3/2)(m/M)RT = (3/2)pV formula bilan hisoblanadi.",
+        "Izotermik jarayonda ideal gazning ichki energiyasi keskin ortib boradi."
+      ],
+      "answer": 2,
+      "explain": "Bir atomli ideal gazning ichki energiyasi U = (3/2)(m/M)RT = (3/2)pV formula bilan hisoblanadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Ichki energiyaning o'zgarishi (ΔU)» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Izotermik jarayonda ideal gazning ichki energiyasi keskin ortib boradi.",
+        "Gaz kengayishida gazning bajargan ishi musbat, siqilishida esa manfiy bo'ladi.",
+        "Izobarik jarayonda gaz kengayishida bajarilgan ish A = pΔV = (m/M)RΔT formula bilan topiladi.",
+        "Jismning ichki energiyasini ish bajarish yoki issiqlik uzatish orqali o'zgartirish mumkin."
+      ],
+      "answer": 0,
+      "explain": "Noto'g'ri: izotermik jarayonda T = const bo'lgani uchun ΔU = 0 bo'ladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Ichki energiyaning o'zgarishi (ΔU)» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Izoxorik jarayonda (ΔV = 0) gaz musbat mexanik ish bajaradi.",
+        "Izotermik jarayonda ideal gazning ichki energiyasi keskin ortib boradi.",
+        "Gazni siqishda bajarilgan mexanik ish uning ichki energiyasini o'zgartira olmaydi.",
+        "Ideal gaz ichki energiyasining o'zgarishi ΔU = (3/2)νRΔT faqat temperatura o'zgarishiga bog'liq."
+      ],
+      "answer": 3,
+      "explain": "Ideal gaz ichki energiyasining o'zgarishi ΔU = (3/2)νRΔT faqat temperatura o'zgarishiga bog'liq.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Ichki energiyani o'zgartirish usullari» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Izobarik jarayonda gaz kengayishida bajarilgan ish A = pΔV = (m/M)RΔT formula bilan topiladi.",
+        "Gazni siqishda bajarilgan mexanik ish uning ichki energiyasini o'zgartira olmaydi.",
+        "Universal gaz doimiysi R son jihatdan 1 mol gazni izobarik 1 K ga qizdirishda bajarilgan ishga teng.",
+        "Gaz kengayishida gazning bajargan ishi musbat, siqilishida esa manfiy bo'ladi."
+      ],
+      "answer": 1,
+      "explain": "Noto'g'ri: silindrdagi havoni tez siqqanda ish bajarilib, ichki energiya va temperatura ortadi (paxta alangalanadi).",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Ichki energiyani o'zgartirish usullari» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Izoxorik jarayonda (ΔV = 0) gaz musbat mexanik ish bajaradi.",
+        "Gazni siqishda bajarilgan mexanik ish uning ichki energiyasini o'zgartira olmaydi.",
+        "Jismning ichki energiyasini ish bajarish yoki issiqlik uzatish orqali o'zgartirish mumkin.",
+        "Gazni tashqi kuch siqqanda gazning o'zi bajaradigan ish musbat bo'ladi."
+      ],
+      "answer": 2,
+      "explain": "Jismning ichki energiyasini ish bajarish yoki issiqlik uzatish orqali o'zgartirish mumkin.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Termodinamikada ish formulasi» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Universal gaz doimiysi R son jihatdan 1 mol gazni izobarik 1 K ga qizdirishda bajarilgan ishga teng.",
+        "Gaz kengayishida gazning bajargan ishi musbat, siqilishida esa manfiy bo'ladi.",
+        "p–V koordinata tekisligida jarayon chizig'i ostidagi yuza son jihatdan gaz bajargan ishga teng.",
+        "Izoxorik jarayonda (ΔV = 0) gaz musbat mexanik ish bajaradi."
+      ],
+      "answer": 3,
+      "explain": "Noto'g'ri: hajm o'zgarmaganda (ΔV = 0) termodinamik ish nolga teng (A = 0).",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Termodinamikada ish formulasi» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Izobarik jarayonda gaz kengayishida bajarilgan ish A = pΔV = (m/M)RΔT formula bilan topiladi.",
+        "Universal gaz doimiysi R 1 mol gazning izoxorik jarayonda bajargan ishiga teng.",
+        "Gazni tashqi kuch siqqanda gazning o'zi bajaradigan ish musbat bo'ladi.",
+        "Izoxorik jarayonda (ΔV = 0) gaz musbat mexanik ish bajaradi."
+      ],
+      "answer": 0,
+      "explain": "Izobarik jarayonda gaz kengayishida bajarilgan ish A = pΔV = (m/M)RΔT formula bilan topiladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Darslik jumlasini to'ldiring: Izobarik jarayonda gaz kengayishida bajarilgan ish ____ = (m/M)RΔT formula bilan topiladi.",
+      "answer": "A = pΔV",
+      "explain": "Izobarik jarayonda gaz kengayishida bajarilgan ish A = pΔV = (m/M)RΔT formula bilan topiladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Gaz kengayishi va siqilishida ish ishorasi» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "p–V koordinata tekisligida jarayon chizig'i ostidagi yuza son jihatdan gaz bajargan ishga teng.",
+        "Universal gaz doimiysi R son jihatdan 1 mol gazni izobarik 1 K ga qizdirishda bajarilgan ishga teng.",
+        "Gazni tashqi kuch siqqanda gazning o'zi bajaradigan ish musbat bo'ladi.",
+        "p–V diagrammada yopiq sikl natijasida gaz bajargan ish sikl ichidagi yuzaga teng."
+      ],
+      "answer": 2,
+      "explain": "Noto'g'ri: siqilishda hajm kamayadi (ΔV < 0), shuning uchun gazning bajargan ishi manfiy (A < 0), tashqi kuchlar ishi esa musbat.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Gaz kengayishi va siqilishida ish ishorasi» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Universal gaz doimiysi R 1 mol gazning izoxorik jarayonda bajargan ishiga teng.",
+        "Gaz kengayishida gazning bajargan ishi musbat, siqilishida esa manfiy bo'ladi.",
+        "p–V grafikda jarayon chizig'i ostidagi yuza bosimning o'zgarish tezligini beradi.",
+        "Gazni tashqi kuch siqqanda gazning o'zi bajaradigan ish musbat bo'ladi."
+      ],
+      "answer": 1,
+      "explain": "Gaz kengayishida gazning bajargan ishi musbat, siqilishida esa manfiy bo'ladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Universal gaz doimiysi R ning fizik ma'nosi» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Universal gaz doimiysi R 1 mol gazning izoxorik jarayonda bajargan ishiga teng.",
+        "p–V diagrammada yopiq sikl natijasida gaz bajargan ish sikl ichidagi yuzaga teng.",
+        "p–V koordinata tekisligida jarayon chizig'i ostidagi yuza son jihatdan gaz bajargan ishga teng.",
+        "Silindrdagi havo porshen bilan tez siqilganda tashqi ish hisobiga havo qiziydi va efirli paxta alangalanadi."
+      ],
+      "answer": 0,
+      "explain": "Noto'g'ri: izoxorik jarayonda ish bajarilmaydi; R izobarik jarayonda 1 mol gazni 1 K isitishdagi ishdir.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Universal gaz doimiysi R ning fizik ma'nosi» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Universal gaz doimiysi R 1 mol gazning izoxorik jarayonda bajargan ishiga teng.",
+        "p–V grafikda jarayon chizig'i ostidagi yuza bosimning o'zgarish tezligini beradi.",
+        "Yopiq sikl davomida gaz bajargan ish emas, balki ΔU sikl yuzasiga teng.",
+        "Universal gaz doimiysi R son jihatdan 1 mol gazni izobarik 1 K ga qizdirishda bajarilgan ishga teng."
+      ],
+      "answer": 3,
+      "explain": "Universal gaz doimiysi R son jihatdan 1 mol gazni izobarik 1 K ga qizdirishda bajarilgan ishga teng.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Ishning geometrik talqini» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "p–V diagrammada yopiq sikl natijasida gaz bajargan ish sikl ichidagi yuzaga teng.",
+        "p–V grafikda jarayon chizig'i ostidagi yuza bosimning o'zgarish tezligini beradi.",
+        "Silindrdagi havo porshen bilan tez siqilganda tashqi ish hisobiga havo qiziydi va efirli paxta alangalanadi.",
+        "SI sistemasida ichki energiya va termodinamik ish joul (J) da o'lchanadi."
+      ],
+      "answer": 1,
+      "explain": "Noto'g'ri: p–V diagrammada grafik va V o'qi orasidagi yuza bajarilgan ish A ni ifodalaydi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Ishning geometrik talqini» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "p–V grafikda jarayon chizig'i ostidagi yuza bosimning o'zgarish tezligini beradi.",
+        "Porshen bilan havoni tez siqish uning temperaturasini pasaytiradi.",
+        "p–V koordinata tekisligida jarayon chizig'i ostidagi yuza son jihatdan gaz bajargan ishga teng.",
+        "Yopiq sikl davomida gaz bajargan ish emas, balki ΔU sikl yuzasiga teng."
+      ],
+      "answer": 2,
+      "explain": "p–V koordinata tekisligida jarayon chizig'i ostidagi yuza son jihatdan gaz bajargan ishga teng.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Yopiq siklda gaz bajargan ish» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "SI sistemasida ichki energiya va termodinamik ish joul (J) da o'lchanadi.",
+        "Silindrdagi havo porshen bilan tez siqilganda tashqi ish hisobiga havo qiziydi va efirli paxta alangalanadi.",
+        "Qattiq va suyuq jismlar ichki energiyasi zarralar issiqlik harakati kinetik energiyasi va o'zaro ta'sir potensial energiyalaridan iborat.",
+        "Yopiq sikl davomida gaz bajargan ish emas, balki ΔU sikl yuzasiga teng."
+      ],
+      "answer": 3,
+      "explain": "Noto'g'ri: yopiq siklda boshlang'ich va oxirgi holat bir xil bo'lgani uchun ΔU = 0, bajargan ish A esa sikl konturi yuzasiga teng.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Yopiq siklda gaz bajargan ish» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Yopiq sikl davomida gaz bajargan ish emas, balki ΔU sikl yuzasiga teng.",
+        "Porshen bilan havoni tez siqish uning temperaturasini pasaytiradi.",
+        "p–V diagrammada yopiq sikl natijasida gaz bajargan ish sikl ichidagi yuzaga teng.",
+        "SI sistemasida termodinamik ish vattda o'lchanadi."
+      ],
+      "answer": 2,
+      "explain": "p–V diagrammada yopiq sikl natijasida gaz bajargan ish sikl ichidagi yuzaga teng.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Ichki energiyani oshirishga doir tajriba» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Qattiq va suyuq jismlar ichki energiyasi zarralar issiqlik harakati kinetik energiyasi va o'zaro ta'sir potensial energiyalaridan iborat.",
+        "Porshen bilan havoni tez siqish uning temperaturasini pasaytiradi.",
+        "Ishqalanish va noelastik to'qnashuvlarda mexanik energiya jismlarning ichki energiyasiga aylanib, ularni qizdiradi.",
+        "SI sistemasida ichki energiya va termodinamik ish joul (J) da o'lchanadi."
+      ],
+      "answer": 1,
+      "explain": "Noto'g'ri: gazni tez siqqanda bajarilgan ish ichki energiyaga aylanib temperaturani keskin oshiradi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Ichki energiyani oshirishga doir tajriba» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Silindrdagi havo porshen bilan tez siqilganda tashqi ish hisobiga havo qiziydi va efirli paxta alangalanadi.",
+        "Tog' cho'qqisiga olib chiqilgan toshning ichki energiyasi mexanik potensial energiya hisobiga keskin ortadi.",
+        "SI sistemasida termodinamik ish vattda o'lchanadi.",
+        "Porshen bilan havoni tez siqish uning temperaturasini pasaytiradi."
+      ],
+      "answer": 0,
+      "explain": "Silindrdagi havo porshen bilan tez siqilganda tashqi ish hisobiga havo qiziydi va efirli paxta alangalanadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Mexanik va ichki energiya birligi» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Hajm o'zgarmas (izoxorik) jarayonda porshen ko'chmagani uchun termodinamik ish A = 0 bo'ladi.",
+        "Ishqalanish va noelastik to'qnashuvlarda mexanik energiya jismlarning ichki energiyasiga aylanib, ularni qizdiradi.",
+        "SI sistemasida termodinamik ish vattda o'lchanadi.",
+        "Qattiq va suyuq jismlar ichki energiyasi zarralar issiqlik harakati kinetik energiyasi va o'zaro ta'sir potensial energiyalaridan iborat."
+      ],
+      "answer": 2,
+      "explain": "Noto'g'ri: vatt — quvvat birligi; ish va energiya SI da joul (J) da o'lchanadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Mexanik va ichki energiya birligi» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "SI sistemasida ichki energiya va termodinamik ish joul (J) da o'lchanadi.",
+        "Tog' cho'qqisiga olib chiqilgan toshning ichki energiyasi mexanik potensial energiya hisobiga keskin ortadi.",
+        "Tormozlangan avtomobil g'ildiragida mexanik energiya hech qayerga aylanmasdan yo'qoladi.",
+        "SI sistemasida termodinamik ish vattda o'lchanadi."
+      ],
+      "answer": 0,
+      "explain": "SI sistemasida ichki energiya va termodinamik ish joul (J) da o'lchanadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Ko'p atomli gaz va qattiq jismlarda ichki energiya» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Hajm o'zgarmas (izoxorik) jarayonda porshen ko'chmagani uchun termodinamik ish A = 0 bo'ladi.",
+        "Tog' cho'qqisiga olib chiqilgan toshning ichki energiyasi mexanik potensial energiya hisobiga keskin ortadi.",
+        "Ichki energiya jismni tashkil etuvchi barcha zarralarning kinetik va potensial energiyalari yig'indisiga teng.",
+        "Ishqalanish va noelastik to'qnashuvlarda mexanik energiya jismlarning ichki energiyasiga aylanib, ularni qizdiradi."
+      ],
+      "answer": 1,
+      "explain": "Noto'g'ri: jismning tashqi jismlarga nisbatan mexanik energiyasi (E_k, E_p) uning ichki energiyasiga kirmaydi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Ko'p atomli gaz va qattiq jismlarda ichki energiya» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Tog' cho'qqisiga olib chiqilgan toshning ichki energiyasi mexanik potensial energiya hisobiga keskin ortadi.",
+        "Yopiq po'lat ballondagi gaz qizdirilganda bosimi ortgani uchun katta mexanik ish bajaradi.",
+        "Tormozlangan avtomobil g'ildiragida mexanik energiya hech qayerga aylanmasdan yo'qoladi.",
+        "Qattiq va suyuq jismlar ichki energiyasi zarralar issiqlik harakati kinetik energiyasi va o'zaro ta'sir potensial energiyalaridan iborat."
+      ],
+      "answer": 3,
+      "explain": "Qattiq va suyuq jismlar ichki energiyasi zarralar issiqlik harakati kinetik energiyasi va o'zaro ta'sir potensial energiyalaridan iborat.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Mexanik energiyaning ichki energiyaga aylanishi» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Ideal gazning ichki energiyasi faqat molekulalarning issiqlik harakati kinetik energiyalari yig'indisidan iborat.",
+        "Ichki energiya jismni tashkil etuvchi barcha zarralarning kinetik va potensial energiyalari yig'indisiga teng.",
+        "Tormozlangan avtomobil g'ildiragida mexanik energiya hech qayerga aylanmasdan yo'qoladi.",
+        "Hajm o'zgarmas (izoxorik) jarayonda porshen ko'chmagani uchun termodinamik ish A = 0 bo'ladi."
+      ],
+      "answer": 2,
+      "explain": "Noto'g'ri: tormoz kolodkalari va disklarining ichki energiyasi ortib qiziydi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Mexanik energiyaning ichki energiyaga aylanishi» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Ishqalanish va noelastik to'qnashuvlarda mexanik energiya jismlarning ichki energiyasiga aylanib, ularni qizdiradi.",
+        "Yopiq po'lat ballondagi gaz qizdirilganda bosimi ortgani uchun katta mexanik ish bajaradi.",
+        "Ichki energiya jismning boshqa jismlarga nisbatan ko'chish tezligiga bog'liq bo'ladi.",
+        "Tormozlangan avtomobil g'ildiragida mexanik energiya hech qayerga aylanmasdan yo'qoladi."
+      ],
+      "answer": 0,
+      "explain": "Ishqalanish va noelastik to'qnashuvlarda mexanik energiya jismlarning ichki energiyasiga aylanib, ularni qizdiradi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Izoxorik jarayonda ish (A = 0)» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Bir atomli ideal gazning ichki energiyasi U = (3/2)(m/M)RT = (3/2)pV formula bilan hisoblanadi.",
+        "Yopiq po'lat ballondagi gaz qizdirilganda bosimi ortgani uchun katta mexanik ish bajaradi.",
+        "Ideal gazning ichki energiyasi faqat molekulalarning issiqlik harakati kinetik energiyalari yig'indisidan iborat.",
+        "Ichki energiya jismni tashkil etuvchi barcha zarralarning kinetik va potensial energiyalari yig'indisiga teng."
+      ],
+      "answer": 1,
+      "explain": "Noto'g'ri: po'lat ballonda gaz hajmi o'zgarmaydi (ΔV = 0), shuning uchun A = 0.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Izoxorik jarayonda ish (A = 0)» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Ideal gazning ichki energiyasi faqat molekulalar orasidagi tortishish potensial energiyasiga teng.",
+        "Ichki energiya jismning boshqa jismlarga nisbatan ko'chish tezligiga bog'liq bo'ladi.",
+        "Yopiq po'lat ballondagi gaz qizdirilganda bosimi ortgani uchun katta mexanik ish bajaradi.",
+        "Hajm o'zgarmas (izoxorik) jarayonda porshen ko'chmagani uchun termodinamik ish A = 0 bo'ladi."
+      ],
+      "answer": 3,
+      "explain": "Hajm o'zgarmas (izoxorik) jarayonda porshen ko'chmagani uchun termodinamik ish A = 0 bo'ladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Darslik ma'lumotiga ko'ra, 12 mol argon (12 °C -> -88 °C)ning ichki energiya o'zgarishi nechaga teng?",
+      "options": [
+        "-30 kJ kamayadi",
+        "-15 kJ (15 kJ ga kamayadi)",
+        "0 J",
+        "+15 kJ ortadi"
+      ],
+      "answer": 1,
+      "explain": "Darslik namuna masalasida 12 mol argon 12 °C dan -88 °C gacha soviganda ichki energiyasi 15 kJ ga kamayadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "12 mol argon (12 °C -> -88 °C) uchun ichki energiya o'zgarishi — ____.",
+      "answer": [
+        "-15 kJ (15 kJ ga kamayadi)",
+        "15 kJ",
+        "-15 kJ",
+        "15 kJ ga kamayadi"
+      ],
+      "explain": "Darslik namuna masalasida 12 mol argon 12 °C dan -88 °C gacha soviganda ichki energiyasi 15 kJ ga kamayadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik namuna masalasida 12 mol argon 12 °C dan -88 °C gacha soviganda ichki energiyasi 15 kJ ga kamayadi.",
+      "answer": true,
+      "explain": "Darslik namuna masalasida 12 mol argon 12 °C dan -88 °C gacha soviganda ichki energiyasi 15 kJ ga kamayadi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "12 mol argon 12 °C dan -88 °C gacha soviganda ichki energiyasi 15 kJ ga ortadi.",
+      "answer": false,
+      "explain": "Noto'g'ri: temperatura 100 K ga pasaygani uchun ichki energiya kamayadi (ΔU ≈ -15 kJ).",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«12 mol argon (12 °C -> -88 °C)» ko'rsatkichiga oid NOTO'G'RI sonli ma'lumotni aniqlang:",
+      "options": [
+        "12 mol argon 12 °C dan -88 °C gacha soviganda ichki energiyasi 15 kJ ga ortadi.",
+        "Bir atomli ideal gazning ichki energiyasi U = (3/2)(m/M)RT = (3/2)pV formula bilan hisoblanadi.",
+        "Ideal gazning ichki energiyasi faqat molekulalarning issiqlik harakati kinetik energiyalari yig'indisidan iborat.",
+        "Ichki energiya jismni tashkil etuvchi barcha zarralarning kinetik va potensial energiyalari yig'indisiga teng."
+      ],
+      "answer": 0,
+      "explain": "Noto'g'ri: temperatura 100 K ga pasaygani uchun ichki energiya kamayadi (ΔU ≈ -15 kJ).",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslik ma'lumotiga ko'ra, O2 gaz (ΔT = 64 K, A = 16,6 kJ)ning izobarik qizdirilgan gaz massasi nechaga teng?",
+      "options": [
+        "2 kg",
+        "0,5 kg",
+        "1 kg",
+        "4 kg"
+      ],
+      "answer": 2,
+      "explain": "16-§ namuna masalasida izobarik 64 K ga qizdirilganda 16,6 kJ ish bajargan kislorod massasi 1 kg ga teng.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "O2 gaz (ΔT = 64 K, A = 16,6 kJ) uchun izobarik qizdirilgan gaz massasi — ____.",
+      "answer": [
+        "1 kg",
+        "1"
+      ],
+      "explain": "16-§ namuna masalasida izobarik 64 K ga qizdirilganda 16,6 kJ ish bajargan kislorod massasi 1 kg ga teng.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "16-§ namuna masalasida izobarik 64 K ga qizdirilganda 16,6 kJ ish bajargan kislorod massasi 1 kg ga teng.",
+      "answer": true,
+      "explain": "16-§ namuna masalasida izobarik 64 K ga qizdirilganda 16,6 kJ ish bajargan kislorod massasi 1 kg ga teng.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "16-§ namuna masalasida 16,6 kJ ish bajargan kislorod massasi 10 kg ga teng.",
+      "answer": false,
+      "explain": "Noto'g'ri: m = A·M / (R·ΔT) = 16600·0,032 / (8,31·64) ≈ 1 kg.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«O2 gaz (ΔT = 64 K, A = 16,6 kJ)» ko'rsatkichiga oid NOTO'G'RI sonli ma'lumotni aniqlang:",
+      "options": [
+        "Bir atomli ideal gazning ichki energiyasi U = (3/2)(m/M)RT = (3/2)pV formula bilan hisoblanadi.",
+        "Ideal gazning ichki energiyasi faqat molekulalarning issiqlik harakati kinetik energiyalari yig'indisidan iborat.",
+        "Ideal gaz ichki energiyasining o'zgarishi ΔU = (3/2)νRΔT faqat temperatura o'zgarishiga bog'liq.",
+        "16-§ namuna masalasida 16,6 kJ ish bajargan kislorod massasi 10 kg ga teng."
+      ],
+      "answer": 3,
+      "explain": "Noto'g'ri: m = A·M / (R·ΔT) = 16600·0,032 / (8,31·64) ≈ 1 kg.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslik ma'lumotiga ko'ra, 12-mashq 7-masala (17 °C -> 307 °C)ning ideal gaz ichki energiyasining ortishi nechaga teng?",
+      "options": [
+        "2 marta",
+        "4 marta",
+        "1,5 marta",
+        "18 marta"
+      ],
+      "answer": 0,
+      "explain": "Gaz temperaturasi 17 °C dan 307 °C gacha ko'tarilganda uning ichki energiyasi 2 marta ortadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "12-mashq 7-masala (17 °C -> 307 °C) uchun ideal gaz ichki energiyasining ortishi — ____.",
+      "answer": [
+        "2 marta",
+        "2"
+      ],
+      "explain": "Gaz temperaturasi 17 °C dan 307 °C gacha ko'tarilganda uning ichki energiyasi 2 marta ortadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "Gaz temperaturasi 17 °C dan 307 °C gacha ko'tarilganda uning ichki energiyasi 2 marta ortadi.",
+      "answer": true,
+      "explain": "Gaz temperaturasi 17 °C dan 307 °C gacha ko'tarilganda uning ichki energiyasi 2 marta ortadi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Gaz temperaturasi 17 °C dan 307 °C gacha ko'tarilganda ichki energiyasi 18 marta ortadi.",
+      "answer": false,
+      "explain": "Noto'g'ri: absolyut temperatura 290 K dan 580 K gacha — ya'ni 2 marta ortgani uchun U ham 2 marta ortadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«12-mashq 7-masala (17 °C -> 307 °C)» ko'rsatkichiga oid NOTO'G'RI sonli ma'lumotni aniqlang:",
+      "options": [
+        "Ideal gaz ichki energiyasining o'zgarishi ΔU = (3/2)νRΔT faqat temperatura o'zgarishiga bog'liq.",
+        "Gaz temperaturasi 17 °C dan 307 °C gacha ko'tarilganda ichki energiyasi 18 marta ortadi.",
+        "Bir atomli ideal gazning ichki energiyasi U = (3/2)(m/M)RT = (3/2)pV formula bilan hisoblanadi.",
+        "Jismning ichki energiyasini ish bajarish yoki issiqlik uzatish orqali o'zgartirish mumkin."
+      ],
+      "answer": 1,
+      "explain": "Noto'g'ri: absolyut temperatura 290 K dan 580 K gacha — ya'ni 2 marta ortgani uchun U ham 2 marta ortadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslik ma'lumotiga ko'ra, 12-mashq 2-masala (V = 4 m^3, U = 450 kJ)ning bir atomli gaz bosimi nechaga teng?",
+      "options": [
+        "150 kPa",
+        "300 kPa",
+        "75 kPa",
+        "25 kPa"
+      ],
+      "answer": 2,
+      "explain": "4 m^3 hajmli idishda ichki energiyasi 450 kJ bo'lgan bir atomli ideal gaz bosimi 75 kPa ga teng.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "12-mashq 2-masala (V = 4 m^3, U = 450 kJ) uchun bir atomli gaz bosimi — ____.",
+      "answer": [
+        "75 kPa",
+        "75000 Pa"
+      ],
+      "explain": "4 m^3 hajmli idishda ichki energiyasi 450 kJ bo'lgan bir atomli ideal gaz bosimi 75 kPa ga teng.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "4 m^3 hajmli idishda ichki energiyasi 450 kJ bo'lgan bir atomli ideal gaz bosimi 75 kPa ga teng.",
+      "answer": true,
+      "explain": "4 m^3 hajmli idishda ichki energiyasi 450 kJ bo'lgan bir atomli ideal gaz bosimi 75 kPa ga teng.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "4 m^3 hajmda 450 kJ ichki energiyaga ega bir atomli gaz bosimi 150 kPa ga teng.",
+      "answer": false,
+      "explain": "Noto'g'ri: p = 2U / (3V) = 2·450000 / (3·4) = 75000 Pa = 75 kPa.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«12-mashq 2-masala (V = 4 m^3, U = 450 kJ)» ko'rsatkichiga oid NOTO'G'RI sonli ma'lumotni aniqlang:",
+      "options": [
+        "Jismning ichki energiyasini ish bajarish yoki issiqlik uzatish orqali o'zgartirish mumkin.",
+        "Ideal gaz ichki energiyasining o'zgarishi ΔU = (3/2)νRΔT faqat temperatura o'zgarishiga bog'liq.",
+        "Izobarik jarayonda gaz kengayishida bajarilgan ish A = pΔV = (m/M)RΔT formula bilan topiladi.",
+        "4 m^3 hajmda 450 kJ ichki energiyaga ega bir atomli gaz bosimi 150 kPa ga teng."
+      ],
+      "answer": 3,
+      "explain": "Noto'g'ri: p = 2U / (3V) = 2·450000 / (3·4) = 75000 Pa = 75 kPa.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Issiqlik harakati va Mexanik harakat o'rtasidagi umumiy belgi qaysi?",
+      "options": [
+        "Har ikkalasida ham molekulalar bir tomonga harakatlanadi",
+        "Har ikkisi ham materiyaning harakat shakli bo'lib kinetik energiyaga ega",
+        "Har ikkalasi vakuumda to'liq yo'qoladi",
+        "Har ikkalasi faqat suyuqliklarga xos"
+      ],
+      "answer": 1,
+      "explain": "Issiqlik harakati va Mexanik harakat uchun umumiy xususiyat: har ikkisi ham materiyaning harakat shakli bo'lib kinetik energiyaga ega.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagilardan qaysi belgi Mexanik harakatdan farqli ravishda aynan Issiqlik harakatiga xos?",
+      "options": [
+        "Jism temperaturasiga mutlaqo bog'liq emas",
+        "Hech qachon bir-biriga aylanmaydi",
+        "Butun jismning boshqa jismlarga nisbatan tartibli ko'chishi bo'lib, E_k ni belgilaydi",
+        "Jism ichidagi son-sanoqsiz molekulalarning tartibsiz harakati bo'lib, U ni belgilaydi"
+      ],
+      "answer": 3,
+      "explain": "Issiqlik harakatiga xos xususiyat: jism ichidagi son-sanoqsiz molekulalarning tartibsiz harakati bo'lib, U ni belgilaydi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagilardan qaysi xususiyat Issiqlik harakatidan farqli ravishda Mexanik harakatga xos?",
+      "options": [
+        "Hech qachon bir-biriga aylanmaydi",
+        "Jism temperaturasiga mutlaqo bog'liq emas",
+        "Butun jismning boshqa jismlarga nisbatan tartibli ko'chishi bo'lib, E_k ni belgilaydi",
+        "Jism ichidagi son-sanoqsiz molekulalarning tartibsiz harakati bo'lib, U ni belgilaydi"
+      ],
+      "answer": 2,
+      "explain": "Mexanik harakatga xos xususiyat: butun jismning boshqa jismlarga nisbatan tartibli ko'chishi bo'lib, E_k ni belgilaydi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Issiqlik harakati» va «Mexanik harakat» juftligiga TEGISHLI BO'LMAGAN fikr qaysi?",
+      "options": [
+        "Har ikkalasida ham molekulalar bir tomonga harakatlanadi",
+        "Mexanik harakat: butun jismning boshqa jismlarga nisbatan tartibli ko'chishi bo'lib, E_k ni belgilaydi",
+        "Har ikkisi ham materiyaning harakat shakli bo'lib kinetik energiyaga ega",
+        "Issiqlik harakati: jism ichidagi son-sanoqsiz molekulalarning tartibsiz harakati bo'lib, U ni belgilaydi"
+      ],
+      "answer": 0,
+      "explain": "Noto'g'ri fikr: «Har ikkalasida ham molekulalar bir tomonga harakatlanadi» ularning hech biriga mos emas.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "Issiqlik harakati uchun xos xususiyat: jism ichidagi son-sanoqsiz molekulalarning tartibsiz harakati bo'lib, U ni belgilaydi.",
+      "answer": true,
+      "explain": "Issiqlik harakati — jism ichidagi son-sanoqsiz molekulalarning tartibsiz harakati bo'lib, U ni belgilaydi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Mexanik harakat uchun xos xususiyat: butun jismning boshqa jismlarga nisbatan tartibli ko'chishi bo'lib, E_k ni belgilaydi.",
+      "answer": true,
+      "explain": "Mexanik harakat — butun jismning boshqa jismlarga nisbatan tartibli ko'chishi bo'lib, E_k ni belgilaydi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Mexanik harakat uchun xos belgi aynan «jism ichidagi son-sanoqsiz molekulalarning tartibsiz harakati bo'lib, U ni belgilaydi» hisoblanadi.",
+      "answer": false,
+      "explain": "Noto'g'ri: bu xususiyat Issiqlik harakatiga xos, Mexanik harakatga esa «butun jismning boshqa jismlarga nisbatan tartibli ko'chishi bo'lib, E_k ni belgilaydi» xos.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Izobarik kengayish ishi va Izoxorik jarayon ishi o'rtasidagi umumiy belgi qaysi?",
+      "options": [
+        "Har ikkalasida ham ichki energiya nolga teng",
+        "Har ikkalasida ham bosim o'zgarmaydi",
+        "Har ikkalasi ideal gaz bilan bog'liq termodinamik jarayonlardir",
+        "Har ikkalasida ham hajm o'zgarmaydi"
+      ],
+      "answer": 2,
+      "explain": "Izobarik kengayish ishi va Izoxorik jarayon ishi uchun umumiy xususiyat: har ikkalasi ideal gaz bilan bog'liq termodinamik jarayonlardir.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagilardan qaysi belgi Izoxorik jarayon ishidan farqli ravishda aynan Izobarik kengayish ishiga xos?",
+      "options": [
+        "Bosim o'zgarmas, hajm ortadi va musbat ish A = pΔV bajariladi",
+        "Hajm o'zgarmas (ΔV = 0), gaz tashqi kuchga qarshi ish bajarmaydi (A = 0)",
+        "Boyl–Mariott qonuniga bo'ysunadi",
+        "Temperatura doimo nolga tushadi"
+      ],
+      "answer": 0,
+      "explain": "Izobarik kengayish ishiga xos xususiyat: bosim o'zgarmas, hajm ortadi va musbat ish A = pΔV bajariladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagilardan qaysi xususiyat Izobarik kengayish ishidan farqli ravishda Izoxorik jarayon ishiga xos?",
+      "options": [
+        "Temperatura doimo nolga tushadi",
+        "Boyl–Mariott qonuniga bo'ysunadi",
+        "Bosim o'zgarmas, hajm ortadi va musbat ish A = pΔV bajariladi",
+        "Hajm o'zgarmas (ΔV = 0), gaz tashqi kuchga qarshi ish bajarmaydi (A = 0)"
+      ],
+      "answer": 3,
+      "explain": "Izoxorik jarayon ishiga xos xususiyat: hajm o'zgarmas (ΔV = 0), gaz tashqi kuchga qarshi ish bajarmaydi (A = 0).",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Izobarik kengayish ishi» va «Izoxorik jarayon ishi» juftligiga TEGISHLI BO'LMAGAN fikr qaysi?",
+      "options": [
+        "Izoxorik jarayon ishi: hajm o'zgarmas (ΔV = 0), gaz tashqi kuchga qarshi ish bajarmaydi (A = 0)",
+        "Har ikkalasida ham hajm o'zgarmaydi",
+        "Izobarik kengayish ishi: bosim o'zgarmas, hajm ortadi va musbat ish A = pΔV bajariladi",
+        "Har ikkalasi ideal gaz bilan bog'liq termodinamik jarayonlardir"
+      ],
+      "answer": 1,
+      "explain": "Noto'g'ri fikr: «Har ikkalasida ham hajm o'zgarmaydi» ularning hech biriga mos emas.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "Izobarik kengayish ishi uchun xos xususiyat: bosim o'zgarmas, hajm ortadi va musbat ish A = pΔV bajariladi.",
+      "answer": true,
+      "explain": "Izobarik kengayish ishi — bosim o'zgarmas, hajm ortadi va musbat ish A = pΔV bajariladi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Izoxorik jarayon ishi uchun xos xususiyat: hajm o'zgarmas (ΔV = 0), gaz tashqi kuchga qarshi ish bajarmaydi (A = 0).",
+      "answer": true,
+      "explain": "Izoxorik jarayon ishi — hajm o'zgarmas (ΔV = 0), gaz tashqi kuchga qarshi ish bajarmaydi (A = 0).",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Izoxorik jarayon ishi uchun xos belgi aynan «bosim o'zgarmas, hajm ortadi va musbat ish A = pΔV bajariladi» hisoblanadi.",
+      "answer": false,
+      "explain": "Noto'g'ri: bu xususiyat Izobarik kengayish ishiga xos, Izoxorik jarayon ishiga esa «hajm o'zgarmas (ΔV = 0), gaz tashqi kuchga qarshi ish bajarmaydi (A = 0)» xos.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "12-mashq (1). Harorati 27 °C bo'lgan geliy gazining ichki energiyasi 748 kJ bo'lsa, geliy massasi qancha (M = 4 g/mol)?",
+      "options": [
+        "0,8 kg",
+        "0,4 kg",
+        "2,0 kg",
+        "1,6 kg"
+      ],
+      "answer": 0,
+      "explain": "U = (3/2)(m/M)RT => m = 2·748000·0,004 / (3·8,31·300) ≈ 0,8 kg (12-mashq, 1-masala, 168-bet).",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "12-mashq (3). Massasi 8 g bo'lgan geliy 45 °C dan -135 °C gacha soviganda ichki energiyasi qanchaga o'zgaradi?",
+      "options": [
+        "12465 J ortgan",
+        "4487 J kamaygan",
+        "59,6 kJ ortgan",
+        "30 J ortgan"
+      ],
+      "answer": 1,
+      "explain": "Darslik 168-betidagi 12-mashq 3-masala javobiga ko'ra ΔU = 4487 J kamaygan.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "12-mashq (5). 10 mol argon gazini izoxorik qizdirganda bosimi 3 marta ortdi (boshlang'ich t_1 = -34 °C). Ichki energiya qanchaga ortgan?",
+      "options": [
+        "100 kJ ortgan",
+        "12,5 kJ ortgan",
+        "59,6 kJ ortgan",
+        "29,8 kJ kamaygan"
+      ],
+      "answer": 2,
+      "explain": "T_1 = 239 K, ΔT = 2·239 = 478 K => ΔU = 1,5·10·8,31·478 ≈ 59,6 kJ ortgan (12-mashq, 5-masala).",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "12-mashq (6). Hajmi 20 l bo'lgan bir atomli gaz bosimi 1 kPa ga ortgan bo'lsa, uning ichki energiyasi qanchaga ortgan?",
+      "options": [
+        "45 J",
+        "15 J",
+        "20 J",
+        "30 J"
+      ],
+      "answer": 3,
+      "explain": "ΔU = (3/2)Δp·V = 1,5 · 1000 · 0,02 = 30 J ortgan (12-mashq, 6-masala).",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "13-mashq (1). 20 kPa o'zgarmas bosimda gaz 6 kJ ish bajargan bo'lsa, uning hajmi qanchaga ortgan?",
+      "options": [
+        "0,3 m^3",
+        "0,03 m^3",
+        "1,2 m^3",
+        "3,3 m^3"
+      ],
+      "answer": 0,
+      "explain": "ΔV = A / p = 6000 / 20000 = 0,3 m^3 (13-mashq, 1-masala).",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "13-mashq (2). 400 g vodorod izobarik qizdirilganda 116,34 kJ ish bajarildi. Gaz temperaturasi necha gradusga oshgan (M = 2 g/mol)?",
+      "options": [
+        "20 °C",
+        "35 °C",
+        "140 °C",
+        "≈ 70 °C (70 K)"
+      ],
+      "answer": 3,
+      "explain": "ν = 400/2 = 200 mol; ΔT = A / (νR) = 116340 / (200·8,31) = 70 K (13-mashq, 2-masala).",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "13-mashq (3). Bosimi 400 Pa bo'lgan gaz hajmi izobarik ravishda 150 l dan 200 l gacha ortganda qancha ish bajariladi?",
+      "options": [
+        "80 J",
+        "200 J",
+        "20 J",
+        "2 J"
+      ],
+      "answer": 2,
+      "explain": "ΔV = 50 l = 0,05 m^3 => A = 400 · 0,05 = 20 J (13-mashq, 3-masala).",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "II bob test (1). 4 mol bir atomli ideal gaz temperaturasi 100 K ga kamayganda uning ichki energiyasi qanday o'zgaradi?",
+      "options": [
+        "5 kJ ga ortadi",
+        "5 kJ ga kamayadi",
+        "3,3 kJ ga ortadi",
+        "3,3 kJ ga kamayadi"
+      ],
+      "answer": 1,
+      "explain": "ΔU = (3/2)νRΔT ≈ 1,5·4·8,31·(-100) ≈ -5 kJ, ya'ni 5 kJ ga kamayadi (II bob 1-test, A).",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "II bob test (3). Ichki energiyasi 3030 J va temperaturasi 30 °C bo'lgan geliyning massasini toping (M = 4 g/mol).",
+      "options": [
+        "3,2 g",
+        "5,2 g",
+        "2,2 g",
+        "4,2 g"
+      ],
+      "answer": 0,
+      "explain": "T = 303 K; m = 2UM/(3RT) = 2·3030·0,004/(3·8,31·303) ≈ 0,0032 kg = 3,2 g (II bob 3-test, B).",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "II bob test (6). Bir atomli gazning bosimi 20 % ga ortganda (V = const), uning ichki energiyasi qanday o'zgaradi?",
+      "options": [
+        "o'zgarmaydi",
+        "1,2 marta ortadi",
+        "1,4 marta ortadi",
+        "1,2 marta kamayadi"
+      ],
+      "answer": 1,
+      "explain": "U = (3/2)pV bo'lgani uchun V = const da bosim 1,2 marta ortsa, U ham 1,2 marta ortadi (II bob 6-test, B).",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "II bob test (11). Qaysi jarayonda gaz ish bajarmaydi (A = 0)?",
+      "options": [
+        "adiabatik",
+        "izobarik",
+        "izotermik",
+        "izoxorik"
+      ],
+      "answer": 3,
+      "explain": "Izoxorik jarayonda ΔV = 0 bo'lgani uchun A = 0 (II bob 11-test, A).",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "II bob test (15). Izobarik ravishda 100 K ga qizdirilganda 41,55 kJ ish bajargan geliyning massasi qancha (M = 4 g/mol)?",
+      "options": [
+        "1,5 kg",
+        "4 kg",
+        "0,2 kg",
+        "0,4 kg"
+      ],
+      "answer": 2,
+      "explain": "A = (m/M)RΔT => m = 41550·0,004 / (8,31·100) = 0,2 kg.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "II bob test (16). Universal gaz doimiysi R son jihatdan nimaga teng?",
+      "options": [
+        "1 mol gaz massasiga",
+        "1 litr suvning issiqlik sig'imiga",
+        "1 mol gazni izobarik 1 K ga isitishda bajariladigan ishga (830 J emas, 8,31 J/(mol·K))",
+        "1 kg gazning bosimiga"
+      ],
+      "answer": 2,
+      "explain": "R = 8,31 J/(mol·K) — 1 mol ideal gazni izobarik 1 K ga isitganda bajarilgan ish.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "II bob test (18). Bir atomli ideal gaz bosimi V dan 2V gacha izobarik kengaysa, bajargan ishi ichki energiyaning qanday qismiga teng (yoki darslik 18-testda 0,4 pV)?",
+      "options": [
+        "A / Q = 0,2",
+        "A = pV va Q = 2,5 pV bo'lsa, A / Q = 0,4",
+        "A / Q = 1,0",
+        "A / Q = 0,6"
+      ],
+      "answer": 1,
+      "explain": "Bir atomli ideal gazning izobarik kengayishida bajarilgan ish berilgan issiqlikning 0,4 qismini tashkil qiladi (71-bet, A = 0,4 Q).",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Jismlarning ish bajarish qobiliyati o'lchovi» izohi qaysi fizik atama yoki kattalikka tegishli?",
+      "options": [
+        "Energiya",
+        "Izobarik",
+        "Kinetik",
+        "Potensial"
+      ],
+      "answer": 0,
+      "explain": "Energiya — jismlarning ish bajarish qobiliyati o'lchovi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Energiya» — jismlarning ish bajarish qobiliyati o'lchovi.",
+      "answer": true,
+      "explain": "Energiya — jismlarning ish bajarish qobiliyati o'lchovi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «Kinetik» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "O'zgarmas bosimda kechuvchi kengayish",
+        "Zarralarning o'zaro ta'sir energiyasi",
+        "Jismlarning ish bajarish qobiliyati o'lchovi",
+        "Zarralarning issiqlik harakati energiyasi"
+      ],
+      "answer": 3,
+      "explain": "Kinetik — zarralarning issiqlik harakati energiyasi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«Zarralarning issiqlik harakati energiyasi» izohi qaysi fizik atama yoki kattalikka tegishli?",
+      "options": [
+        "Energiya",
+        "Izobarik",
+        "Potensial",
+        "Kinetik"
+      ],
+      "answer": 3,
+      "explain": "Kinetik — zarralarning issiqlik harakati energiyasi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Kinetik» — zarralarning issiqlik harakati energiyasi.",
+      "answer": true,
+      "explain": "Kinetik — zarralarning issiqlik harakati energiyasi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «Potensial» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "O'zgarmas bosimda kechuvchi kengayish",
+        "Zarralarning o'zaro ta'sir energiyasi",
+        "Jismlarning ish bajarish qobiliyati o'lchovi",
+        "Zarralarning issiqlik harakati energiyasi"
+      ],
+      "answer": 1,
+      "explain": "Potensial — zarralarning o'zaro ta'sir energiyasi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«Zarralarning o'zaro ta'sir energiyasi» izohi qaysi fizik atama yoki kattalikka tegishli?",
+      "options": [
+        "Energiya",
+        "Kinetik",
+        "Potensial",
+        "Izobarik"
+      ],
+      "answer": 2,
+      "explain": "Potensial — zarralarning o'zaro ta'sir energiyasi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Potensial» — zarralarning o'zaro ta'sir energiyasi.",
+      "answer": true,
+      "explain": "Potensial — zarralarning o'zaro ta'sir energiyasi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «Izobarik» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "O'zgarmas bosimda kechuvchi kengayish",
+        "Jismlarning ish bajarish qobiliyati o'lchovi",
+        "Zarralarning o'zaro ta'sir energiyasi",
+        "Zarralarning issiqlik harakati energiyasi"
+      ],
+      "answer": 0,
+      "explain": "Izobarik — o'zgarmas bosimda kechuvchi kengayish.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«O'zgarmas bosimda kechuvchi kengayish» izohi qaysi fizik atama yoki kattalikka tegishli?",
+      "options": [
+        "Kinetik",
+        "Potensial",
+        "Energiya",
+        "Izobarik"
+      ],
+      "answer": 3,
+      "explain": "Izobarik — o'zgarmas bosimda kechuvchi kengayish.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Izobarik» — o'zgarmas bosimda kechuvchi kengayish.",
+      "answer": true,
+      "explain": "Izobarik — o'zgarmas bosimda kechuvchi kengayish.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«Gaz hajmi ortib musbat ish bajarilishi» izohi qaysi fizik atama yoki kattalikka tegishli?",
+      "options": [
+        "Kengayish",
+        "Energiya",
+        "Potensial",
+        "Kinetik"
+      ],
+      "answer": 0,
+      "explain": "Kengayish — gaz hajmi ortib musbat ish bajarilishi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Kengayish» — gaz hajmi ortib musbat ish bajarilishi.",
+      "answer": true,
+      "explain": "Kengayish — gaz hajmi ortib musbat ish bajarilishi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «Siqilish» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "Zarralarning o'zaro ta'sir energiyasi",
+        "Tashqi kuch ta'sirida gaz hajmi kamayishi",
+        "Zarralarning issiqlik harakati energiyasi",
+        "Jismlarning ish bajarish qobiliyati o'lchovi"
+      ],
+      "answer": 1,
+      "explain": "Siqilish — tashqi kuch ta'sirida gaz hajmi kamayishi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«Tashqi kuch ta'sirida gaz hajmi kamayishi» izohi qaysi fizik atama yoki kattalikka tegishli?",
+      "options": [
+        "Energiya",
+        "Kinetik",
+        "Siqilish",
+        "Potensial"
+      ],
+      "answer": 2,
+      "explain": "Siqilish — tashqi kuch ta'sirida gaz hajmi kamayishi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Siqilish» — tashqi kuch ta'sirida gaz hajmi kamayishi.",
+      "answer": true,
+      "explain": "Siqilish — tashqi kuch ta'sirida gaz hajmi kamayishi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «Trapetsiya» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "Jismlarning ish bajarish qobiliyati o'lchovi",
+        "Zarralarning o'zaro ta'sir energiyasi",
+        "Zarralarning issiqlik harakati energiyasi",
+        "p-V grafik ostidagi yuza shakli"
+      ],
+      "answer": 3,
+      "explain": "Trapetsiya — p-V grafik ostidagi yuza shakli.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«p-V grafik ostidagi yuza shakli» izohi qaysi fizik atama yoki kattalikka tegishli?",
+      "options": [
+        "Kinetik",
+        "Trapetsiya",
+        "Energiya",
+        "Potensial"
+      ],
+      "answer": 1,
+      "explain": "Trapetsiya — p-V grafik ostidagi yuza shakli.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Trapetsiya» — p-V grafik ostidagi yuza shakli.",
+      "answer": true,
+      "explain": "Trapetsiya — p-V grafik ostidagi yuza shakli.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«Universal gaz doimiysi R kattaligi» izohi qaysi fizik atama yoki kattalikka tegishli?",
+      "options": [
+        "Doimiy",
+        "Energiya",
+        "Kinetik",
+        "Potensial"
+      ],
+      "answer": 0,
+      "explain": "Doimiy — universal gaz doimiysi R kattaligi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Doimiy» — universal gaz doimiysi R kattaligi.",
+      "answer": true,
+      "explain": "Doimiy — universal gaz doimiysi R kattaligi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «Joul» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "Jismlarning ish bajarish qobiliyati o'lchovi",
+        "Zarralarning o'zaro ta'sir energiyasi",
+        "Ichki energiya va ishning SI birligi",
+        "Zarralarning issiqlik harakati energiyasi"
+      ],
+      "answer": 2,
+      "explain": "Joul — ichki energiya va ishning SI birligi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«Ichki energiya va ishning SI birligi» izohi qaysi fizik atama yoki kattalikka tegishli?",
+      "options": [
+        "Joul",
+        "Kinetik",
+        "Potensial",
+        "Energiya"
+      ],
+      "answer": 0,
+      "explain": "Joul — ichki energiya va ishning SI birligi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Joul» — ichki energiya va ishning SI birligi.",
+      "answer": true,
+      "explain": "Joul — ichki energiya va ishning SI birligi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «Paskal» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "Jismlarning ish bajarish qobiliyati o'lchovi",
+        "Zarralarning o'zaro ta'sir energiyasi",
+        "Zarralarning issiqlik harakati energiyasi",
+        "Bosimning SI o'lchov birligi"
+      ],
+      "answer": 3,
+      "explain": "Paskal — bosimning SI o'lchov birligi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«Bosimning SI o'lchov birligi» izohi qaysi fizik atama yoki kattalikka tegishli?",
+      "options": [
+        "Potensial",
+        "Paskal",
+        "Kinetik",
+        "Energiya"
+      ],
+      "answer": 1,
+      "explain": "Paskal — bosimning SI o'lchov birligi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Paskal» — bosimning SI o'lchov birligi.",
+      "answer": true,
+      "explain": "Paskal — bosimning SI o'lchov birligi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «Tashqi» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "Zarralarning issiqlik harakati energiyasi",
+        "Jismlarning ish bajarish qobiliyati o'lchovi",
+        "Gazni siqqanda musbat ish bajaruvchi kuch",
+        "Zarralarning o'zaro ta'sir energiyasi"
+      ],
+      "answer": 2,
+      "explain": "Tashqi — gazni siqqanda musbat ish bajaruvchi kuch.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«Gazni siqqanda musbat ish bajaruvchi kuch» izohi qaysi fizik atama yoki kattalikka tegishli?",
+      "options": [
+        "Tashqi",
+        "Potensial",
+        "Kinetik",
+        "Energiya"
+      ],
+      "answer": 0,
+      "explain": "Tashqi — gazni siqqanda musbat ish bajaruvchi kuch.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Tashqi» — gazni siqqanda musbat ish bajaruvchi kuch.",
+      "answer": true,
+      "explain": "Tashqi — gazni siqqanda musbat ish bajaruvchi kuch.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Ideal gazning ichki energiyasi», «Bir atomli ideal gaz ichki energiyasi formulasi» yoki «Ichki energiyaning o'zgarishi (ΔU)»ga emas, balki «Ichki energiya»ga tegishli?",
+      "options": [
+        "ΔU = (3/2)(m/M)RΔT bo'lib, gaz isiganda ortadi, soviganda kamayadi, izotermik jarayonda o'zgarmaydi",
+        "U = (3/2)(m/M)RT = (3/2)pV bo'lib, faqat gaz massasi va absolyut temperaturaga bog'liq",
+        "Ideal gaz zarralari orasida o'zaro ta'sir potensial energiyasi nolga teng bo'lgani uchun faqat issiqlik harakati kinetik energiyasidan iborat",
+        "Jismni tashkil etuvchi barcha zarralarning kinetik va o'zaro ta'sir potensial energiyalari yig'indisi"
+      ],
+      "answer": 3,
+      "explain": "Ichki energiya jismni tashkil etuvchi barcha zarralarning kinetik va potensial energiyalari yig'indisiga teng.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Ichki energiya va termodinamikada ish» mavzusida qaysi tushuncha «jismni tashkil etuvchi barcha zarralarning kinetik va o'zaro ta'sir potensial energiyalari yig'indisi» mazmunini ifodalaydi?",
+      "options": [
+        "Ichki energiyaning o'zgarishi (ΔU)",
+        "Ideal gazning ichki energiyasi",
+        "Ichki energiya",
+        "Bir atomli ideal gaz ichki energiyasi formulasi"
+      ],
+      "answer": 2,
+      "explain": "Ichki energiya jismni tashkil etuvchi barcha zarralarning kinetik va potensial energiyalari yig'indisiga teng.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Bir atomli ideal gaz ichki energiyasi formulasi», «Ichki energiyaning o'zgarishi (ΔU)» yoki «Ichki energiyani o'zgartirish usullari»ga emas, balki «Ideal gazning ichki energiyasi»ga tegishli?",
+      "options": [
+        "ΔU = (3/2)(m/M)RΔT bo'lib, gaz isiganda ortadi, soviganda kamayadi, izotermik jarayonda o'zgarmaydi",
+        "Ideal gaz zarralari orasida o'zaro ta'sir potensial energiyasi nolga teng bo'lgani uchun faqat issiqlik harakati kinetik energiyasidan iborat",
+        "U = (3/2)(m/M)RT = (3/2)pV bo'lib, faqat gaz massasi va absolyut temperaturaga bog'liq",
+        "Jismning ichki energiyasini ikki xil usulda — mexanik ish bajarish va issiqlik uzatish yo'li bilan o'zgartirish mumkin"
+      ],
+      "answer": 1,
+      "explain": "Ideal gazning ichki energiyasi faqat molekulalarning issiqlik harakati kinetik energiyalari yig'indisidan iborat.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Ichki energiya va termodinamikada ish» mavzusida qaysi tushuncha «ideal gaz zarralari orasida o'zaro ta'sir potensial energiyasi nolga teng bo'lgani uchun faqat issiqlik harakati kinetik energiyasidan iborat» mazmunini ifodalaydi?",
+      "options": [
+        "Ideal gazning ichki energiyasi",
+        "Bir atomli ideal gaz ichki energiyasi formulasi",
+        "Ichki energiyaning o'zgarishi (ΔU)",
+        "Ichki energiyani o'zgartirish usullari"
+      ],
+      "answer": 0,
+      "explain": "Ideal gazning ichki energiyasi faqat molekulalarning issiqlik harakati kinetik energiyalari yig'indisidan iborat.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Ichki energiyaning o'zgarishi (ΔU)», «Ichki energiyani o'zgartirish usullari» yoki «Termodinamikada ish formulasi»ga emas, balki «Bir atomli ideal gaz ichki energiyasi formulasi»ga tegishli?",
+      "options": [
+        "Jismning ichki energiyasini ikki xil usulda — mexanik ish bajarish va issiqlik uzatish yo'li bilan o'zgartirish mumkin",
+        "O'zgarmas bosimda gaz kengayganda bajariladigan ish A = pΔV = (m/M)RΔT ga teng",
+        "U = (3/2)(m/M)RT = (3/2)pV bo'lib, faqat gaz massasi va absolyut temperaturaga bog'liq",
+        "ΔU = (3/2)(m/M)RΔT bo'lib, gaz isiganda ortadi, soviganda kamayadi, izotermik jarayonda o'zgarmaydi"
+      ],
+      "answer": 2,
+      "explain": "Bir atomli ideal gazning ichki energiyasi U = (3/2)(m/M)RT = (3/2)pV formula bilan hisoblanadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Ichki energiya va termodinamikada ish» mavzusida qaysi tushuncha «u = (3/2)(m/M)RT = (3/2)pV bo'lib, faqat gaz massasi va absolyut temperaturaga bog'liq» mazmunini ifodalaydi?",
+      "options": [
+        "Ichki energiyani o'zgartirish usullari",
+        "Termodinamikada ish formulasi",
+        "Ichki energiyaning o'zgarishi (ΔU)",
+        "Bir atomli ideal gaz ichki energiyasi formulasi"
+      ],
+      "answer": 3,
+      "explain": "Bir atomli ideal gazning ichki energiyasi U = (3/2)(m/M)RT = (3/2)pV formula bilan hisoblanadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Ichki energiyani o'zgartirish usullari», «Termodinamikada ish formulasi» yoki «Gaz kengayishi va siqilishida ish ishorasi»ga emas, balki «Ichki energiyaning o'zgarishi (ΔU)»ga tegishli?",
+      "options": [
+        "Gaz kengayganda (V_2 > V_1) musbat ish bajaradi (A > 0), tashqi kuchlar gazni siqqanda (V_2 < V_1) gaz manfiy ish bajaradi (A < 0)",
+        "ΔU = (3/2)(m/M)RΔT bo'lib, gaz isiganda ortadi, soviganda kamayadi, izotermik jarayonda o'zgarmaydi",
+        "Jismning ichki energiyasini ikki xil usulda — mexanik ish bajarish va issiqlik uzatish yo'li bilan o'zgartirish mumkin",
+        "O'zgarmas bosimda gaz kengayganda bajariladigan ish A = pΔV = (m/M)RΔT ga teng"
+      ],
+      "answer": 1,
+      "explain": "Ideal gaz ichki energiyasining o'zgarishi ΔU = (3/2)νRΔT faqat temperatura o'zgarishiga bog'liq.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Ichki energiya va termodinamikada ish» mavzusida qaysi tushuncha «δU = (3/2)(m/M)RΔT bo'lib, gaz isiganda ortadi, soviganda kamayadi, izotermik jarayonda o'zgarmaydi» mazmunini ifodalaydi?",
+      "options": [
+        "Ichki energiyaning o'zgarishi (ΔU)",
+        "Gaz kengayishi va siqilishida ish ishorasi",
+        "Ichki energiyani o'zgartirish usullari",
+        "Termodinamikada ish formulasi"
+      ],
+      "answer": 0,
+      "explain": "Ideal gaz ichki energiyasining o'zgarishi ΔU = (3/2)νRΔT faqat temperatura o'zgarishiga bog'liq.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Termodinamikada ish formulasi», «Gaz kengayishi va siqilishida ish ishorasi» yoki «Universal gaz doimiysi R ning fizik ma'nosi»ga emas, balki «Ichki energiyani o'zgartirish usullari»ga tegishli?",
+      "options": [
+        "R = 8,31 J/(mol·K) son jihatdan 1 mol gazni o'zgarmas bosimda 1 K ga qizdirganda bajariladigan ishga teng",
+        "Gaz kengayganda (V_2 > V_1) musbat ish bajaradi (A > 0), tashqi kuchlar gazni siqqanda (V_2 < V_1) gaz manfiy ish bajaradi (A < 0)",
+        "Jismning ichki energiyasini ikki xil usulda — mexanik ish bajarish va issiqlik uzatish yo'li bilan o'zgartirish mumkin",
+        "O'zgarmas bosimda gaz kengayganda bajariladigan ish A = pΔV = (m/M)RΔT ga teng"
+      ],
+      "answer": 2,
+      "explain": "Jismning ichki energiyasini ish bajarish yoki issiqlik uzatish orqali o'zgartirish mumkin.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Ichki energiya va termodinamikada ish» mavzusida qaysi tushuncha «jismning ichki energiyasini ikki xil usulda — mexanik ish bajarish va issiqlik uzatish yo'li bilan o'zgartirish mumkin» mazmunini ifodalaydi?",
+      "options": [
+        "Universal gaz doimiysi R ning fizik ma'nosi",
+        "Termodinamikada ish formulasi",
+        "Gaz kengayishi va siqilishida ish ishorasi",
+        "Ichki energiyani o'zgartirish usullari"
+      ],
+      "answer": 3,
+      "explain": "Jismning ichki energiyasini ish bajarish yoki issiqlik uzatish orqali o'zgartirish mumkin.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Gaz kengayishi va siqilishida ish ishorasi», «Universal gaz doimiysi R ning fizik ma'nosi» yoki «Ishning geometrik talqini»ga emas, balki «Termodinamikada ish formulasi»ga tegishli?",
+      "options": [
+        "Gaz kengayganda (V_2 > V_1) musbat ish bajaradi (A > 0), tashqi kuchlar gazni siqqanda (V_2 < V_1) gaz manfiy ish bajaradi (A < 0)",
+        "O'zgarmas bosimda gaz kengayganda bajariladigan ish A = pΔV = (m/M)RΔT ga teng",
+        "p–V diagrammada gazning bajargan ishi jarayon grafigi ostidagi egri chiziqli trapetsiya (izobarikda to'g'ri to'rtburchak) yuzasiga son jihatdan teng",
+        "R = 8,31 J/(mol·K) son jihatdan 1 mol gazni o'zgarmas bosimda 1 K ga qizdirganda bajariladigan ishga teng"
+      ],
+      "answer": 1,
+      "explain": "Izobarik jarayonda gaz kengayishida bajarilgan ish A = pΔV = (m/M)RΔT formula bilan topiladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Ichki energiya va termodinamikada ish» mavzusida qaysi tushuncha «o'zgarmas bosimda gaz kengayganda bajariladigan ish A = pΔV = (m/M)RΔT ga teng» mazmunini ifodalaydi?",
+      "options": [
+        "Ishning geometrik talqini",
+        "Universal gaz doimiysi R ning fizik ma'nosi",
+        "Gaz kengayishi va siqilishida ish ishorasi",
+        "Termodinamikada ish formulasi"
+      ],
+      "answer": 3,
+      "explain": "Izobarik jarayonda gaz kengayishida bajarilgan ish A = pΔV = (m/M)RΔT formula bilan topiladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Universal gaz doimiysi R ning fizik ma'nosi», «Ishning geometrik talqini» yoki «Yopiq siklda gaz bajargan ish»ga emas, balki «Gaz kengayishi va siqilishida ish ishorasi»ga tegishli?",
+      "options": [
+        "Gaz kengayganda (V_2 > V_1) musbat ish bajaradi (A > 0), tashqi kuchlar gazni siqqanda (V_2 < V_1) gaz manfiy ish bajaradi (A < 0)",
+        "p–V diagrammada yopiq sikl bo'ylab bajarilgan to'liq ish sikl ichidagi kontur yuzasiga teng (soat strelkasi bo'yicha musbat)",
+        "R = 8,31 J/(mol·K) son jihatdan 1 mol gazni o'zgarmas bosimda 1 K ga qizdirganda bajariladigan ishga teng",
+        "p–V diagrammada gazning bajargan ishi jarayon grafigi ostidagi egri chiziqli trapetsiya (izobarikda to'g'ri to'rtburchak) yuzasiga son jihatdan teng"
+      ],
+      "answer": 0,
+      "explain": "Gaz kengayishida gazning bajargan ishi musbat, siqilishida esa manfiy bo'ladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Ichki energiya va termodinamikada ish» mavzusida qaysi tushuncha «gaz kengayganda (V_2 > V_1) musbat ish bajaradi (A > 0), tashqi kuchlar gazni siqqanda (V_2 < V_1) gaz manfiy ish bajaradi (A < 0)» mazmunini ifodalaydi?",
+      "options": [
+        "Universal gaz doimiysi R ning fizik ma'nosi",
+        "Gaz kengayishi va siqilishida ish ishorasi",
+        "Yopiq siklda gaz bajargan ish",
+        "Ishning geometrik talqini"
+      ],
+      "answer": 1,
+      "explain": "Gaz kengayishida gazning bajargan ishi musbat, siqilishida esa manfiy bo'ladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Ishning geometrik talqini», «Yopiq siklda gaz bajargan ish» yoki «Ichki energiyani oshirishga doir tajriba»ga emas, balki «Universal gaz doimiysi R ning fizik ma'nosi»ga tegishli?",
+      "options": [
+        "p–V diagrammada yopiq sikl bo'ylab bajarilgan to'liq ish sikl ichidagi kontur yuzasiga teng (soat strelkasi bo'yicha musbat)",
+        "Shisha silindr tubiga efirga ho'llangan paxta qo'yib porshen keskin tushirilsa, havo siqilib qiziydi va paxta alangalanadi",
+        "R = 8,31 J/(mol·K) son jihatdan 1 mol gazni o'zgarmas bosimda 1 K ga qizdirganda bajariladigan ishga teng",
+        "p–V diagrammada gazning bajargan ishi jarayon grafigi ostidagi egri chiziqli trapetsiya (izobarikda to'g'ri to'rtburchak) yuzasiga son jihatdan teng"
+      ],
+      "answer": 2,
+      "explain": "Universal gaz doimiysi R son jihatdan 1 mol gazni izobarik 1 K ga qizdirishda bajarilgan ishga teng.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Ichki energiya va termodinamikada ish» mavzusida qaysi tushuncha «r = 8,31 J/(mol·K) son jihatdan 1 mol gazni o'zgarmas bosimda 1 K ga qizdirganda bajariladigan ishga teng» mazmunini ifodalaydi?",
+      "options": [
+        "Ishning geometrik talqini",
+        "Universal gaz doimiysi R ning fizik ma'nosi",
+        "Ichki energiyani oshirishga doir tajriba",
+        "Yopiq siklda gaz bajargan ish"
+      ],
+      "answer": 1,
+      "explain": "Universal gaz doimiysi R son jihatdan 1 mol gazni izobarik 1 K ga qizdirishda bajarilgan ishga teng.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Yopiq siklda gaz bajargan ish», «Ichki energiyani oshirishga doir tajriba» yoki «Mexanik va ichki energiya birligi»ga emas, balki «Ishning geometrik talqini»ga tegishli?",
+      "options": [
+        "p–V diagrammada gazning bajargan ishi jarayon grafigi ostidagi egri chiziqli trapetsiya (izobarikda to'g'ri to'rtburchak) yuzasiga son jihatdan teng",
+        "p–V diagrammada yopiq sikl bo'ylab bajarilgan to'liq ish sikl ichidagi kontur yuzasiga teng (soat strelkasi bo'yicha musbat)",
+        "Xalqaro SI sistemasida ichki energiya U hamda termodinamik ish A joul (J) birligida o'lchanadi",
+        "Shisha silindr tubiga efirga ho'llangan paxta qo'yib porshen keskin tushirilsa, havo siqilib qiziydi va paxta alangalanadi"
+      ],
+      "answer": 0,
+      "explain": "p–V koordinata tekisligida jarayon chizig'i ostidagi yuza son jihatdan gaz bajargan ishga teng.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Ichki energiya va termodinamikada ish» mavzusida qaysi tushuncha «p–V diagrammada gazning bajargan ishi jarayon grafigi ostidagi egri chiziqli trapetsiya (izobarikda to'g'ri to'rtburchak) yuzasiga son jihatdan teng» mazmunini ifodalaydi?",
+      "options": [
+        "Mexanik va ichki energiya birligi",
+        "Yopiq siklda gaz bajargan ish",
+        "Ishning geometrik talqini",
+        "Ichki energiyani oshirishga doir tajriba"
+      ],
+      "answer": 2,
+      "explain": "p–V koordinata tekisligida jarayon chizig'i ostidagi yuza son jihatdan gaz bajargan ishga teng.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Ichki energiyani oshirishga doir tajriba», «Mexanik va ichki energiya birligi» yoki «Ko'p atomli gaz va qattiq jismlarda ichki energiya»ga emas, balki «Yopiq siklda gaz bajargan ish»ga tegishli?",
+      "options": [
+        "Xalqaro SI sistemasida ichki energiya U hamda termodinamik ish A joul (J) birligida o'lchanadi",
+        "Shisha silindr tubiga efirga ho'llangan paxta qo'yib porshen keskin tushirilsa, havo siqilib qiziydi va paxta alangalanadi",
+        "Qattiq va suyuq jismlarda zarralar o'zaro yaqin bo'lgani uchun ularning ichki energiyasi ham kinetik, ham kuchli potensial o'zaro ta'sir energiyalaridan tashkil topadi",
+        "p–V diagrammada yopiq sikl bo'ylab bajarilgan to'liq ish sikl ichidagi kontur yuzasiga teng (soat strelkasi bo'yicha musbat)"
+      ],
+      "answer": 3,
+      "explain": "p–V diagrammada yopiq sikl natijasida gaz bajargan ish sikl ichidagi yuzaga teng.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Ichki energiya va termodinamikada ish» mavzusida qaysi tushuncha «p–V diagrammada yopiq sikl bo'ylab bajarilgan to'liq ish sikl ichidagi kontur yuzasiga teng (soat strelkasi bo'yicha musbat)» mazmunini ifodalaydi?",
+      "options": [
+        "Yopiq siklda gaz bajargan ish",
+        "Ko'p atomli gaz va qattiq jismlarda ichki energiya",
+        "Ichki energiyani oshirishga doir tajriba",
+        "Mexanik va ichki energiya birligi"
+      ],
+      "answer": 0,
+      "explain": "p–V diagrammada yopiq sikl natijasida gaz bajargan ish sikl ichidagi yuzaga teng.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Mexanik va ichki energiya birligi», «Ko'p atomli gaz va qattiq jismlarda ichki energiya» yoki «Mexanik energiyaning ichki energiyaga aylanishi»ga emas, balki «Ichki energiyani oshirishga doir tajriba»ga tegishli?",
+      "options": [
+        "Qattiq va suyuq jismlarda zarralar o'zaro yaqin bo'lgani uchun ularning ichki energiyasi ham kinetik, ham kuchli potensial o'zaro ta'sir energiyalaridan tashkil topadi",
+        "Ishqalanish va noelastik urilishlarda jismlarning mexanik energiyasi yo'qolmaydi, balki jismlarni tashkil etuvchi zarralarning tartibsiz harakati — ichki energiyasiga aylanadi",
+        "Shisha silindr tubiga efirga ho'llangan paxta qo'yib porshen keskin tushirilsa, havo siqilib qiziydi va paxta alangalanadi",
+        "Xalqaro SI sistemasida ichki energiya U hamda termodinamik ish A joul (J) birligida o'lchanadi"
+      ],
+      "answer": 2,
+      "explain": "Silindrdagi havo porshen bilan tez siqilganda tashqi ish hisobiga havo qiziydi va efirli paxta alangalanadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Ichki energiya va termodinamikada ish» mavzusida qaysi tushuncha «shisha silindr tubiga efirga ho'llangan paxta qo'yib porshen keskin tushirilsa, havo siqilib qiziydi va paxta alangalanadi» mazmunini ifodalaydi?",
+      "options": [
+        "Ko'p atomli gaz va qattiq jismlarda ichki energiya",
+        "Ichki energiyani oshirishga doir tajriba",
+        "Mexanik va ichki energiya birligi",
+        "Mexanik energiyaning ichki energiyaga aylanishi"
+      ],
+      "answer": 1,
+      "explain": "Silindrdagi havo porshen bilan tez siqilganda tashqi ish hisobiga havo qiziydi va efirli paxta alangalanadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Ko'p atomli gaz va qattiq jismlarda ichki energiya», «Mexanik energiyaning ichki energiyaga aylanishi» yoki «Izoxorik jarayonda ish (A = 0)»ga emas, balki «Mexanik va ichki energiya birligi»ga tegishli?",
+      "options": [
+        "Izoxorik jarayonda gaz hajmi o'zgarmagani (ΔV = 0) uchun gazning bajargan mexanik ishi nolga teng: A = 0",
+        "Qattiq va suyuq jismlarda zarralar o'zaro yaqin bo'lgani uchun ularning ichki energiyasi ham kinetik, ham kuchli potensial o'zaro ta'sir energiyalaridan tashkil topadi",
+        "Ishqalanish va noelastik urilishlarda jismlarning mexanik energiyasi yo'qolmaydi, balki jismlarni tashkil etuvchi zarralarning tartibsiz harakati — ichki energiyasiga aylanadi",
+        "Xalqaro SI sistemasida ichki energiya U hamda termodinamik ish A joul (J) birligida o'lchanadi"
+      ],
+      "answer": 3,
+      "explain": "SI sistemasida ichki energiya va termodinamik ish joul (J) da o'lchanadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Ichki energiya va termodinamikada ish» mavzusida qaysi tushuncha «xalqaro SI sistemasida ichki energiya U hamda termodinamik ish A joul (J) birligida o'lchanadi» mazmunini ifodalaydi?",
+      "options": [
+        "Mexanik va ichki energiya birligi",
+        "Mexanik energiyaning ichki energiyaga aylanishi",
+        "Izoxorik jarayonda ish (A = 0)",
+        "Ko'p atomli gaz va qattiq jismlarda ichki energiya"
+      ],
+      "answer": 0,
+      "explain": "SI sistemasida ichki energiya va termodinamik ish joul (J) da o'lchanadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Mexanik energiyaning ichki energiyaga aylanishi», «Izoxorik jarayonda ish (A = 0)» yoki «Ichki energiya»ga emas, balki «Ko'p atomli gaz va qattiq jismlarda ichki energiya»ga tegishli?",
+      "options": [
+        "Ishqalanish va noelastik urilishlarda jismlarning mexanik energiyasi yo'qolmaydi, balki jismlarni tashkil etuvchi zarralarning tartibsiz harakati — ichki energiyasiga aylanadi",
+        "Qattiq va suyuq jismlarda zarralar o'zaro yaqin bo'lgani uchun ularning ichki energiyasi ham kinetik, ham kuchli potensial o'zaro ta'sir energiyalaridan tashkil topadi",
+        "Jismni tashkil etuvchi barcha zarralarning kinetik va o'zaro ta'sir potensial energiyalari yig'indisi",
+        "Izoxorik jarayonda gaz hajmi o'zgarmagani (ΔV = 0) uchun gazning bajargan mexanik ishi nolga teng: A = 0"
+      ],
+      "answer": 1,
+      "explain": "Qattiq va suyuq jismlar ichki energiyasi zarralar issiqlik harakati kinetik energiyasi va o'zaro ta'sir potensial energiyalaridan iborat.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Ichki energiya va termodinamikada ish» mavzusida qaysi tushuncha «qattiq va suyuq jismlarda zarralar o'zaro yaqin bo'lgani uchun ularning ichki energiyasi ham kinetik, ham kuchli potensial o'zaro ta'sir energiyalaridan tashkil topadi» mazmunini ifodalaydi?",
+      "options": [
+        "Ichki energiya",
+        "Izoxorik jarayonda ish (A = 0)",
+        "Mexanik energiyaning ichki energiyaga aylanishi",
+        "Ko'p atomli gaz va qattiq jismlarda ichki energiya"
+      ],
+      "answer": 3,
+      "explain": "Qattiq va suyuq jismlar ichki energiyasi zarralar issiqlik harakati kinetik energiyasi va o'zaro ta'sir potensial energiyalaridan iborat.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Izoxorik jarayonda ish (A = 0)», «Ichki energiya» yoki «Ideal gazning ichki energiyasi»ga emas, balki «Mexanik energiyaning ichki energiyaga aylanishi»ga tegishli?",
+      "options": [
+        "Jismni tashkil etuvchi barcha zarralarning kinetik va o'zaro ta'sir potensial energiyalari yig'indisi",
+        "Izoxorik jarayonda gaz hajmi o'zgarmagani (ΔV = 0) uchun gazning bajargan mexanik ishi nolga teng: A = 0",
+        "Ishqalanish va noelastik urilishlarda jismlarning mexanik energiyasi yo'qolmaydi, balki jismlarni tashkil etuvchi zarralarning tartibsiz harakati — ichki energiyasiga aylanadi",
+        "Ideal gaz zarralari orasida o'zaro ta'sir potensial energiyasi nolga teng bo'lgani uchun faqat issiqlik harakati kinetik energiyasidan iborat"
+      ],
+      "answer": 2,
+      "explain": "Ishqalanish va noelastik to'qnashuvlarda mexanik energiya jismlarning ichki energiyasiga aylanib, ularni qizdiradi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Ichki energiya va termodinamikada ish» mavzusida qaysi tushuncha «ishqalanish va noelastik urilishlarda jismlarning mexanik energiyasi yo'qolmaydi, balki jismlarni tashkil etuvchi zarralarning tartibsiz harakati — ichki energiyasiga aylanadi» mazmunini ifodalaydi?",
+      "options": [
+        "Ichki energiya",
+        "Ideal gazning ichki energiyasi",
+        "Izoxorik jarayonda ish (A = 0)",
+        "Mexanik energiyaning ichki energiyaga aylanishi"
+      ],
+      "answer": 3,
+      "explain": "Ishqalanish va noelastik to'qnashuvlarda mexanik energiya jismlarning ichki energiyasiga aylanib, ularni qizdiradi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Ichki energiya», «Ideal gazning ichki energiyasi» yoki «Bir atomli ideal gaz ichki energiyasi formulasi»ga emas, balki «Izoxorik jarayonda ish (A = 0)»ga tegishli?",
+      "options": [
+        "U = (3/2)(m/M)RT = (3/2)pV bo'lib, faqat gaz massasi va absolyut temperaturaga bog'liq",
+        "Ideal gaz zarralari orasida o'zaro ta'sir potensial energiyasi nolga teng bo'lgani uchun faqat issiqlik harakati kinetik energiyasidan iborat",
+        "Izoxorik jarayonda gaz hajmi o'zgarmagani (ΔV = 0) uchun gazning bajargan mexanik ishi nolga teng: A = 0",
+        "Jismni tashkil etuvchi barcha zarralarning kinetik va o'zaro ta'sir potensial energiyalari yig'indisi"
+      ],
+      "answer": 2,
+      "explain": "Hajm o'zgarmas (izoxorik) jarayonda porshen ko'chmagani uchun termodinamik ish A = 0 bo'ladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Ichki energiya va termodinamikada ish» mavzusida qaysi tushuncha «izoxorik jarayonda gaz hajmi o'zgarmagani (ΔV = 0) uchun gazning bajargan mexanik ishi nolga teng: A = 0» mazmunini ifodalaydi?",
+      "options": [
+        "Bir atomli ideal gaz ichki energiyasi formulasi",
+        "Izoxorik jarayonda ish (A = 0)",
+        "Ideal gazning ichki energiyasi",
+        "Ichki energiya"
+      ],
+      "answer": 1,
+      "explain": "Hajm o'zgarmas (izoxorik) jarayonda porshen ko'chmagani uchun termodinamik ish A = 0 bo'ladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Ichki energiya haqida darslikda «jismni tashkil etuvchi barcha zarralarning kinetik va o'zaro ta'sir potensial energiyalari yig'indisi» deyiladi.",
+      "answer": true,
+      "explain": "Ichki energiya jismni tashkil etuvchi barcha zarralarning kinetik va potensial energiyalari yig'indisiga teng.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Ideal gazning ichki energiyasi haqida darslikda «ideal gaz zarralari orasida o'zaro ta'sir potensial energiyasi nolga teng bo'lgani uchun faqat issiqlik harakati kinetik energiyasidan iborat» deyiladi.",
+      "answer": true,
+      "explain": "Ideal gazning ichki energiyasi faqat molekulalarning issiqlik harakati kinetik energiyalari yig'indisidan iborat.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Bir atomli ideal gaz ichki energiyasi formulasi haqida darslikda «u = (3/2)(m/M)RT = (3/2)pV bo'lib, faqat gaz massasi va absolyut temperaturaga bog'liq» deyiladi.",
+      "answer": true,
+      "explain": "Bir atomli ideal gazning ichki energiyasi U = (3/2)(m/M)RT = (3/2)pV formula bilan hisoblanadi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Ichki energiyaning o'zgarishi (ΔU) haqida darslikda «δU = (3/2)(m/M)RΔT bo'lib, gaz isiganda ortadi, soviganda kamayadi, izotermik jarayonda o'zgarmaydi» deyiladi.",
+      "answer": true,
+      "explain": "Ideal gaz ichki energiyasining o'zgarishi ΔU = (3/2)νRΔT faqat temperatura o'zgarishiga bog'liq.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Ichki energiyani o'zgartirish usullari haqida darslikda «jismning ichki energiyasini ikki xil usulda — mexanik ish bajarish va issiqlik uzatish yo'li bilan o'zgartirish mumkin» deyiladi.",
+      "answer": true,
+      "explain": "Jismning ichki energiyasini ish bajarish yoki issiqlik uzatish orqali o'zgartirish mumkin.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Termodinamikada ish formulasi haqida darslikda «o'zgarmas bosimda gaz kengayganda bajariladigan ish A = pΔV = (m/M)RΔT ga teng» deyiladi.",
+      "answer": true,
+      "explain": "Izobarik jarayonda gaz kengayishida bajarilgan ish A = pΔV = (m/M)RΔT formula bilan topiladi.",
+      "difficulty": "easy"
+    }
+  ],
+  "cards": [
+    [
+      "Ichki energiya",
+      "Jismni tashkil etuvchi barcha zarralarning kinetik va o'zaro ta'sir"
+    ],
+    [
+      "Faqat kinetik energiya",
+      "Ideal gaz zarralari orasida o'zaro ta'sir potensial energiyasi nolga"
+    ],
+    [
+      "U = (3/2)νRT",
+      "U = (3/2)(m/M)RT = (3/2)pV bo'lib"
+    ],
+    [
+      "Holat funksiyasi",
+      "ΔU = (3/2)(m/M)RΔT bo'lib"
+    ],
+    [
+      "Ish va issiqlik uzatish",
+      "Jismning ichki energiyasini ikki xil usulda — mexanik ish bajarish va"
+    ],
+    [
+      "A = pΔV",
+      "O'zgarmas bosimda gaz kengayganda bajariladigan ish A = pΔV ="
+    ],
+    [
+      "Kengayishda musbat",
+      "Gaz kengayganda"
+    ],
+    [
+      "1 molni 1 K isitish ishi",
+      "R = 8,31 J/(mol·K) son jihatdan 1 mol gazni o'zgarmas bosimda 1 K ga"
+    ],
+    [
+      "p–V grafik osti yuzasi",
+      "p–V diagrammada gazning bajargan ishi jarayon grafigi ostidagi egri"
+    ],
+    [
+      "Yopiq kontur yuzasi",
+      "p–V diagrammada yopiq sikl bo'ylab bajarilgan to'liq ish sikl ichidagi"
+    ],
+    [
+      "Siqilishda qizish",
+      "Shisha silindr tubiga efirga ho'llangan paxta qo'yib porshen keskin"
+    ],
+    [
+      "Joul (J)",
+      "Xalqaro SI sistemasida ichki energiya U hamda termodinamik ish A joul"
+    ],
+    [
+      "Kinetik va potensial yig'indi",
+      "Qattiq va suyuq jismlarda zarralar o'zaro yaqin bo'lgani uchun"
+    ],
+    [
+      "Ishqalanishda U ortadi",
+      "Ishqalanish va noelastik urilishlarda jismlarning mexanik energiyasi"
+    ],
+    [
+      "ΔV = 0 bo'lganda A = 0",
+      "Izoxorik jarayonda gaz hajmi o'zgarmagani"
+    ],
+    [
+      "12 mol argon (12 °C -> -88 °C)",
+      "-15 kJ (15 kJ ga kamayadi)"
+    ],
+    [
+      "O2 gaz (ΔT = 64 K, A = 16,6 kJ)",
+      "1 kg"
+    ],
+    [
+      "12-mashq 7-masala (17 °C -> 307 °C)",
+      "2 marta"
+    ],
+    [
+      "12-mashq 2-masala (V = 4 m^3, U = 450 kJ)",
+      "75 kPa"
+    ],
+    [
+      "Energiya",
+      "Jismlarning ish bajarish qobiliyati o'lchovi"
+    ],
+    [
+      "Kinetik",
+      "Zarralarning issiqlik harakati energiyasi"
+    ],
+    [
+      "Potensial",
+      "Zarralarning o'zaro ta'sir energiyasi"
+    ],
+    [
+      "Izobarik",
+      "O'zgarmas bosimda kechuvchi kengayish"
+    ],
+    [
+      "Kengayish",
+      "Gaz hajmi ortib musbat ish bajarilishi"
+    ],
+    [
+      "Siqilish",
+      "Tashqi kuch ta'sirida gaz hajmi kamayishi"
+    ],
+    [
+      "Trapetsiya",
+      "p-V grafik ostidagi yuza shakli"
+    ],
+    [
+      "Doimiy",
+      "Universal gaz doimiysi R kattaligi"
+    ],
+    [
+      "Joul",
+      "Ichki energiya va ishning SI birligi"
+    ],
+    [
+      "Paskal",
+      "Bosimning SI o'lchov birligi"
+    ],
+    [
+      "Tashqi",
+      "Gazni siqqanda musbat ish bajaruvchi kuch"
+    ]
+  ]
+}

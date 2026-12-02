@@ -1,0 +1,2500 @@
+{
+  "id": "g9-uz-fizika-02-modda-miqdori-molyar-massa",
+  "subjectId": "g9-uz-fizika",
+  "grade": "9",
+  "lang": "uz",
+  "subjectName": "Fizika",
+  "topicTitle": "3–4-§. Modda miqdori, Avogadro doimiysi, molyar massa va masalalar",
+  "title": "3–4-§. Modda miqdori, Avogadro doimiysi, molyar massa va masalalar",
+  "source": "Fizika 9-sinf (2019), I bob, 3–4-§, 12–17-betlar",
+  "questions": [
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Modda miqdori (ν)» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Molekulaning o'rtacha kvadratik tezligi",
+        "Berilgan jismdagi molekulalar sonining 12 g ugleroddagi atomlar soniga nisbati bilan o'lchanadigan kattalik (birligi — mol)",
+        "Jismning og'irlik kuchi va zichligi ko'paytmasi",
+        "Hajm birligidagi zarralar massasi"
+      ],
+      "answer": 1,
+      "explain": "Modda miqdori nyu harfi bilan belgilanadi va uning Xalqaro birliklar sistemasidagi birligi mol dir.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Berilgan jismdagi molekulalar sonining 12 g ugleroddagi atomlar soniga nisbati bilan o'lchanadigan kattalik (birligi — mol)»?",
+      "options": [
+        "m^-3",
+        "kg",
+        "J/mol",
+        "mol"
+      ],
+      "answer": 3,
+      "explain": "Modda miqdori nyu harfi bilan belgilanadi va uning Xalqaro birliklar sistemasidagi birligi mol dir.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Modda miqdori nyu harfi bilan belgilanadi va uning Xalqaro birliklar sistemasidagi birligi mol dir.",
+      "answer": true,
+      "explain": "Modda miqdori nyu harfi bilan belgilanadi va uning Xalqaro birliklar sistemasidagi birligi mol dir.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Modda miqdorining Xalqaro birliklar sistemasidagi birligi Paskal hisoblanadi.",
+      "answer": false,
+      "explain": "Noto'g'ri: modda miqdori mollarda (mol) o'lchanadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Berilgan jismdagi molekulalar sonining 12 g ugleroddagi atomlar soniga nisbati bilan o'lchanadigan kattalik (birligi — mol) — bu ____.",
+      "answer": "mol",
+      "explain": "Modda miqdori nyu harfi bilan belgilanadi va uning Xalqaro birliklar sistemasidagi birligi mol dir.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «1 mol ta'rifi» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Har qanday moddaning 1 kilogrammidagi zarralar soni",
+        "1 kub metr hajmdagi gaz molekulalari massasi",
+        "Tarkibidagi atom yoki molekulalar soni massasi 12 g ugleroddagi atomlar soniga teng bo'lgan modda miqdori",
+        "18 g ugleroddagi molekulalar soni"
+      ],
+      "answer": 2,
+      "explain": "1 mol — tarkibidagi zarralar soni massasi 12 g ugleroddagi atomlar soniga teng bo'lgan modda miqdori.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Tarkibidagi atom yoki molekulalar soni massasi 12 g ugleroddagi atomlar soniga teng bo'lgan modda miqdori»?",
+      "options": [
+        "12 g uglerod",
+        "32 g kislorod",
+        "1 kg suv",
+        "18 g uglerod"
+      ],
+      "answer": 0,
+      "explain": "1 mol — tarkibidagi zarralar soni massasi 12 g ugleroddagi atomlar soniga teng bo'lgan modda miqdori.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "1 mol — tarkibidagi zarralar soni massasi 12 g ugleroddagi atomlar soniga teng bo'lgan modda miqdori.",
+      "answer": true,
+      "explain": "1 mol — tarkibidagi zarralar soni massasi 12 g ugleroddagi atomlar soniga teng bo'lgan modda miqdori.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "1 mol moddada doimo 1000 dona molekula bo'ladi.",
+      "answer": false,
+      "explain": "Noto'g'ri: 1 mol moddada Avogadro soniga teng — 6,022·10^23 ta zarra mavjud.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Tarkibidagi atom yoki molekulalar soni massasi 12 g ugleroddagi atomlar soniga teng bo'lgan modda miqdori — bu ____.",
+      "answer": "12 g uglerod",
+      "explain": "1 mol — tarkibidagi zarralar soni massasi 12 g ugleroddagi atomlar soniga teng bo'lgan modda miqdori.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Avogadro doimiysi (N_A)» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Universal gaz doimiysi: 8,31 J/(mol·K)",
+        "1 J/K energiyaga to'g'ri keladigan zarralar soni",
+        "Har qanday moddaning 1 molidagi zarralar sonini bildiruvchi fundamental doimiy: N_A = 6,022·10^23 mol^-1",
+        "Molekulalarning 0 °C dagi tezligi: 6,022·10^-23 m/s"
+      ],
+      "answer": 2,
+      "explain": "Avogadro doimiysi N_A = 6,022·10^23 mol^-1 ga teng bo'lib, 1 mol moddadagi zarralar sonini bildiradi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Har qanday moddaning 1 molidagi zarralar sonini bildiruvchi fundamental doimiy: N_A = 6,022·10^23 mol^-1»?",
+      "options": [
+        "6,022·10^23 mol^-1",
+        "8,31 mol^-1",
+        "1,38·10^-23 mol^-1",
+        "6,022·10^-23 mol^-1"
+      ],
+      "answer": 0,
+      "explain": "Avogadro doimiysi N_A = 6,022·10^23 mol^-1 ga teng bo'lib, 1 mol moddadagi zarralar sonini bildiradi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Avogadro doimiysi N_A = 6,022·10^23 mol^-1 ga teng bo'lib, 1 mol moddadagi zarralar sonini bildiradi.",
+      "answer": true,
+      "explain": "Avogadro doimiysi N_A = 6,022·10^23 mol^-1 ga teng bo'lib, 1 mol moddadagi zarralar sonini bildiradi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Avogadro doimiysi turli moddalar uchun turlicha qiymatga ega.",
+      "answer": false,
+      "explain": "Noto'g'ri: N_A = 6,022·10^23 mol^-1 barcha moddalar uchun bir xil fundamental doimiydir.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Har qanday moddaning 1 molidagi zarralar sonini bildiruvchi fundamental doimiy: N_A = 6,022·10^23 mol^-1 — bu ____.",
+      "answer": "6,022·10^23 mol^-1",
+      "explain": "Avogadro doimiysi N_A = 6,022·10^23 mol^-1 ga teng bo'lib, 1 mol moddadagi zarralar sonini bildiradi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Molyar massa (M)» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Bitta dona molekulaning uglerod atomi massasiga nisbati",
+        "Hajm birligidagi molekulalar soni",
+        "1 kg moddaning egallagan hajmi",
+        "Miqdori 1 mol bo'lgan moddaning massasi: M = m_0 · N_A (birligi kg/mol yoki g/mol)"
+      ],
+      "answer": 3,
+      "explain": "Bir mol miqdorda olingan moddaning massasi molyar massa deyiladi va M = m_0·N_A ko'rinishida yoziladi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Miqdori 1 mol bo'lgan moddaning massasi: M = m_0 · N_A (birligi kg/mol yoki g/mol)»?",
+      "options": [
+        "Nisbiy massa",
+        "Molyar massa",
+        "Konsentratsiya",
+        "Zichlik"
+      ],
+      "answer": 1,
+      "explain": "Bir mol miqdorda olingan moddaning massasi molyar massa deyiladi va M = m_0·N_A ko'rinishida yoziladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Bir mol miqdorda olingan moddaning massasi molyar massa deyiladi va M = m_0·N_A ko'rinishida yoziladi.",
+      "answer": true,
+      "explain": "Bir mol miqdorda olingan moddaning massasi molyar massa deyiladi va M = m_0·N_A ko'rinishida yoziladi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Molyar massani topish uchun bitta molekula massasini Avogadro soniga bo'lish kerak.",
+      "answer": false,
+      "explain": "Noto'g'ri: M = m_0 · N_A, ya'ni bitta molekula massasi Avogadro soniga ko'paytiriladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Miqdori 1 mol bo'lgan moddaning massasi: M = m_0 · N_A (birligi kg/mol yoki g/mol) — bu ____.",
+      "answer": "Molyar massa",
+      "explain": "Bir mol miqdorda olingan moddaning massasi molyar massa deyiladi va M = m_0·N_A ko'rinishida yoziladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Modda miqdori formulalari» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "ν = N · N_A va ν = m · M",
+        "ν = M / m va ν = N_A / N",
+        "ν = ρ · V va ν = m_0 / N",
+        "Modda miqdori molekulalar soni orqali ν = N / N_A hamda massa orqali ν = m / M formulalar bilan hisoblanadi"
+      ],
+      "answer": 3,
+      "explain": "Berilgan massali moddaning miqdori ν = m / M hamda zarralar soni orqali ν = N / N_A bilan topiladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Modda miqdori molekulalar soni orqali ν = N / N_A hamda massa orqali ν = m / M formulalar bilan hisoblanadi»?",
+      "options": [
+        "ν = N · N_A",
+        "ν = m · M",
+        "ν = m / M",
+        "mol"
+      ],
+      "answer": 2,
+      "explain": "Berilgan massali moddaning miqdori ν = m / M hamda zarralar soni orqali ν = N / N_A bilan topiladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "Berilgan massali moddaning miqdori ν = m / M hamda zarralar soni orqali ν = N / N_A bilan topiladi.",
+      "answer": true,
+      "explain": "Berilgan massali moddaning miqdori ν = m / M hamda zarralar soni orqali ν = N / N_A bilan topiladi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Jismdagi molekulalar soni N = M / m formula bilan hisoblanadi.",
+      "answer": false,
+      "explain": "Noto'g'ri: molekulalar soni N = ν·N_A = (m/M)·N_A formuladan topiladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Modda miqdori molekulalar soni orqali ν = N / N_A hamda massa orqali ν = m / M formulalar bilan hisoblanadi — bu ____.",
+      "answer": "ν = m / M",
+      "explain": "Berilgan massali moddaning miqdori ν = m / M hamda zarralar soni orqali ν = N / N_A bilan topiladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Molekulalar konsentratsiyasi (n)» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Massa birligiga to'g'ri keladigan molekulalar soni",
+        "Hajm birligidagi molekulalar soni: n = N / V = ρ / m_0, Xalqaro birliklar sistemasidagi birligi m^-3",
+        "1 mol gazning normal sharoitdagi bosimi",
+        "Molekula tezligining vaqtga nisbati"
+      ],
+      "answer": 1,
+      "explain": "Molekulalar konsentratsiyasi hajm birligidagi molekulalar soni bo'lib, n = N/V = ρ/m_0 formula bilan topiladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Hajm birligidagi molekulalar soni: n = N / V = ρ / m_0, Xalqaro birliklar sistemasidagi birligi m^-3»?",
+      "options": [
+        "Konsentratsiya",
+        "Modda miqdori",
+        "Zichlik",
+        "Molyar massa"
+      ],
+      "answer": 0,
+      "explain": "Molekulalar konsentratsiyasi hajm birligidagi molekulalar soni bo'lib, n = N/V = ρ/m_0 formula bilan topiladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "Molekulalar konsentratsiyasi hajm birligidagi molekulalar soni bo'lib, n = N/V = ρ/m_0 formula bilan topiladi.",
+      "answer": true,
+      "explain": "Molekulalar konsentratsiyasi hajm birligidagi molekulalar soni bo'lib, n = N/V = ρ/m_0 formula bilan topiladi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Molekulalar konsentratsiyasining o'lchov birligi kg/m^3 dir.",
+      "answer": false,
+      "explain": "Noto'g'ri: konsentratsiyaning birligi [n] = 1/m^3 = m^-3 dir.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Hajm birligidagi molekulalar soni: n = N / V = ρ / m_0, Xalqaro birliklar sistemasidagi birligi m^-3 — bu ____.",
+      "answer": "Konsentratsiya",
+      "explain": "Molekulalar konsentratsiyasi hajm birligidagi molekulalar soni bo'lib, n = N/V = ρ/m_0 formula bilan topiladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Karbonat angidrid (CO2) molyar massasi» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "1 ta uglerod (12 g/mol) va 2 ta kislorod (2·16 g/mol) atomidan iborat bo'lib, M = 44 g/mol (0,044 kg/mol) ga teng",
+        "CO2 ning molyar massasi 18 g/mol ga teng",
+        "CO2 ning molyar massasi 32 g/mol ga teng",
+        "CO2 ning molyar massasi 28 g/mol ga teng"
+      ],
+      "answer": 0,
+      "explain": "Karbonat angidrid (CO2) gazining molyar massasi 44 g/mol ga teng.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «1 ta uglerod (12 g/mol) va 2 ta kislorod (2·16 g/mol) atomidan iborat bo'lib, M = 44 g/mol (0,044 kg/mol) ga teng»?",
+      "options": [
+        "32 g/mol",
+        "44 g/mol",
+        "28 g/mol",
+        "18 g/mol"
+      ],
+      "answer": 1,
+      "explain": "Karbonat angidrid (CO2) gazining molyar massasi 44 g/mol ga teng.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "Karbonat angidrid (CO2) gazining molyar massasi 44 g/mol ga teng.",
+      "answer": true,
+      "explain": "Karbonat angidrid (CO2) gazining molyar massasi 44 g/mol ga teng.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Karbonat angidrid gazining molyar massasi 16 g/mol ga teng.",
+      "answer": false,
+      "explain": "Noto'g'ri: 16 g/mol metan (CH4) ga, 44 g/mol esa CO2 ga tegishli.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: 1 ta uglerod (12 g/mol) va 2 ta kislorod (2·16 g/mol) atomidan iborat bo'lib, M = 44 g/mol (0,044 kg/mol) ga teng — bu ____.",
+      "answer": "44 g/mol",
+      "explain": "Karbonat angidrid (CO2) gazining molyar massasi 44 g/mol ga teng.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Boshqa gazlarning molyar massalari» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Suv 36 g/mol, ozon 32 g/mol va osh tuzi 40 g/mol",
+        "Kislorod 16 g/mol, azot 14 g/mol va metan 44 g/mol",
+        "Suv (H2O) 18 g/mol, azot (N2) 28 g/mol, kislorod (O2) 32 g/mol, ozon (O3) 48 g/mol, metan (CH4) 16 g/mol, osh tuzi (NaCl) 58,5 g/mol",
+        "Barcha ikki atomli gazlarning molyar massasi bir xil 32 g/mol"
+      ],
+      "answer": 2,
+      "explain": "Kislorod (O2) ning molyar massasi 32 g/mol, azot (N2) niki 28 g/mol, ozon (O3) niki 48 g/mol dir.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Suv (H2O) 18 g/mol, azot (N2) 28 g/mol, kislorod (O2) 32 g/mol, ozon (O3) 48 g/mol, metan (CH4) 16 g/mol, osh tuzi (NaCl) 58,5 g/mol»?",
+      "options": [
+        "48 g/mol",
+        "28 g/mol",
+        "16 g/mol",
+        "32 g/mol"
+      ],
+      "answer": 3,
+      "explain": "Kislorod (O2) ning molyar massasi 32 g/mol, azot (N2) niki 28 g/mol, ozon (O3) niki 48 g/mol dir.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "Kislorod (O2) ning molyar massasi 32 g/mol, azot (N2) niki 28 g/mol, ozon (O3) niki 48 g/mol dir.",
+      "answer": true,
+      "explain": "Kislorod (O2) ning molyar massasi 32 g/mol, azot (N2) niki 28 g/mol, ozon (O3) niki 48 g/mol dir.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Azot (N2) gazining molyar massasi 48 g/mol ga teng.",
+      "answer": false,
+      "explain": "Noto'g'ri: N2 uchun 2·14 = 28 g/mol, 48 g/mol esa ozon (O3) ga tegishli.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Suv (H2O) 18 g/mol, azot (N2) 28 g/mol, kislorod (O2) 32 g/mol, ozon (O3) 48 g/mol, metan (CH4) 16 g/mol, osh tuzi (NaCl) 58,5 g/mol — bu ____.",
+      "answer": "32 g/mol",
+      "explain": "Kislorod (O2) ning molyar massasi 32 g/mol, azot (N2) niki 28 g/mol, ozon (O3) niki 48 g/mol dir.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Molekula massasini topish» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Bir dona molekulaning massasi m_0 = M / N_A formula yordamida hisoblanadi",
+        "Bir dona molekula massasi m_0 = N_A / M bilan topiladi",
+        "Bir dona molekula massasi m_0 = M · N_A bilan topiladi",
+        "Bir dona molekula massasi m_0 = m · ν bilan topiladi"
+      ],
+      "answer": 0,
+      "explain": "Moddaning bitta molekulasi massasi m_0 = M / N_A formula orqali aniqlanadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Bir dona molekulaning massasi m_0 = M / N_A formula yordamida hisoblanadi»?",
+      "options": [
+        "m_0 = ρ · N_A",
+        "m_0 = M · N_A",
+        "m_0 = M / N_A",
+        "m_0 = N_A / M"
+      ],
+      "answer": 2,
+      "explain": "Moddaning bitta molekulasi massasi m_0 = M / N_A formula orqali aniqlanadi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Moddaning bitta molekulasi massasi m_0 = M / N_A formula orqali aniqlanadi.",
+      "answer": true,
+      "explain": "Moddaning bitta molekulasi massasi m_0 = M / N_A formula orqali aniqlanadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Moddaning bitta molekulasi massasi Avogadro doimiysiga teng.",
+      "answer": false,
+      "explain": "Noto'g'ri: bitta molekula massasi molyar massaning Avogadro doimiysiga nisbatiga teng.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Bir dona molekulaning massasi m_0 = M / N_A formula yordamida hisoblanadi — bu ____.",
+      "answer": "m_0 = M / N_A",
+      "explain": "Moddaning bitta molekulasi massasi m_0 = M / N_A formula orqali aniqlanadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Zichlik va konsentratsiya bog'lanishi» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "ρ = m_0 / n ko'rinishida bog'langan",
+        "Modda zichligi bitta molekula massasi va konsentratsiya ko'paytmasiga teng: ρ = m_0 · n",
+        "Zichlik konsentratsiyaga teskari proporsional",
+        "ρ = n / M ko'rinishida aniqlanadi"
+      ],
+      "answer": 1,
+      "explain": "Moddaning zichligi uning bitta molekulasi massasi va konsentratsiyasi ko'paytmasiga teng: ρ = m_0·n.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Modda zichligi bitta molekula massasi va konsentratsiya ko'paytmasiga teng: ρ = m_0 · n»?",
+      "options": [
+        "ρ = n / m_0",
+        "ρ = M · n",
+        "ρ = m_0 / n",
+        "ρ = m_0 · n"
+      ],
+      "answer": 3,
+      "explain": "Moddaning zichligi uning bitta molekulasi massasi va konsentratsiyasi ko'paytmasiga teng: ρ = m_0·n.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Moddaning zichligi uning bitta molekulasi massasi va konsentratsiyasi ko'paytmasiga teng: ρ = m_0·n.",
+      "answer": true,
+      "explain": "Moddaning zichligi uning bitta molekulasi massasi va konsentratsiyasi ko'paytmasiga teng: ρ = m_0·n.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Modda zichligi molekula konsentratsiyasiga umuman bog'liq emas.",
+      "answer": false,
+      "explain": "Noto'g'ri: n = ρ / m_0 bo'lgani uchun zichlik konsentratsiya bilan bevosita bog'langan.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Modda zichligi bitta molekula massasi va konsentratsiya ko'paytmasiga teng: ρ = m_0 · n — bu ____.",
+      "answer": "ρ = m_0 · n",
+      "explain": "Moddaning zichligi uning bitta molekulasi massasi va konsentratsiyasi ko'paytmasiga teng: ρ = m_0·n.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Molyar massa va nisbiy molekulyar massa bog'lanishi» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Molyar massa kilogramm emas, mol birligida o'lchanadi",
+        "M va M_r ning SI birliklari ham, son qiymatlari ham mutlaqo teng",
+        "Moddaning molyar massasi M (kg/mol) uning nisbiy molekulyar massasi M_r bilan M = M_r · 10^-3 kg/mol munosabat orqali bog'langan",
+        "Molyar massa M = M_r · N_A formula bilan aniqlanadi"
+      ],
+      "answer": 2,
+      "explain": "Moddaning kg/mol dagi molyar massasi M = M_r · 10^-3 kg/mol formula bilan topiladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Moddaning molyar massasi M (kg/mol) uning nisbiy molekulyar massasi M_r bilan M = M_r · 10^-3 kg/mol munosabat orqali bog'langan»?",
+      "options": [
+        "M = M_r / N_A",
+        "M = M_r · 10^-3 kg/mol",
+        "M = M_r · N_A",
+        "M = m · ν"
+      ],
+      "answer": 1,
+      "explain": "Moddaning kg/mol dagi molyar massasi M = M_r · 10^-3 kg/mol formula bilan topiladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "Moddaning kg/mol dagi molyar massasi M = M_r · 10^-3 kg/mol formula bilan topiladi.",
+      "answer": true,
+      "explain": "Moddaning kg/mol dagi molyar massasi M = M_r · 10^-3 kg/mol formula bilan topiladi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Suvning nisbiy molekulyar massasi 18 bo'lsa, SI dagi molyar massasi 18 kg/mol ga teng.",
+      "answer": false,
+      "explain": "Noto'g'ri: SI da suvning molyar massasi 18 g/mol = 0,018 kg/mol ga teng.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Moddaning molyar massasi M (kg/mol) uning nisbiy molekulyar massasi M_r bilan M = M_r · 10^-3 kg/mol munosabat orqali bog'langan — bu ____.",
+      "answer": "M = M_r · 10^-3 kg/mol",
+      "explain": "Moddaning kg/mol dagi molyar massasi M = M_r · 10^-3 kg/mol formula bilan topiladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Zarrachalar sonini modda miqdori orqali topish» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "1 mol har qanday moddada turli miqdorda molekula bo'ladi",
+        "N = M / (m · N_A) formula bilan hisoblanadi",
+        "Jismdagi molekulalar soni N = ν / N_A formula bilan topiladi",
+        "Jismdagi molekulalar soni N = ν · N_A = (m / M) · N_A formula bilan hisoblanadi"
+      ],
+      "answer": 3,
+      "explain": "Berilgan massali moddadagi molekulalar soni N = ν·N_A = (m/M)·N_A formula bilan aniqlanadi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Jismdagi molekulalar soni N = ν · N_A = (m / M) · N_A formula bilan hisoblanadi»?",
+      "options": [
+        "N = (m/M)·N_A",
+        "N = M/N_A",
+        "N = ν/N_A",
+        "N = m·M·N_A"
+      ],
+      "answer": 0,
+      "explain": "Berilgan massali moddadagi molekulalar soni N = ν·N_A = (m/M)·N_A formula bilan aniqlanadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Berilgan massali moddadagi molekulalar soni N = ν·N_A = (m/M)·N_A formula bilan aniqlanadi.",
+      "answer": true,
+      "explain": "Berilgan massali moddadagi molekulalar soni N = ν·N_A = (m/M)·N_A formula bilan aniqlanadi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "1 mol kislorod va 1 mol vodorod gazlarida molekulalar soni har xil bo'ladi.",
+      "answer": false,
+      "explain": "Noto'g'ri: 1 mol har qanday moddada bir xil — N_A ≈ 6,022·10^23 ta zarra bo'ladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Jismdagi molekulalar soni N = ν · N_A = (m / M) · N_A formula bilan hisoblanadi — bu ____.",
+      "answer": "N = (m/M)·N_A",
+      "explain": "Berilgan massali moddadagi molekulalar soni N = ν·N_A = (m/M)·N_A formula bilan aniqlanadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «1 gramm suvda nechta molekula bor (namuna)» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "1 g suvda atigi 6,022·10^23 ta molekula bor",
+        "1 g suvda (M = 18 g/mol) molekulalar soni N ≈ 3,34·10^22 taga teng",
+        "1 g suvda 10^10 ta molekula mavjud",
+        "1 g suvda 18 ta molekula bor"
+      ],
+      "answer": 1,
+      "explain": "Darslik namuna hisobiga ko'ra 1 g suv tarkibida taxminan 3,34·10^22 ta molekula mavjud.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «1 g suvda (M = 18 g/mol) molekulalar soni N ≈ 3,34·10^22 taga teng»?",
+      "options": [
+        "10^18 ta",
+        "6,022·10^23 ta",
+        "1,8·10^22 ta",
+        "3,34·10^22 ta"
+      ],
+      "answer": 3,
+      "explain": "Darslik namuna hisobiga ko'ra 1 g suv tarkibida taxminan 3,34·10^22 ta molekula mavjud.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik namuna hisobiga ko'ra 1 g suv tarkibida taxminan 3,34·10^22 ta molekula mavjud.",
+      "answer": true,
+      "explain": "Darslik namuna hisobiga ko'ra 1 g suv tarkibida taxminan 3,34·10^22 ta molekula mavjud.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "1 g suvda Avogadro doimiysiga teng — 6,022·10^23 ta molekula bo'ladi.",
+      "answer": false,
+      "explain": "Noto'g'ri: 6,022·10^23 ta molekula 1 mol, ya'ni 18 g suvda bo'ladi; 1 g da esa 18 marta kam (3,34·10^22).",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: 1 g suvda (M = 18 g/mol) molekulalar soni N ≈ 3,34·10^22 taga teng — bu ____.",
+      "answer": "3,34·10^22 ta",
+      "explain": "Darslik namuna hisobiga ko'ra 1 g suv tarkibida taxminan 3,34·10^22 ta molekula mavjud.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «1 molekula hajmi va zichlik» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Molekula hajmi V_0 = ρ · m_0 formula bilan topiladi",
+        "Gazlarda bitta molekulaga to'g'ri keladigan hajm o'z o'lchamidan kichik",
+        "Qattiq va suyuq jismlarda molekulalar zich joylashgani uchun bitta molekulaning egallagan hajmi V_0 ≈ M / (ρ N_A) = m_0 / ρ ga teng",
+        "Bitta molekulaning chiziqli o'lchami 10^-3 m ga teng"
+      ],
+      "answer": 2,
+      "explain": "Suyuq va qattiq moddalarda bitta molekulaga to'g'ri keladigan hajm V_0 = m_0/ρ = M/(ρ N_A) bilan baholanadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Qattiq va suyuq jismlarda molekulalar zich joylashgani uchun bitta molekulaning egallagan hajmi V_0 ≈ M / (ρ N_A) = m_0 / ρ ga teng»?",
+      "options": [
+        "V_0 = m_0 / ρ",
+        "V_0 = M · ρ",
+        "V_0 = ρ / m_0",
+        "V_0 = N_A / V"
+      ],
+      "answer": 0,
+      "explain": "Suyuq va qattiq moddalarda bitta molekulaga to'g'ri keladigan hajm V_0 = m_0/ρ = M/(ρ N_A) bilan baholanadi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Suyuq va qattiq moddalarda bitta molekulaga to'g'ri keladigan hajm V_0 = m_0/ρ = M/(ρ N_A) bilan baholanadi.",
+      "answer": true,
+      "explain": "Suyuq va qattiq moddalarda bitta molekulaga to'g'ri keladigan hajm V_0 = m_0/ρ = M/(ρ N_A) bilan baholanadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Molekula hajmi modda zichligiga to'g'ri proporsional bo'ladi.",
+      "answer": false,
+      "explain": "Noto'g'ri: V_0 = m_0 / ρ bo'lgani uchun zichlikka teskari proporsional.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Qattiq va suyuq jismlarda molekulalar zich joylashgani uchun bitta molekulaning egallagan hajmi V_0 ≈ M / (ρ N_A) = m_0 / ρ ga teng — bu ____.",
+      "answer": "V_0 = m_0 / ρ",
+      "explain": "Suyuq va qattiq moddalarda bitta molekulaga to'g'ri keladigan hajm V_0 = m_0/ρ = M/(ρ N_A) bilan baholanadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Konsentratsiyaning SI birligi» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Konsentratsiyaning SI birligi mol/kg ga teng",
+        "Konsentratsiya o'lchamsiz kattalik hisoblanadi",
+        "Birlik hajmdagi molekulalar soni n = N / V bo'lib, SI sistemasida m^-3 (1/m^3) birligida o'lchanadi",
+        "n = N · V formula bilan topiladi"
+      ],
+      "answer": 2,
+      "explain": "Molekulalar konsentratsiyasi n = N/V ning SI sistemasidagi birligi m^-3 ga teng.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Birlik hajmdagi molekulalar soni n = N / V bo'lib, SI sistemasida m^-3 (1/m^3) birligida o'lchanadi»?",
+      "options": [
+        "mol/kg",
+        "kg/m^3",
+        "mol/m",
+        "m^-3"
+      ],
+      "answer": 3,
+      "explain": "Molekulalar konsentratsiyasi n = N/V ning SI sistemasidagi birligi m^-3 ga teng.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Molekulalar konsentratsiyasi n = N/V ning SI sistemasidagi birligi m^-3 ga teng.",
+      "answer": true,
+      "explain": "Molekulalar konsentratsiyasi n = N/V ning SI sistemasidagi birligi m^-3 ga teng.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Konsentratsiyaning SI birligi kg/m^3 bilan bir xil.",
+      "answer": false,
+      "explain": "Noto'g'ri: kg/m^3 — zichlik birligi, konsentratsiya n = N/V birligi esa m^-3.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Birlik hajmdagi molekulalar soni n = N / V bo'lib, SI sistemasida m^-3 (1/m^3) birligida o'lchanadi — bu ____.",
+      "answer": "m^-3",
+      "explain": "Molekulalar konsentratsiyasi n = N/V ning SI sistemasidagi birligi m^-3 ga teng.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Molyar hajm tushunchasi (V_m)» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Molyar hajm har doim modda massasiga teng",
+        "1 mol moddaning egallagan hajmi molyar hajm deyiladi: V_m = V / ν = M / ρ (SI birligi m^3/mol)",
+        "Molyar hajm V_m = ν / V formula bilan aniqlanadi",
+        "Molyar hajmning SI birligi mol/m^3 ga teng"
+      ],
+      "answer": 1,
+      "explain": "Moddaning molyar hajmi V_m = M/ρ bo'lib, SI da m^3/mol da o'lchanadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «1 mol moddaning egallagan hajmi molyar hajm deyiladi: V_m = V / ν = M / ρ (SI birligi m^3/mol)»?",
+      "options": [
+        "V_m = M / ρ",
+        "V_m = ρ / M",
+        "V_m = ν · N_A",
+        "V_m = M · ρ"
+      ],
+      "answer": 0,
+      "explain": "Moddaning molyar hajmi V_m = M/ρ bo'lib, SI da m^3/mol da o'lchanadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "Moddaning molyar hajmi V_m = M/ρ bo'lib, SI da m^3/mol da o'lchanadi.",
+      "answer": true,
+      "explain": "Moddaning molyar hajmi V_m = M/ρ bo'lib, SI da m^3/mol da o'lchanadi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Molyar hajm moddaning zichligiga to'g'ri proporsional.",
+      "answer": false,
+      "explain": "Noto'g'ri: V_m = M/ρ bo'lgani uchun zichlik ortganda molyar hajm kamayadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: 1 mol moddaning egallagan hajmi molyar hajm deyiladi: V_m = V / ν = M / ρ (SI birligi m^3/mol) — bu ____.",
+      "answer": "V_m = M / ρ",
+      "explain": "Moddaning molyar hajmi V_m = M/ρ bo'lib, SI da m^3/mol da o'lchanadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Modda miqdori (ν)» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Bir mol miqdorda olingan moddaning massasi molyar massa deyiladi va M = m_0·N_A ko'rinishida yoziladi.",
+        "Modda miqdorining Xalqaro birliklar sistemasidagi birligi Paskal hisoblanadi.",
+        "Avogadro doimiysi N_A = 6,022·10^23 mol^-1 ga teng bo'lib, 1 mol moddadagi zarralar sonini bildiradi.",
+        "1 mol — tarkibidagi zarralar soni massasi 12 g ugleroddagi atomlar soniga teng bo'lgan modda miqdori."
+      ],
+      "answer": 1,
+      "explain": "Noto'g'ri: modda miqdori mollarda (mol) o'lchanadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Modda miqdori (ν)» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Modda miqdori nyu harfi bilan belgilanadi va uning Xalqaro birliklar sistemasidagi birligi mol dir.",
+        "1 mol moddada doimo 1000 dona molekula bo'ladi.",
+        "Avogadro doimiysi turli moddalar uchun turlicha qiymatga ega.",
+        "Modda miqdorining Xalqaro birliklar sistemasidagi birligi Paskal hisoblanadi."
+      ],
+      "answer": 0,
+      "explain": "Modda miqdori nyu harfi bilan belgilanadi va uning Xalqaro birliklar sistemasidagi birligi mol dir.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«1 mol ta'rifi» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Avogadro doimiysi N_A = 6,022·10^23 mol^-1 ga teng bo'lib, 1 mol moddadagi zarralar sonini bildiradi.",
+        "Bir mol miqdorda olingan moddaning massasi molyar massa deyiladi va M = m_0·N_A ko'rinishida yoziladi.",
+        "1 mol moddada doimo 1000 dona molekula bo'ladi.",
+        "Berilgan massali moddaning miqdori ν = m / M hamda zarralar soni orqali ν = N / N_A bilan topiladi."
+      ],
+      "answer": 2,
+      "explain": "Noto'g'ri: 1 mol moddada Avogadro soniga teng — 6,022·10^23 ta zarra mavjud.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«1 mol ta'rifi» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Avogadro doimiysi turli moddalar uchun turlicha qiymatga ega.",
+        "1 mol moddada doimo 1000 dona molekula bo'ladi.",
+        "Molyar massani topish uchun bitta molekula massasini Avogadro soniga bo'lish kerak.",
+        "1 mol — tarkibidagi zarralar soni massasi 12 g ugleroddagi atomlar soniga teng bo'lgan modda miqdori."
+      ],
+      "answer": 3,
+      "explain": "1 mol — tarkibidagi zarralar soni massasi 12 g ugleroddagi atomlar soniga teng bo'lgan modda miqdori.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Avogadro doimiysi (N_A)» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Bir mol miqdorda olingan moddaning massasi molyar massa deyiladi va M = m_0·N_A ko'rinishida yoziladi.",
+        "Avogadro doimiysi turli moddalar uchun turlicha qiymatga ega.",
+        "Berilgan massali moddaning miqdori ν = m / M hamda zarralar soni orqali ν = N / N_A bilan topiladi.",
+        "Molekulalar konsentratsiyasi hajm birligidagi molekulalar soni bo'lib, n = N/V = ρ/m_0 formula bilan topiladi."
+      ],
+      "answer": 1,
+      "explain": "Noto'g'ri: N_A = 6,022·10^23 mol^-1 barcha moddalar uchun bir xil fundamental doimiydir.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Avogadro doimiysi (N_A)» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Avogadro doimiysi N_A = 6,022·10^23 mol^-1 ga teng bo'lib, 1 mol moddadagi zarralar sonini bildiradi.",
+        "Avogadro doimiysi turli moddalar uchun turlicha qiymatga ega.",
+        "Jismdagi molekulalar soni N = M / m formula bilan hisoblanadi.",
+        "Molyar massani topish uchun bitta molekula massasini Avogadro soniga bo'lish kerak."
+      ],
+      "answer": 0,
+      "explain": "Avogadro doimiysi N_A = 6,022·10^23 mol^-1 ga teng bo'lib, 1 mol moddadagi zarralar sonini bildiradi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Molyar massa (M)» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Molekulalar konsentratsiyasi hajm birligidagi molekulalar soni bo'lib, n = N/V = ρ/m_0 formula bilan topiladi.",
+        "Karbonat angidrid (CO2) gazining molyar massasi 44 g/mol ga teng.",
+        "Molyar massani topish uchun bitta molekula massasini Avogadro soniga bo'lish kerak.",
+        "Berilgan massali moddaning miqdori ν = m / M hamda zarralar soni orqali ν = N / N_A bilan topiladi."
+      ],
+      "answer": 2,
+      "explain": "Noto'g'ri: M = m_0 · N_A, ya'ni bitta molekula massasi Avogadro soniga ko'paytiriladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Molyar massa (M)» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Jismdagi molekulalar soni N = M / m formula bilan hisoblanadi.",
+        "Molekulalar konsentratsiyasining o'lchov birligi kg/m^3 dir.",
+        "Molyar massani topish uchun bitta molekula massasini Avogadro soniga bo'lish kerak.",
+        "Bir mol miqdorda olingan moddaning massasi molyar massa deyiladi va M = m_0·N_A ko'rinishida yoziladi."
+      ],
+      "answer": 3,
+      "explain": "Bir mol miqdorda olingan moddaning massasi molyar massa deyiladi va M = m_0·N_A ko'rinishida yoziladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Darslik jumlasini to'ldiring: Bir mol miqdorda olingan moddaning massasi ____ deyiladi va M = m_0·N_A ko'rinishida yoziladi.",
+      "answer": "Molyar massa",
+      "explain": "Bir mol miqdorda olingan moddaning massasi molyar massa deyiladi va M = m_0·N_A ko'rinishida yoziladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Modda miqdori formulalari» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Karbonat angidrid (CO2) gazining molyar massasi 44 g/mol ga teng.",
+        "Molekulalar konsentratsiyasi hajm birligidagi molekulalar soni bo'lib, n = N/V = ρ/m_0 formula bilan topiladi.",
+        "Jismdagi molekulalar soni N = M / m formula bilan hisoblanadi.",
+        "Kislorod (O2) ning molyar massasi 32 g/mol, azot (N2) niki 28 g/mol, ozon (O3) niki 48 g/mol dir."
+      ],
+      "answer": 2,
+      "explain": "Noto'g'ri: molekulalar soni N = ν·N_A = (m/M)·N_A formuladan topiladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Modda miqdori formulalari» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Berilgan massali moddaning miqdori ν = m / M hamda zarralar soni orqali ν = N / N_A bilan topiladi.",
+        "Jismdagi molekulalar soni N = M / m formula bilan hisoblanadi.",
+        "Molekulalar konsentratsiyasining o'lchov birligi kg/m^3 dir.",
+        "Karbonat angidrid gazining molyar massasi 16 g/mol ga teng."
+      ],
+      "answer": 0,
+      "explain": "Berilgan massali moddaning miqdori ν = m / M hamda zarralar soni orqali ν = N / N_A bilan topiladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Darslik jumlasini to'ldiring: Berilgan massali moddaning miqdori ____ hamda zarralar soni orqali ν = N / N_A bilan topiladi.",
+      "answer": "ν = m / M",
+      "explain": "Berilgan massali moddaning miqdori ν = m / M hamda zarralar soni orqali ν = N / N_A bilan topiladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Molekulalar konsentratsiyasi (n)» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Moddaning bitta molekulasi massasi m_0 = M / N_A formula orqali aniqlanadi.",
+        "Molekulalar konsentratsiyasining o'lchov birligi kg/m^3 dir.",
+        "Karbonat angidrid (CO2) gazining molyar massasi 44 g/mol ga teng.",
+        "Kislorod (O2) ning molyar massasi 32 g/mol, azot (N2) niki 28 g/mol, ozon (O3) niki 48 g/mol dir."
+      ],
+      "answer": 1,
+      "explain": "Noto'g'ri: konsentratsiyaning birligi [n] = 1/m^3 = m^-3 dir.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Molekulalar konsentratsiyasi (n)» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Molekulalar konsentratsiyasining o'lchov birligi kg/m^3 dir.",
+        "Karbonat angidrid gazining molyar massasi 16 g/mol ga teng.",
+        "Azot (N2) gazining molyar massasi 48 g/mol ga teng.",
+        "Molekulalar konsentratsiyasi hajm birligidagi molekulalar soni bo'lib, n = N/V = ρ/m_0 formula bilan topiladi."
+      ],
+      "answer": 3,
+      "explain": "Molekulalar konsentratsiyasi hajm birligidagi molekulalar soni bo'lib, n = N/V = ρ/m_0 formula bilan topiladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Karbonat angidrid (CO2) molyar massasi» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Kislorod (O2) ning molyar massasi 32 g/mol, azot (N2) niki 28 g/mol, ozon (O3) niki 48 g/mol dir.",
+        "Moddaning zichligi uning bitta molekulasi massasi va konsentratsiyasi ko'paytmasiga teng: ρ = m_0·n.",
+        "Karbonat angidrid gazining molyar massasi 16 g/mol ga teng.",
+        "Moddaning bitta molekulasi massasi m_0 = M / N_A formula orqali aniqlanadi."
+      ],
+      "answer": 2,
+      "explain": "Noto'g'ri: 16 g/mol metan (CH4) ga, 44 g/mol esa CO2 ga tegishli.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Karbonat angidrid (CO2) molyar massasi» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Moddaning bitta molekulasi massasi Avogadro doimiysiga teng.",
+        "Karbonat angidrid (CO2) gazining molyar massasi 44 g/mol ga teng.",
+        "Azot (N2) gazining molyar massasi 48 g/mol ga teng.",
+        "Karbonat angidrid gazining molyar massasi 16 g/mol ga teng."
+      ],
+      "answer": 1,
+      "explain": "Karbonat angidrid (CO2) gazining molyar massasi 44 g/mol ga teng.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Darslik jumlasini to'ldiring: Karbonat angidrid (CO2) gazining molyar massasi ____ ga teng.",
+      "answer": "44 g/mol",
+      "explain": "Karbonat angidrid (CO2) gazining molyar massasi 44 g/mol ga teng.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Boshqa gazlarning molyar massalari» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Moddaning zichligi uning bitta molekulasi massasi va konsentratsiyasi ko'paytmasiga teng: ρ = m_0·n.",
+        "Moddaning kg/mol dagi molyar massasi M = M_r · 10^-3 kg/mol formula bilan topiladi.",
+        "Moddaning bitta molekulasi massasi m_0 = M / N_A formula orqali aniqlanadi.",
+        "Azot (N2) gazining molyar massasi 48 g/mol ga teng."
+      ],
+      "answer": 3,
+      "explain": "Noto'g'ri: N2 uchun 2·14 = 28 g/mol, 48 g/mol esa ozon (O3) ga tegishli.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Boshqa gazlarning molyar massalari» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Kislorod (O2) ning molyar massasi 32 g/mol, azot (N2) niki 28 g/mol, ozon (O3) niki 48 g/mol dir.",
+        "Azot (N2) gazining molyar massasi 48 g/mol ga teng.",
+        "Modda zichligi molekula konsentratsiyasiga umuman bog'liq emas.",
+        "Moddaning bitta molekulasi massasi Avogadro doimiysiga teng."
+      ],
+      "answer": 0,
+      "explain": "Kislorod (O2) ning molyar massasi 32 g/mol, azot (N2) niki 28 g/mol, ozon (O3) niki 48 g/mol dir.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Darslik jumlasini to'ldiring: Kislorod (O2) ning molyar massasi ____, azot (N2) niki 28 g/mol, ozon (O3) niki 48 g/mol dir.",
+      "answer": "32 g/mol",
+      "explain": "Kislorod (O2) ning molyar massasi 32 g/mol, azot (N2) niki 28 g/mol, ozon (O3) niki 48 g/mol dir.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Molekula massasini topish» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Berilgan massali moddadagi molekulalar soni N = ν·N_A = (m/M)·N_A formula bilan aniqlanadi.",
+        "Moddaning bitta molekulasi massasi Avogadro doimiysiga teng.",
+        "Moddaning kg/mol dagi molyar massasi M = M_r · 10^-3 kg/mol formula bilan topiladi.",
+        "Moddaning zichligi uning bitta molekulasi massasi va konsentratsiyasi ko'paytmasiga teng: ρ = m_0·n."
+      ],
+      "answer": 1,
+      "explain": "Noto'g'ri: bitta molekula massasi molyar massaning Avogadro doimiysiga nisbatiga teng.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Molekula massasini topish» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Modda zichligi molekula konsentratsiyasiga umuman bog'liq emas.",
+        "Moddaning bitta molekulasi massasi Avogadro doimiysiga teng.",
+        "Moddaning bitta molekulasi massasi m_0 = M / N_A formula orqali aniqlanadi.",
+        "Suvning nisbiy molekulyar massasi 18 bo'lsa, SI dagi molyar massasi 18 kg/mol ga teng."
+      ],
+      "answer": 2,
+      "explain": "Moddaning bitta molekulasi massasi m_0 = M / N_A formula orqali aniqlanadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Darslik jumlasini to'ldiring: Moddaning bitta molekulasi massasi ____ formula orqali aniqlanadi.",
+      "answer": "m_0 = M / N_A",
+      "explain": "Moddaning bitta molekulasi massasi m_0 = M / N_A formula orqali aniqlanadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Zichlik va konsentratsiya bog'lanishi» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Modda zichligi molekula konsentratsiyasiga umuman bog'liq emas.",
+        "Berilgan massali moddadagi molekulalar soni N = ν·N_A = (m/M)·N_A formula bilan aniqlanadi.",
+        "Darslik namuna hisobiga ko'ra 1 g suv tarkibida taxminan 3,34·10^22 ta molekula mavjud.",
+        "Moddaning kg/mol dagi molyar massasi M = M_r · 10^-3 kg/mol formula bilan topiladi."
+      ],
+      "answer": 0,
+      "explain": "Noto'g'ri: n = ρ / m_0 bo'lgani uchun zichlik konsentratsiya bilan bevosita bog'langan.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Zichlik va konsentratsiya bog'lanishi» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "1 mol kislorod va 1 mol vodorod gazlarida molekulalar soni har xil bo'ladi.",
+        "Modda zichligi molekula konsentratsiyasiga umuman bog'liq emas.",
+        "Suvning nisbiy molekulyar massasi 18 bo'lsa, SI dagi molyar massasi 18 kg/mol ga teng.",
+        "Moddaning zichligi uning bitta molekulasi massasi va konsentratsiyasi ko'paytmasiga teng: ρ = m_0·n."
+      ],
+      "answer": 3,
+      "explain": "Moddaning zichligi uning bitta molekulasi massasi va konsentratsiyasi ko'paytmasiga teng: ρ = m_0·n.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Molyar massa va nisbiy molekulyar massa bog'lanishi» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Suvning nisbiy molekulyar massasi 18 bo'lsa, SI dagi molyar massasi 18 kg/mol ga teng.",
+        "Berilgan massali moddadagi molekulalar soni N = ν·N_A = (m/M)·N_A formula bilan aniqlanadi.",
+        "Suyuq va qattiq moddalarda bitta molekulaga to'g'ri keladigan hajm V_0 = m_0/ρ = M/(ρ N_A) bilan baholanadi.",
+        "Darslik namuna hisobiga ko'ra 1 g suv tarkibida taxminan 3,34·10^22 ta molekula mavjud."
+      ],
+      "answer": 0,
+      "explain": "Noto'g'ri: SI da suvning molyar massasi 18 g/mol = 0,018 kg/mol ga teng.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Molyar massa va nisbiy molekulyar massa bog'lanishi» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "1 mol kislorod va 1 mol vodorod gazlarida molekulalar soni har xil bo'ladi.",
+        "Moddaning kg/mol dagi molyar massasi M = M_r · 10^-3 kg/mol formula bilan topiladi.",
+        "1 g suvda Avogadro doimiysiga teng — 6,022·10^23 ta molekula bo'ladi.",
+        "Suvning nisbiy molekulyar massasi 18 bo'lsa, SI dagi molyar massasi 18 kg/mol ga teng."
+      ],
+      "answer": 1,
+      "explain": "Moddaning kg/mol dagi molyar massasi M = M_r · 10^-3 kg/mol formula bilan topiladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Zarrachalar sonini modda miqdori orqali topish» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Molekulalar konsentratsiyasi n = N/V ning SI sistemasidagi birligi m^-3 ga teng.",
+        "Darslik namuna hisobiga ko'ra 1 g suv tarkibida taxminan 3,34·10^22 ta molekula mavjud.",
+        "1 mol kislorod va 1 mol vodorod gazlarida molekulalar soni har xil bo'ladi.",
+        "Suyuq va qattiq moddalarda bitta molekulaga to'g'ri keladigan hajm V_0 = m_0/ρ = M/(ρ N_A) bilan baholanadi."
+      ],
+      "answer": 2,
+      "explain": "Noto'g'ri: 1 mol har qanday moddada bir xil — N_A ≈ 6,022·10^23 ta zarra bo'ladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Zarrachalar sonini modda miqdori orqali topish» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "1 mol kislorod va 1 mol vodorod gazlarida molekulalar soni har xil bo'ladi.",
+        "1 g suvda Avogadro doimiysiga teng — 6,022·10^23 ta molekula bo'ladi.",
+        "Molekula hajmi modda zichligiga to'g'ri proporsional bo'ladi.",
+        "Berilgan massali moddadagi molekulalar soni N = ν·N_A = (m/M)·N_A formula bilan aniqlanadi."
+      ],
+      "answer": 3,
+      "explain": "Berilgan massali moddadagi molekulalar soni N = ν·N_A = (m/M)·N_A formula bilan aniqlanadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«1 gramm suvda nechta molekula bor (namuna)» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Molekulalar konsentratsiyasi n = N/V ning SI sistemasidagi birligi m^-3 ga teng.",
+        "Moddaning molyar hajmi V_m = M/ρ bo'lib, SI da m^3/mol da o'lchanadi.",
+        "1 g suvda Avogadro doimiysiga teng — 6,022·10^23 ta molekula bo'ladi.",
+        "Suyuq va qattiq moddalarda bitta molekulaga to'g'ri keladigan hajm V_0 = m_0/ρ = M/(ρ N_A) bilan baholanadi."
+      ],
+      "answer": 2,
+      "explain": "Noto'g'ri: 6,022·10^23 ta molekula 1 mol, ya'ni 18 g suvda bo'ladi; 1 g da esa 18 marta kam (3,34·10^22).",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«1 gramm suvda nechta molekula bor (namuna)» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Darslik namuna hisobiga ko'ra 1 g suv tarkibida taxminan 3,34·10^22 ta molekula mavjud.",
+        "Konsentratsiyaning SI birligi kg/m^3 bilan bir xil.",
+        "1 g suvda Avogadro doimiysiga teng — 6,022·10^23 ta molekula bo'ladi.",
+        "Molekula hajmi modda zichligiga to'g'ri proporsional bo'ladi."
+      ],
+      "answer": 0,
+      "explain": "Darslik namuna hisobiga ko'ra 1 g suv tarkibida taxminan 3,34·10^22 ta molekula mavjud.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«1 molekula hajmi va zichlik» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Moddaning molyar hajmi V_m = M/ρ bo'lib, SI da m^3/mol da o'lchanadi.",
+        "Molekula hajmi modda zichligiga to'g'ri proporsional bo'ladi.",
+        "Molekulalar konsentratsiyasi n = N/V ning SI sistemasidagi birligi m^-3 ga teng.",
+        "Modda miqdori nyu harfi bilan belgilanadi va uning Xalqaro birliklar sistemasidagi birligi mol dir."
+      ],
+      "answer": 1,
+      "explain": "Noto'g'ri: V_0 = m_0 / ρ bo'lgani uchun zichlikka teskari proporsional.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«1 molekula hajmi va zichlik» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Molekula hajmi modda zichligiga to'g'ri proporsional bo'ladi.",
+        "Molyar hajm moddaning zichligiga to'g'ri proporsional.",
+        "Konsentratsiyaning SI birligi kg/m^3 bilan bir xil.",
+        "Suyuq va qattiq moddalarda bitta molekulaga to'g'ri keladigan hajm V_0 = m_0/ρ = M/(ρ N_A) bilan baholanadi."
+      ],
+      "answer": 3,
+      "explain": "Suyuq va qattiq moddalarda bitta molekulaga to'g'ri keladigan hajm V_0 = m_0/ρ = M/(ρ N_A) bilan baholanadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Konsentratsiyaning SI birligi» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Moddaning molyar hajmi V_m = M/ρ bo'lib, SI da m^3/mol da o'lchanadi.",
+        "Modda miqdori nyu harfi bilan belgilanadi va uning Xalqaro birliklar sistemasidagi birligi mol dir.",
+        "1 mol — tarkibidagi zarralar soni massasi 12 g ugleroddagi atomlar soniga teng bo'lgan modda miqdori.",
+        "Konsentratsiyaning SI birligi kg/m^3 bilan bir xil."
+      ],
+      "answer": 3,
+      "explain": "Noto'g'ri: kg/m^3 — zichlik birligi, konsentratsiya n = N/V birligi esa m^-3.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Konsentratsiyaning SI birligi» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Molyar hajm moddaning zichligiga to'g'ri proporsional.",
+        "Konsentratsiyaning SI birligi kg/m^3 bilan bir xil.",
+        "Molekulalar konsentratsiyasi n = N/V ning SI sistemasidagi birligi m^-3 ga teng.",
+        "Modda miqdorining Xalqaro birliklar sistemasidagi birligi Paskal hisoblanadi."
+      ],
+      "answer": 2,
+      "explain": "Molekulalar konsentratsiyasi n = N/V ning SI sistemasidagi birligi m^-3 ga teng.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Molyar hajm tushunchasi (V_m)» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Avogadro doimiysi N_A = 6,022·10^23 mol^-1 ga teng bo'lib, 1 mol moddadagi zarralar sonini bildiradi.",
+        "Molyar hajm moddaning zichligiga to'g'ri proporsional.",
+        "1 mol — tarkibidagi zarralar soni massasi 12 g ugleroddagi atomlar soniga teng bo'lgan modda miqdori.",
+        "Modda miqdori nyu harfi bilan belgilanadi va uning Xalqaro birliklar sistemasidagi birligi mol dir."
+      ],
+      "answer": 1,
+      "explain": "Noto'g'ri: V_m = M/ρ bo'lgani uchun zichlik ortganda molyar hajm kamayadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Molyar hajm tushunchasi (V_m)» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Moddaning molyar hajmi V_m = M/ρ bo'lib, SI da m^3/mol da o'lchanadi.",
+        "1 mol moddada doimo 1000 dona molekula bo'ladi.",
+        "Molyar hajm moddaning zichligiga to'g'ri proporsional.",
+        "Modda miqdorining Xalqaro birliklar sistemasidagi birligi Paskal hisoblanadi."
+      ],
+      "answer": 0,
+      "explain": "Moddaning molyar hajmi V_m = M/ρ bo'lib, SI da m^3/mol da o'lchanadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Fizika tarixida «Bir xil sharoitda teng hajmli turli gazlarda molekulalar soni bir xil bo'lishi va 1 mol moddadagi zarralar soni doimiysini asoslash» kimning nomi bilan bog'liq?",
+      "options": [
+        "Robert Broun",
+        "Jeyms Maksvell",
+        "Otto Shtern",
+        "Amedeo Avogadro"
+      ],
+      "answer": 3,
+      "explain": "Amedeo Avogadro (XIX asr boshlari) — Bir xil sharoitda teng hajmli turli gazlarda molekulalar soni bir xil bo'lishi va 1 mol moddadagi zarralar soni doimiysini asoslash.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Amedeo Avogadro (XIX asr boshlari) qaysi ilmiy natijasi bilan tanilgan?",
+      "options": [
+        "Bir xil sharoitda teng hajmli turli gazlarda molekulalar soni bir xil bo'lishi va 1 mol moddadagi zarralar soni doimiysini asoslash",
+        "Broun harakatini kashf qilish",
+        "Selsiy harorat shkalasini yaratish",
+        "Yorug'likning sinish qonunini ochish"
+      ],
+      "answer": 0,
+      "explain": "Amedeo Avogadro (XIX asr boshlari) bir xil sharoitda teng hajmli turli gazlarda molekulalar soni bir xil bo'lishi va 1 mol moddadagi zarralar soni doimiysini asoslash bilan mashhur.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill",
+      "q": "«Bir xil sharoitda teng hajmli turli gazlarda molekulalar soni bir xil bo'lishi va 1 mol moddadagi zarralar soni doimiysini asoslash» kashfiyoti yoki tajribasi muallifi — ____.",
+      "answer": "Amedeo Avogadro",
+      "explain": "Amedeo Avogadro (XIX asr boshlari) — Bir xil sharoitda teng hajmli turli gazlarda molekulalar soni bir xil bo'lishi va 1 mol moddadagi zarralar soni doimiysini asoslash.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Amedeo Avogadro (XIX asr boshlari) bir xil sharoitda teng hajmli turli gazlarda molekulalar soni bir xil bo'lishi va 1 mol moddadagi zarralar soni doimiysini asoslashni amalga oshirgan.",
+      "answer": true,
+      "explain": "Amedeo Avogadro (XIX asr boshlari) — Bir xil sharoitda teng hajmli turli gazlarda molekulalar soni bir xil bo'lishi va 1 mol moddadagi zarralar soni doimiysini asoslash.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslikka ko'ra, Robert Broun «Bir xil sharoitda teng hajmli turli gazlarda molekulalar soni bir xil bo'lishi va 1 mol moddadagi zarralar soni doimiysini asoslash» muallifi hisoblanadi.",
+      "answer": false,
+      "explain": "Noto'g'ri: bu natija Amedeo Avogadro (XIX asr boshlari) nomi bilan bog'liq.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Fizika tarixida «Kimyoviy elementlar davriy sistemasi orqali barcha elementlarning nisbiy atom massalarini tizimlashtirish» kimning nomi bilan bog'liq?",
+      "options": [
+        "Jan Perren",
+        "Dmitriy Ivanovich Mendeleyev",
+        "Rudolf Dizel",
+        "Olaf Ryomer"
+      ],
+      "answer": 1,
+      "explain": "Dmitriy Ivanovich Mendeleyev (XIX asr) — Kimyoviy elementlar davriy sistemasi orqali barcha elementlarning nisbiy atom massalarini tizimlashtirish.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Dmitriy Ivanovich Mendeleyev (XIX asr) qaysi ilmiy natijasi bilan tanilgan?",
+      "options": [
+        "Tunnelli mikroskopni yaratish",
+        "Yupiter yo'ldoshi orqali yorug'lik tezligini topish",
+        "Kimyoviy elementlar davriy sistemasi orqali barcha elementlarning nisbiy atom massalarini tizimlashtirish",
+        "Ichki yonuv dvigatelini ixtiro qilish"
+      ],
+      "answer": 2,
+      "explain": "Dmitriy Ivanovich Mendeleyev (XIX asr) kimyoviy elementlar davriy sistemasi orqali barcha elementlarning nisbiy atom massalarini tizimlashtirish bilan mashhur.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill",
+      "q": "«Kimyoviy elementlar davriy sistemasi orqali barcha elementlarning nisbiy atom massalarini tizimlashtirish» kashfiyoti yoki tajribasi muallifi — ____.",
+      "answer": "Dmitriy Ivanovich Mendeleyev",
+      "explain": "Dmitriy Ivanovich Mendeleyev (XIX asr) — Kimyoviy elementlar davriy sistemasi orqali barcha elementlarning nisbiy atom massalarini tizimlashtirish.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Dmitriy Ivanovich Mendeleyev (XIX asr) kimyoviy elementlar davriy sistemasi orqali barcha elementlarning nisbiy atom massalarini tizimlashtirishni amalga oshirgan.",
+      "answer": true,
+      "explain": "Dmitriy Ivanovich Mendeleyev (XIX asr) — Kimyoviy elementlar davriy sistemasi orqali barcha elementlarning nisbiy atom massalarini tizimlashtirish.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslikka ko'ra, Jan Perren «Kimyoviy elementlar davriy sistemasi orqali barcha elementlarning nisbiy atom massalarini tizimlashtirish» muallifi hisoblanadi.",
+      "answer": false,
+      "explain": "Noto'g'ri: bu natija Dmitriy Ivanovich Mendeleyev (XIX asr) nomi bilan bog'liq.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Darslik ma'lumotiga ko'ra, 1 mol moddadagi zarralar soni (N_A)ning son qiymati nechaga teng?",
+      "options": [
+        "1,38·10^23 mol^-1",
+        "8,31 mol^-1",
+        "6,022·10^-23 mol^-1",
+        "6,022·10^23 mol^-1"
+      ],
+      "answer": 3,
+      "explain": "1 mol moddadagi zarralar soni N_A = 6,022·10^23 mol^-1 ga teng.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill",
+      "q": "1 mol moddadagi zarralar soni (N_A) uchun son qiymati — ____.",
+      "answer": "6,022·10^23 mol^-1",
+      "explain": "1 mol moddadagi zarralar soni N_A = 6,022·10^23 mol^-1 ga teng.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "1 mol moddadagi zarralar soni N_A = 6,022·10^23 mol^-1 ga teng.",
+      "answer": true,
+      "explain": "1 mol moddadagi zarralar soni N_A = 6,022·10^23 mol^-1 ga teng.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Avogadro doimiysi N_A = 6,022·10^-23 mol^-1 ga teng.",
+      "answer": false,
+      "explain": "Noto'g'ri: N_A ning darajasi musbat (+23), ya'ni 6,022·10^23 mol^-1 dir.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«1 mol moddadagi zarralar soni (N_A)» ko'rsatkichiga oid NOTO'G'RI sonli ma'lumotni aniqlang:",
+      "options": [
+        "Avogadro doimiysi N_A = 6,022·10^-23 mol^-1 ga teng.",
+        "1 mol — tarkibidagi zarralar soni massasi 12 g ugleroddagi atomlar soniga teng bo'lgan modda miqdori.",
+        "Modda miqdori nyu harfi bilan belgilanadi va uning Xalqaro birliklar sistemasidagi birligi mol dir.",
+        "Avogadro doimiysi N_A = 6,022·10^23 mol^-1 ga teng bo'lib, 1 mol moddadagi zarralar sonini bildiradi."
+      ],
+      "answer": 0,
+      "explain": "Noto'g'ri: N_A ning darajasi musbat (+23), ya'ni 6,022·10^23 mol^-1 dir.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslik ma'lumotiga ko'ra, Simobning molyar massasi va zichligining 4-§ namuna masaladagi qiymati nechaga teng?",
+      "options": [
+        "100 g/mol va 8,9 g/cm^3",
+        "200 g/mol va 13,6 g/cm^3",
+        "27 g/mol va 2,7 g/cm^3",
+        "32 g/mol va 1,3 g/cm^3"
+      ],
+      "answer": 1,
+      "explain": "Simobning molyar massasi 200 g/mol, zichligi esa 13,6 g/cm^3 ga teng.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Simobning molyar massasi va zichligi uchun 4-§ namuna masaladagi qiymati — ____.",
+      "answer": "200 g/mol va 13,6 g/cm^3",
+      "explain": "Simobning molyar massasi 200 g/mol, zichligi esa 13,6 g/cm^3 ga teng.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "Simobning molyar massasi 200 g/mol, zichligi esa 13,6 g/cm^3 ga teng.",
+      "answer": true,
+      "explain": "Simobning molyar massasi 200 g/mol, zichligi esa 13,6 g/cm^3 ga teng.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Simobning molyar massasi 18 g/mol, zichligi 1 g/cm^3 ga teng.",
+      "answer": false,
+      "explain": "Noto'g'ri: 18 g/mol va 1 g/cm^3 suvga tegishli, simobniki 200 g/mol va 13,6 g/cm^3.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Simobning molyar massasi va zichligi» ko'rsatkichiga oid NOTO'G'RI sonli ma'lumotni aniqlang:",
+      "options": [
+        "Avogadro doimiysi N_A = 6,022·10^23 mol^-1 ga teng bo'lib, 1 mol moddadagi zarralar sonini bildiradi.",
+        "Bir mol miqdorda olingan moddaning massasi molyar massa deyiladi va M = m_0·N_A ko'rinishida yoziladi.",
+        "Simobning molyar massasi 18 g/mol, zichligi 1 g/cm^3 ga teng.",
+        "1 mol — tarkibidagi zarralar soni massasi 12 g ugleroddagi atomlar soniga teng bo'lgan modda miqdori."
+      ],
+      "answer": 2,
+      "explain": "Noto'g'ri: 18 g/mol va 1 g/cm^3 suvga tegishli, simobniki 200 g/mol va 13,6 g/cm^3.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "I bob test. Avogadro soni deb qanday fizik kattalikka aytiladi?",
+      "options": [
+        "Faqat 1 g vodoroddagi atomlar soniga",
+        "Faqat 1 m^3 havodagi molekulalar soniga",
+        "Javoblarning hammasi to'g'ri (12 g uglerod atomlari, 1 mol zarralari, 18 g suv molekulalari soniga)",
+        "Faqat 100 g temirdagi atomlar soniga"
+      ],
+      "answer": 2,
+      "explain": "I bob 1-test (44 va 169-bet): 12 g uglerod = 1 mol = 18 g suv — barchasida N_A ta zarra bor (D).",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "I bob test. Modda miqdori 25 mol bo'lgan kislorodning (O2, M = 32 g/mol) massasini aniqlang (g).",
+      "options": [
+        "600",
+        "800",
+        "144",
+        "270"
+      ],
+      "answer": 1,
+      "explain": "m = ν · M = 25 · 32 = 800 g (I bob 2-test, javob B).",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "I bob test. 27 g suvda (M = 18 g/mol) necha mol modda bor?",
+      "options": [
+        "1,8",
+        "2",
+        "0,9",
+        "1,5"
+      ],
+      "answer": 3,
+      "explain": "ν = m / M = 27 / 18 = 1,5 mol (I bob 3-test, javob D).",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "I bob test. Molekulalar soni 2,4·10^24 ta bo'lgan azot gazi moddasining miqdori qanday (mol)?",
+      "options": [
+        "4",
+        "1,5",
+        "2",
+        "3"
+      ],
+      "answer": 0,
+      "explain": "ν = N / N_A ≈ (2,4·10^24) / (6·10^23) = 4 mol (I bob 4-test, javob B).",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "I bob test. 5 mol suv (M = 18 g/mol, ρ = 1 g/cm^3) qancha hajmni egallaydi (cm^3)?",
+      "options": [
+        "2",
+        "64",
+        "18",
+        "90"
+      ],
+      "answer": 3,
+      "explain": "m = 5 · 18 = 90 g; V = m / ρ = 90 cm^3 (I bob 5-test, javob B).",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "2-mashq. Massasi 270 g bo'lgan suvdagi modda miqdorini aniqlang.",
+      "options": [
+        "10 mol",
+        "15 mol",
+        "1,5 mol",
+        "27 mol"
+      ],
+      "answer": 1,
+      "explain": "ν = 270 / 18 = 15 mol (2-mashq, 168-bet).",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "2-mashq. Miqdori 8 mol bo'lgan karbonat angidrid (CO2) gazining massasi nimaga teng?",
+      "options": [
+        "256 g",
+        "144 g",
+        "352 g",
+        "440 g"
+      ],
+      "answer": 2,
+      "explain": "m = ν · M = 8 · 44 = 352 g (2-mashq, 168-bet).",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "2-mashq. Massasi 7 g bo'lgan azot (N2, M = 28 g/mol) tarkibidagi molekulalar sonini aniqlang.",
+      "options": [
+        "1,5·10^23 ta",
+        "3·10^23 ta",
+        "6·10^23 ta",
+        "7,5·10^22 ta"
+      ],
+      "answer": 0,
+      "explain": "ν = 7/28 = 0,25 mol; N = 0,25 · 6·10^23 = 1,5·10^23 ta (2-mashq, 168-bet).",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "2-mashq. Bir dona gaz molekulasining massasi 7,33·10^-26 kg ga teng. Shu gazning molyar massasi va turi qanday?",
+      "options": [
+        "44 g/mol, karbonat angidrid",
+        "28 g/mol, azot",
+        "32 g/mol, kislorod",
+        "16 g/mol, metan"
+      ],
+      "answer": 0,
+      "explain": "M = m_0 · N_A ≈ 7,33·10^-26 · 6,022·10^23 ≈ 0,044 kg/mol = 44 g/mol (CO2).",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "3-mashq. Massasi 81 g bo'lgan alyuminiy (M = 27 g/mol) buyumda qancha alyuminiy atomi bor?",
+      "options": [
+        "3·10^24 ta",
+        "1,8·10^24 ta",
+        "9·10^23 ta",
+        "6·10^23 ta"
+      ],
+      "answer": 1,
+      "explain": "ν = 81/27 = 3 mol; N = 3 · 6·10^23 = 1,8·10^24 ta (3-mashq, 168-bet).",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "3-mashq. Idishdagi 5,5 kg gazda 7,5·10^25 ta molekula mavjud bo'lsa, bu gaz turini aniqlang.",
+      "options": [
+        "Kislorod (O2)",
+        "Vodorod (H2)",
+        "Metan (CH4)",
+        "Karbonat angidrid (CO2)"
+      ],
+      "answer": 3,
+      "explain": "ν = 7,5·10^25 / 6·10^23 = 125 mol; M = 5500 / 125 = 44 g/mol — karbonat angidrid.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "3-mashq. 10 litr hajmli idishga 1,6 kg kislorod (M = 32 g/mol) solingan. Gaz molekulalarining konsentratsiyasini aniqlang.",
+      "options": [
+        "3·10^25 m^-3",
+        "6·10^26 m^-3",
+        "3·10^27 m^-3",
+        "1,5·10^28 m^-3"
+      ],
+      "answer": 2,
+      "explain": "ν = 1600/32 = 50 mol; N = 50·6·10^23 = 3·10^25; n = N/V = 3·10^25 / 0,01 = 3·10^27 m^-3.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "4-§ 2-masala (15-bet). 136 mol simob (ρ = 13,6 g/cm^3, M = 200 g/mol) qancha hajmni egallaydi?",
+      "options": [
+        "0,5 litr",
+        "2 litr (2·10^-3 m^3)",
+        "20 litr",
+        "13,6 litr"
+      ],
+      "answer": 1,
+      "explain": "V = ν·M / ρ = (136 · 0,2) / 13600 = 2·10^-3 m^3 = 2 l (15-bet).",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «Mol» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "Modda miqdorining asosiy o'lchov birligi",
+        "Bir mol moddaning massasi",
+        "Hajm birligidagi molekulalar soni",
+        "Bir moldagi zarralar soni doimiysi"
+      ],
+      "answer": 0,
+      "explain": "Mol — modda miqdorining asosiy o'lchov birligi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«Modda miqdorining asosiy o'lchov birligi» izohi qaysi fizik atama yoki kattalikka tegishli?",
+      "options": [
+        "Konsentrat",
+        "Molyar",
+        "Mol",
+        "Avogadro"
+      ],
+      "answer": 2,
+      "explain": "Mol — modda miqdorining asosiy o'lchov birligi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Mol» — modda miqdorining asosiy o'lchov birligi.",
+      "answer": true,
+      "explain": "Mol — modda miqdorining asosiy o'lchov birligi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «Avogadro» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "Hajm birligidagi molekulalar soni",
+        "Bir mol moddaning massasi",
+        "Modda miqdorining asosiy o'lchov birligi",
+        "Bir moldagi zarralar soni doimiysi"
+      ],
+      "answer": 3,
+      "explain": "Avogadro — bir moldagi zarralar soni doimiysi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«Bir moldagi zarralar soni doimiysi» izohi qaysi fizik atama yoki kattalikka tegishli?",
+      "options": [
+        "Konsentrat",
+        "Avogadro",
+        "Mol",
+        "Molyar"
+      ],
+      "answer": 1,
+      "explain": "Avogadro — bir moldagi zarralar soni doimiysi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Avogadro» — bir moldagi zarralar soni doimiysi.",
+      "answer": true,
+      "explain": "Avogadro — bir moldagi zarralar soni doimiysi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «Molyar» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "Bir moldagi zarralar soni doimiysi",
+        "Modda miqdorining asosiy o'lchov birligi",
+        "Hajm birligidagi molekulalar soni",
+        "Bir mol moddaning massasi"
+      ],
+      "answer": 3,
+      "explain": "Molyar — bir mol moddaning massasi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«Bir mol moddaning massasi» izohi qaysi fizik atama yoki kattalikka tegishli?",
+      "options": [
+        "Molyar",
+        "Konsentrat",
+        "Avogadro",
+        "Mol"
+      ],
+      "answer": 0,
+      "explain": "Molyar — bir mol moddaning massasi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Molyar» — bir mol moddaning massasi.",
+      "answer": true,
+      "explain": "Molyar — bir mol moddaning massasi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «Konsentrat» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "Bir mol moddaning massasi",
+        "Modda miqdorining asosiy o'lchov birligi",
+        "Hajm birligidagi molekulalar soni",
+        "Bir moldagi zarralar soni doimiysi"
+      ],
+      "answer": 2,
+      "explain": "Konsentrat — hajm birligidagi molekulalar soni.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«Hajm birligidagi molekulalar soni» izohi qaysi fizik atama yoki kattalikka tegishli?",
+      "options": [
+        "Avogadro",
+        "Mol",
+        "Konsentrat",
+        "Molyar"
+      ],
+      "answer": 2,
+      "explain": "Konsentrat — hajm birligidagi molekulalar soni.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Konsentrat» — hajm birligidagi molekulalar soni.",
+      "answer": true,
+      "explain": "Konsentrat — hajm birligidagi molekulalar soni.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «Kislorod» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "Bir mol moddaning massasi",
+        "Bir moldagi zarralar soni doimiysi",
+        "Modda miqdorining asosiy o'lchov birligi",
+        "Molyar massasi 32 g/mol gaz"
+      ],
+      "answer": 3,
+      "explain": "Kislorod — molyar massasi 32 g/mol gaz.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«Molyar massasi 32 g/mol gaz» izohi qaysi fizik atama yoki kattalikka tegishli?",
+      "options": [
+        "Avogadro",
+        "Kislorod",
+        "Mol",
+        "Molyar"
+      ],
+      "answer": 1,
+      "explain": "Kislorod — molyar massasi 32 g/mol gaz.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Kislorod» — molyar massasi 32 g/mol gaz.",
+      "answer": true,
+      "explain": "Kislorod — molyar massasi 32 g/mol gaz.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «Karbonat» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "Molyar massasi 44 g/mol gaz",
+        "Bir mol moddaning massasi",
+        "Bir moldagi zarralar soni doimiysi",
+        "Modda miqdorining asosiy o'lchov birligi"
+      ],
+      "answer": 0,
+      "explain": "Karbonat — molyar massasi 44 g/mol gaz.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«Molyar massasi 44 g/mol gaz» izohi qaysi fizik atama yoki kattalikka tegishli?",
+      "options": [
+        "Karbonat",
+        "Avogadro",
+        "Mol",
+        "Molyar"
+      ],
+      "answer": 0,
+      "explain": "Karbonat — molyar massasi 44 g/mol gaz.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Karbonat» — molyar massasi 44 g/mol gaz.",
+      "answer": true,
+      "explain": "Karbonat — molyar massasi 44 g/mol gaz.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «Metan» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "Bir moldagi zarralar soni doimiysi",
+        "Modda miqdorining asosiy o'lchov birligi",
+        "Bir mol moddaning massasi",
+        "Molyar massasi 16 g/mol gaz"
+      ],
+      "answer": 3,
+      "explain": "Metan — molyar massasi 16 g/mol gaz.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«Molyar massasi 16 g/mol gaz» izohi qaysi fizik atama yoki kattalikka tegishli?",
+      "options": [
+        "Mol",
+        "Molyar",
+        "Metan",
+        "Avogadro"
+      ],
+      "answer": 2,
+      "explain": "Metan — molyar massasi 16 g/mol gaz.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Metan» — molyar massasi 16 g/mol gaz.",
+      "answer": true,
+      "explain": "Metan — molyar massasi 16 g/mol gaz.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «Ozon» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "Modda miqdorining asosiy o'lchov birligi",
+        "Molyar massasi 48 g/mol gaz",
+        "Bir mol moddaning massasi",
+        "Bir moldagi zarralar soni doimiysi"
+      ],
+      "answer": 1,
+      "explain": "Ozon — molyar massasi 48 g/mol gaz.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«Molyar massasi 48 g/mol gaz» izohi qaysi fizik atama yoki kattalikka tegishli?",
+      "options": [
+        "Avogadro",
+        "Mol",
+        "Ozon",
+        "Molyar"
+      ],
+      "answer": 2,
+      "explain": "Ozon — molyar massasi 48 g/mol gaz.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Ozon» — molyar massasi 48 g/mol gaz.",
+      "answer": true,
+      "explain": "Ozon — molyar massasi 48 g/mol gaz.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «Azot» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "Bir mol moddaning massasi",
+        "Molyar massasi 28 g/mol gaz",
+        "Bir moldagi zarralar soni doimiysi",
+        "Modda miqdorining asosiy o'lchov birligi"
+      ],
+      "answer": 1,
+      "explain": "Azot — molyar massasi 28 g/mol gaz.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«Molyar massasi 28 g/mol gaz» izohi qaysi fizik atama yoki kattalikka tegishli?",
+      "options": [
+        "Azot",
+        "Avogadro",
+        "Molyar",
+        "Mol"
+      ],
+      "answer": 0,
+      "explain": "Azot — molyar massasi 28 g/mol gaz.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Azot» — molyar massasi 28 g/mol gaz.",
+      "answer": true,
+      "explain": "Azot — molyar massasi 28 g/mol gaz.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «Simob» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "Bir mol moddaning massasi",
+        "Modda miqdorining asosiy o'lchov birligi",
+        "Bir moldagi zarralar soni doimiysi",
+        "Molyar massasi 200 g/mol metall"
+      ],
+      "answer": 3,
+      "explain": "Simob — molyar massasi 200 g/mol metall.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«Molyar massasi 200 g/mol metall» izohi qaysi fizik atama yoki kattalikka tegishli?",
+      "options": [
+        "Molyar",
+        "Mol",
+        "Avogadro",
+        "Simob"
+      ],
+      "answer": 3,
+      "explain": "Simob — molyar massasi 200 g/mol metall.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Simob» — molyar massasi 200 g/mol metall.",
+      "answer": true,
+      "explain": "Simob — molyar massasi 200 g/mol metall.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«1 mol moddaning massa yoki hajm ko'rsatkichi» izohi qaysi fizik atama yoki kattalikka tegishli?",
+      "options": [
+        "Mol",
+        "Molyar",
+        "Avogadro",
+        "Konsentrat"
+      ],
+      "answer": 1,
+      "explain": "Molyar — 1 mol moddaning massa yoki hajm ko'rsatkichi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Molyar» — 1 mol moddaning massa yoki hajm ko'rsatkichi.",
+      "answer": true,
+      "explain": "Molyar — 1 mol moddaning massa yoki hajm ko'rsatkichi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«Birlik hajmdagi modda massasi (m/V)» izohi qaysi fizik atama yoki kattalikka tegishli?",
+      "options": [
+        "Mol",
+        "Avogadro",
+        "Zichlik",
+        "Molyar"
+      ],
+      "answer": 2,
+      "explain": "Zichlik — birlik hajmdagi modda massasi (m/V).",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Zichlik» — birlik hajmdagi modda massasi (m/V).",
+      "answer": true,
+      "explain": "Zichlik — birlik hajmdagi modda massasi (m/V).",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«1 moldagi zarralar soni doimiysi muallifi» izohi qaysi fizik atama yoki kattalikka tegishli?",
+      "options": [
+        "Avogadro",
+        "Molyar",
+        "Mol",
+        "Konsentrat"
+      ],
+      "answer": 0,
+      "explain": "Avogadro — 1 moldagi zarralar soni doimiysi muallifi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Avogadro» — 1 moldagi zarralar soni doimiysi muallifi.",
+      "answer": true,
+      "explain": "Avogadro — 1 moldagi zarralar soni doimiysi muallifi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «1 mol ta'rifi», «Avogadro doimiysi (N_A)» yoki «Molyar massa (M)»ga emas, balki «Modda miqdori (ν)»ga tegishli?",
+      "options": [
+        "Miqdori 1 mol bo'lgan moddaning massasi: M = m_0 · N_A (birligi kg/mol yoki g/mol)",
+        "Har qanday moddaning 1 molidagi zarralar sonini bildiruvchi fundamental doimiy: N_A = 6,022·10^23 mol^-1",
+        "Tarkibidagi atom yoki molekulalar soni massasi 12 g ugleroddagi atomlar soniga teng bo'lgan modda miqdori",
+        "Berilgan jismdagi molekulalar sonining 12 g ugleroddagi atomlar soniga nisbati bilan o'lchanadigan kattalik (birligi — mol)"
+      ],
+      "answer": 3,
+      "explain": "Modda miqdori nyu harfi bilan belgilanadi va uning Xalqaro birliklar sistemasidagi birligi mol dir.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Modda miqdori, Avogadro doimiysi, molyar massa va masalalar» mavzusida qaysi tushuncha «berilgan jismdagi molekulalar sonining 12 g ugleroddagi atomlar soniga nisbati bilan o'lchanadigan kattalik (birligi — mol)» mazmunini ifodalaydi?",
+      "options": [
+        "Molyar massa (M)",
+        "Modda miqdori (ν)",
+        "Avogadro doimiysi (N_A)",
+        "1 mol ta'rifi"
+      ],
+      "answer": 1,
+      "explain": "Modda miqdori nyu harfi bilan belgilanadi va uning Xalqaro birliklar sistemasidagi birligi mol dir.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Avogadro doimiysi (N_A)», «Molyar massa (M)» yoki «Modda miqdori formulalari»ga emas, balki «1 mol ta'rifi»ga tegishli?",
+      "options": [
+        "Tarkibidagi atom yoki molekulalar soni massasi 12 g ugleroddagi atomlar soniga teng bo'lgan modda miqdori",
+        "Miqdori 1 mol bo'lgan moddaning massasi: M = m_0 · N_A (birligi kg/mol yoki g/mol)",
+        "Modda miqdori molekulalar soni orqali ν = N / N_A hamda massa orqali ν = m / M formulalar bilan hisoblanadi",
+        "Har qanday moddaning 1 molidagi zarralar sonini bildiruvchi fundamental doimiy: N_A = 6,022·10^23 mol^-1"
+      ],
+      "answer": 0,
+      "explain": "1 mol — tarkibidagi zarralar soni massasi 12 g ugleroddagi atomlar soniga teng bo'lgan modda miqdori.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Modda miqdori, Avogadro doimiysi, molyar massa va masalalar» mavzusida qaysi tushuncha «tarkibidagi atom yoki molekulalar soni massasi 12 g ugleroddagi atomlar soniga teng bo'lgan modda miqdori» mazmunini ifodalaydi?",
+      "options": [
+        "Molyar massa (M)",
+        "Avogadro doimiysi (N_A)",
+        "1 mol ta'rifi",
+        "Modda miqdori formulalari"
+      ],
+      "answer": 2,
+      "explain": "1 mol — tarkibidagi zarralar soni massasi 12 g ugleroddagi atomlar soniga teng bo'lgan modda miqdori.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Molyar massa (M)», «Modda miqdori formulalari» yoki «Molekulalar konsentratsiyasi (n)»ga emas, balki «Avogadro doimiysi (N_A)»ga tegishli?",
+      "options": [
+        "Har qanday moddaning 1 molidagi zarralar sonini bildiruvchi fundamental doimiy: N_A = 6,022·10^23 mol^-1",
+        "Hajm birligidagi molekulalar soni: n = N / V = ρ / m_0, Xalqaro birliklar sistemasidagi birligi m^-3",
+        "Miqdori 1 mol bo'lgan moddaning massasi: M = m_0 · N_A (birligi kg/mol yoki g/mol)",
+        "Modda miqdori molekulalar soni orqali ν = N / N_A hamda massa orqali ν = m / M formulalar bilan hisoblanadi"
+      ],
+      "answer": 0,
+      "explain": "Avogadro doimiysi N_A = 6,022·10^23 mol^-1 ga teng bo'lib, 1 mol moddadagi zarralar sonini bildiradi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Modda miqdori, Avogadro doimiysi, molyar massa va masalalar» mavzusida qaysi tushuncha «har qanday moddaning 1 molidagi zarralar sonini bildiruvchi fundamental doimiy: N_A = 6,022·10^23 mol^-1» mazmunini ifodalaydi?",
+      "options": [
+        "Modda miqdori formulalari",
+        "Avogadro doimiysi (N_A)",
+        "Molekulalar konsentratsiyasi (n)",
+        "Molyar massa (M)"
+      ],
+      "answer": 1,
+      "explain": "Avogadro doimiysi N_A = 6,022·10^23 mol^-1 ga teng bo'lib, 1 mol moddadagi zarralar sonini bildiradi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Modda miqdori formulalari», «Molekulalar konsentratsiyasi (n)» yoki «Karbonat angidrid (CO2) molyar massasi»ga emas, balki «Molyar massa (M)»ga tegishli?",
+      "options": [
+        "Hajm birligidagi molekulalar soni: n = N / V = ρ / m_0, Xalqaro birliklar sistemasidagi birligi m^-3",
+        "Modda miqdori molekulalar soni orqali ν = N / N_A hamda massa orqali ν = m / M formulalar bilan hisoblanadi",
+        "1 ta uglerod (12 g/mol) va 2 ta kislorod (2·16 g/mol) atomidan iborat bo'lib, M = 44 g/mol (0,044 kg/mol) ga teng",
+        "Miqdori 1 mol bo'lgan moddaning massasi: M = m_0 · N_A (birligi kg/mol yoki g/mol)"
+      ],
+      "answer": 3,
+      "explain": "Bir mol miqdorda olingan moddaning massasi molyar massa deyiladi va M = m_0·N_A ko'rinishida yoziladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Modda miqdori, Avogadro doimiysi, molyar massa va masalalar» mavzusida qaysi tushuncha «miqdori 1 mol bo'lgan moddaning massasi: M = m_0 · N_A (birligi kg/mol yoki g/mol)» mazmunini ifodalaydi?",
+      "options": [
+        "Karbonat angidrid (CO2) molyar massasi",
+        "Modda miqdori formulalari",
+        "Molyar massa (M)",
+        "Molekulalar konsentratsiyasi (n)"
+      ],
+      "answer": 2,
+      "explain": "Bir mol miqdorda olingan moddaning massasi molyar massa deyiladi va M = m_0·N_A ko'rinishida yoziladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Molekulalar konsentratsiyasi (n)», «Karbonat angidrid (CO2) molyar massasi» yoki «Boshqa gazlarning molyar massalari»ga emas, balki «Modda miqdori formulalari»ga tegishli?",
+      "options": [
+        "Suv (H2O) 18 g/mol, azot (N2) 28 g/mol, kislorod (O2) 32 g/mol, ozon (O3) 48 g/mol, metan (CH4) 16 g/mol, osh tuzi (NaCl) 58,5 g/mol",
+        "1 ta uglerod (12 g/mol) va 2 ta kislorod (2·16 g/mol) atomidan iborat bo'lib, M = 44 g/mol (0,044 kg/mol) ga teng",
+        "Modda miqdori molekulalar soni orqali ν = N / N_A hamda massa orqali ν = m / M formulalar bilan hisoblanadi",
+        "Hajm birligidagi molekulalar soni: n = N / V = ρ / m_0, Xalqaro birliklar sistemasidagi birligi m^-3"
+      ],
+      "answer": 2,
+      "explain": "Berilgan massali moddaning miqdori ν = m / M hamda zarralar soni orqali ν = N / N_A bilan topiladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Modda miqdori, Avogadro doimiysi, molyar massa va masalalar» mavzusida qaysi tushuncha «modda miqdori molekulalar soni orqali ν = N / N_A hamda massa orqali ν = m / M formulalar bilan hisoblanadi» mazmunini ifodalaydi?",
+      "options": [
+        "Karbonat angidrid (CO2) molyar massasi",
+        "Modda miqdori formulalari",
+        "Boshqa gazlarning molyar massalari",
+        "Molekulalar konsentratsiyasi (n)"
+      ],
+      "answer": 1,
+      "explain": "Berilgan massali moddaning miqdori ν = m / M hamda zarralar soni orqali ν = N / N_A bilan topiladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Karbonat angidrid (CO2) molyar massasi», «Boshqa gazlarning molyar massalari» yoki «Molekula massasini topish»ga emas, balki «Molekulalar konsentratsiyasi (n)»ga tegishli?",
+      "options": [
+        "Bir dona molekulaning massasi m_0 = M / N_A formula yordamida hisoblanadi",
+        "1 ta uglerod (12 g/mol) va 2 ta kislorod (2·16 g/mol) atomidan iborat bo'lib, M = 44 g/mol (0,044 kg/mol) ga teng",
+        "Suv (H2O) 18 g/mol, azot (N2) 28 g/mol, kislorod (O2) 32 g/mol, ozon (O3) 48 g/mol, metan (CH4) 16 g/mol, osh tuzi (NaCl) 58,5 g/mol",
+        "Hajm birligidagi molekulalar soni: n = N / V = ρ / m_0, Xalqaro birliklar sistemasidagi birligi m^-3"
+      ],
+      "answer": 3,
+      "explain": "Molekulalar konsentratsiyasi hajm birligidagi molekulalar soni bo'lib, n = N/V = ρ/m_0 formula bilan topiladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Modda miqdori, Avogadro doimiysi, molyar massa va masalalar» mavzusida qaysi tushuncha «hajm birligidagi molekulalar soni: n = N / V = ρ / m_0, Xalqaro birliklar sistemasidagi birligi m^-3» mazmunini ifodalaydi?",
+      "options": [
+        "Molekulalar konsentratsiyasi (n)",
+        "Molekula massasini topish",
+        "Karbonat angidrid (CO2) molyar massasi",
+        "Boshqa gazlarning molyar massalari"
+      ],
+      "answer": 0,
+      "explain": "Molekulalar konsentratsiyasi hajm birligidagi molekulalar soni bo'lib, n = N/V = ρ/m_0 formula bilan topiladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Boshqa gazlarning molyar massalari», «Molekula massasini topish» yoki «Zichlik va konsentratsiya bog'lanishi»ga emas, balki «Karbonat angidrid (CO2) molyar massasi»ga tegishli?",
+      "options": [
+        "Bir dona molekulaning massasi m_0 = M / N_A formula yordamida hisoblanadi",
+        "Modda zichligi bitta molekula massasi va konsentratsiya ko'paytmasiga teng: ρ = m_0 · n",
+        "1 ta uglerod (12 g/mol) va 2 ta kislorod (2·16 g/mol) atomidan iborat bo'lib, M = 44 g/mol (0,044 kg/mol) ga teng",
+        "Suv (H2O) 18 g/mol, azot (N2) 28 g/mol, kislorod (O2) 32 g/mol, ozon (O3) 48 g/mol, metan (CH4) 16 g/mol, osh tuzi (NaCl) 58,5 g/mol"
+      ],
+      "answer": 2,
+      "explain": "Karbonat angidrid (CO2) gazining molyar massasi 44 g/mol ga teng.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Modda miqdori, Avogadro doimiysi, molyar massa va masalalar» mavzusida qaysi tushuncha «1 ta uglerod (12 g/mol) va 2 ta kislorod (2·16 g/mol) atomidan iborat bo'lib, M = 44 g/mol (0,044 kg/mol) ga teng» mazmunini ifodalaydi?",
+      "options": [
+        "Zichlik va konsentratsiya bog'lanishi",
+        "Karbonat angidrid (CO2) molyar massasi",
+        "Molekula massasini topish",
+        "Boshqa gazlarning molyar massalari"
+      ],
+      "answer": 1,
+      "explain": "Karbonat angidrid (CO2) gazining molyar massasi 44 g/mol ga teng.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Molekula massasini topish», «Zichlik va konsentratsiya bog'lanishi» yoki «Molyar massa va nisbiy molekulyar massa bog'lanishi»ga emas, balki «Boshqa gazlarning molyar massalari»ga tegishli?",
+      "options": [
+        "Suv (H2O) 18 g/mol, azot (N2) 28 g/mol, kislorod (O2) 32 g/mol, ozon (O3) 48 g/mol, metan (CH4) 16 g/mol, osh tuzi (NaCl) 58,5 g/mol",
+        "Modda zichligi bitta molekula massasi va konsentratsiya ko'paytmasiga teng: ρ = m_0 · n",
+        "Moddaning molyar massasi M (kg/mol) uning nisbiy molekulyar massasi M_r bilan M = M_r · 10^-3 kg/mol munosabat orqali bog'langan",
+        "Bir dona molekulaning massasi m_0 = M / N_A formula yordamida hisoblanadi"
+      ],
+      "answer": 0,
+      "explain": "Kislorod (O2) ning molyar massasi 32 g/mol, azot (N2) niki 28 g/mol, ozon (O3) niki 48 g/mol dir.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Modda miqdori, Avogadro doimiysi, molyar massa va masalalar» mavzusida qaysi tushuncha «suv (H2O) 18 g/mol, azot (N2) 28 g/mol, kislorod (O2) 32 g/mol, ozon (O3) 48 g/mol, metan (CH4) 16 g/mol, osh tuzi (NaCl) 58,5 g/mol» mazmunini ifodalaydi?",
+      "options": [
+        "Molekula massasini topish",
+        "Molyar massa va nisbiy molekulyar massa bog'lanishi",
+        "Zichlik va konsentratsiya bog'lanishi",
+        "Boshqa gazlarning molyar massalari"
+      ],
+      "answer": 3,
+      "explain": "Kislorod (O2) ning molyar massasi 32 g/mol, azot (N2) niki 28 g/mol, ozon (O3) niki 48 g/mol dir.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Zichlik va konsentratsiya bog'lanishi», «Molyar massa va nisbiy molekulyar massa bog'lanishi» yoki «Zarrachalar sonini modda miqdori orqali topish»ga emas, balki «Molekula massasini topish»ga tegishli?",
+      "options": [
+        "Modda zichligi bitta molekula massasi va konsentratsiya ko'paytmasiga teng: ρ = m_0 · n",
+        "Bir dona molekulaning massasi m_0 = M / N_A formula yordamida hisoblanadi",
+        "Jismdagi molekulalar soni N = ν · N_A = (m / M) · N_A formula bilan hisoblanadi",
+        "Moddaning molyar massasi M (kg/mol) uning nisbiy molekulyar massasi M_r bilan M = M_r · 10^-3 kg/mol munosabat orqali bog'langan"
+      ],
+      "answer": 1,
+      "explain": "Moddaning bitta molekulasi massasi m_0 = M / N_A formula orqali aniqlanadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Modda miqdori, Avogadro doimiysi, molyar massa va masalalar» mavzusida qaysi tushuncha «bir dona molekulaning massasi m_0 = M / N_A formula yordamida hisoblanadi» mazmunini ifodalaydi?",
+      "options": [
+        "Zichlik va konsentratsiya bog'lanishi",
+        "Molyar massa va nisbiy molekulyar massa bog'lanishi",
+        "Molekula massasini topish",
+        "Zarrachalar sonini modda miqdori orqali topish"
+      ],
+      "answer": 2,
+      "explain": "Moddaning bitta molekulasi massasi m_0 = M / N_A formula orqali aniqlanadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Molyar massa va nisbiy molekulyar massa bog'lanishi», «Zarrachalar sonini modda miqdori orqali topish» yoki «1 gramm suvda nechta molekula bor (namuna)»ga emas, balki «Zichlik va konsentratsiya bog'lanishi»ga tegishli?",
+      "options": [
+        "Modda zichligi bitta molekula massasi va konsentratsiya ko'paytmasiga teng: ρ = m_0 · n",
+        "Moddaning molyar massasi M (kg/mol) uning nisbiy molekulyar massasi M_r bilan M = M_r · 10^-3 kg/mol munosabat orqali bog'langan",
+        "Jismdagi molekulalar soni N = ν · N_A = (m / M) · N_A formula bilan hisoblanadi",
+        "1 g suvda (M = 18 g/mol) molekulalar soni N ≈ 3,34·10^22 taga teng"
+      ],
+      "answer": 0,
+      "explain": "Moddaning zichligi uning bitta molekulasi massasi va konsentratsiyasi ko'paytmasiga teng: ρ = m_0·n.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Modda miqdori, Avogadro doimiysi, molyar massa va masalalar» mavzusida qaysi tushuncha «modda zichligi bitta molekula massasi va konsentratsiya ko'paytmasiga teng: ρ = m_0 · n» mazmunini ifodalaydi?",
+      "options": [
+        "Zarrachalar sonini modda miqdori orqali topish",
+        "1 gramm suvda nechta molekula bor (namuna)",
+        "Molyar massa va nisbiy molekulyar massa bog'lanishi",
+        "Zichlik va konsentratsiya bog'lanishi"
+      ],
+      "answer": 3,
+      "explain": "Moddaning zichligi uning bitta molekulasi massasi va konsentratsiyasi ko'paytmasiga teng: ρ = m_0·n.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Zarrachalar sonini modda miqdori orqali topish», «1 gramm suvda nechta molekula bor (namuna)» yoki «1 molekula hajmi va zichlik»ga emas, balki «Molyar massa va nisbiy molekulyar massa bog'lanishi»ga tegishli?",
+      "options": [
+        "1 g suvda (M = 18 g/mol) molekulalar soni N ≈ 3,34·10^22 taga teng",
+        "Qattiq va suyuq jismlarda molekulalar zich joylashgani uchun bitta molekulaning egallagan hajmi V_0 ≈ M / (ρ N_A) = m_0 / ρ ga teng",
+        "Moddaning molyar massasi M (kg/mol) uning nisbiy molekulyar massasi M_r bilan M = M_r · 10^-3 kg/mol munosabat orqali bog'langan",
+        "Jismdagi molekulalar soni N = ν · N_A = (m / M) · N_A formula bilan hisoblanadi"
+      ],
+      "answer": 2,
+      "explain": "Moddaning kg/mol dagi molyar massasi M = M_r · 10^-3 kg/mol formula bilan topiladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Modda miqdori, Avogadro doimiysi, molyar massa va masalalar» mavzusida qaysi tushuncha «moddaning molyar massasi M (kg/mol) uning nisbiy molekulyar massasi M_r bilan M = M_r · 10^-3 kg/mol munosabat orqali bog'langan» mazmunini ifodalaydi?",
+      "options": [
+        "Molyar massa va nisbiy molekulyar massa bog'lanishi",
+        "Zarrachalar sonini modda miqdori orqali topish",
+        "1 gramm suvda nechta molekula bor (namuna)",
+        "1 molekula hajmi va zichlik"
+      ],
+      "answer": 0,
+      "explain": "Moddaning kg/mol dagi molyar massasi M = M_r · 10^-3 kg/mol formula bilan topiladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «1 gramm suvda nechta molekula bor (namuna)», «1 molekula hajmi va zichlik» yoki «Konsentratsiyaning SI birligi»ga emas, balki «Zarrachalar sonini modda miqdori orqali topish»ga tegishli?",
+      "options": [
+        "Qattiq va suyuq jismlarda molekulalar zich joylashgani uchun bitta molekulaning egallagan hajmi V_0 ≈ M / (ρ N_A) = m_0 / ρ ga teng",
+        "Birlik hajmdagi molekulalar soni n = N / V bo'lib, SI sistemasida m^-3 (1/m^3) birligida o'lchanadi",
+        "1 g suvda (M = 18 g/mol) molekulalar soni N ≈ 3,34·10^22 taga teng",
+        "Jismdagi molekulalar soni N = ν · N_A = (m / M) · N_A formula bilan hisoblanadi"
+      ],
+      "answer": 3,
+      "explain": "Berilgan massali moddadagi molekulalar soni N = ν·N_A = (m/M)·N_A formula bilan aniqlanadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Modda miqdori, Avogadro doimiysi, molyar massa va masalalar» mavzusida qaysi tushuncha «jismdagi molekulalar soni N = ν · N_A = (m / M) · N_A formula bilan hisoblanadi» mazmunini ifodalaydi?",
+      "options": [
+        "1 molekula hajmi va zichlik",
+        "Zarrachalar sonini modda miqdori orqali topish",
+        "1 gramm suvda nechta molekula bor (namuna)",
+        "Konsentratsiyaning SI birligi"
+      ],
+      "answer": 1,
+      "explain": "Berilgan massali moddadagi molekulalar soni N = ν·N_A = (m/M)·N_A formula bilan aniqlanadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «1 molekula hajmi va zichlik», «Konsentratsiyaning SI birligi» yoki «Molyar hajm tushunchasi (V_m)»ga emas, balki «1 gramm suvda nechta molekula bor (namuna)»ga tegishli?",
+      "options": [
+        "Qattiq va suyuq jismlarda molekulalar zich joylashgani uchun bitta molekulaning egallagan hajmi V_0 ≈ M / (ρ N_A) = m_0 / ρ ga teng",
+        "1 mol moddaning egallagan hajmi molyar hajm deyiladi: V_m = V / ν = M / ρ (SI birligi m^3/mol)",
+        "Birlik hajmdagi molekulalar soni n = N / V bo'lib, SI sistemasida m^-3 (1/m^3) birligida o'lchanadi",
+        "1 g suvda (M = 18 g/mol) molekulalar soni N ≈ 3,34·10^22 taga teng"
+      ],
+      "answer": 3,
+      "explain": "Darslik namuna hisobiga ko'ra 1 g suv tarkibida taxminan 3,34·10^22 ta molekula mavjud.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Modda miqdori, Avogadro doimiysi, molyar massa va masalalar» mavzusida qaysi tushuncha «1 g suvda (M = 18 g/mol) molekulalar soni N ≈ 3,34·10^22 taga teng» mazmunini ifodalaydi?",
+      "options": [
+        "Molyar hajm tushunchasi (V_m)",
+        "Konsentratsiyaning SI birligi",
+        "1 gramm suvda nechta molekula bor (namuna)",
+        "1 molekula hajmi va zichlik"
+      ],
+      "answer": 2,
+      "explain": "Darslik namuna hisobiga ko'ra 1 g suv tarkibida taxminan 3,34·10^22 ta molekula mavjud.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Konsentratsiyaning SI birligi», «Molyar hajm tushunchasi (V_m)» yoki «Modda miqdori (ν)»ga emas, balki «1 molekula hajmi va zichlik»ga tegishli?",
+      "options": [
+        "Qattiq va suyuq jismlarda molekulalar zich joylashgani uchun bitta molekulaning egallagan hajmi V_0 ≈ M / (ρ N_A) = m_0 / ρ ga teng",
+        "Berilgan jismdagi molekulalar sonining 12 g ugleroddagi atomlar soniga nisbati bilan o'lchanadigan kattalik (birligi — mol)",
+        "Birlik hajmdagi molekulalar soni n = N / V bo'lib, SI sistemasida m^-3 (1/m^3) birligida o'lchanadi",
+        "1 mol moddaning egallagan hajmi molyar hajm deyiladi: V_m = V / ν = M / ρ (SI birligi m^3/mol)"
+      ],
+      "answer": 0,
+      "explain": "Suyuq va qattiq moddalarda bitta molekulaga to'g'ri keladigan hajm V_0 = m_0/ρ = M/(ρ N_A) bilan baholanadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Modda miqdori, Avogadro doimiysi, molyar massa va masalalar» mavzusida qaysi tushuncha «qattiq va suyuq jismlarda molekulalar zich joylashgani uchun bitta molekulaning egallagan hajmi V_0 ≈ M / (ρ N_A) = m_0 / ρ ga teng» mazmunini ifodalaydi?",
+      "options": [
+        "Molyar hajm tushunchasi (V_m)",
+        "1 molekula hajmi va zichlik",
+        "Modda miqdori (ν)",
+        "Konsentratsiyaning SI birligi"
+      ],
+      "answer": 1,
+      "explain": "Suyuq va qattiq moddalarda bitta molekulaga to'g'ri keladigan hajm V_0 = m_0/ρ = M/(ρ N_A) bilan baholanadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Molyar hajm tushunchasi (V_m)», «Modda miqdori (ν)» yoki «1 mol ta'rifi»ga emas, balki «Konsentratsiyaning SI birligi»ga tegishli?",
+      "options": [
+        "Tarkibidagi atom yoki molekulalar soni massasi 12 g ugleroddagi atomlar soniga teng bo'lgan modda miqdori",
+        "1 mol moddaning egallagan hajmi molyar hajm deyiladi: V_m = V / ν = M / ρ (SI birligi m^3/mol)",
+        "Berilgan jismdagi molekulalar sonining 12 g ugleroddagi atomlar soniga nisbati bilan o'lchanadigan kattalik (birligi — mol)",
+        "Birlik hajmdagi molekulalar soni n = N / V bo'lib, SI sistemasida m^-3 (1/m^3) birligida o'lchanadi"
+      ],
+      "answer": 3,
+      "explain": "Molekulalar konsentratsiyasi n = N/V ning SI sistemasidagi birligi m^-3 ga teng.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Modda miqdori, Avogadro doimiysi, molyar massa va masalalar» mavzusida qaysi tushuncha «birlik hajmdagi molekulalar soni n = N / V bo'lib, SI sistemasida m^-3 (1/m^3) birligida o'lchanadi» mazmunini ifodalaydi?",
+      "options": [
+        "Konsentratsiyaning SI birligi",
+        "Modda miqdori (ν)",
+        "1 mol ta'rifi",
+        "Molyar hajm tushunchasi (V_m)"
+      ],
+      "answer": 0,
+      "explain": "Molekulalar konsentratsiyasi n = N/V ning SI sistemasidagi birligi m^-3 ga teng.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Modda miqdori (ν)», «1 mol ta'rifi» yoki «Avogadro doimiysi (N_A)»ga emas, balki «Molyar hajm tushunchasi (V_m)»ga tegishli?",
+      "options": [
+        "Tarkibidagi atom yoki molekulalar soni massasi 12 g ugleroddagi atomlar soniga teng bo'lgan modda miqdori",
+        "1 mol moddaning egallagan hajmi molyar hajm deyiladi: V_m = V / ν = M / ρ (SI birligi m^3/mol)",
+        "Berilgan jismdagi molekulalar sonining 12 g ugleroddagi atomlar soniga nisbati bilan o'lchanadigan kattalik (birligi — mol)",
+        "Har qanday moddaning 1 molidagi zarralar sonini bildiruvchi fundamental doimiy: N_A = 6,022·10^23 mol^-1"
+      ],
+      "answer": 1,
+      "explain": "Moddaning molyar hajmi V_m = M/ρ bo'lib, SI da m^3/mol da o'lchanadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Modda miqdori, Avogadro doimiysi, molyar massa va masalalar» mavzusida qaysi tushuncha «1 mol moddaning egallagan hajmi molyar hajm deyiladi: V_m = V / ν = M / ρ (SI birligi m^3/mol)» mazmunini ifodalaydi?",
+      "options": [
+        "1 mol ta'rifi",
+        "Modda miqdori (ν)",
+        "Molyar hajm tushunchasi (V_m)",
+        "Avogadro doimiysi (N_A)"
+      ],
+      "answer": 2,
+      "explain": "Moddaning molyar hajmi V_m = M/ρ bo'lib, SI da m^3/mol da o'lchanadi.",
+      "difficulty": "medium"
+    }
+  ],
+  "cards": [
+    [
+      "mol",
+      "Berilgan jismdagi molekulalar sonining 12 g ugleroddagi atomlar soniga"
+    ],
+    [
+      "12 g uglerod",
+      "Tarkibidagi atom yoki molekulalar soni massasi 12 g ugleroddagi"
+    ],
+    [
+      "6,022·10^23 mol^-1",
+      "Har qanday moddaning 1 molidagi zarralar sonini bildiruvchi"
+    ],
+    [
+      "Molyar massa",
+      "Miqdori 1 mol bo'lgan moddaning massasi: M = m_0 · N_A"
+    ],
+    [
+      "ν = m / M",
+      "Modda miqdori molekulalar soni orqali ν = N / N_A hamda massa orqali ν"
+    ],
+    [
+      "Konsentratsiya",
+      "Hajm birligidagi molekulalar soni: n = N / V = ρ / m_0"
+    ],
+    [
+      "44 g/mol",
+      "Karbonat angidrid (CO2) gazining molyar massasi 44 g/mol ga teng."
+    ],
+    [
+      "32 g/mol",
+      "Suv (H2O) 18 g/mol"
+    ],
+    [
+      "m_0 = M / N_A",
+      "Bir dona molekulaning massasi m_0 = M / N_A formula yordamida"
+    ],
+    [
+      "ρ = m_0 · n",
+      "Modda zichligi bitta molekula massasi va konsentratsiya ko'paytmasiga"
+    ],
+    [
+      "M = M_r · 10^-3 kg/mol",
+      "Moddaning molyar massasi M"
+    ],
+    [
+      "N = (m/M)·N_A",
+      "Jismdagi molekulalar soni N = ν · N_A ="
+    ],
+    [
+      "3,34·10^22 ta",
+      "1 g suvda (M = 18 g/mol) molekulalar soni N ≈ 3,34·10^22 taga teng"
+    ],
+    [
+      "V_0 = m_0 / ρ",
+      "Qattiq va suyuq jismlarda molekulalar zich joylashgani uchun bitta"
+    ],
+    [
+      "m^-3",
+      "Birlik hajmdagi molekulalar soni n = N / V bo'lib, SI sistemasida m^-3"
+    ],
+    [
+      "V_m = M / ρ",
+      "Moddaning molyar hajmi V_m = M/ρ bo'lib, SI da m^3/mol da o'lchanadi."
+    ],
+    [
+      "Amedeo Avogadro",
+      "XIX asr boshlari: Bir xil sharoitda teng hajmli turli gazlarda molekul"
+    ],
+    [
+      "Dmitriy Ivanovich Mendeleyev",
+      "XIX asr: Kimyoviy elementlar davriy sistemasi orqali barcha elementlar"
+    ],
+    [
+      "1 mol moddadagi zarralar soni (N_A)",
+      "6,022·10^23 mol^-1"
+    ],
+    [
+      "Simobning molyar massasi va zichligi",
+      "200 g/mol va 13,6 g/cm^3"
+    ],
+    [
+      "Avogadro",
+      "Bir moldagi zarralar soni doimiysi"
+    ],
+    [
+      "Molyar",
+      "Bir mol moddaning massasi"
+    ],
+    [
+      "Konsentrat",
+      "Hajm birligidagi molekulalar soni"
+    ],
+    [
+      "Kislorod",
+      "Molyar massasi 32 g/mol gaz"
+    ],
+    [
+      "Karbonat",
+      "Molyar massasi 44 g/mol gaz"
+    ],
+    [
+      "Metan",
+      "Molyar massasi 16 g/mol gaz"
+    ],
+    [
+      "Ozon",
+      "Molyar massasi 48 g/mol gaz"
+    ],
+    [
+      "Azot",
+      "Molyar massasi 28 g/mol gaz"
+    ],
+    [
+      "Simob",
+      "Molyar massasi 200 g/mol metall"
+    ],
+    [
+      "Zichlik",
+      "Birlik hajmdagi modda massasi (m/V)"
+    ]
+  ]
+}

@@ -1,0 +1,2321 @@
+{
+  "id": "g9-uz-fizika-05-ideal-gaz-holat-tenglamasi",
+  "subjectId": "g9-uz-fizika",
+  "grade": "9",
+  "lang": "uz",
+  "subjectName": "Fizika",
+  "topicTitle": "9-§. Ideal gaz holatining Mendeleyev–Klapeyron va Klapeyron tenglamalari",
+  "title": "9-§. Ideal gaz holatining Mendeleyev–Klapeyron va Klapeyron tenglamalari",
+  "source": "Fizika 9-sinf (2019), I bob, 9-§, 30–32-betlar, 45–49-betlar",
+  "questions": [
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Makroskopik parametrlar» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Yorug'lik tezligi va sinish ko'rsatkichi",
+        "Idishning balandligi va materialining qattiqligi",
+        "Gaz holatini xarakterlovchi uchta asosiy kattalik: bosim (p), hajm (V) va absolyut temperatura (T)",
+        "Faqat molekula radiusi va rangi"
+      ],
+      "answer": 2,
+      "explain": "Gaz holatining asosiy makroskopik parametrlari bosim p, hajm V va absolyut temperatura T dir.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Gaz holatini xarakterlovchi uchta asosiy kattalik: bosim (p), hajm (V) va absolyut temperatura (T)»?",
+      "options": [
+        "Bosim, hajm, temperatura",
+        "Massa, rang, zichlik",
+        "Quvvat, FIK, issiqlik",
+        "Tezlik, vaqt, kuch"
+      ],
+      "answer": 0,
+      "explain": "Gaz holatining asosiy makroskopik parametrlari bosim p, hajm V va absolyut temperatura T dir.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Gaz holatining asosiy makroskopik parametrlari bosim p, hajm V va absolyut temperatura T dir.",
+      "answer": true,
+      "explain": "Gaz holatining asosiy makroskopik parametrlari bosim p, hajm V va absolyut temperatura T dir.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Gazning makroskopik parametrlariga faqat bitta molekula diametri kiradi.",
+      "answer": false,
+      "explain": "Noto'g'ri: makroskopik parametrlar butun tizimga xos bosim, hajm va temperaturadir.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Gaz holatini xarakterlovchi uchta asosiy kattalik: bosim (p), hajm (V) va absolyut temperatura (T) — bu ____.",
+      "answer": "Bosim, hajm, temperatura",
+      "explain": "Gaz holatining asosiy makroskopik parametrlari bosim p, hajm V va absolyut temperatura T dir.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Mendeleyev–Klapeyron tenglamasi» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "p / V = (m / M) R T",
+        "p V T = m M R",
+        "p V = m M / (R T)",
+        "Ideal gazning massasi, molyar massasi, bosimi, hajmi va temperaturasini bog'lovchi tenglama: p V = (m / M) R T"
+      ],
+      "answer": 3,
+      "explain": "Mendeleyev–Klapeyron tenglamasi ideal gaz holat tenglamasi bo'lib, p V = (m / M) R T ko'rinishga ega.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Ideal gazning massasi, molyar massasi, bosimi, hajmi va temperaturasini bog'lovchi tenglama: p V = (m / M) R T»?",
+      "options": [
+        "pT = νRV",
+        "pV = (m/M)RT",
+        "Bosim, hajm, temperatura",
+        "p/V = νRT"
+      ],
+      "answer": 1,
+      "explain": "Mendeleyev–Klapeyron tenglamasi ideal gaz holat tenglamasi bo'lib, p V = (m / M) R T ko'rinishga ega.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Mendeleyev–Klapeyron tenglamasi ideal gaz holat tenglamasi bo'lib, p V = (m / M) R T ko'rinishga ega.",
+      "answer": true,
+      "explain": "Mendeleyev–Klapeyron tenglamasi ideal gaz holat tenglamasi bo'lib, p V = (m / M) R T ko'rinishga ega.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Mendeleyev–Klapeyron tenglamasi p V = M R T / m ko'rinishda yoziladi.",
+      "answer": false,
+      "explain": "Noto'g'ri: gaz massasi m suratda, molyar massa M maxrajda turadi: p V = (m/M) R T.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Ideal gazning massasi, molyar massasi, bosimi, hajmi va temperaturasini bog'lovchi tenglama: p V = (m / M) R T — bu ____.",
+      "answer": "pV = (m/M)RT",
+      "explain": "Mendeleyev–Klapeyron tenglamasi ideal gaz holat tenglamasi bo'lib, p V = (m / M) R T ko'rinishga ega.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Klapeyron tenglamasi» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "T / (p V) = const ko'rinishidagi qoidasi",
+        "p V T = const bo'lishini ifodalovchi tenglama",
+        "p / (V T) = const ko'rinishidagi tenglama",
+        "O'zgarmas massali ideal gazning bir holatdan ikkinchi holatga o'tishida bosim va hajm ko'paytmasining absolyut temperaturaga nisbati o'zgarmas: pV/T = const"
+      ],
+      "answer": 3,
+      "explain": "Massasi o'zgarmas ideal gaz uchun Klapeyron tenglamasi: p_1 V_1 / T_1 = p_2 V_2 / T_2.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «O'zgarmas massali ideal gazning bir holatdan ikkinchi holatga o'tishida bosim va hajm ko'paytmasining absolyut temperaturaga nisbati o'zgarmas: pV/T = const»?",
+      "options": [
+        "pV/T = const",
+        "V/(pT) = const",
+        "p/(VT) = const",
+        "pVT = const"
+      ],
+      "answer": 0,
+      "explain": "Massasi o'zgarmas ideal gaz uchun Klapeyron tenglamasi: p_1 V_1 / T_1 = p_2 V_2 / T_2.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Massasi o'zgarmas ideal gaz uchun Klapeyron tenglamasi: p_1 V_1 / T_1 = p_2 V_2 / T_2.",
+      "answer": true,
+      "explain": "Massasi o'zgarmas ideal gaz uchun Klapeyron tenglamasi: p_1 V_1 / T_1 = p_2 V_2 / T_2.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Klapeyron tenglamasi gaz massasi o'zgarib turganda ham pV/T = const deb yoziladi.",
+      "answer": false,
+      "explain": "Noto'g'ri: pV/T = const munosabati gaz massasi o'zgarmas (m = const) bo'lganda o'rinlidir.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: O'zgarmas massali ideal gazning bir holatdan ikkinchi holatga o'tishida bosim va hajm ko'paytmasining absolyut temperaturaga nisbati o'zgarmas: pV/T = const — bu ____.",
+      "answer": "pV/T = const",
+      "explain": "Massasi o'zgarmas ideal gaz uchun Klapeyron tenglamasi: p_1 V_1 / T_1 = p_2 V_2 / T_2.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Ideal gaz bosimining zichlik bilan bog'lanishi» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Bosim p = ρ M / (R T) ga teng",
+        "Gaz zichligi molyar massaga teskari proporsional",
+        "Mendeleyev–Klapeyron tenglamasidan gaz bosimi p = ρ R T / M va zichligi ρ = p M / (R T) ko'rinishida aniqlanadi",
+        "Zichlik ρ = R T / (p M) ko'rinishida topiladi"
+      ],
+      "answer": 2,
+      "explain": "Ideal gazning zichligi bosim va temperatura orqali ρ = p M / (R T) formuladan topiladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Mendeleyev–Klapeyron tenglamasidan gaz bosimi p = ρ R T / M va zichligi ρ = p M / (R T) ko'rinishida aniqlanadi»?",
+      "options": [
+        "ρ = M/(pRT)",
+        "ρ = pM/(RT)",
+        "ρ = RT/(pM)",
+        "ρ = pRT/M"
+      ],
+      "answer": 1,
+      "explain": "Ideal gazning zichligi bosim va temperatura orqali ρ = p M / (R T) formuladan topiladi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Ideal gazning zichligi bosim va temperatura orqali ρ = p M / (R T) formuladan topiladi.",
+      "answer": true,
+      "explain": "Ideal gazning zichligi bosim va temperatura orqali ρ = p M / (R T) formuladan topiladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "O'zgarmas bosimda gaz qizdirilganda uning zichligi ortib boradi.",
+      "answer": false,
+      "explain": "Noto'g'ri: ρ = pM/(RT) bo'lgani uchun o'zgarmas bosimda T ortganda gaz zichligi kamayadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Mendeleyev–Klapeyron tenglamasidan gaz bosimi p = ρ R T / M va zichligi ρ = p M / (R T) ko'rinishida aniqlanadi — bu ____.",
+      "answer": "ρ = pM/(RT)",
+      "explain": "Ideal gazning zichligi bosim va temperatura orqali ρ = p M / (R T) formuladan topiladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Parsial bosim va molyar massa» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Molyar massasi eng katta gaz eng katta parsial bosim beradi",
+        "Massalari teng bo'lsa barcha gazlar bosimi bir xil bo'ladi",
+        "Bir xil massali har xil gazlar solingan berk idishda molyar massasi eng kichik bo'lgan gaz (masalan, vodorod) eng ko'p mol miqdorga ega bo'lib, eng katta parsial bosim beradi",
+        "Parsial bosim temperaturaga bog'liq emas"
+      ],
+      "answer": 2,
+      "explain": "Bir xil massali vodorod, azot va kislorod gazlari teng sharoitda bo'lganda vodorodning parsial bosimi eng katta bo'ladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Bir xil massali har xil gazlar solingan berk idishda molyar massasi eng kichik bo'lgan gaz (masalan, vodorod) eng ko'p mol miqdorga ega bo'lib, eng katta parsial bosim beradi»?",
+      "options": [
+        "Kislorod bosimi eng katta",
+        "Bosimlar teng",
+        "Azot bosimi eng katta",
+        "Vodorod bosimi eng katta"
+      ],
+      "answer": 3,
+      "explain": "Bir xil massali vodorod, azot va kislorod gazlari teng sharoitda bo'lganda vodorodning parsial bosimi eng katta bo'ladi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Bir xil massali vodorod, azot va kislorod gazlari teng sharoitda bo'lganda vodorodning parsial bosimi eng katta bo'ladi.",
+      "answer": true,
+      "explain": "Bir xil massali vodorod, azot va kislorod gazlari teng sharoitda bo'lganda vodorodning parsial bosimi eng katta bo'ladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Bir xil massali gazlar ichida og'ir kislorod gazi eng katta parsial bosim hosil qiladi.",
+      "answer": false,
+      "explain": "Noto'g'ri: p = (m/M)(RT/V) da M kichik bo'lsa (H2, M=2), bosim eng katta bo'ladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Bir xil massali har xil gazlar solingan berk idishda molyar massasi eng kichik bo'lgan gaz (masalan, vodorod) eng ko'p mol miqdorga ega bo'lib, eng katta parsial bosim beradi — bu ____.",
+      "answer": "Vodorod bosimi eng katta",
+      "explain": "Bir xil massali vodorod, azot va kislorod gazlari teng sharoitda bo'lganda vodorodning parsial bosimi eng katta bo'ladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Normal sharoitda 1 mol gaz hajmi» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Normal sharoitda (p_0 ≈ 10^5 Pa, T_0 = 273 K) 1 mol ideal gaz taxminan 22,4 litr (2,24·10^-2 m^3) hajmni egallaydi",
+        "1 mol gaz 100 litr hajmni egallaydi",
+        "1 mol gaz 8,31 litr hajmni egallaydi",
+        "1 mol gaz normal sharoitda 1 litr hajmni egallaydi"
+      ],
+      "answer": 0,
+      "explain": "Normal sharoitda 1 mol ideal gaz egallaydigan hajm taxminan 22,4 litr ga teng.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Normal sharoitda (p_0 ≈ 10^5 Pa, T_0 = 273 K) 1 mol ideal gaz taxminan 22,4 litr (2,24·10^-2 m^3) hajmni egallaydi»?",
+      "options": [
+        "1 litr",
+        "22,4 litr",
+        "8,31 litr",
+        "100 litr"
+      ],
+      "answer": 1,
+      "explain": "Normal sharoitda 1 mol ideal gaz egallaydigan hajm taxminan 22,4 litr ga teng.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "Normal sharoitda 1 mol ideal gaz egallaydigan hajm taxminan 22,4 litr ga teng.",
+      "answer": true,
+      "explain": "Normal sharoitda 1 mol ideal gaz egallaydigan hajm taxminan 22,4 litr ga teng.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Normal sharoitda 1 mol vodorod va 1 mol kislorod turlicha hajm egallaydi.",
+      "answer": false,
+      "explain": "Noto'g'ri: Avogadro qonuni va holat tenglamasiga ko'ra 1 mol har qanday ideal gaz bir xil (~22,4 l) hajm egallaydi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Normal sharoitda (p_0 ≈ 10^5 Pa, T_0 = 273 K) 1 mol ideal gaz taxminan 22,4 litr (2,24·10^-2 m^3) hajmni egallaydi — bu ____.",
+      "answer": "22,4 litr",
+      "explain": "Normal sharoitda 1 mol ideal gaz egallaydigan hajm taxminan 22,4 litr ga teng.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Modda miqdori bo'yicha holat tenglamasi» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "ν = m / M bo'lgani uchun ideal gaz holat tenglamasi p V = ν R T shaklida ham yoziladi",
+        "p V R = ν T shaklida yoziladi",
+        "p V = ν / (R T) shaklida yoziladi",
+        "p = ν R T V shaklida yoziladi"
+      ],
+      "answer": 0,
+      "explain": "Modda miqdori ν kiritilganda ideal gaz holat tenglamasi p V = ν R T ko'rinishni oladi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «ν = m / M bo'lgani uchun ideal gaz holat tenglamasi p V = ν R T shaklida ham yoziladi»?",
+      "options": [
+        "p = νRTV",
+        "pV = ν/(RT)",
+        "pV = νRT",
+        "p/V = νRT"
+      ],
+      "answer": 2,
+      "explain": "Modda miqdori ν kiritilganda ideal gaz holat tenglamasi p V = ν R T ko'rinishni oladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Modda miqdori ν kiritilganda ideal gaz holat tenglamasi p V = ν R T ko'rinishni oladi.",
+      "answer": true,
+      "explain": "Modda miqdori ν kiritilganda ideal gaz holat tenglamasi p V = ν R T ko'rinishni oladi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Idishdagi gaz modda miqdori 2 marta oshirilsa, o'zgarmas V va T da bosim 2 marta kamayadi.",
+      "answer": false,
+      "explain": "Noto'g'ri: p = νRT/V bo'lgani uchun modda miqdori 2 marta oshsa bosim ham 2 marta ortadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: ν = m / M bo'lgani uchun ideal gaz holat tenglamasi p V = ν R T shaklida ham yoziladi — bu ____.",
+      "answer": "pV = νRT",
+      "explain": "Modda miqdori ν kiritilganda ideal gaz holat tenglamasi p V = ν R T ko'rinishni oladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Klapeyron tenglamasini birlashtiruvchi rol» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Faqat elektr tokining issiqlik ta'sirini ifodalovchi qonun",
+        "pV = νRT tenglama B. Klapeyron tenglamasi va Mendeleyevning 1 mol gaz uchun yozuvini birlashtirib Mendeleyev–Klapeyron tenglamasi deb ataladi",
+        "Faqat suyuqliklarning erish issiqligini aniqlovchi tenglama",
+        "Linza fokus masofasini topuvchi formula"
+      ],
+      "answer": 1,
+      "explain": "Mendeleyev–Klapeyron tenglamasi bir tomondan Klapeyron, ikkinchi tomondan D.I. Mendeleyev ishlari natijasidir.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «pV = νRT tenglama B. Klapeyron tenglamasi va Mendeleyevning 1 mol gaz uchun yozuvini birlashtirib Mendeleyev–Klapeyron tenglamasi deb ataladi»?",
+      "options": [
+        "Guk qonuni",
+        "Linza formulasi",
+        "Issiqlik balansi",
+        "Holat tenglamasi"
+      ],
+      "answer": 3,
+      "explain": "Mendeleyev–Klapeyron tenglamasi bir tomondan Klapeyron, ikkinchi tomondan D.I. Mendeleyev ishlari natijasidir.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "Mendeleyev–Klapeyron tenglamasi bir tomondan Klapeyron, ikkinchi tomondan D.I. Mendeleyev ishlari natijasidir.",
+      "answer": true,
+      "explain": "Mendeleyev–Klapeyron tenglamasi bir tomondan Klapeyron, ikkinchi tomondan D.I. Mendeleyev ishlari natijasidir.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Mendeleyev–Klapeyron tenglamasi faqat qattiq jismlar deformatsiyasi uchun o'rinlidir.",
+      "answer": false,
+      "explain": "Noto'g'ri: bu tenglama ideal gaz holatini ifodalaydi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: pV = νRT tenglama B. Klapeyron tenglamasi va Mendeleyevning 1 mol gaz uchun yozuvini birlashtirib Mendeleyev–Klapeyron tenglamasi deb ataladi — bu ____.",
+      "answer": "Holat tenglamasi",
+      "explain": "Mendeleyev–Klapeyron tenglamasi bir tomondan Klapeyron, ikkinchi tomondan D.I. Mendeleyev ishlari natijasidir.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Mendeleyev–Klapeyron tenglamasining ma'nosi» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "pV = (M/m)RT ko'rinishida yoziladi",
+        "D. I. Mendeleyev 1874-yilda Klapeyron tenglamasini Avogadro qonuni bilan birlashtirib, gaz massasi m va molyar massasi M orqali holat tenglamasini pV = (m/M)RT ko'rinishda yozdi",
+        "Mendeleyev tenglamasi faqat 1 g gaz uchun yozilgan",
+        "Bu tenglama faqat qattiq jismlarga tatbiq etiladi"
+      ],
+      "answer": 1,
+      "explain": "Mendeleyev–Klapeyron tenglamasi pV = (m/M)RT ideal gazning massasi, molyar massasi va uch parametrini bog'laydi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «D. I. Mendeleyev 1874-yilda Klapeyron tenglamasini Avogadro qonuni bilan birlashtirib, gaz massasi m va molyar massasi M orqali holat tenglamasini pV = (m/M)RT ko'rinishda yozdi»?",
+      "options": [
+        "Bosim, hajm, temperatura",
+        "pT = (m/M)RV",
+        "p/V = mRT",
+        "pV = (m/M)RT"
+      ],
+      "answer": 3,
+      "explain": "Mendeleyev–Klapeyron tenglamasi pV = (m/M)RT ideal gazning massasi, molyar massasi va uch parametrini bog'laydi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Mendeleyev–Klapeyron tenglamasi pV = (m/M)RT ideal gazning massasi, molyar massasi va uch parametrini bog'laydi.",
+      "answer": true,
+      "explain": "Mendeleyev–Klapeyron tenglamasi pV = (m/M)RT ideal gazning massasi, molyar massasi va uch parametrini bog'laydi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Mendeleyev–Klapeyron tenglamasi faqat suyuqliklarning erish jarayonini tavsiflaydi.",
+      "answer": false,
+      "explain": "Noto'g'ri: Mendeleyev–Klapeyron tenglamasi ideal gaz holatining asosiy tenglamasidir.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: D. I. Mendeleyev 1874-yilda Klapeyron tenglamasini Avogadro qonuni bilan birlashtirib, gaz massasi m va molyar massasi M orqali holat tenglamasini pV = (m/M)RT ko'rinishda yozdi — bu ____.",
+      "answer": "pV = (m/M)RT",
+      "explain": "Mendeleyev–Klapeyron tenglamasi pV = (m/M)RT ideal gazning massasi, molyar massasi va uch parametrini bog'laydi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Benoa Klapeyron hissasi (1834)» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Fransuz fizigi Klapeyron 1834-yilda Boyl–Mariott va Gey-Lyussak qonunlarini birlashtirib, o'zgarmas massali gaz uchun pV/T = const tenglamasini yaratdi",
+        "pT/V = const tenglamasini taklif qilgan",
+        "Klapeyron 1834-yilda universal gaz doimiysi R ni o'lchagan",
+        "Klapeyron tenglamasida gaz massasi m o'zgaruvchan qilib olingan"
+      ],
+      "answer": 0,
+      "explain": "1834-yilda B. Klapeyron o'zgarmas massali gazning ixtiyoriy ikki holati uchun p_1 V_1 / T_1 = p_2 V_2 / T_2 tenglamani chiqardi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Fransuz fizigi Klapeyron 1834-yilda Boyl–Mariott va Gey-Lyussak qonunlarini birlashtirib, o'zgarmas massali gaz uchun pV/T = const tenglamasini yaratdi»?",
+      "options": [
+        "p_1 T_1 = p_2 T_2",
+        "pV = const (har doim)",
+        "p_1 V_1 / T_1 = p_2 V_2 / T_2",
+        "V / p = const"
+      ],
+      "answer": 2,
+      "explain": "1834-yilda B. Klapeyron o'zgarmas massali gazning ixtiyoriy ikki holati uchun p_1 V_1 / T_1 = p_2 V_2 / T_2 tenglamani chiqardi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "1834-yilda B. Klapeyron o'zgarmas massali gazning ixtiyoriy ikki holati uchun p_1 V_1 / T_1 = p_2 V_2 / T_2 tenglamani chiqardi.",
+      "answer": true,
+      "explain": "1834-yilda B. Klapeyron o'zgarmas massali gazning ixtiyoriy ikki holati uchun p_1 V_1 / T_1 = p_2 V_2 / T_2 tenglamani chiqardi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Klapeyron tenglamasiga ko'ra gaz hajmi ham, massasi ham cheksiz o'zgarib tura oladi.",
+      "answer": false,
+      "explain": "Noto'g'ri: p_1 V_1 / T_1 = p_2 V_2 / T_2 faqat gaz massasi o'zgarmas (m = const) bo'lgan hol uchun o'rinlidir.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Fransuz fizigi Klapeyron 1834-yilda Boyl–Mariott va Gey-Lyussak qonunlarini birlashtirib, o'zgarmas massali gaz uchun pV/T = const tenglamasini yaratdi — bu ____.",
+      "answer": "p_1 V_1 / T_1 = p_2 V_2 / T_2",
+      "explain": "1834-yilda B. Klapeyron o'zgarmas massali gazning ixtiyoriy ikki holati uchun p_1 V_1 / T_1 = p_2 V_2 / T_2 tenglamani chiqardi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Avogadro qonuni va molyar hajm (22,4 l)» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Vodorodning 1 moli kislorodning 1 molidan 16 marta katta hajm oladi",
+        "Normal sharoitda (T = 273 K, p = 101,3 kPa) har qanday ideal gazning 1 moli bir xil V_0 = 22,4 l (22,4·10^-3 m^3) hajmni egallaydi",
+        "Normal sharoitda 1 mol gaz hajmi 224 litrga teng",
+        "Normal sharoitda T = 20 °C va p = 200 kPa deb olinadi"
+      ],
+      "answer": 1,
+      "explain": "Normal sharoitda (0 °C, 101,3 kPa) istalgan ideal gazning 1 moli 22,4 litr hajm egallaydi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Normal sharoitda (T = 273 K, p = 101,3 kPa) har qanday ideal gazning 1 moli bir xil V_0 = 22,4 l (22,4·10^-3 m^3) hajmni egallaydi»?",
+      "options": [
+        "22,4 l",
+        "224 l",
+        "100 l",
+        "2,24 l"
+      ],
+      "answer": 0,
+      "explain": "Normal sharoitda (0 °C, 101,3 kPa) istalgan ideal gazning 1 moli 22,4 litr hajm egallaydi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Normal sharoitda (0 °C, 101,3 kPa) istalgan ideal gazning 1 moli 22,4 litr hajm egallaydi.",
+      "answer": true,
+      "explain": "Normal sharoitda (0 °C, 101,3 kPa) istalgan ideal gazning 1 moli 22,4 litr hajm egallaydi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Normal sharoitda 1 mol og'ir karbonat angidrid gazi 1 mol vodoroddan kamroq hajm egallaydi.",
+      "answer": false,
+      "explain": "Noto'g'ri: Avogadro qonuniga ko'ra bir xil p va T da teng miqdordagi (1 mol) barcha gazlar teng hajm (22,4 l) egallaydi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Normal sharoitda (T = 273 K, p = 101,3 kPa) har qanday ideal gazning 1 moli bir xil V_0 = 22,4 l (22,4·10^-3 m^3) hajmni egallaydi — bu ____.",
+      "answer": "22,4 l",
+      "explain": "Normal sharoitda (0 °C, 101,3 kPa) istalgan ideal gazning 1 moli 22,4 litr hajm egallaydi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Dalton qonuni (gazlar aralashmasi bosimi)» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Gazlar aralashmasining umumiy bosimi parsial bosimlar ko'paytmasiga teng",
+        "Parsial bosim eng og'ir gazning bosimiga teng",
+        "Gazlar aralashganda bosim doimo nolga tushadi",
+        "Bir-biri bilan kimyoviy reaksiyaga kirishmaydigan ideal gazlar aralashmasining umumiy bosimi har bir gazning parsial bosimlari yig'indisiga teng: p = p_1 + p_2 + ..."
+      ],
+      "answer": 3,
+      "explain": "Dalton qonuniga ko'ra gazlar aralashmasi bosimi tarkibiy gazlarning parsial bosimlari yig'indisiga teng.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Bir-biri bilan kimyoviy reaksiyaga kirishmaydigan ideal gazlar aralashmasining umumiy bosimi har bir gazning parsial bosimlari yig'indisiga teng: p = p_1 + p_2 + ...»?",
+      "options": [
+        "p = (p_1 + p_2)/2",
+        "p = p_1 · p_2",
+        "p = p_1 + p_2 + ...",
+        "p = p_1 / p_2"
+      ],
+      "answer": 2,
+      "explain": "Dalton qonuniga ko'ra gazlar aralashmasi bosimi tarkibiy gazlarning parsial bosimlari yig'indisiga teng.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "Dalton qonuniga ko'ra gazlar aralashmasi bosimi tarkibiy gazlarning parsial bosimlari yig'indisiga teng.",
+      "answer": true,
+      "explain": "Dalton qonuniga ko'ra gazlar aralashmasi bosimi tarkibiy gazlarning parsial bosimlari yig'indisiga teng.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Aralashmadagi bitta gazning boshqa gazlar yo'qligida ko'rsatadigan bosimi umumiy bosimdan katta bo'ladi.",
+      "answer": false,
+      "explain": "Noto'g'ri: boshqa gazlar bo'lmagandagi bosim parsial bosim deyiladi va umumiy bosim parsial bosimlar yig'indisiga teng.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Bir-biri bilan kimyoviy reaksiyaga kirishmaydigan ideal gazlar aralashmasining umumiy bosimi har bir gazning parsial bosimlari yig'indisiga teng: p = p_1 + p_2 + .. — bu ____.",
+      "answer": "p = p_1 + p_2 + ...",
+      "explain": "Dalton qonuniga ko'ra gazlar aralashmasi bosimi tarkibiy gazlarning parsial bosimlari yig'indisiga teng.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Zichlikning bosim va temperaturaga bog'lanishi» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Gaz zichligi molyar massaga teskari proporsional",
+        "Bosim o'zgarmaganda temperatura oshsa zichlik ham ortadi",
+        "Mendeleyev–Klapeyron tenglamasidan ideal gaz zichligi ρ = m/V = (pM)/(RT) formula bilan aniqlanadi",
+        "Gaz zichligi ρ = RT/(pM) ga teng"
+      ],
+      "answer": 2,
+      "explain": "Ideal gaz zichligi ρ = (pM)/(RT) bo'lib, bosim ortishi bilan ortadi, temperatura ko'tarilganda esa kamayadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Mendeleyev–Klapeyron tenglamasidan ideal gaz zichligi ρ = m/V = (pM)/(RT) formula bilan aniqlanadi»?",
+      "options": [
+        "ρ = pM / (RT)",
+        "ρ = M / V",
+        "ρ = RT / (pM)",
+        "ρ = pRT / M"
+      ],
+      "answer": 0,
+      "explain": "Ideal gaz zichligi ρ = (pM)/(RT) bo'lib, bosim ortishi bilan ortadi, temperatura ko'tarilganda esa kamayadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "Ideal gaz zichligi ρ = (pM)/(RT) bo'lib, bosim ortishi bilan ortadi, temperatura ko'tarilganda esa kamayadi.",
+      "answer": true,
+      "explain": "Ideal gaz zichligi ρ = (pM)/(RT) bo'lib, bosim ortishi bilan ortadi, temperatura ko'tarilganda esa kamayadi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "O'zgarmas bosimda havo qizdirilsa, uning zichligi ortib ketadi.",
+      "answer": false,
+      "explain": "Noto'g'ri: ρ = pM/(RT) bo'lgani uchun p = const da temperatura ortganda gaz kengayib zichligi kamayadi (havo shari ko'tariladi).",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Mendeleyev–Klapeyron tenglamasidan ideal gaz zichligi ρ = m/V = (pM)/(RT) formula bilan aniqlanadi — bu ____.",
+      "answer": "ρ = pM / (RT)",
+      "explain": "Ideal gaz zichligi ρ = (pM)/(RT) bo'lib, bosim ortishi bilan ortadi, temperatura ko'tarilganda esa kamayadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Molyar massani holat tenglamasidan aniqlash» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "M = pV / (mRT) formula bilan topiladi",
+        "Molyar massani gaz holat parametrlaridan topib bo'lmaydi",
+        "M = m p V / (RT) formula bilan topiladi",
+        "Gazning bosimi p, hajmi V, massasi m va temperaturasi T ma'lum bo'lsa, uning molyar massasi M = mRT / (pV) formula bilan topiladi"
+      ],
+      "answer": 3,
+      "explain": "Gaz holatining makroskopik parametrlari orqali molyar massa M = mRT/(pV) formuladan topiladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Gazning bosimi p, hajmi V, massasi m va temperaturasi T ma'lum bo'lsa, uning molyar massasi M = mRT / (pV) formula bilan topiladi»?",
+      "options": [
+        "M = pV / (mRT)",
+        "M = mRT / (pV)",
+        "M = RT / m",
+        "M = m p V"
+      ],
+      "answer": 1,
+      "explain": "Gaz holatining makroskopik parametrlari orqali molyar massa M = mRT/(pV) formuladan topiladi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Gaz holatining makroskopik parametrlari orqali molyar massa M = mRT/(pV) formuladan topiladi.",
+      "answer": true,
+      "explain": "Gaz holatining makroskopik parametrlari orqali molyar massa M = mRT/(pV) formuladan topiladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Gaz bosimi va hajmi ko'paytmasi o'zgarmaganda, massani oshirish molyar massani kamaytiradi.",
+      "answer": false,
+      "explain": "Noto'g'ri: molyar massa moddaning o'zgarmas xossasi bo'lib, massa ortsa mos ravishda pV yoki 1/T o'zgaradi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Gazning bosimi p, hajmi V, massasi m va temperaturasi T ma'lum bo'lsa, uning molyar massasi M = mRT / (pV) formula bilan topiladi — bu ____.",
+      "answer": "M = mRT / (pV)",
+      "explain": "Gaz holatining makroskopik parametrlari orqali molyar massa M = mRT/(pV) formuladan topiladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Gaz ballonidagi bosimni topish (6–7-mashq)» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Ballon hajmi V, gaz massasi m, molyar massasi M va temperaturasi T berilganda gaz bosimi p = (mRT)/(MV) formula bilan hisoblanadi",
+        "Molyar massa katta bo'lgan gaz bir xil massada kattaroq bosim beradi",
+        "Ballondagi gaz bosimi temperaturaga teskari proporsional",
+        "Gaz bosimi p = (MV)/(mRT) formula bilan topiladi"
+      ],
+      "answer": 0,
+      "explain": "Berk ballondagi ideal gaz bosimi p = mRT/(MV) formula yordamida hisoblanadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Ballon hajmi V, gaz massasi m, molyar massasi M va temperaturasi T berilganda gaz bosimi p = (mRT)/(MV) formula bilan hisoblanadi»?",
+      "options": [
+        "Bosim, hajm, temperatura",
+        "p = mRT / (MV)",
+        "p = MV / (mRT)",
+        "p = ρgh"
+      ],
+      "answer": 1,
+      "explain": "Berk ballondagi ideal gaz bosimi p = mRT/(MV) formula yordamida hisoblanadi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Berk ballondagi ideal gaz bosimi p = mRT/(MV) formula yordamida hisoblanadi.",
+      "answer": true,
+      "explain": "Berk ballondagi ideal gaz bosimi p = mRT/(MV) formula yordamida hisoblanadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Bir xil massa, hajm va temperaturada CO2 (M = 44 g/mol) gazining bosimi geliy (M = 4 g/mol) bosimidan katta bo'ladi.",
+      "answer": false,
+      "explain": "Noto'g'ri: p ~ 1/M bo'lgani uchun molyar massasi kichik geliy 11 marta katta bosim ko'rsatadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Ballon hajmi V, gaz massasi m, molyar massasi M va temperaturasi T berilganda gaz bosimi p = (mRT)/(MV) formula bilan hisoblanadi — bu ____.",
+      "answer": "p = mRT / (MV)",
+      "explain": "Berk ballondagi ideal gaz bosimi p = mRT/(MV) formula yordamida hisoblanadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Temperatura shkalasi Kelvin bilan holat tenglamasi» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Tenglamada temperaturani Selsiy graduslarida qo'yish ham doimo to'g'ri natija beradi",
+        "0 °C temperaturada ideal gaz bosimi nolga tushib ketadi",
+        "Mendeleyev–Klapeyron tenglamasida temperatura faqat Kelvin absolyut shkalasida (T = t + 273) qo'yilishi shart, chunki 0 °C da bosim nolga teng emas",
+        "Kelvin shkalasi Selsiy shkalasidan 100 marta kichik qadamga ega"
+      ],
+      "answer": 2,
+      "explain": "Ideal gaz holat tenglamasida temperatura albatta Kelvin shkalasida (T = t + 273) qo'llanilishi lozim.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Mendeleyev–Klapeyron tenglamasida temperatura faqat Kelvin absolyut shkalasida (T = t + 273) qo'yilishi shart, chunki 0 °C da bosim nolga teng emas»?",
+      "options": [
+        "Farengeyt",
+        "Faqat Selsiy (t)",
+        "Gradussiz",
+        "Faqat Kelvin (T)"
+      ],
+      "answer": 3,
+      "explain": "Ideal gaz holat tenglamasida temperatura albatta Kelvin shkalasida (T = t + 273) qo'llanilishi lozim.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Ideal gaz holat tenglamasida temperatura albatta Kelvin shkalasida (T = t + 273) qo'llanilishi lozim.",
+      "answer": true,
+      "explain": "Ideal gaz holat tenglamasida temperatura albatta Kelvin shkalasida (T = t + 273) qo'llanilishi lozim.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "pV = νRT tenglamasida t = 0 °C bo'lganda pV = 0 natija chiqadi.",
+      "answer": false,
+      "explain": "Noto'g'ri: t = 0 °C da T = 273 K bo'ladi, shuning uchun gaz bosimi nolga teng emas.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Mendeleyev–Klapeyron tenglamasida temperatura faqat Kelvin absolyut shkalasida (T = t + 273) qo'yilishi shart, chunki 0 °C da bosim nolga teng emas — bu ____.",
+      "answer": "Faqat Kelvin (T)",
+      "explain": "Ideal gaz holat tenglamasida temperatura albatta Kelvin shkalasida (T = t + 273) qo'llanilishi lozim.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Makroskopik parametrlar» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Massasi o'zgarmas ideal gaz uchun Klapeyron tenglamasi: p_1 V_1 / T_1 = p_2 V_2 / T_2.",
+        "Gazning makroskopik parametrlariga faqat bitta molekula diametri kiradi.",
+        "Ideal gazning zichligi bosim va temperatura orqali ρ = p M / (R T) formuladan topiladi.",
+        "Mendeleyev–Klapeyron tenglamasi ideal gaz holat tenglamasi bo'lib, p V = (m / M) R T ko'rinishga ega."
+      ],
+      "answer": 1,
+      "explain": "Noto'g'ri: makroskopik parametrlar butun tizimga xos bosim, hajm va temperaturadir.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Makroskopik parametrlar» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Klapeyron tenglamasi gaz massasi o'zgarib turganda ham pV/T = const deb yoziladi.",
+        "Mendeleyev–Klapeyron tenglamasi p V = M R T / m ko'rinishda yoziladi.",
+        "Gazning makroskopik parametrlariga faqat bitta molekula diametri kiradi.",
+        "Gaz holatining asosiy makroskopik parametrlari bosim p, hajm V va absolyut temperatura T dir."
+      ],
+      "answer": 3,
+      "explain": "Gaz holatining asosiy makroskopik parametrlari bosim p, hajm V va absolyut temperatura T dir.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Mendeleyev–Klapeyron tenglamasi» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Mendeleyev–Klapeyron tenglamasi p V = M R T / m ko'rinishda yoziladi.",
+        "Bir xil massali vodorod, azot va kislorod gazlari teng sharoitda bo'lganda vodorodning parsial bosimi eng katta bo'ladi.",
+        "Massasi o'zgarmas ideal gaz uchun Klapeyron tenglamasi: p_1 V_1 / T_1 = p_2 V_2 / T_2.",
+        "Ideal gazning zichligi bosim va temperatura orqali ρ = p M / (R T) formuladan topiladi."
+      ],
+      "answer": 0,
+      "explain": "Noto'g'ri: gaz massasi m suratda, molyar massa M maxrajda turadi: p V = (m/M) R T.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Mendeleyev–Klapeyron tenglamasi» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Klapeyron tenglamasi gaz massasi o'zgarib turganda ham pV/T = const deb yoziladi.",
+        "Mendeleyev–Klapeyron tenglamasi p V = M R T / m ko'rinishda yoziladi.",
+        "Mendeleyev–Klapeyron tenglamasi ideal gaz holat tenglamasi bo'lib, p V = (m / M) R T ko'rinishga ega.",
+        "O'zgarmas bosimda gaz qizdirilganda uning zichligi ortib boradi."
+      ],
+      "answer": 2,
+      "explain": "Mendeleyev–Klapeyron tenglamasi ideal gaz holat tenglamasi bo'lib, p V = (m / M) R T ko'rinishga ega.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Klapeyron tenglamasi» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Normal sharoitda 1 mol ideal gaz egallaydigan hajm taxminan 22,4 litr ga teng.",
+        "Bir xil massali vodorod, azot va kislorod gazlari teng sharoitda bo'lganda vodorodning parsial bosimi eng katta bo'ladi.",
+        "Ideal gazning zichligi bosim va temperatura orqali ρ = p M / (R T) formuladan topiladi.",
+        "Klapeyron tenglamasi gaz massasi o'zgarib turganda ham pV/T = const deb yoziladi."
+      ],
+      "answer": 3,
+      "explain": "Noto'g'ri: pV/T = const munosabati gaz massasi o'zgarmas (m = const) bo'lganda o'rinlidir.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Klapeyron tenglamasi» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Massasi o'zgarmas ideal gaz uchun Klapeyron tenglamasi: p_1 V_1 / T_1 = p_2 V_2 / T_2.",
+        "Klapeyron tenglamasi gaz massasi o'zgarib turganda ham pV/T = const deb yoziladi.",
+        "O'zgarmas bosimda gaz qizdirilganda uning zichligi ortib boradi.",
+        "Bir xil massali gazlar ichida og'ir kislorod gazi eng katta parsial bosim hosil qiladi."
+      ],
+      "answer": 0,
+      "explain": "Massasi o'zgarmas ideal gaz uchun Klapeyron tenglamasi: p_1 V_1 / T_1 = p_2 V_2 / T_2.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Ideal gaz bosimining zichlik bilan bog'lanishi» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Normal sharoitda 1 mol ideal gaz egallaydigan hajm taxminan 22,4 litr ga teng.",
+        "Modda miqdori ν kiritilganda ideal gaz holat tenglamasi p V = ν R T ko'rinishni oladi.",
+        "O'zgarmas bosimda gaz qizdirilganda uning zichligi ortib boradi.",
+        "Bir xil massali vodorod, azot va kislorod gazlari teng sharoitda bo'lganda vodorodning parsial bosimi eng katta bo'ladi."
+      ],
+      "answer": 2,
+      "explain": "Noto'g'ri: ρ = pM/(RT) bo'lgani uchun o'zgarmas bosimda T ortganda gaz zichligi kamayadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Ideal gaz bosimining zichlik bilan bog'lanishi» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Bir xil massali gazlar ichida og'ir kislorod gazi eng katta parsial bosim hosil qiladi.",
+        "Ideal gazning zichligi bosim va temperatura orqali ρ = p M / (R T) formuladan topiladi.",
+        "O'zgarmas bosimda gaz qizdirilganda uning zichligi ortib boradi.",
+        "Normal sharoitda 1 mol vodorod va 1 mol kislorod turlicha hajm egallaydi."
+      ],
+      "answer": 1,
+      "explain": "Ideal gazning zichligi bosim va temperatura orqali ρ = p M / (R T) formuladan topiladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Parsial bosim va molyar massa» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Mendeleyev–Klapeyron tenglamasi bir tomondan Klapeyron, ikkinchi tomondan D.I. Mendeleyev ishlari natijasidir.",
+        "Bir xil massali gazlar ichida og'ir kislorod gazi eng katta parsial bosim hosil qiladi.",
+        "Normal sharoitda 1 mol ideal gaz egallaydigan hajm taxminan 22,4 litr ga teng.",
+        "Modda miqdori ν kiritilganda ideal gaz holat tenglamasi p V = ν R T ko'rinishni oladi."
+      ],
+      "answer": 1,
+      "explain": "Noto'g'ri: p = (m/M)(RT/V) da M kichik bo'lsa (H2, M=2), bosim eng katta bo'ladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Parsial bosim va molyar massa» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Bir xil massali gazlar ichida og'ir kislorod gazi eng katta parsial bosim hosil qiladi.",
+        "Normal sharoitda 1 mol vodorod va 1 mol kislorod turlicha hajm egallaydi.",
+        "Idishdagi gaz modda miqdori 2 marta oshirilsa, o'zgarmas V va T da bosim 2 marta kamayadi.",
+        "Bir xil massali vodorod, azot va kislorod gazlari teng sharoitda bo'lganda vodorodning parsial bosimi eng katta bo'ladi."
+      ],
+      "answer": 3,
+      "explain": "Bir xil massali vodorod, azot va kislorod gazlari teng sharoitda bo'lganda vodorodning parsial bosimi eng katta bo'ladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Normal sharoitda 1 mol gaz hajmi» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Mendeleyev–Klapeyron tenglamasi bir tomondan Klapeyron, ikkinchi tomondan D.I. Mendeleyev ishlari natijasidir.",
+        "Modda miqdori ν kiritilganda ideal gaz holat tenglamasi p V = ν R T ko'rinishni oladi.",
+        "Normal sharoitda 1 mol vodorod va 1 mol kislorod turlicha hajm egallaydi.",
+        "Mendeleyev–Klapeyron tenglamasi pV = (m/M)RT ideal gazning massasi, molyar massasi va uch parametrini bog'laydi."
+      ],
+      "answer": 2,
+      "explain": "Noto'g'ri: Avogadro qonuni va holat tenglamasiga ko'ra 1 mol har qanday ideal gaz bir xil (~22,4 l) hajm egallaydi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Normal sharoitda 1 mol gaz hajmi» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Normal sharoitda 1 mol ideal gaz egallaydigan hajm taxminan 22,4 litr ga teng.",
+        "Idishdagi gaz modda miqdori 2 marta oshirilsa, o'zgarmas V va T da bosim 2 marta kamayadi.",
+        "Mendeleyev–Klapeyron tenglamasi faqat qattiq jismlar deformatsiyasi uchun o'rinlidir.",
+        "Normal sharoitda 1 mol vodorod va 1 mol kislorod turlicha hajm egallaydi."
+      ],
+      "answer": 0,
+      "explain": "Normal sharoitda 1 mol ideal gaz egallaydigan hajm taxminan 22,4 litr ga teng.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Darslik jumlasini to'ldiring: Normal sharoitda 1 mol ideal gaz egallaydigan hajm taxminan ____ ga teng.",
+      "answer": "22,4 litr",
+      "explain": "Normal sharoitda 1 mol ideal gaz egallaydigan hajm taxminan 22,4 litr ga teng.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Modda miqdori bo'yicha holat tenglamasi» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Mendeleyev–Klapeyron tenglamasi pV = (m/M)RT ideal gazning massasi, molyar massasi va uch parametrini bog'laydi.",
+        "Idishdagi gaz modda miqdori 2 marta oshirilsa, o'zgarmas V va T da bosim 2 marta kamayadi.",
+        "Mendeleyev–Klapeyron tenglamasi bir tomondan Klapeyron, ikkinchi tomondan D.I. Mendeleyev ishlari natijasidir.",
+        "1834-yilda B. Klapeyron o'zgarmas massali gazning ixtiyoriy ikki holati uchun p_1 V_1 / T_1 = p_2 V_2 / T_2 tenglamani chiqardi."
+      ],
+      "answer": 1,
+      "explain": "Noto'g'ri: p = νRT/V bo'lgani uchun modda miqdori 2 marta oshsa bosim ham 2 marta ortadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Modda miqdori bo'yicha holat tenglamasi» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Modda miqdori ν kiritilganda ideal gaz holat tenglamasi p V = ν R T ko'rinishni oladi.",
+        "Idishdagi gaz modda miqdori 2 marta oshirilsa, o'zgarmas V va T da bosim 2 marta kamayadi.",
+        "Mendeleyev–Klapeyron tenglamasi faqat suyuqliklarning erish jarayonini tavsiflaydi.",
+        "Mendeleyev–Klapeyron tenglamasi faqat qattiq jismlar deformatsiyasi uchun o'rinlidir."
+      ],
+      "answer": 0,
+      "explain": "Modda miqdori ν kiritilganda ideal gaz holat tenglamasi p V = ν R T ko'rinishni oladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Klapeyron tenglamasini birlashtiruvchi rol» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Mendeleyev–Klapeyron tenglamasi pV = (m/M)RT ideal gazning massasi, molyar massasi va uch parametrini bog'laydi.",
+        "Normal sharoitda (0 °C, 101,3 kPa) istalgan ideal gazning 1 moli 22,4 litr hajm egallaydi.",
+        "Mendeleyev–Klapeyron tenglamasi faqat qattiq jismlar deformatsiyasi uchun o'rinlidir.",
+        "1834-yilda B. Klapeyron o'zgarmas massali gazning ixtiyoriy ikki holati uchun p_1 V_1 / T_1 = p_2 V_2 / T_2 tenglamani chiqardi."
+      ],
+      "answer": 2,
+      "explain": "Noto'g'ri: bu tenglama ideal gaz holatini ifodalaydi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Klapeyron tenglamasini birlashtiruvchi rol» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Mendeleyev–Klapeyron tenglamasi faqat suyuqliklarning erish jarayonini tavsiflaydi.",
+        "Klapeyron tenglamasiga ko'ra gaz hajmi ham, massasi ham cheksiz o'zgarib tura oladi.",
+        "Mendeleyev–Klapeyron tenglamasi faqat qattiq jismlar deformatsiyasi uchun o'rinlidir.",
+        "Mendeleyev–Klapeyron tenglamasi bir tomondan Klapeyron, ikkinchi tomondan D.I. Mendeleyev ishlari natijasidir."
+      ],
+      "answer": 3,
+      "explain": "Mendeleyev–Klapeyron tenglamasi bir tomondan Klapeyron, ikkinchi tomondan D.I. Mendeleyev ishlari natijasidir.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Mendeleyev–Klapeyron tenglamasining ma'nosi» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "1834-yilda B. Klapeyron o'zgarmas massali gazning ixtiyoriy ikki holati uchun p_1 V_1 / T_1 = p_2 V_2 / T_2 tenglamani chiqardi.",
+        "Mendeleyev–Klapeyron tenglamasi faqat suyuqliklarning erish jarayonini tavsiflaydi.",
+        "Normal sharoitda (0 °C, 101,3 kPa) istalgan ideal gazning 1 moli 22,4 litr hajm egallaydi.",
+        "Dalton qonuniga ko'ra gazlar aralashmasi bosimi tarkibiy gazlarning parsial bosimlari yig'indisiga teng."
+      ],
+      "answer": 1,
+      "explain": "Noto'g'ri: Mendeleyev–Klapeyron tenglamasi ideal gaz holatining asosiy tenglamasidir.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Mendeleyev–Klapeyron tenglamasining ma'nosi» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Mendeleyev–Klapeyron tenglamasi faqat suyuqliklarning erish jarayonini tavsiflaydi.",
+        "Klapeyron tenglamasiga ko'ra gaz hajmi ham, massasi ham cheksiz o'zgarib tura oladi.",
+        "Mendeleyev–Klapeyron tenglamasi pV = (m/M)RT ideal gazning massasi, molyar massasi va uch parametrini bog'laydi.",
+        "Normal sharoitda 1 mol og'ir karbonat angidrid gazi 1 mol vodoroddan kamroq hajm egallaydi."
+      ],
+      "answer": 2,
+      "explain": "Mendeleyev–Klapeyron tenglamasi pV = (m/M)RT ideal gazning massasi, molyar massasi va uch parametrini bog'laydi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Benoa Klapeyron hissasi (1834)» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Klapeyron tenglamasiga ko'ra gaz hajmi ham, massasi ham cheksiz o'zgarib tura oladi.",
+        "Ideal gaz zichligi ρ = (pM)/(RT) bo'lib, bosim ortishi bilan ortadi, temperatura ko'tarilganda esa kamayadi.",
+        "Dalton qonuniga ko'ra gazlar aralashmasi bosimi tarkibiy gazlarning parsial bosimlari yig'indisiga teng.",
+        "Normal sharoitda (0 °C, 101,3 kPa) istalgan ideal gazning 1 moli 22,4 litr hajm egallaydi."
+      ],
+      "answer": 0,
+      "explain": "Noto'g'ri: p_1 V_1 / T_1 = p_2 V_2 / T_2 faqat gaz massasi o'zgarmas (m = const) bo'lgan hol uchun o'rinlidir.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Benoa Klapeyron hissasi (1834)» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Klapeyron tenglamasiga ko'ra gaz hajmi ham, massasi ham cheksiz o'zgarib tura oladi.",
+        "Normal sharoitda 1 mol og'ir karbonat angidrid gazi 1 mol vodoroddan kamroq hajm egallaydi.",
+        "Aralashmadagi bitta gazning boshqa gazlar yo'qligida ko'rsatadigan bosimi umumiy bosimdan katta bo'ladi.",
+        "1834-yilda B. Klapeyron o'zgarmas massali gazning ixtiyoriy ikki holati uchun p_1 V_1 / T_1 = p_2 V_2 / T_2 tenglamani chiqardi."
+      ],
+      "answer": 3,
+      "explain": "1834-yilda B. Klapeyron o'zgarmas massali gazning ixtiyoriy ikki holati uchun p_1 V_1 / T_1 = p_2 V_2 / T_2 tenglamani chiqardi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Darslik jumlasini to'ldiring: 1834-yilda B. Klapeyron o'zgarmas massali gazning ixtiyoriy ikki holati uchun ____ tenglamani chiqardi.",
+      "answer": "p_1 V_1 / T_1 = p_2 V_2 / T_2",
+      "explain": "1834-yilda B. Klapeyron o'zgarmas massali gazning ixtiyoriy ikki holati uchun p_1 V_1 / T_1 = p_2 V_2 / T_2 tenglamani chiqardi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Avogadro qonuni va molyar hajm (22,4 l)» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Ideal gaz zichligi ρ = (pM)/(RT) bo'lib, bosim ortishi bilan ortadi, temperatura ko'tarilganda esa kamayadi.",
+        "Normal sharoitda 1 mol og'ir karbonat angidrid gazi 1 mol vodoroddan kamroq hajm egallaydi.",
+        "Dalton qonuniga ko'ra gazlar aralashmasi bosimi tarkibiy gazlarning parsial bosimlari yig'indisiga teng.",
+        "Gaz holatining makroskopik parametrlari orqali molyar massa M = mRT/(pV) formuladan topiladi."
+      ],
+      "answer": 1,
+      "explain": "Noto'g'ri: Avogadro qonuniga ko'ra bir xil p va T da teng miqdordagi (1 mol) barcha gazlar teng hajm (22,4 l) egallaydi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Avogadro qonuni va molyar hajm (22,4 l)» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Normal sharoitda (0 °C, 101,3 kPa) istalgan ideal gazning 1 moli 22,4 litr hajm egallaydi.",
+        "Aralashmadagi bitta gazning boshqa gazlar yo'qligida ko'rsatadigan bosimi umumiy bosimdan katta bo'ladi.",
+        "Normal sharoitda 1 mol og'ir karbonat angidrid gazi 1 mol vodoroddan kamroq hajm egallaydi.",
+        "O'zgarmas bosimda havo qizdirilsa, uning zichligi ortib ketadi."
+      ],
+      "answer": 0,
+      "explain": "Normal sharoitda (0 °C, 101,3 kPa) istalgan ideal gazning 1 moli 22,4 litr hajm egallaydi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Dalton qonuni (gazlar aralashmasi bosimi)» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Ideal gaz zichligi ρ = (pM)/(RT) bo'lib, bosim ortishi bilan ortadi, temperatura ko'tarilganda esa kamayadi.",
+        "Berk ballondagi ideal gaz bosimi p = mRT/(MV) formula yordamida hisoblanadi.",
+        "Aralashmadagi bitta gazning boshqa gazlar yo'qligida ko'rsatadigan bosimi umumiy bosimdan katta bo'ladi.",
+        "Gaz holatining makroskopik parametrlari orqali molyar massa M = mRT/(pV) formuladan topiladi."
+      ],
+      "answer": 2,
+      "explain": "Noto'g'ri: boshqa gazlar bo'lmagandagi bosim parsial bosim deyiladi va umumiy bosim parsial bosimlar yig'indisiga teng.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Dalton qonuni (gazlar aralashmasi bosimi)» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Aralashmadagi bitta gazning boshqa gazlar yo'qligida ko'rsatadigan bosimi umumiy bosimdan katta bo'ladi.",
+        "Gaz bosimi va hajmi ko'paytmasi o'zgarmaganda, massani oshirish molyar massani kamaytiradi.",
+        "O'zgarmas bosimda havo qizdirilsa, uning zichligi ortib ketadi.",
+        "Dalton qonuniga ko'ra gazlar aralashmasi bosimi tarkibiy gazlarning parsial bosimlari yig'indisiga teng."
+      ],
+      "answer": 3,
+      "explain": "Dalton qonuniga ko'ra gazlar aralashmasi bosimi tarkibiy gazlarning parsial bosimlari yig'indisiga teng.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Zichlikning bosim va temperaturaga bog'lanishi» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Gaz holatining makroskopik parametrlari orqali molyar massa M = mRT/(pV) formuladan topiladi.",
+        "O'zgarmas bosimda havo qizdirilsa, uning zichligi ortib ketadi.",
+        "Ideal gaz holat tenglamasida temperatura albatta Kelvin shkalasida (T = t + 273) qo'llanilishi lozim.",
+        "Berk ballondagi ideal gaz bosimi p = mRT/(MV) formula yordamida hisoblanadi."
+      ],
+      "answer": 1,
+      "explain": "Noto'g'ri: ρ = pM/(RT) bo'lgani uchun p = const da temperatura ortganda gaz kengayib zichligi kamayadi (havo shari ko'tariladi).",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Zichlikning bosim va temperaturaga bog'lanishi» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "O'zgarmas bosimda havo qizdirilsa, uning zichligi ortib ketadi.",
+        "Bir xil massa, hajm va temperaturada CO2 (M = 44 g/mol) gazining bosimi geliy (M = 4 g/mol) bosimidan katta bo'ladi.",
+        "Gaz bosimi va hajmi ko'paytmasi o'zgarmaganda, massani oshirish molyar massani kamaytiradi.",
+        "Ideal gaz zichligi ρ = (pM)/(RT) bo'lib, bosim ortishi bilan ortadi, temperatura ko'tarilganda esa kamayadi."
+      ],
+      "answer": 3,
+      "explain": "Ideal gaz zichligi ρ = (pM)/(RT) bo'lib, bosim ortishi bilan ortadi, temperatura ko'tarilganda esa kamayadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Molyar massani holat tenglamasidan aniqlash» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Gaz bosimi va hajmi ko'paytmasi o'zgarmaganda, massani oshirish molyar massani kamaytiradi.",
+        "Berk ballondagi ideal gaz bosimi p = mRT/(MV) formula yordamida hisoblanadi.",
+        "Gaz holatining asosiy makroskopik parametrlari bosim p, hajm V va absolyut temperatura T dir.",
+        "Ideal gaz holat tenglamasida temperatura albatta Kelvin shkalasida (T = t + 273) qo'llanilishi lozim."
+      ],
+      "answer": 0,
+      "explain": "Noto'g'ri: molyar massa moddaning o'zgarmas xossasi bo'lib, massa ortsa mos ravishda pV yoki 1/T o'zgaradi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Molyar massani holat tenglamasidan aniqlash» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "pV = νRT tenglamasida t = 0 °C bo'lganda pV = 0 natija chiqadi.",
+        "Bir xil massa, hajm va temperaturada CO2 (M = 44 g/mol) gazining bosimi geliy (M = 4 g/mol) bosimidan katta bo'ladi.",
+        "Gaz holatining makroskopik parametrlari orqali molyar massa M = mRT/(pV) formuladan topiladi.",
+        "Gaz bosimi va hajmi ko'paytmasi o'zgarmaganda, massani oshirish molyar massani kamaytiradi."
+      ],
+      "answer": 2,
+      "explain": "Gaz holatining makroskopik parametrlari orqali molyar massa M = mRT/(pV) formuladan topiladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Gaz ballonidagi bosimni topish (6–7-mashq)» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Bir xil massa, hajm va temperaturada CO2 (M = 44 g/mol) gazining bosimi geliy (M = 4 g/mol) bosimidan katta bo'ladi.",
+        "Gaz holatining asosiy makroskopik parametrlari bosim p, hajm V va absolyut temperatura T dir.",
+        "Mendeleyev–Klapeyron tenglamasi ideal gaz holat tenglamasi bo'lib, p V = (m / M) R T ko'rinishga ega.",
+        "Ideal gaz holat tenglamasida temperatura albatta Kelvin shkalasida (T = t + 273) qo'llanilishi lozim."
+      ],
+      "answer": 0,
+      "explain": "Noto'g'ri: p ~ 1/M bo'lgani uchun molyar massasi kichik geliy 11 marta katta bosim ko'rsatadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Gaz ballonidagi bosimni topish (6–7-mashq)» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "pV = νRT tenglamasida t = 0 °C bo'lganda pV = 0 natija chiqadi.",
+        "Gazning makroskopik parametrlariga faqat bitta molekula diametri kiradi.",
+        "Bir xil massa, hajm va temperaturada CO2 (M = 44 g/mol) gazining bosimi geliy (M = 4 g/mol) bosimidan katta bo'ladi.",
+        "Berk ballondagi ideal gaz bosimi p = mRT/(MV) formula yordamida hisoblanadi."
+      ],
+      "answer": 3,
+      "explain": "Berk ballondagi ideal gaz bosimi p = mRT/(MV) formula yordamida hisoblanadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Temperatura shkalasi Kelvin bilan holat tenglamasi» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Gaz holatining asosiy makroskopik parametrlari bosim p, hajm V va absolyut temperatura T dir.",
+        "pV = νRT tenglamasida t = 0 °C bo'lganda pV = 0 natija chiqadi.",
+        "Massasi o'zgarmas ideal gaz uchun Klapeyron tenglamasi: p_1 V_1 / T_1 = p_2 V_2 / T_2.",
+        "Mendeleyev–Klapeyron tenglamasi ideal gaz holat tenglamasi bo'lib, p V = (m / M) R T ko'rinishga ega."
+      ],
+      "answer": 1,
+      "explain": "Noto'g'ri: t = 0 °C da T = 273 K bo'ladi, shuning uchun gaz bosimi nolga teng emas.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Temperatura shkalasi Kelvin bilan holat tenglamasi» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "pV = νRT tenglamasida t = 0 °C bo'lganda pV = 0 natija chiqadi.",
+        "Mendeleyev–Klapeyron tenglamasi p V = M R T / m ko'rinishda yoziladi.",
+        "Ideal gaz holat tenglamasida temperatura albatta Kelvin shkalasida (T = t + 273) qo'llanilishi lozim.",
+        "Gazning makroskopik parametrlariga faqat bitta molekula diametri kiradi."
+      ],
+      "answer": 2,
+      "explain": "Ideal gaz holat tenglamasida temperatura albatta Kelvin shkalasida (T = t + 273) qo'llanilishi lozim.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Fizika tarixida «O'zgarmas massali ideal gazning uchta makroskopik parametrini bog'lovchi pV/T = const holat tenglamasini yozish» kimning nomi bilan bog'liq?",
+      "options": [
+        "Jak Sharl",
+        "Rudolf Klauzius",
+        "Robert Boyl",
+        "Benua Klapeyron"
+      ],
+      "answer": 3,
+      "explain": "Benua Klapeyron (1834-yil) — O'zgarmas massali ideal gazning uchta makroskopik parametrini bog'lovchi pV/T = const holat tenglamasini yozish.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Benua Klapeyron (1834-yil) qaysi ilmiy natijasi bilan tanilgan?",
+      "options": [
+        "Yorug'lik tezligini o'lchash",
+        "O'zgarmas massali ideal gazning uchta makroskopik parametrini bog'lovchi pV/T = const holat tenglamasini yozish",
+        "Termodinamikaning ikkinchi qonunini ta'riflash",
+        "Broun harakatini kashf qilish"
+      ],
+      "answer": 1,
+      "explain": "Benua Klapeyron (1834-yil) o'zgarmas massali ideal gazning uchta makroskopik parametrini bog'lovchi pV/T = const holat tenglamasini yozish bilan mashhur.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "«O'zgarmas massali ideal gazning uchta makroskopik parametrini bog'lovchi pV/T = const holat tenglamasini yozish» kashfiyoti yoki tajribasi muallifi — ____.",
+      "answer": "Benua Klapeyron",
+      "explain": "Benua Klapeyron (1834-yil) — O'zgarmas massali ideal gazning uchta makroskopik parametrini bog'lovchi pV/T = const holat tenglamasini yozish.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Benua Klapeyron (1834-yil) o'zgarmas massali ideal gazning uchta makroskopik parametrini bog'lovchi pV/T = const holat tenglamasini yozishni amalga oshirgan.",
+      "answer": true,
+      "explain": "Benua Klapeyron (1834-yil) — O'zgarmas massali ideal gazning uchta makroskopik parametrini bog'lovchi pV/T = const holat tenglamasini yozish.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslikka ko'ra, Jak Sharl «O'zgarmas massali ideal gazning uchta makroskopik parametrini bog'lovchi pV/T = const holat tenglamasini yozish» muallifi hisoblanadi.",
+      "answer": false,
+      "explain": "Noto'g'ri: bu natija Benua Klapeyron (1834-yil) nomi bilan bog'liq.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "I bob test (14). 50 mol gaz 75 kPa bosim ostida va 27 °C temperaturada qanday hajmni egallaydi (m^3)?",
+      "options": [
+        "8,31",
+        "6,2",
+        "1,662",
+        "31"
+      ],
+      "answer": 2,
+      "explain": "V = νRT / p = (50 · 8,31 · 300) / 75000 = 1,662 m^3 (I bob 14-test, javob B).",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "I bob test (15). Temperaturasi 27 °C bo'lgan 2 mol gazning bosimini toping (Pa). Gazning hajmini 4 l ga teng deb oling.",
+      "options": [
+        "12,46·10^5",
+        "5,45·10^5",
+        "24,9·10^5",
+        "6,12·10^5"
+      ],
+      "answer": 0,
+      "explain": "p = νRT / V = (2 · 8,31 · 300) / 0,004 = 12,465·10^5 Pa (I bob 15-test, javob C).",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "I bob test (16). Gazning bosimi 12 marta ortsa, hajmi esa 3 marta kamaysa, uning absolyut temperaturasi qanday o'zgaradi?",
+      "options": [
+        "10 marta ortadi",
+        "4 marta ortadi",
+        "3 marta kamayadi",
+        "3 marta ortadi"
+      ],
+      "answer": 1,
+      "explain": "T_2/T_1 = (p_2 V_2)/(p_1 V_1) = 12 / 3 = 4 marta ortadi (I bob 16-test, javob D).",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "I bob test (28). 2 mol ideal gaz 400 K temperaturada 400 kPa bosimga ega bo'lsa, uning hajmi nimaga teng?",
+      "options": [
+        "8,31 l",
+        "41,5 l",
+        "16,62 l",
+        "831 l"
+      ],
+      "answer": 2,
+      "explain": "V = (2 · 8,31 · 400) / 400000 = 0,01662 m^3 = 16,62 l (I bob 28-test, javob C).",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "I bob test (29). Normal sharoitda og'zi berk idish bir xil massali vodorod, azot va kislorod gazlari bilan to'ldirilgan. Qaysi gazning parsial bosimi eng katta?",
+      "options": [
+        "bosimlar teng",
+        "kislorod",
+        "azot",
+        "vodorod"
+      ],
+      "answer": 3,
+      "explain": "p ~ 1/M bo'lgani uchun eng yengil vodorodning parsial bosimi eng katta (I bob 29-test, A).",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "I bob test (30). Gazning bosimi 16,6 kPa, zichligi 0,02 kg/m^3, molyar massasi 2 g/mol. Gazning temperaturasini toping (K).",
+      "options": [
+        "200",
+        "2",
+        "473",
+        "275"
+      ],
+      "answer": 0,
+      "explain": "T = p M / (ρ R) = (16600 · 0,002) / (0,02 · 8,31) ≈ 200 K (I bob 30-test, javob B).",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Namuna masala (32-bet). Hajmi 20 l idishdagi kislorod (M = 32 g/mol) temperaturasi 127 °C, bosimi 160 kPa bo'lsa, gaz massasi qancha?",
+      "options": [
+        "120·10^-3 kg",
+        "30,8·10^-3 kg",
+        "15,4·10^-3 kg",
+        "61,6·10^-3 kg"
+      ],
+      "answer": 1,
+      "explain": "m = pVM / (RT) = (16·10^4 · 20·10^-3 · 32·10^-3) / (8,31 · 400) ≈ 30,8·10^-3 kg (32-bet).",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "7-mashq. Bosimi 0,45 MPa va temperaturasi 52 °C bo'lganda 500 mol gaz qanday hajmni egallaydi?",
+      "options": [
+        "1,5 m^3",
+        "0,5 m^3",
+        "6 m^3",
+        "3 m^3"
+      ],
+      "answer": 3,
+      "explain": "T = 325 K; V = (500 · 8,31 · 325) / 450000 ≈ 3 m^3 (7-mashq, 1-masala).",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "7-mashq. Hajmi 0,05 m^3 va temperaturasi 500 K bo'lgan gazning bosimi 250 kPa. Modda miqdorini aniqlang.",
+      "options": [
+        "2,4 mol",
+        "1,5 mol",
+        "3 mol",
+        "6 mol"
+      ],
+      "answer": 2,
+      "explain": "ν = pV / (RT) = (250000 · 0,05) / (8,31 · 500) ≈ 3 mol (7-mashq, 2-masala).",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "7-mashq. Massasi 8 g bo'lgan gaz 27 °C temperaturada va 150 kPa bosimda 4,15 l hajmni egallaydi. Bu qanday gaz?",
+      "options": [
+        "Kislorod (M = 32 g/mol)",
+        "Azot (M = 28 g/mol)",
+        "Karbonat angidrid (M = 44 g/mol)",
+        "Vodorod (M = 2 g/mol)"
+      ],
+      "answer": 0,
+      "explain": "M = mRT / (pV) = (8·10^-3 · 8,31 · 300) / (150000 · 4,15·10^-3) ≈ 0,032 kg/mol = 32 g/mol — kislorod (7-mashq, 3-masala).",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "7-mashq. Temperaturasi 367 °C (640 K) va bosimi 415 kPa bo'lgan kislorod gazining zichligi qanday?",
+      "options": [
+        "1,25 kg/m^3",
+        "0,5 kg/m^3",
+        "5 kg/m^3",
+        "2,5 kg/m^3"
+      ],
+      "answer": 3,
+      "explain": "ρ = pM/(RT) = (415000 · 0,032) / (8,31 · 640) ≈ 2,5 kg/m^3 (7-mashq, 4-masala).",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "7-mashq. Temperaturasi 17 °C (290 K) bo'lgan 4×5×3 m^3 o'lchamli xonadagi havo (10^5 Pa) modda miqdorini aniqlang.",
+      "options": [
+        "≈ 1200 mol",
+        "≈ 2490 mol",
+        "≈ 5000 mol",
+        "≈ 500 mol"
+      ],
+      "answer": 1,
+      "explain": "V = 60 m^3; ν = pV/(RT) = (10^5 · 60) / (8,31 · 290) ≈ 2490 mol (7-mashq, 7-masala).",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «Klapeyron» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "Bosim, hajm va temperatura",
+        "pV = νRT tenglamasi hammuallifi",
+        "pV/T = const tenglamasi muallifi",
+        "Aralashmadagi bitta gaz bosimi"
+      ],
+      "answer": 2,
+      "explain": "Klapeyron — pV/T = const tenglamasi muallifi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«pV/T = const tenglamasi muallifi» izohi qaysi fizik atama yoki kattalikka tegishli?",
+      "options": [
+        "Klapeyron",
+        "Parsial",
+        "Parametr",
+        "Mendeleyev"
+      ],
+      "answer": 0,
+      "explain": "Klapeyron — pV/T = const tenglamasi muallifi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Klapeyron» — pV/T = const tenglamasi muallifi.",
+      "answer": true,
+      "explain": "Klapeyron — pV/T = const tenglamasi muallifi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «Mendeleyev» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "Aralashmadagi bitta gaz bosimi",
+        "pV/T = const tenglamasi muallifi",
+        "pV = νRT tenglamasi hammuallifi",
+        "Bosim, hajm va temperatura"
+      ],
+      "answer": 2,
+      "explain": "Mendeleyev — pV = νRT tenglamasi hammuallifi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«pV = νRT tenglamasi hammuallifi» izohi qaysi fizik atama yoki kattalikka tegishli?",
+      "options": [
+        "Parametr",
+        "Klapeyron",
+        "Parsial",
+        "Mendeleyev"
+      ],
+      "answer": 3,
+      "explain": "Mendeleyev — pV = νRT tenglamasi hammuallifi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Mendeleyev» — pV = νRT tenglamasi hammuallifi.",
+      "answer": true,
+      "explain": "Mendeleyev — pV = νRT tenglamasi hammuallifi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «Parametr» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "pV = νRT tenglamasi hammuallifi",
+        "Bosim, hajm va temperatura",
+        "pV/T = const tenglamasi muallifi",
+        "Aralashmadagi bitta gaz bosimi"
+      ],
+      "answer": 1,
+      "explain": "Parametr — bosim, hajm va temperatura.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«Bosim, hajm va temperatura» izohi qaysi fizik atama yoki kattalikka tegishli?",
+      "options": [
+        "Parametr",
+        "Klapeyron",
+        "Mendeleyev",
+        "Parsial"
+      ],
+      "answer": 0,
+      "explain": "Parametr — bosim, hajm va temperatura.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Parametr» — bosim, hajm va temperatura.",
+      "answer": true,
+      "explain": "Parametr — bosim, hajm va temperatura.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «Parsial» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "pV/T = const tenglamasi muallifi",
+        "pV = νRT tenglamasi hammuallifi",
+        "Aralashmadagi bitta gaz bosimi",
+        "Bosim, hajm va temperatura"
+      ],
+      "answer": 2,
+      "explain": "Parsial — aralashmadagi bitta gaz bosimi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«Aralashmadagi bitta gaz bosimi» izohi qaysi fizik atama yoki kattalikka tegishli?",
+      "options": [
+        "Parametr",
+        "Klapeyron",
+        "Mendeleyev",
+        "Parsial"
+      ],
+      "answer": 3,
+      "explain": "Parsial — aralashmadagi bitta gaz bosimi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Parsial» — aralashmadagi bitta gaz bosimi.",
+      "answer": true,
+      "explain": "Parsial — aralashmadagi bitta gaz bosimi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «Balon» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "O'zgarmas hajmli gaz idishi",
+        "pV = νRT tenglamasi hammuallifi",
+        "pV/T = const tenglamasi muallifi",
+        "Bosim, hajm va temperatura"
+      ],
+      "answer": 0,
+      "explain": "Balon — o'zgarmas hajmli gaz idishi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«O'zgarmas hajmli gaz idishi» izohi qaysi fizik atama yoki kattalikka tegishli?",
+      "options": [
+        "Mendeleyev",
+        "Balon",
+        "Parametr",
+        "Klapeyron"
+      ],
+      "answer": 1,
+      "explain": "Balon — o'zgarmas hajmli gaz idishi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Balon» — o'zgarmas hajmli gaz idishi.",
+      "answer": true,
+      "explain": "Balon — o'zgarmas hajmli gaz idishi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«pM/(RT) ga teng gaz kattaligi» izohi qaysi fizik atama yoki kattalikka tegishli?",
+      "options": [
+        "Parametr",
+        "Zichlik",
+        "Klapeyron",
+        "Mendeleyev"
+      ],
+      "answer": 1,
+      "explain": "Zichlik — pM/(RT) ga teng gaz kattaligi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Zichlik» — pM/(RT) ga teng gaz kattaligi.",
+      "answer": true,
+      "explain": "Zichlik — pM/(RT) ga teng gaz kattaligi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«Juda kam bosimli siyrak muhit» izohi qaysi fizik atama yoki kattalikka tegishli?",
+      "options": [
+        "Klapeyron",
+        "Mendeleyev",
+        "Parametr",
+        "Vakuum"
+      ],
+      "answer": 3,
+      "explain": "Vakuum — juda kam bosimli siyrak muhit.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Vakuum» — juda kam bosimli siyrak muhit.",
+      "answer": true,
+      "explain": "Vakuum — juda kam bosimli siyrak muhit.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «Xona havosi» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "pV = νRT tenglamasi hammuallifi",
+        "pV/T = const tenglamasi muallifi",
+        "Molyar massasi 29 g/mol aralashma",
+        "Bosim, hajm va temperatura"
+      ],
+      "answer": 2,
+      "explain": "Xona havosi — molyar massasi 29 g/mol aralashma.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«Molyar massasi 29 g/mol aralashma» izohi qaysi fizik atama yoki kattalikka tegishli?",
+      "options": [
+        "Xona havosi",
+        "Parametr",
+        "Klapeyron",
+        "Mendeleyev"
+      ],
+      "answer": 0,
+      "explain": "Xona havosi — molyar massasi 29 g/mol aralashma.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Xona havosi» — molyar massasi 29 g/mol aralashma.",
+      "answer": true,
+      "explain": "Xona havosi — molyar massasi 29 g/mol aralashma.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«pV/T = const tenglamasini yaratgan olim» izohi qaysi fizik atama yoki kattalikka tegishli?",
+      "options": [
+        "Klapeyron",
+        "Parsial",
+        "Mendeleyev",
+        "Parametr"
+      ],
+      "answer": 0,
+      "explain": "Klapeyron — pV/T = const tenglamasini yaratgan olim.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Klapeyron» — pV/T = const tenglamasini yaratgan olim.",
+      "answer": true,
+      "explain": "Klapeyron — pV/T = const tenglamasini yaratgan olim.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«pV = (m/M)RT tenglamasini keltirib chiqargan olim» izohi qaysi fizik atama yoki kattalikka tegishli?",
+      "options": [
+        "Klapeyron",
+        "Parametr",
+        "Mendeleyev",
+        "Parsial"
+      ],
+      "answer": 2,
+      "explain": "Mendeleyev — pV = (m/M)RT tenglamasini keltirib chiqargan olim.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Mendeleyev» — pV = (m/M)RT tenglamasini keltirib chiqargan olim.",
+      "answer": true,
+      "explain": "Mendeleyev — pV = (m/M)RT tenglamasini keltirib chiqargan olim.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«Aralashmadagi bitta gazning xususiy bosimi» izohi qaysi fizik atama yoki kattalikka tegishli?",
+      "options": [
+        "Klapeyron",
+        "Parametr",
+        "Mendeleyev",
+        "Parsial"
+      ],
+      "answer": 3,
+      "explain": "Parsial — aralashmadagi bitta gazning xususiy bosimi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Parsial» — aralashmadagi bitta gazning xususiy bosimi.",
+      "answer": true,
+      "explain": "Parsial — aralashmadagi bitta gazning xususiy bosimi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Mendeleyev–Klapeyron tenglamasi», «Klapeyron tenglamasi» yoki «Ideal gaz bosimining zichlik bilan bog'lanishi»ga emas, balki «Makroskopik parametrlar»ga tegishli?",
+      "options": [
+        "Ideal gazning massasi, molyar massasi, bosimi, hajmi va temperaturasini bog'lovchi tenglama: p V = (m / M) R T",
+        "Gaz holatini xarakterlovchi uchta asosiy kattalik: bosim (p), hajm (V) va absolyut temperatura (T)",
+        "O'zgarmas massali ideal gazning bir holatdan ikkinchi holatga o'tishida bosim va hajm ko'paytmasining absolyut temperaturaga nisbati o'zgarmas: pV/T = const",
+        "Mendeleyev–Klapeyron tenglamasidan gaz bosimi p = ρ R T / M va zichligi ρ = p M / (R T) ko'rinishida aniqlanadi"
+      ],
+      "answer": 1,
+      "explain": "Gaz holatining asosiy makroskopik parametrlari bosim p, hajm V va absolyut temperatura T dir.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Ideal gaz holatining Mendeleyev–Klapeyron va Klapeyron tenglamalari» mavzusida qaysi tushuncha «gaz holatini xarakterlovchi uchta asosiy kattalik: bosim (p), hajm (V) va absolyut temperatura (T)» mazmunini ifodalaydi?",
+      "options": [
+        "Klapeyron tenglamasi",
+        "Makroskopik parametrlar",
+        "Mendeleyev–Klapeyron tenglamasi",
+        "Ideal gaz bosimining zichlik bilan bog'lanishi"
+      ],
+      "answer": 1,
+      "explain": "Gaz holatining asosiy makroskopik parametrlari bosim p, hajm V va absolyut temperatura T dir.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Klapeyron tenglamasi», «Ideal gaz bosimining zichlik bilan bog'lanishi» yoki «Parsial bosim va molyar massa»ga emas, balki «Mendeleyev–Klapeyron tenglamasi»ga tegishli?",
+      "options": [
+        "O'zgarmas massali ideal gazning bir holatdan ikkinchi holatga o'tishida bosim va hajm ko'paytmasining absolyut temperaturaga nisbati o'zgarmas: pV/T = const",
+        "Mendeleyev–Klapeyron tenglamasidan gaz bosimi p = ρ R T / M va zichligi ρ = p M / (R T) ko'rinishida aniqlanadi",
+        "Ideal gazning massasi, molyar massasi, bosimi, hajmi va temperaturasini bog'lovchi tenglama: p V = (m / M) R T",
+        "Bir xil massali har xil gazlar solingan berk idishda molyar massasi eng kichik bo'lgan gaz (masalan, vodorod) eng ko'p mol miqdorga ega bo'lib, eng katta parsial bosim beradi"
+      ],
+      "answer": 2,
+      "explain": "Mendeleyev–Klapeyron tenglamasi ideal gaz holat tenglamasi bo'lib, p V = (m / M) R T ko'rinishga ega.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Ideal gaz holatining Mendeleyev–Klapeyron va Klapeyron tenglamalari» mavzusida qaysi tushuncha «ideal gazning massasi, molyar massasi, bosimi, hajmi va temperaturasini bog'lovchi tenglama: p V = (m / M) R T» mazmunini ifodalaydi?",
+      "options": [
+        "Parsial bosim va molyar massa",
+        "Klapeyron tenglamasi",
+        "Ideal gaz bosimining zichlik bilan bog'lanishi",
+        "Mendeleyev–Klapeyron tenglamasi"
+      ],
+      "answer": 3,
+      "explain": "Mendeleyev–Klapeyron tenglamasi ideal gaz holat tenglamasi bo'lib, p V = (m / M) R T ko'rinishga ega.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Ideal gaz bosimining zichlik bilan bog'lanishi», «Parsial bosim va molyar massa» yoki «Normal sharoitda 1 mol gaz hajmi»ga emas, balki «Klapeyron tenglamasi»ga tegishli?",
+      "options": [
+        "O'zgarmas massali ideal gazning bir holatdan ikkinchi holatga o'tishida bosim va hajm ko'paytmasining absolyut temperaturaga nisbati o'zgarmas: pV/T = const",
+        "Bir xil massali har xil gazlar solingan berk idishda molyar massasi eng kichik bo'lgan gaz (masalan, vodorod) eng ko'p mol miqdorga ega bo'lib, eng katta parsial bosim beradi",
+        "Mendeleyev–Klapeyron tenglamasidan gaz bosimi p = ρ R T / M va zichligi ρ = p M / (R T) ko'rinishida aniqlanadi",
+        "Normal sharoitda (p_0 ≈ 10^5 Pa, T_0 = 273 K) 1 mol ideal gaz taxminan 22,4 litr (2,24·10^-2 m^3) hajmni egallaydi"
+      ],
+      "answer": 0,
+      "explain": "Massasi o'zgarmas ideal gaz uchun Klapeyron tenglamasi: p_1 V_1 / T_1 = p_2 V_2 / T_2.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Ideal gaz holatining Mendeleyev–Klapeyron va Klapeyron tenglamalari» mavzusida qaysi tushuncha «o'zgarmas massali ideal gazning bir holatdan ikkinchi holatga o'tishida bosim va hajm ko'paytmasining absolyut temperaturaga nisbati o'zgarmas: pV/T = const» mazmunini ifodalaydi?",
+      "options": [
+        "Parsial bosim va molyar massa",
+        "Klapeyron tenglamasi",
+        "Ideal gaz bosimining zichlik bilan bog'lanishi",
+        "Normal sharoitda 1 mol gaz hajmi"
+      ],
+      "answer": 1,
+      "explain": "Massasi o'zgarmas ideal gaz uchun Klapeyron tenglamasi: p_1 V_1 / T_1 = p_2 V_2 / T_2.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Parsial bosim va molyar massa», «Normal sharoitda 1 mol gaz hajmi» yoki «Modda miqdori bo'yicha holat tenglamasi»ga emas, balki «Ideal gaz bosimining zichlik bilan bog'lanishi»ga tegishli?",
+      "options": [
+        "ν = m / M bo'lgani uchun ideal gaz holat tenglamasi p V = ν R T shaklida ham yoziladi",
+        "Normal sharoitda (p_0 ≈ 10^5 Pa, T_0 = 273 K) 1 mol ideal gaz taxminan 22,4 litr (2,24·10^-2 m^3) hajmni egallaydi",
+        "Mendeleyev–Klapeyron tenglamasidan gaz bosimi p = ρ R T / M va zichligi ρ = p M / (R T) ko'rinishida aniqlanadi",
+        "Bir xil massali har xil gazlar solingan berk idishda molyar massasi eng kichik bo'lgan gaz (masalan, vodorod) eng ko'p mol miqdorga ega bo'lib, eng katta parsial bosim beradi"
+      ],
+      "answer": 2,
+      "explain": "Ideal gazning zichligi bosim va temperatura orqali ρ = p M / (R T) formuladan topiladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Ideal gaz holatining Mendeleyev–Klapeyron va Klapeyron tenglamalari» mavzusida qaysi tushuncha «mendeleyev–Klapeyron tenglamasidan gaz bosimi p = ρ R T / M va zichligi ρ = p M / (R T) ko'rinishida aniqlanadi» mazmunini ifodalaydi?",
+      "options": [
+        "Parsial bosim va molyar massa",
+        "Normal sharoitda 1 mol gaz hajmi",
+        "Modda miqdori bo'yicha holat tenglamasi",
+        "Ideal gaz bosimining zichlik bilan bog'lanishi"
+      ],
+      "answer": 3,
+      "explain": "Ideal gazning zichligi bosim va temperatura orqali ρ = p M / (R T) formuladan topiladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Normal sharoitda 1 mol gaz hajmi», «Modda miqdori bo'yicha holat tenglamasi» yoki «Klapeyron tenglamasini birlashtiruvchi rol»ga emas, balki «Parsial bosim va molyar massa»ga tegishli?",
+      "options": [
+        "Bir xil massali har xil gazlar solingan berk idishda molyar massasi eng kichik bo'lgan gaz (masalan, vodorod) eng ko'p mol miqdorga ega bo'lib, eng katta parsial bosim beradi",
+        "pV = νRT tenglama B. Klapeyron tenglamasi va Mendeleyevning 1 mol gaz uchun yozuvini birlashtirib Mendeleyev–Klapeyron tenglamasi deb ataladi",
+        "ν = m / M bo'lgani uchun ideal gaz holat tenglamasi p V = ν R T shaklida ham yoziladi",
+        "Normal sharoitda (p_0 ≈ 10^5 Pa, T_0 = 273 K) 1 mol ideal gaz taxminan 22,4 litr (2,24·10^-2 m^3) hajmni egallaydi"
+      ],
+      "answer": 0,
+      "explain": "Bir xil massali vodorod, azot va kislorod gazlari teng sharoitda bo'lganda vodorodning parsial bosimi eng katta bo'ladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Ideal gaz holatining Mendeleyev–Klapeyron va Klapeyron tenglamalari» mavzusida qaysi tushuncha «bir xil massali har xil gazlar solingan berk idishda molyar massasi eng kichik bo'lgan gaz (masalan, vodorod) eng ko'p mol miqdorga ega bo'lib, eng katta parsial bosim beradi» mazmunini ifodalaydi?",
+      "options": [
+        "Klapeyron tenglamasini birlashtiruvchi rol",
+        "Modda miqdori bo'yicha holat tenglamasi",
+        "Parsial bosim va molyar massa",
+        "Normal sharoitda 1 mol gaz hajmi"
+      ],
+      "answer": 2,
+      "explain": "Bir xil massali vodorod, azot va kislorod gazlari teng sharoitda bo'lganda vodorodning parsial bosimi eng katta bo'ladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Modda miqdori bo'yicha holat tenglamasi», «Klapeyron tenglamasini birlashtiruvchi rol» yoki «Mendeleyev–Klapeyron tenglamasining ma'nosi»ga emas, balki «Normal sharoitda 1 mol gaz hajmi»ga tegishli?",
+      "options": [
+        "D. I. Mendeleyev 1874-yilda Klapeyron tenglamasini Avogadro qonuni bilan birlashtirib, gaz massasi m va molyar massasi M orqali holat tenglamasini pV = (m/M)RT ko'rinishda yozdi",
+        "Normal sharoitda (p_0 ≈ 10^5 Pa, T_0 = 273 K) 1 mol ideal gaz taxminan 22,4 litr (2,24·10^-2 m^3) hajmni egallaydi",
+        "pV = νRT tenglama B. Klapeyron tenglamasi va Mendeleyevning 1 mol gaz uchun yozuvini birlashtirib Mendeleyev–Klapeyron tenglamasi deb ataladi",
+        "ν = m / M bo'lgani uchun ideal gaz holat tenglamasi p V = ν R T shaklida ham yoziladi"
+      ],
+      "answer": 1,
+      "explain": "Normal sharoitda 1 mol ideal gaz egallaydigan hajm taxminan 22,4 litr ga teng.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Ideal gaz holatining Mendeleyev–Klapeyron va Klapeyron tenglamalari» mavzusida qaysi tushuncha «normal sharoitda (p_0 ≈ 10^5 Pa, T_0 = 273 K) 1 mol ideal gaz taxminan 22,4 litr (2,24·10^-2 m^3) hajmni egallaydi» mazmunini ifodalaydi?",
+      "options": [
+        "Klapeyron tenglamasini birlashtiruvchi rol",
+        "Modda miqdori bo'yicha holat tenglamasi",
+        "Mendeleyev–Klapeyron tenglamasining ma'nosi",
+        "Normal sharoitda 1 mol gaz hajmi"
+      ],
+      "answer": 3,
+      "explain": "Normal sharoitda 1 mol ideal gaz egallaydigan hajm taxminan 22,4 litr ga teng.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Klapeyron tenglamasini birlashtiruvchi rol», «Mendeleyev–Klapeyron tenglamasining ma'nosi» yoki «Benoa Klapeyron hissasi (1834)»ga emas, balki «Modda miqdori bo'yicha holat tenglamasi»ga tegishli?",
+      "options": [
+        "ν = m / M bo'lgani uchun ideal gaz holat tenglamasi p V = ν R T shaklida ham yoziladi",
+        "D. I. Mendeleyev 1874-yilda Klapeyron tenglamasini Avogadro qonuni bilan birlashtirib, gaz massasi m va molyar massasi M orqali holat tenglamasini pV = (m/M)RT ko'rinishda yozdi",
+        "Fransuz fizigi Klapeyron 1834-yilda Boyl–Mariott va Gey-Lyussak qonunlarini birlashtirib, o'zgarmas massali gaz uchun pV/T = const tenglamasini yaratdi",
+        "pV = νRT tenglama B. Klapeyron tenglamasi va Mendeleyevning 1 mol gaz uchun yozuvini birlashtirib Mendeleyev–Klapeyron tenglamasi deb ataladi"
+      ],
+      "answer": 0,
+      "explain": "Modda miqdori ν kiritilganda ideal gaz holat tenglamasi p V = ν R T ko'rinishni oladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Ideal gaz holatining Mendeleyev–Klapeyron va Klapeyron tenglamalari» mavzusida qaysi tushuncha «ν = m / M bo'lgani uchun ideal gaz holat tenglamasi p V = ν R T shaklida ham yoziladi» mazmunini ifodalaydi?",
+      "options": [
+        "Modda miqdori bo'yicha holat tenglamasi",
+        "Klapeyron tenglamasini birlashtiruvchi rol",
+        "Benoa Klapeyron hissasi (1834)",
+        "Mendeleyev–Klapeyron tenglamasining ma'nosi"
+      ],
+      "answer": 0,
+      "explain": "Modda miqdori ν kiritilganda ideal gaz holat tenglamasi p V = ν R T ko'rinishni oladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Mendeleyev–Klapeyron tenglamasining ma'nosi», «Benoa Klapeyron hissasi (1834)» yoki «Avogadro qonuni va molyar hajm (22,4 l)»ga emas, balki «Klapeyron tenglamasini birlashtiruvchi rol»ga tegishli?",
+      "options": [
+        "D. I. Mendeleyev 1874-yilda Klapeyron tenglamasini Avogadro qonuni bilan birlashtirib, gaz massasi m va molyar massasi M orqali holat tenglamasini pV = (m/M)RT ko'rinishda yozdi",
+        "Normal sharoitda (T = 273 K, p = 101,3 kPa) har qanday ideal gazning 1 moli bir xil V_0 = 22,4 l (22,4·10^-3 m^3) hajmni egallaydi",
+        "pV = νRT tenglama B. Klapeyron tenglamasi va Mendeleyevning 1 mol gaz uchun yozuvini birlashtirib Mendeleyev–Klapeyron tenglamasi deb ataladi",
+        "Fransuz fizigi Klapeyron 1834-yilda Boyl–Mariott va Gey-Lyussak qonunlarini birlashtirib, o'zgarmas massali gaz uchun pV/T = const tenglamasini yaratdi"
+      ],
+      "answer": 2,
+      "explain": "Mendeleyev–Klapeyron tenglamasi bir tomondan Klapeyron, ikkinchi tomondan D.I. Mendeleyev ishlari natijasidir.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Ideal gaz holatining Mendeleyev–Klapeyron va Klapeyron tenglamalari» mavzusida qaysi tushuncha «pV = νRT tenglama B. Klapeyron tenglamasi va Mendeleyevning 1 mol gaz uchun yozuvini birlashtirib Mendeleyev–Klapeyron tenglamasi deb ataladi» mazmunini ifodalaydi?",
+      "options": [
+        "Avogadro qonuni va molyar hajm (22,4 l)",
+        "Klapeyron tenglamasini birlashtiruvchi rol",
+        "Mendeleyev–Klapeyron tenglamasining ma'nosi",
+        "Benoa Klapeyron hissasi (1834)"
+      ],
+      "answer": 1,
+      "explain": "Mendeleyev–Klapeyron tenglamasi bir tomondan Klapeyron, ikkinchi tomondan D.I. Mendeleyev ishlari natijasidir.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Benoa Klapeyron hissasi (1834)», «Avogadro qonuni va molyar hajm (22,4 l)» yoki «Dalton qonuni (gazlar aralashmasi bosimi)»ga emas, balki «Mendeleyev–Klapeyron tenglamasining ma'nosi»ga tegishli?",
+      "options": [
+        "Normal sharoitda (T = 273 K, p = 101,3 kPa) har qanday ideal gazning 1 moli bir xil V_0 = 22,4 l (22,4·10^-3 m^3) hajmni egallaydi",
+        "Bir-biri bilan kimyoviy reaksiyaga kirishmaydigan ideal gazlar aralashmasining umumiy bosimi har bir gazning parsial bosimlari yig'indisiga teng: p = p_1 + p_2 + ...",
+        "Fransuz fizigi Klapeyron 1834-yilda Boyl–Mariott va Gey-Lyussak qonunlarini birlashtirib, o'zgarmas massali gaz uchun pV/T = const tenglamasini yaratdi",
+        "D. I. Mendeleyev 1874-yilda Klapeyron tenglamasini Avogadro qonuni bilan birlashtirib, gaz massasi m va molyar massasi M orqali holat tenglamasini pV = (m/M)RT ko'rinishda yozdi"
+      ],
+      "answer": 3,
+      "explain": "Mendeleyev–Klapeyron tenglamasi pV = (m/M)RT ideal gazning massasi, molyar massasi va uch parametrini bog'laydi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Ideal gaz holatining Mendeleyev–Klapeyron va Klapeyron tenglamalari» mavzusida qaysi tushuncha «d. I. Mendeleyev 1874-yilda Klapeyron tenglamasini Avogadro qonuni bilan birlashtirib, gaz massasi m va molyar massasi M orqali holat tenglamasini pV = (m/M)RT ko'rinishda yozdi» mazmunini ifodalaydi?",
+      "options": [
+        "Benoa Klapeyron hissasi (1834)",
+        "Mendeleyev–Klapeyron tenglamasining ma'nosi",
+        "Dalton qonuni (gazlar aralashmasi bosimi)",
+        "Avogadro qonuni va molyar hajm (22,4 l)"
+      ],
+      "answer": 1,
+      "explain": "Mendeleyev–Klapeyron tenglamasi pV = (m/M)RT ideal gazning massasi, molyar massasi va uch parametrini bog'laydi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Avogadro qonuni va molyar hajm (22,4 l)», «Dalton qonuni (gazlar aralashmasi bosimi)» yoki «Zichlikning bosim va temperaturaga bog'lanishi»ga emas, balki «Benoa Klapeyron hissasi (1834)»ga tegishli?",
+      "options": [
+        "Mendeleyev–Klapeyron tenglamasidan ideal gaz zichligi ρ = m/V = (pM)/(RT) formula bilan aniqlanadi",
+        "Bir-biri bilan kimyoviy reaksiyaga kirishmaydigan ideal gazlar aralashmasining umumiy bosimi har bir gazning parsial bosimlari yig'indisiga teng: p = p_1 + p_2 + ...",
+        "Fransuz fizigi Klapeyron 1834-yilda Boyl–Mariott va Gey-Lyussak qonunlarini birlashtirib, o'zgarmas massali gaz uchun pV/T = const tenglamasini yaratdi",
+        "Normal sharoitda (T = 273 K, p = 101,3 kPa) har qanday ideal gazning 1 moli bir xil V_0 = 22,4 l (22,4·10^-3 m^3) hajmni egallaydi"
+      ],
+      "answer": 2,
+      "explain": "1834-yilda B. Klapeyron o'zgarmas massali gazning ixtiyoriy ikki holati uchun p_1 V_1 / T_1 = p_2 V_2 / T_2 tenglamani chiqardi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Ideal gaz holatining Mendeleyev–Klapeyron va Klapeyron tenglamalari» mavzusida qaysi tushuncha «fransuz fizigi Klapeyron 1834-yilda Boyl–Mariott va Gey-Lyussak qonunlarini birlashtirib, o'zgarmas massali gaz uchun pV/T = const tenglamasini yaratdi» mazmunini ifodalaydi?",
+      "options": [
+        "Zichlikning bosim va temperaturaga bog'lanishi",
+        "Avogadro qonuni va molyar hajm (22,4 l)",
+        "Dalton qonuni (gazlar aralashmasi bosimi)",
+        "Benoa Klapeyron hissasi (1834)"
+      ],
+      "answer": 3,
+      "explain": "1834-yilda B. Klapeyron o'zgarmas massali gazning ixtiyoriy ikki holati uchun p_1 V_1 / T_1 = p_2 V_2 / T_2 tenglamani chiqardi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Dalton qonuni (gazlar aralashmasi bosimi)», «Zichlikning bosim va temperaturaga bog'lanishi» yoki «Molyar massani holat tenglamasidan aniqlash»ga emas, balki «Avogadro qonuni va molyar hajm (22,4 l)»ga tegishli?",
+      "options": [
+        "Normal sharoitda (T = 273 K, p = 101,3 kPa) har qanday ideal gazning 1 moli bir xil V_0 = 22,4 l (22,4·10^-3 m^3) hajmni egallaydi",
+        "Bir-biri bilan kimyoviy reaksiyaga kirishmaydigan ideal gazlar aralashmasining umumiy bosimi har bir gazning parsial bosimlari yig'indisiga teng: p = p_1 + p_2 + ...",
+        "Gazning bosimi p, hajmi V, massasi m va temperaturasi T ma'lum bo'lsa, uning molyar massasi M = mRT / (pV) formula bilan topiladi",
+        "Mendeleyev–Klapeyron tenglamasidan ideal gaz zichligi ρ = m/V = (pM)/(RT) formula bilan aniqlanadi"
+      ],
+      "answer": 0,
+      "explain": "Normal sharoitda (0 °C, 101,3 kPa) istalgan ideal gazning 1 moli 22,4 litr hajm egallaydi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Ideal gaz holatining Mendeleyev–Klapeyron va Klapeyron tenglamalari» mavzusida qaysi tushuncha «normal sharoitda (T = 273 K, p = 101,3 kPa) har qanday ideal gazning 1 moli bir xil V_0 = 22,4 l (22,4·10^-3 m^3) hajmni egallaydi» mazmunini ifodalaydi?",
+      "options": [
+        "Avogadro qonuni va molyar hajm (22,4 l)",
+        "Molyar massani holat tenglamasidan aniqlash",
+        "Zichlikning bosim va temperaturaga bog'lanishi",
+        "Dalton qonuni (gazlar aralashmasi bosimi)"
+      ],
+      "answer": 0,
+      "explain": "Normal sharoitda (0 °C, 101,3 kPa) istalgan ideal gazning 1 moli 22,4 litr hajm egallaydi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Zichlikning bosim va temperaturaga bog'lanishi», «Molyar massani holat tenglamasidan aniqlash» yoki «Gaz ballonidagi bosimni topish (6–7-mashq)»ga emas, balki «Dalton qonuni (gazlar aralashmasi bosimi)»ga tegishli?",
+      "options": [
+        "Mendeleyev–Klapeyron tenglamasidan ideal gaz zichligi ρ = m/V = (pM)/(RT) formula bilan aniqlanadi",
+        "Ballon hajmi V, gaz massasi m, molyar massasi M va temperaturasi T berilganda gaz bosimi p = (mRT)/(MV) formula bilan hisoblanadi",
+        "Gazning bosimi p, hajmi V, massasi m va temperaturasi T ma'lum bo'lsa, uning molyar massasi M = mRT / (pV) formula bilan topiladi",
+        "Bir-biri bilan kimyoviy reaksiyaga kirishmaydigan ideal gazlar aralashmasining umumiy bosimi har bir gazning parsial bosimlari yig'indisiga teng: p = p_1 + p_2 + ..."
+      ],
+      "answer": 3,
+      "explain": "Dalton qonuniga ko'ra gazlar aralashmasi bosimi tarkibiy gazlarning parsial bosimlari yig'indisiga teng.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Ideal gaz holatining Mendeleyev–Klapeyron va Klapeyron tenglamalari» mavzusida qaysi tushuncha «bir-biri bilan kimyoviy reaksiyaga kirishmaydigan ideal gazlar aralashmasining umumiy bosimi har bir gazning parsial bosimlari yig'indisiga teng: p = p_1 + p_2 + ...» mazmunini ifodalaydi?",
+      "options": [
+        "Zichlikning bosim va temperaturaga bog'lanishi",
+        "Gaz ballonidagi bosimni topish (6–7-mashq)",
+        "Dalton qonuni (gazlar aralashmasi bosimi)",
+        "Molyar massani holat tenglamasidan aniqlash"
+      ],
+      "answer": 2,
+      "explain": "Dalton qonuniga ko'ra gazlar aralashmasi bosimi tarkibiy gazlarning parsial bosimlari yig'indisiga teng.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Molyar massani holat tenglamasidan aniqlash», «Gaz ballonidagi bosimni topish (6–7-mashq)» yoki «Temperatura shkalasi Kelvin bilan holat tenglamasi»ga emas, balki «Zichlikning bosim va temperaturaga bog'lanishi»ga tegishli?",
+      "options": [
+        "Ballon hajmi V, gaz massasi m, molyar massasi M va temperaturasi T berilganda gaz bosimi p = (mRT)/(MV) formula bilan hisoblanadi",
+        "Mendeleyev–Klapeyron tenglamasidan ideal gaz zichligi ρ = m/V = (pM)/(RT) formula bilan aniqlanadi",
+        "Mendeleyev–Klapeyron tenglamasida temperatura faqat Kelvin absolyut shkalasida (T = t + 273) qo'yilishi shart, chunki 0 °C da bosim nolga teng emas",
+        "Gazning bosimi p, hajmi V, massasi m va temperaturasi T ma'lum bo'lsa, uning molyar massasi M = mRT / (pV) formula bilan topiladi"
+      ],
+      "answer": 1,
+      "explain": "Ideal gaz zichligi ρ = (pM)/(RT) bo'lib, bosim ortishi bilan ortadi, temperatura ko'tarilganda esa kamayadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Ideal gaz holatining Mendeleyev–Klapeyron va Klapeyron tenglamalari» mavzusida qaysi tushuncha «mendeleyev–Klapeyron tenglamasidan ideal gaz zichligi ρ = m/V = (pM)/(RT) formula bilan aniqlanadi» mazmunini ifodalaydi?",
+      "options": [
+        "Temperatura shkalasi Kelvin bilan holat tenglamasi",
+        "Zichlikning bosim va temperaturaga bog'lanishi",
+        "Gaz ballonidagi bosimni topish (6–7-mashq)",
+        "Molyar massani holat tenglamasidan aniqlash"
+      ],
+      "answer": 1,
+      "explain": "Ideal gaz zichligi ρ = (pM)/(RT) bo'lib, bosim ortishi bilan ortadi, temperatura ko'tarilganda esa kamayadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Gaz ballonidagi bosimni topish (6–7-mashq)», «Temperatura shkalasi Kelvin bilan holat tenglamasi» yoki «Makroskopik parametrlar»ga emas, balki «Molyar massani holat tenglamasidan aniqlash»ga tegishli?",
+      "options": [
+        "Gazning bosimi p, hajmi V, massasi m va temperaturasi T ma'lum bo'lsa, uning molyar massasi M = mRT / (pV) formula bilan topiladi",
+        "Gaz holatini xarakterlovchi uchta asosiy kattalik: bosim (p), hajm (V) va absolyut temperatura (T)",
+        "Mendeleyev–Klapeyron tenglamasida temperatura faqat Kelvin absolyut shkalasida (T = t + 273) qo'yilishi shart, chunki 0 °C da bosim nolga teng emas",
+        "Ballon hajmi V, gaz massasi m, molyar massasi M va temperaturasi T berilganda gaz bosimi p = (mRT)/(MV) formula bilan hisoblanadi"
+      ],
+      "answer": 0,
+      "explain": "Gaz holatining makroskopik parametrlari orqali molyar massa M = mRT/(pV) formuladan topiladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Ideal gaz holatining Mendeleyev–Klapeyron va Klapeyron tenglamalari» mavzusida qaysi tushuncha «gazning bosimi p, hajmi V, massasi m va temperaturasi T ma'lum bo'lsa, uning molyar massasi M = mRT / (pV) formula bilan topiladi» mazmunini ifodalaydi?",
+      "options": [
+        "Gaz ballonidagi bosimni topish (6–7-mashq)",
+        "Temperatura shkalasi Kelvin bilan holat tenglamasi",
+        "Makroskopik parametrlar",
+        "Molyar massani holat tenglamasidan aniqlash"
+      ],
+      "answer": 3,
+      "explain": "Gaz holatining makroskopik parametrlari orqali molyar massa M = mRT/(pV) formuladan topiladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Temperatura shkalasi Kelvin bilan holat tenglamasi», «Makroskopik parametrlar» yoki «Mendeleyev–Klapeyron tenglamasi»ga emas, balki «Gaz ballonidagi bosimni topish (6–7-mashq)»ga tegishli?",
+      "options": [
+        "Mendeleyev–Klapeyron tenglamasida temperatura faqat Kelvin absolyut shkalasida (T = t + 273) qo'yilishi shart, chunki 0 °C da bosim nolga teng emas",
+        "Ideal gazning massasi, molyar massasi, bosimi, hajmi va temperaturasini bog'lovchi tenglama: p V = (m / M) R T",
+        "Ballon hajmi V, gaz massasi m, molyar massasi M va temperaturasi T berilganda gaz bosimi p = (mRT)/(MV) formula bilan hisoblanadi",
+        "Gaz holatini xarakterlovchi uchta asosiy kattalik: bosim (p), hajm (V) va absolyut temperatura (T)"
+      ],
+      "answer": 2,
+      "explain": "Berk ballondagi ideal gaz bosimi p = mRT/(MV) formula yordamida hisoblanadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Ideal gaz holatining Mendeleyev–Klapeyron va Klapeyron tenglamalari» mavzusida qaysi tushuncha «ballon hajmi V, gaz massasi m, molyar massasi M va temperaturasi T berilganda gaz bosimi p = (mRT)/(MV) formula bilan hisoblanadi» mazmunini ifodalaydi?",
+      "options": [
+        "Mendeleyev–Klapeyron tenglamasi",
+        "Makroskopik parametrlar",
+        "Temperatura shkalasi Kelvin bilan holat tenglamasi",
+        "Gaz ballonidagi bosimni topish (6–7-mashq)"
+      ],
+      "answer": 3,
+      "explain": "Berk ballondagi ideal gaz bosimi p = mRT/(MV) formula yordamida hisoblanadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Makroskopik parametrlar», «Mendeleyev–Klapeyron tenglamasi» yoki «Klapeyron tenglamasi»ga emas, balki «Temperatura shkalasi Kelvin bilan holat tenglamasi»ga tegishli?",
+      "options": [
+        "Mendeleyev–Klapeyron tenglamasida temperatura faqat Kelvin absolyut shkalasida (T = t + 273) qo'yilishi shart, chunki 0 °C da bosim nolga teng emas",
+        "Ideal gazning massasi, molyar massasi, bosimi, hajmi va temperaturasini bog'lovchi tenglama: p V = (m / M) R T",
+        "O'zgarmas massali ideal gazning bir holatdan ikkinchi holatga o'tishida bosim va hajm ko'paytmasining absolyut temperaturaga nisbati o'zgarmas: pV/T = const",
+        "Gaz holatini xarakterlovchi uchta asosiy kattalik: bosim (p), hajm (V) va absolyut temperatura (T)"
+      ],
+      "answer": 0,
+      "explain": "Ideal gaz holat tenglamasida temperatura albatta Kelvin shkalasida (T = t + 273) qo'llanilishi lozim.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Ideal gaz holatining Mendeleyev–Klapeyron va Klapeyron tenglamalari» mavzusida qaysi tushuncha «mendeleyev–Klapeyron tenglamasida temperatura faqat Kelvin absolyut shkalasida (T = t + 273) qo'yilishi shart, chunki 0 °C da bosim nolga teng emas» mazmunini ifodalaydi?",
+      "options": [
+        "Mendeleyev–Klapeyron tenglamasi",
+        "Makroskopik parametrlar",
+        "Temperatura shkalasi Kelvin bilan holat tenglamasi",
+        "Klapeyron tenglamasi"
+      ],
+      "answer": 2,
+      "explain": "Ideal gaz holat tenglamasida temperatura albatta Kelvin shkalasida (T = t + 273) qo'llanilishi lozim.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Makroskopik parametrlar haqida darslikda «gaz holatini xarakterlovchi uchta asosiy kattalik: bosim (p), hajm (V) va absolyut temperatura (T)» deyiladi.",
+      "answer": true,
+      "explain": "Gaz holatining asosiy makroskopik parametrlari bosim p, hajm V va absolyut temperatura T dir.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Mendeleyev–Klapeyron tenglamasi haqida darslikda «ideal gazning massasi, molyar massasi, bosimi, hajmi va temperaturasini bog'lovchi tenglama: p V = (m / M) R T» deyiladi.",
+      "answer": true,
+      "explain": "Mendeleyev–Klapeyron tenglamasi ideal gaz holat tenglamasi bo'lib, p V = (m / M) R T ko'rinishga ega.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Klapeyron tenglamasi haqida darslikda «o'zgarmas massali ideal gazning bir holatdan ikkinchi holatga o'tishida bosim va hajm ko'paytmasining absolyut temperaturaga nisbati o'zgarmas: pV/T = const» deyiladi.",
+      "answer": true,
+      "explain": "Massasi o'zgarmas ideal gaz uchun Klapeyron tenglamasi: p_1 V_1 / T_1 = p_2 V_2 / T_2.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Ideal gaz bosimining zichlik bilan bog'lanishi haqida darslikda «mendeleyev–Klapeyron tenglamasidan gaz bosimi p = ρ R T / M va zichligi ρ = p M / (R T) ko'rinishida aniqlanadi» deyiladi.",
+      "answer": true,
+      "explain": "Ideal gazning zichligi bosim va temperatura orqali ρ = p M / (R T) formuladan topiladi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Parsial bosim va molyar massa haqida darslikda «bir xil massali har xil gazlar solingan berk idishda molyar massasi eng kichik bo'lgan gaz (masalan, vodorod) eng ko'p mol miqdorga ega bo'lib, eng katta parsial bosim beradi» deyiladi.",
+      "answer": true,
+      "explain": "Bir xil massali vodorod, azot va kislorod gazlari teng sharoitda bo'lganda vodorodning parsial bosimi eng katta bo'ladi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Normal sharoitda 1 mol gaz hajmi haqida darslikda «normal sharoitda (p_0 ≈ 10^5 Pa, T_0 = 273 K) 1 mol ideal gaz taxminan 22,4 litr (2,24·10^-2 m^3) hajmni egallaydi» deyiladi.",
+      "answer": true,
+      "explain": "Normal sharoitda 1 mol ideal gaz egallaydigan hajm taxminan 22,4 litr ga teng.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Modda miqdori bo'yicha holat tenglamasi haqida darslikda «ν = m / M bo'lgani uchun ideal gaz holat tenglamasi p V = ν R T shaklida ham yoziladi» deyiladi.",
+      "answer": true,
+      "explain": "Modda miqdori ν kiritilganda ideal gaz holat tenglamasi p V = ν R T ko'rinishni oladi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Klapeyron tenglamasini birlashtiruvchi rol haqida darslikda «pV = νRT tenglama B. Klapeyron tenglamasi va Mendeleyevning 1 mol gaz uchun yozuvini birlashtirib Mendeleyev–Klapeyron tenglamasi deb ataladi» deyiladi.",
+      "answer": true,
+      "explain": "Mendeleyev–Klapeyron tenglamasi bir tomondan Klapeyron, ikkinchi tomondan D.I. Mendeleyev ishlari natijasidir.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Mendeleyev–Klapeyron tenglamasining ma'nosi haqida darslikda «d. I. Mendeleyev 1874-yilda Klapeyron tenglamasini Avogadro qonuni bilan birlashtirib, gaz massasi m va molyar massasi M orqali holat tenglamasini pV = (m/M)RT ko'rinishda yozdi» deyiladi.",
+      "answer": true,
+      "explain": "Mendeleyev–Klapeyron tenglamasi pV = (m/M)RT ideal gazning massasi, molyar massasi va uch parametrini bog'laydi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Benoa Klapeyron hissasi (1834) haqida darslikda «fransuz fizigi Klapeyron 1834-yilda Boyl–Mariott va Gey-Lyussak qonunlarini birlashtirib, o'zgarmas massali gaz uchun pV/T = const tenglamasini yaratdi» deyiladi.",
+      "answer": true,
+      "explain": "1834-yilda B. Klapeyron o'zgarmas massali gazning ixtiyoriy ikki holati uchun p_1 V_1 / T_1 = p_2 V_2 / T_2 tenglamani chiqardi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Avogadro qonuni va molyar hajm (22,4 l) haqida darslikda «normal sharoitda (T = 273 K, p = 101,3 kPa) har qanday ideal gazning 1 moli bir xil V_0 = 22,4 l (22,4·10^-3 m^3) hajmni egallaydi» deyiladi.",
+      "answer": true,
+      "explain": "Normal sharoitda (0 °C, 101,3 kPa) istalgan ideal gazning 1 moli 22,4 litr hajm egallaydi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Dalton qonuni (gazlar aralashmasi bosimi) haqida darslikda «bir-biri bilan kimyoviy reaksiyaga kirishmaydigan ideal gazlar aralashmasining umumiy bosimi har bir gazning parsial bosimlari yig'indisiga teng: p = p_1 + p_2 + ...» deyiladi.",
+      "answer": true,
+      "explain": "Dalton qonuniga ko'ra gazlar aralashmasi bosimi tarkibiy gazlarning parsial bosimlari yig'indisiga teng.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Zichlikning bosim va temperaturaga bog'lanishi haqida darslikda «mendeleyev–Klapeyron tenglamasidan ideal gaz zichligi ρ = m/V = (pM)/(RT) formula bilan aniqlanadi» deyiladi.",
+      "answer": true,
+      "explain": "Ideal gaz zichligi ρ = (pM)/(RT) bo'lib, bosim ortishi bilan ortadi, temperatura ko'tarilganda esa kamayadi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Molyar massani holat tenglamasidan aniqlash haqida darslikda «gazning bosimi p, hajmi V, massasi m va temperaturasi T ma'lum bo'lsa, uning molyar massasi M = mRT / (pV) formula bilan topiladi» deyiladi.",
+      "answer": true,
+      "explain": "Gaz holatining makroskopik parametrlari orqali molyar massa M = mRT/(pV) formuladan topiladi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Gaz ballonidagi bosimni topish (6–7-mashq) haqida darslikda «ballon hajmi V, gaz massasi m, molyar massasi M va temperaturasi T berilganda gaz bosimi p = (mRT)/(MV) formula bilan hisoblanadi» deyiladi.",
+      "answer": true,
+      "explain": "Berk ballondagi ideal gaz bosimi p = mRT/(MV) formula yordamida hisoblanadi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Temperatura shkalasi Kelvin bilan holat tenglamasi haqida darslikda «mendeleyev–Klapeyron tenglamasida temperatura faqat Kelvin absolyut shkalasida (T = t + 273) qo'yilishi shart, chunki 0 °C da bosim nolga teng emas» deyiladi.",
+      "answer": true,
+      "explain": "Ideal gaz holat tenglamasida temperatura albatta Kelvin shkalasida (T = t + 273) qo'llanilishi lozim.",
+      "difficulty": "easy"
+    }
+  ],
+  "cards": [
+    [
+      "Bosim, hajm, temperatura",
+      "Gaz holatini xarakterlovchi uchta asosiy kattalik: bosim"
+    ],
+    [
+      "pV = (m/M)RT",
+      "Ideal gazning massasi"
+    ],
+    [
+      "pV/T = const",
+      "O'zgarmas massali ideal gazning bir holatdan ikkinchi holatga"
+    ],
+    [
+      "ρ = pM/(RT)",
+      "Mendeleyev–Klapeyron tenglamasidan gaz bosimi p = ρ R T / M va"
+    ],
+    [
+      "Vodorod bosimi eng katta",
+      "Bir xil massali har xil gazlar solingan berk idishda molyar massasi"
+    ],
+    [
+      "22,4 litr",
+      "Normal sharoitda"
+    ],
+    [
+      "pV = νRT",
+      "ν = m / M bo'lgani uchun ideal gaz holat tenglamasi p V = ν R T"
+    ],
+    [
+      "Holat tenglamasi",
+      "pV = νRT tenglama B. Klapeyron tenglamasi va Mendeleyevning 1 mol gaz"
+    ],
+    [
+      "p_1 V_1 / T_1 = p_2 V_2 / T_2",
+      "Fransuz fizigi Klapeyron 1834-yilda Boyl–Mariott va Gey-Lyussak"
+    ],
+    [
+      "22,4 l",
+      "Normal sharoitda"
+    ],
+    [
+      "p = p_1 + p_2 + ...",
+      "Bir-biri bilan kimyoviy reaksiyaga kirishmaydigan ideal gazlar"
+    ],
+    [
+      "ρ = pM / (RT)",
+      "Mendeleyev–Klapeyron tenglamasidan ideal gaz zichligi ρ = m/V ="
+    ],
+    [
+      "M = mRT / (pV)",
+      "Gazning bosimi p"
+    ],
+    [
+      "p = mRT / (MV)",
+      "Ballon hajmi V"
+    ],
+    [
+      "Faqat Kelvin (T)",
+      "Mendeleyev–Klapeyron tenglamasida temperatura faqat Kelvin absolyut"
+    ],
+    [
+      "Benua Klapeyron",
+      "1834-yil: O'zgarmas massali ideal gazning uchta makroskopik parametrin"
+    ],
+    [
+      "Klapeyron",
+      "pV/T = const tenglamasi muallifi"
+    ],
+    [
+      "Mendeleyev",
+      "pV = νRT tenglamasi hammuallifi"
+    ],
+    [
+      "Parametr",
+      "Bosim, hajm va temperatura"
+    ],
+    [
+      "Parsial",
+      "Aralashmadagi bitta gaz bosimi"
+    ],
+    [
+      "Balon",
+      "O'zgarmas hajmli gaz idishi"
+    ],
+    [
+      "Zichlik",
+      "pM/(RT) ga teng gaz kattaligi"
+    ],
+    [
+      "Vakuum",
+      "Juda kam bosimli siyrak muhit"
+    ],
+    [
+      "Xona havosi",
+      "Molyar massasi 29 g/mol aralashma"
+    ]
+  ]
+}
