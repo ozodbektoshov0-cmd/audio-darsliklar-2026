@@ -1,0 +1,2410 @@
+{
+  "id": "g9-uz-biologiya-13-jinssiz-va-jinsiy-kopayish-uruglanish",
+  "subjectId": "g9-uz-biologiya",
+  "grade": "9",
+  "lang": "uz",
+  "subjectName": "Biologiya",
+  "topicTitle": "40–42-§. Jinssiz va jinsiy ko'payish, gametogenez, qo'sh urug'lanish va partenogenez",
+  "title": "40–42-§. Jinssiz va jinsiy ko'payish, gametogenez, qo'sh urug'lanish va partenogenez",
+  "source": "Biologiya 9-sinf (2019), VI bob, 40–42-§, 103–112-betlar",
+  "questions": [
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Shizogoniya (ko'p bo'linish)» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Achitqi va gidraning kurtak chiqarib ko'payishi",
+        "Yadro bir necha marta bo'linib, har bir yadro atrofida alohida hujayra shakllanishi (xlorella, bezgak plazmodiysi)",
+        "Urug'lanmagan tuxumdan individ rivojlanishi",
+        "Ikki gametaning qo'shilib zigota tuzishi"
+      ],
+      "answer": 1,
+      "explain": "Xlorella, xlamidomonada va bezgak plazmodiysi shizogoniya yo'li bilan ko'payadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Yadro bir necha marta bo'linib, har bir yadro atrofida alohida hujayra shakllanishi (xlorella, bezgak plazmodiysi)»?",
+      "options": [
+        "Shizogoniya",
+        "Poliembrioniya",
+        "Kurtaklanish",
+        "Partenogenez"
+      ],
+      "answer": 0,
+      "explain": "Xlorella, xlamidomonada va bezgak plazmodiysi shizogoniya yo'li bilan ko'payadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "Xlorella, xlamidomonada va bezgak plazmodiysi shizogoniya yo'li bilan ko'payadi.",
+      "answer": true,
+      "explain": "Xlorella, xlamidomonada va bezgak plazmodiysi shizogoniya yo'li bilan ko'payadi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Bezgak plazmodiysi faqat kurtaklanish usuli bilan ikkita teng bo'lakka ajraladi.",
+      "answer": false,
+      "explain": "Noto'g'ri: bezgak plazmodiysi va xlorellada ko'p bo'linish — shizogoniya kuzatiladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Yadro bir necha marta bo'linib, har bir yadro atrofida alohida hujayra shakllanishi (xlorella, bezgak plazmodiysi) — bu ____.",
+      "answer": "Shizogoniya",
+      "explain": "Xlorella, xlamidomonada va bezgak plazmodiysi shizogoniya yo'li bilan ko'payadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Kurtaklanish» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Gulli o'simliklarda qo'sh urug'lanish",
+        "Salomalaykum o'tining ildizpoyasi orqali ko'payishi",
+        "Ona organizm tanasida bo'rtma (kurtak) hosil bo'lib yangi individga aylanishi (achitqi zamburug'i, chuchuk suv gidrasi)",
+        "Yadroning yuzlab bo'laklarga shizogoniya bo'linishi"
+      ],
+      "answer": 2,
+      "explain": "Achitqi zamburug'i va gidra jinssiz kurtaklanish yo'li bilan ko'payadi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Ona organizm tanasida bo'rtma (kurtak) hosil bo'lib yangi individga aylanishi (achitqi zamburug'i, chuchuk suv gidrasi)»?",
+      "options": [
+        "Vegetativ",
+        "Spora hosil qilish",
+        "Shizogoniya",
+        "Kurtaklanish"
+      ],
+      "answer": 3,
+      "explain": "Achitqi zamburug'i va gidra jinssiz kurtaklanish yo'li bilan ko'payadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Achitqi zamburug'i va gidra jinssiz kurtaklanish yo'li bilan ko'payadi.",
+      "answer": true,
+      "explain": "Achitqi zamburug'i va gidra jinssiz kurtaklanish yo'li bilan ko'payadi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Gidra va achitqi zamburug'i faqat shizogoniya yo'li bilan ko'payadi.",
+      "answer": false,
+      "explain": "Noto'g'ri: achitqi va chuchuk suv gidrasi kurtaklanish orqali jinssiz ko'payadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Ona organizm tanasida bo'rtma (kurtak) hosil bo'lib yangi individga aylanishi (achitqi zamburug'i, chuchuk suv gidrasi) — bu ____.",
+      "answer": "Kurtaklanish",
+      "explain": "Achitqi zamburug'i va gidra jinssiz kurtaklanish yo'li bilan ko'payadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Vegetativ ko'payish (salomalaykum)» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "O'simlikning vegetativ organlari (ildiz, poya, tuganak, piyozbosh) bilan ko'payishi; salomalaykum 1 m² da 1800 tagacha tuganak beradi",
+        "Changchi va urug'chining qo'shilishi",
+        "Spora xaltasida millionlab spora yetilishi",
+        "Hayvonlarda tuxum qo'yib ko'payish"
+      ],
+      "answer": 0,
+      "explain": "Salomalaykum o'simligi yer ostida 1 m² maydonda 1800 tagacha tuganak hosil qiladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «O'simlikning vegetativ organlari (ildiz, poya, tuganak, piyozbosh) bilan ko'payishi; salomalaykum 1 m² da 1800 tagacha tuganak beradi»?",
+      "options": [
+        "Gidra",
+        "Xlorella",
+        "Salomalaykum",
+        "Dafniya"
+      ],
+      "answer": 2,
+      "explain": "Salomalaykum o'simligi yer ostida 1 m² maydonda 1800 tagacha tuganak hosil qiladi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Salomalaykum o'simligi yer ostida 1 m² maydonda 1800 tagacha tuganak hosil qiladi.",
+      "answer": true,
+      "explain": "Salomalaykum o'simligi yer ostida 1 m² maydonda 1800 tagacha tuganak hosil qiladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Salomalaykum o'simligi faqat shamol uchiradigan mayda sporalar yordamida ko'payadi.",
+      "answer": false,
+      "explain": "Noto'g'ri: salomalaykum ildizpoya va tuganaklari orqali juda tez vegetativ ko'payadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: O'simlikning vegetativ organlari (ildiz, poya, tuganak, piyozbosh) bilan ko'payishi; salomalaykum 1 m² da 1800 tagacha tuganak beradi — bu ____.",
+      "answer": "Salomalaykum",
+      "explain": "Salomalaykum o'simligi yer ostida 1 m² maydonda 1800 tagacha tuganak hosil qiladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Klonlash» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Spora orqali yovvoyi ko'payish",
+        "Krossingover natijasida gen almashishi",
+        "Ikki har xil turning jinsiy chatishtirilishi",
+        "Bitta somatik hujayradan yoki bitta individning genetik nusxasidan bir xil irsiyatli organizmlar (klonlar) olish"
+      ],
+      "answer": 3,
+      "explain": "Klonlash bir xil genetik nusxaga ega avlodlar — klonlarni olish usulidir.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Bitta somatik hujayradan yoki bitta individning genetik nusxasidan bir xil irsiyatli organizmlar (klonlar) olish»?",
+      "options": [
+        "Meyoz",
+        "Klonlash",
+        "Duragaylash",
+        "Partenogenez"
+      ],
+      "answer": 1,
+      "explain": "Klonlash bir xil genetik nusxaga ega avlodlar — klonlarni olish usulidir.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Klonlash bir xil genetik nusxaga ega avlodlar — klonlarni olish usulidir.",
+      "answer": true,
+      "explain": "Klonlash bir xil genetik nusxaga ega avlodlar — klonlarni olish usulidir.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Klonlashda olingan organizmlar genetik jihatdan ota-onadan keskin farq qiladi.",
+      "answer": false,
+      "explain": "Noto'g'ri: jinssiz ko'payish va klonlashda olingan avlodlar genetik jihatdan aynan bir xil bo'ladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Bitta somatik hujayradan yoki bitta individning genetik nusxasidan bir xil irsiyatli organizmlar (klonlar) olish — bu ____.",
+      "answer": "Klonlash",
+      "explain": "Klonlash bir xil genetik nusxaga ega avlodlar — klonlarni olish usulidir.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Spermatozoid tuzilishi» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Bosh qismida yadro va tuxum qobig'ini erituvchi akrosoma, bo'ynida sentriola, o'rta qismida mitoxondrial spiral va dum",
+        "Xalaza va ko'plab xloroplastlarga ega hujayra",
+        "Yadrosiz va membranasiz tuzilma",
+        "Oziq zaxirasiga boy yirik sharsimon harakatsiz hujayra"
+      ],
+      "answer": 0,
+      "explain": "Spermatozoid boshchasidagi akrosoma tuxum hujayra qobig'ini erituvchi ferment saqlaydi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Bosh qismida yadro va tuxum qobig'ini erituvchi akrosoma, bo'ynida sentriola, o'rta qismida mitoxondrial spiral va dum»?",
+      "options": [
+        "Endosperm",
+        "Akrosoma",
+        "Vakuola",
+        "Xalaza"
+      ],
+      "answer": 1,
+      "explain": "Spermatozoid boshchasidagi akrosoma tuxum hujayra qobig'ini erituvchi ferment saqlaydi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "Spermatozoid boshchasidagi akrosoma tuxum hujayra qobig'ini erituvchi ferment saqlaydi.",
+      "answer": true,
+      "explain": "Spermatozoid boshchasidagi akrosoma tuxum hujayra qobig'ini erituvchi ferment saqlaydi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Spermatozoidda mitoxondriyalar mutlaqo bo'lmaydi, u faqat tashqi issiqlikdan quvvat oladi.",
+      "answer": false,
+      "explain": "Noto'g'ri: spermatozoidning o'rta qismida harakat uchun ATF beruvchi mitoxondrial spiral joylashadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Bosh qismida yadro va tuxum qobig'ini erituvchi akrosoma, bo'ynida sentriola, o'rta qismida mitoxondrial spiral va dum — bu ____.",
+      "answer": "Akrosoma",
+      "explain": "Spermatozoid boshchasidagi akrosoma tuxum hujayra qobig'ini erituvchi ferment saqlaydi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Tovuq tuxumi va xalaza» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "O'simlik urug'idagi triploid endosperm",
+        "Spermatozoidning harakat dumi",
+        "Tuxum hujayradagi akrosoma",
+        "Oziq moddaga boy sariqlik, sariqlikni markazda ushlab turuvchi oqsil iplar — xalaza va embrion diski"
+      ],
+      "answer": 3,
+      "explain": "Tovuq tuxumida sariqlikni markazda ushlab turuvchi oqsil bog'lamlari xalaza deyiladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Oziq moddaga boy sariqlik, sariqlikni markazda ushlab turuvchi oqsil iplar — xalaza va embrion diski»?",
+      "options": [
+        "Kapsid",
+        "Blastomer",
+        "Xalaza",
+        "Akrosoma"
+      ],
+      "answer": 2,
+      "explain": "Tovuq tuxumida sariqlikni markazda ushlab turuvchi oqsil bog'lamlari xalaza deyiladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "Tovuq tuxumida sariqlikni markazda ushlab turuvchi oqsil bog'lamlari xalaza deyiladi.",
+      "answer": true,
+      "explain": "Tovuq tuxumida sariqlikni markazda ushlab turuvchi oqsil bog'lamlari xalaza deyiladi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Xalaza spermatozoid boshchasining uchida joylashgan fermentli pufakchadir.",
+      "answer": false,
+      "explain": "Noto'g'ri: spermatozoidda akrosoma, qush tuxumida esa sariqlikni tutuvchi xalaza bo'ladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Oziq moddaga boy sariqlik, sariqlikni markazda ushlab turuvchi oqsil iplar — xalaza va embrion diski — bu ____.",
+      "answer": "Xalaza",
+      "explain": "Tovuq tuxumida sariqlikni markazda ushlab turuvchi oqsil bog'lamlari xalaza deyiladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Gametogenezning 4 bosqichi» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Jinsiy bezlarda gametalar yetilishining to'rt davri: ko'payish (mitoz), o'sish (interfaza), yetilish (meyoz) va shakllanish",
+        "Profaza, metafaza, anafaza va telofaza",
+        "Maydalanish, blastula, gastrula va neyrula",
+        "Glikoliz, aerob nafas va fotosintez"
+      ],
+      "answer": 0,
+      "explain": "Gametogenez ko'payish, o'sish, yetilish va shakllanish bosqichlaridan iborat.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Jinsiy bezlarda gametalar yetilishining to'rt davri: ko'payish (mitoz), o'sish (interfaza), yetilish (meyoz) va shakllanish»?",
+      "options": [
+        "Ontogenez",
+        "Organogenez",
+        "Gametogenez",
+        "Gastrulyatsiya"
+      ],
+      "answer": 2,
+      "explain": "Gametogenez ko'payish, o'sish, yetilish va shakllanish bosqichlaridan iborat.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "Gametogenez ko'payish, o'sish, yetilish va shakllanish bosqichlaridan iborat.",
+      "answer": true,
+      "explain": "Gametogenez ko'payish, o'sish, yetilish va shakllanish bosqichlaridan iborat.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Gametogenezning yetilish bosqichida xromosomalar soni ikki barobar ortadi.",
+      "answer": false,
+      "explain": "Noto'g'ri: yetilish bosqichida meyoz bo'linishi sodir bo'lib, xromosomalar soni 2n dan n ga kamayadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Jinsiy bezlarda gametalar yetilishining to'rt davri: ko'payish (mitoz), o'sish (interfaza), yetilish (meyoz) va shakllanish — bu ____.",
+      "answer": "Gametogenez",
+      "explain": "Gametogenez ko'payish, o'sish, yetilish va shakllanish bosqichlaridan iborat.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Spermatogenez va ovogenez farqi» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Ovogenezda ham 4 ta bir xil yirik tuxum hujayra hosil bo'ladi",
+        "Ikkalasida ham meyoz o'rniga amitoz kechadi",
+        "Spermatogenezda faqat 1 ta spermatozoid va 3 ta bo'sh tanacha chiqadi",
+        "Spermatogenezda 1 hujayradan 4 ta teng spermatozoid, ovogenezda esa 1 ta yirik tuxum hujayra va 3 ta yo'naltiruvchi tanacha chiqadi"
+      ],
+      "answer": 3,
+      "explain": "Ovogenezda bitta yirik tuxum hujayra va uchta mayda yo'naltiruvchi tanacha hosil bo'ladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Spermatogenezda 1 hujayradan 4 ta teng spermatozoid, ovogenezda esa 1 ta yirik tuxum hujayra va 3 ta yo'naltiruvchi tanacha chiqadi»?",
+      "options": [
+        "Akrosoma",
+        "Yo'naltiruvchi tanacha",
+        "Endosperm",
+        "Blastotsel"
+      ],
+      "answer": 1,
+      "explain": "Ovogenezda bitta yirik tuxum hujayra va uchta mayda yo'naltiruvchi tanacha hosil bo'ladi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Ovogenezda bitta yirik tuxum hujayra va uchta mayda yo'naltiruvchi tanacha hosil bo'ladi.",
+      "answer": true,
+      "explain": "Ovogenezda bitta yirik tuxum hujayra va uchta mayda yo'naltiruvchi tanacha hosil bo'ladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Ovogenezda bitta ona hujayradan to'rtta bir xil yirik tuxum hujayra yetiladi.",
+      "answer": false,
+      "explain": "Noto'g'ri: barcha oziq bitta tuxum hujayrada to'planadi, qolgan uchta hujayra yo'naltiruvchi tanacha bo'lib so'rilib ketadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Spermatogenezda 1 hujayradan 4 ta teng spermatozoid, ovogenezda esa 1 ta yirik tuxum hujayra va 3 ta yo'naltiruvchi tanacha chiqadi — bu ____.",
+      "answer": "Yo'naltiruvchi tanacha",
+      "explain": "Ovogenezda bitta yirik tuxum hujayra va uchta mayda yo'naltiruvchi tanacha hosil bo'ladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Tashqi va ichki urug'lanish» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Suvda yashovchi baliq va amfibiyalarda tashqi urug'lanish, quruqlikda sudralib yuruvchilar, qushlar va sutemizuvchilarda ichki urug'lanish",
+        "Sutemizuvchilarda suvda tashqi urug'lanish kuzatilishi",
+        "Hech bir hayvonda tashqi urug'lanish bo'lmasligi",
+        "Baliqlarda faqat ichki urug'lanish bo'lishi"
+      ],
+      "answer": 0,
+      "explain": "Ko'pchilik baliq va amfibiyalarda tashqi, sutemizuvchilarda esa ichki urug'lanish kechadi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Suvda yashovchi baliq va amfibiyalarda tashqi urug'lanish, quruqlikda sudralib yuruvchilar, qushlar va sutemizuvchilarda ichki urug'lanish»?",
+      "options": [
+        "Partenogenez",
+        "Klonlash",
+        "Tashqi urug'lanish",
+        "Qo'sh urug'lanish"
+      ],
+      "answer": 2,
+      "explain": "Ko'pchilik baliq va amfibiyalarda tashqi, sutemizuvchilarda esa ichki urug'lanish kechadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Ko'pchilik baliq va amfibiyalarda tashqi, sutemizuvchilarda esa ichki urug'lanish kechadi.",
+      "answer": true,
+      "explain": "Ko'pchilik baliq va amfibiyalarda tashqi, sutemizuvchilarda esa ichki urug'lanish kechadi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Barcha sutemizuvchilar va qushlarda urug'lanish suv muhitida tashqarida kechadi.",
+      "answer": false,
+      "explain": "Noto'g'ri: sudralib yuruvchilar, qushlar va sutemizuvchilarning hammasida ichki urug'lanish bo'ladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Suvda yashovchi baliq va amfibiyalarda tashqi urug'lanish, quruqlikda sudralib yuruvchilar, qushlar va sutemizuvchilarda ichki urug'lanish — bu ____.",
+      "answer": "Tashqi urug'lanish",
+      "explain": "Ko'pchilik baliq va amfibiyalarda tashqi, sutemizuvchilarda esa ichki urug'lanish kechadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Gulli o'simliklarda qo'sh urug'lanish» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Ikkita spermatozoidning bitta tuxum hujayraga kirishi",
+        "1898-yilda S. G. Navashin kashf etgan: bir spermiy tuxumni (zigota 2n), ikkinchisi markaziy hujayrani (endosperm 3n) urug'lantirishi",
+        "Chang naychasining ildizdan o'sib chiqishi",
+        "Urug'lanmagan tuxumdan murtak o'sishi"
+      ],
+      "answer": 1,
+      "explain": "Gulli o'simliklarda qo'sh urug'lanishni 1898-yilda S. G. Navashin kashf etgan.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «1898-yilda S. G. Navashin kashf etgan: bir spermiy tuxumni (zigota 2n), ikkinchisi markaziy hujayrani (endosperm 3n) urug'lantirishi»?",
+      "options": [
+        "Poliembrioniya",
+        "Partenogenez",
+        "Shizogoniya",
+        "Qo'sh urug'lanish"
+      ],
+      "answer": 3,
+      "explain": "Gulli o'simliklarda qo'sh urug'lanishni 1898-yilda S. G. Navashin kashf etgan.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Gulli o'simliklarda qo'sh urug'lanishni 1898-yilda S. G. Navashin kashf etgan.",
+      "answer": true,
+      "explain": "Gulli o'simliklarda qo'sh urug'lanishni 1898-yilda S. G. Navashin kashf etgan.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Gulli o'simliklarda markaziy hujayra urug'lanishidan diploid (2n) murtak hosil bo'ladi.",
+      "answer": false,
+      "explain": "Noto'g'ri: murtak tuxum hujayradan (2n), endosperm esa markaziy hujayra urug'lanishidan triploid (3n) bo'lib hosil bo'ladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: 1898-yilda S. G. Navashin kashf etgan: bir spermiy tuxumni (zigota 2n), ikkinchisi markaziy hujayrani (endosperm 3n) urug'lantirishi — bu ____.",
+      "answer": "Qo'sh urug'lanish",
+      "explain": "Gulli o'simliklarda qo'sh urug'lanishni 1898-yilda S. G. Navashin kashf etgan.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Triploid endosperm (1915 M. S. Navashin)» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Endospermning hayvon embrionida bo'lishi",
+        "Markaziy diploid (2n) hujayraga gaploid (n) spermiy qo'shilishidan 3n endosperm hosil bo'lishi (1915 M. S. Navashin)",
+        "Endospermning doimo gaploid (n) bo'lishi",
+        "Endospermning tuxum hujayradan rivojlanishi"
+      ],
+      "answer": 1,
+      "explain": "Yopiq urug'li o'simliklarning endospermi triploid (3n) xromosoma to'plamiga ega.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Markaziy diploid (2n) hujayraga gaploid (n) spermiy qo'shilishidan 3n endosperm hosil bo'lishi (1915 M. S. Navashin)»?",
+      "options": [
+        "Triploid (3n)",
+        "Gaploid (n)",
+        "Tetraploid (4n)",
+        "Diploid (2n)"
+      ],
+      "answer": 0,
+      "explain": "Yopiq urug'li o'simliklarning endospermi triploid (3n) xromosoma to'plamiga ega.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "Yopiq urug'li o'simliklarning endospermi triploid (3n) xromosoma to'plamiga ega.",
+      "answer": true,
+      "explain": "Yopiq urug'li o'simliklarning endospermi triploid (3n) xromosoma to'plamiga ega.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Gulli o'simliklarda urug' endospermi gaploid (n) xromosoma to'plamiga ega bo'ladi.",
+      "answer": false,
+      "explain": "Noto'g'ri: ikkita markaziy yadro (2n) + spermiy (n) = triploid (3n) endosperm.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Markaziy diploid (2n) hujayraga gaploid (n) spermiy qo'shilishidan 3n endosperm hosil bo'lishi (1915 M. S. Navashin) — bu ____.",
+      "answer": [
+        "Triploid (3n)",
+        "3n",
+        "triploid"
+      ],
+      "explain": "Yopiq urug'li o'simliklarning endospermi triploid (3n) xromosoma to'plamiga ega.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Tabiiy partenogenez» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "O'simlik qalamchasidan ko'chat yetishtirish",
+        "Zamburug'larning spora bilan ko'payishi",
+        "Urug'lanmagan tuxum hujayradan yangi organizm rivojlanishi (dafniya, shira, erkak asalari — truten, ayrim kaltakesaklar)",
+        "Ikkita spermatozoidning qo'shilishi"
+      ],
+      "answer": 2,
+      "explain": "Erkak asalari (truten), shira va dafniyalarda tabiiy partenogenez kuzatiladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Urug'lanmagan tuxum hujayradan yangi organizm rivojlanishi (dafniya, shira, erkak asalari — truten, ayrim kaltakesaklar)»?",
+      "options": [
+        "Kurtaklanish",
+        "Shizogoniya",
+        "Qo'sh urug'lanish",
+        "Partenogenez"
+      ],
+      "answer": 3,
+      "explain": "Erkak asalari (truten), shira va dafniyalarda tabiiy partenogenez kuzatiladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "Erkak asalari (truten), shira va dafniyalarda tabiiy partenogenez kuzatiladi.",
+      "answer": true,
+      "explain": "Erkak asalari (truten), shira va dafniyalarda tabiiy partenogenez kuzatiladi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Asalari oilasida ishchi va ona arilar urug'lanmagan tuxumdan, erkak ari esa urug'langan tuxumdan chiqadi.",
+      "answer": false,
+      "explain": "Noto'g'ri: aksincha, erkak asalari (truten) urug'lanmagan tuxumdan partenogenez yo'li bilan rivojlanadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Urug'lanmagan tuxum hujayradan yangi organizm rivojlanishi (dafniya, shira, erkak asalari — truten, ayrim kaltakesaklar) — bu ____.",
+      "answer": "Partenogenez",
+      "explain": "Erkak asalari (truten), shira va dafniyalarda tabiiy partenogenez kuzatiladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Sun'iy partenogenez va tut ipak qurti» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "G'o'za navlarining rentgen nuri bilan mutatsiyasi",
+        "Bakteriyalarning pichanda o'stirilishi",
+        "B. L. Astaurov tomonidan ipak qurti tuxumini issiqlik yoki kimyoviy ta'sir bilan urug'lantirmay rivojlantirish; tustovuqda ham kuzatilgan",
+        "Odam hujayrasining laboratoriya shisha idishda bo'linishi"
+      ],
+      "answer": 2,
+      "explain": "Tustovuqda va ipak qurtida sun'iy partenogenez hodisasini kuzatish mumkin.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «B. L. Astaurov tomonidan ipak qurti tuxumini issiqlik yoki kimyoviy ta'sir bilan urug'lantirmay rivojlantirish; tustovuqda ham kuzatilgan»?",
+      "options": [
+        "Sun'iy partenogenez",
+        "Poliembrioniya",
+        "Geterozis",
+        "Mutagenez"
+      ],
+      "answer": 0,
+      "explain": "Tustovuqda va ipak qurtida sun'iy partenogenez hodisasini kuzatish mumkin.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Tustovuqda va ipak qurtida sun'iy partenogenez hodisasini kuzatish mumkin.",
+      "answer": true,
+      "explain": "Tustovuqda va ipak qurtida sun'iy partenogenez hodisasini kuzatish mumkin.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Partenogenez hodisasini laboratoriya sharoitida sun'iy qo'zg'atishning iloji yo'q.",
+      "answer": false,
+      "explain": "Noto'g'ri: harorat va kimyoviy ta'sirlar yordamida ipak qurtida sun'iy partenogenez olingan.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: B. L. Astaurov tomonidan ipak qurti tuxumini issiqlik yoki kimyoviy ta'sir bilan urug'lantirmay rivojlantirish; tustovuqda ham kuzatilgan — bu ____.",
+      "answer": "Sun'iy partenogenez",
+      "explain": "Tustovuqda va ipak qurtida sun'iy partenogenez hodisasini kuzatish mumkin.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Jinsiy ko'payishning evolyutsion ustunligi» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Meyozsiz borib tezda sonni oshirishi",
+        "Ota-onaning mutlaqo aynan nusxalarini yaratishi",
+        "O'zgaruvchanlikni butunlay to'xtatib qo'yishi",
+        "Ota va ona belgilarining birikishi hisobiga genetik jihatdan xilma-xil avlod berib, moslashish imkoniyatini oshirishi"
+      ],
+      "answer": 3,
+      "explain": "Jinsiy ko'payish genlar kombinatsiyasi tufayli turlarning yashovchanligini oshiradi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Ota va ona belgilarining birikishi hisobiga genetik jihatdan xilma-xil avlod berib, moslashish imkoniyatini oshirishi»?",
+      "options": [
+        "Spora",
+        "Kombinatsiya",
+        "Amitoz",
+        "Klonlash"
+      ],
+      "answer": 1,
+      "explain": "Jinsiy ko'payish genlar kombinatsiyasi tufayli turlarning yashovchanligini oshiradi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Jinsiy ko'payish genlar kombinatsiyasi tufayli turlarning yashovchanligini oshiradi.",
+      "answer": true,
+      "explain": "Jinsiy ko'payish genlar kombinatsiyasi tufayli turlarning yashovchanligini oshiradi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Jinsiy ko'payishda olingan barcha avlodlar ota-onaga yuz foiz genetik nusxa bo'ladi.",
+      "answer": false,
+      "explain": "Noto'g'ri: genetik nusxalar jinssiz ko'payish (klonlash) da chiqadi, jinsiy ko'payish esa xilma-xillik beradi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Ota va ona belgilarining birikishi hisobiga genetik jihatdan xilma-xil avlod berib, moslashish imkoniyatini oshirishi — bu ____.",
+      "answer": "Kombinatsiya",
+      "explain": "Jinsiy ko'payish genlar kombinatsiyasi tufayli turlarning yashovchanligini oshiradi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Spora orqali ko'payish» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Yopiq urug'lilarda chang naychasi",
+        "Ikki gametaning qo'shilishidan chiqqan zigota",
+        "Bakteriyalarda noqulay sharoitdan himoyalanish qobig'i",
+        "Zamburug'lar, suvo'tlar, mox va qirqquloqlarda qulay sharoitda yangi organizm beruvchi maxsus jinssiz hujayra — spora"
+      ],
+      "answer": 3,
+      "explain": "Mox, qirqquloq va zamburug'larda spora jinssiz ko'payish vazifasini bajaradi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Zamburug'lar, suvo'tlar, mox va qirqquloqlarda qulay sharoitda yangi organizm beruvchi maxsus jinssiz hujayra — spora»?",
+      "options": [
+        "Spermatozoid",
+        "Spora",
+        "Zigota",
+        "Blastula"
+      ],
+      "answer": 1,
+      "explain": "Mox, qirqquloq va zamburug'larda spora jinssiz ko'payish vazifasini bajaradi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Mox, qirqquloq va zamburug'larda spora jinssiz ko'payish vazifasini bajaradi.",
+      "answer": true,
+      "explain": "Mox, qirqquloq va zamburug'larda spora jinssiz ko'payish vazifasini bajaradi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Bakteriyalarning sporasi ularning ko'payish organi bo'lib, sonini ko'paytiradi.",
+      "answer": false,
+      "explain": "Noto'g'ri: bakteriyalarda spora ko'payishga emas, balki noqulay sharoitni o'tkazishga xizmat qiladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Zamburug'lar, suvo'tlar, mox va qirqquloqlarda qulay sharoitda yangi organizm beruvchi maxsus jinssiz hujayra — spora — bu ____.",
+      "answer": "Spora",
+      "explain": "Mox, qirqquloq va zamburug'larda spora jinssiz ko'payish vazifasini bajaradi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Fragmentatsiya» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Yassi chuvalchanglar (oq planariya), halqalilar, dengiz yulduzlari va ipsimon suvo'tlarning tana bo'laklaridan tiklanib ko'payishi",
+        "Gidrada ona tanada kurtak chiqishi",
+        "Ameba tanasining mitoz bilan ikkiga bo'linishi",
+        "Urug'lanmagan tuxumdan rivojlanish"
+      ],
+      "answer": 0,
+      "explain": "Oq planariya va ipsimon suvo'tlarning bo'laklarga ajralib ko'payishi fragmentatsiyadir.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Yassi chuvalchanglar (oq planariya), halqalilar, dengiz yulduzlari va ipsimon suvo'tlarning tana bo'laklaridan tiklanib ko'payishi»?",
+      "options": [
+        "Konyugatsiya",
+        "Shizogoniya",
+        "Fragmentatsiya",
+        "Partenogenez"
+      ],
+      "answer": 2,
+      "explain": "Oq planariya va ipsimon suvo'tlarning bo'laklarga ajralib ko'payishi fragmentatsiyadir.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "Oq planariya va ipsimon suvo'tlarning bo'laklarga ajralib ko'payishi fragmentatsiyadir.",
+      "answer": true,
+      "explain": "Oq planariya va ipsimon suvo'tlarning bo'laklarga ajralib ko'payishi fragmentatsiyadir.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Fragmentatsiya — bu bezgak paraziti yadrosining bir vaqtda o'nlab bo'lakka bo'linishidir.",
+      "answer": false,
+      "explain": "Noto'g'ri: yadro va sitoplazmaning ko'p bo'linishi shizogoniya; tananing bo'laklanishi fragmentatsiyadir.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Yassi chuvalchanglar (oq planariya), halqalilar, dengiz yulduzlari va ipsimon suvo'tlarning tana bo'laklaridan tiklanib ko'payishi — bu ____.",
+      "answer": "Fragmentatsiya",
+      "explain": "Oq planariya va ipsimon suvo'tlarning bo'laklarga ajralib ko'payishi fragmentatsiyadir.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Akrosoma» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Tuxum hujayradagi sariqlik donachalari",
+        "Spermatozoid boshchasi old qismida joylashib, urug'lanishda tuxum hujayra qobig'ini erituvchi fermentlar saqlovchi organoid",
+        "O'simlik murtak xaltasidagi markaziy hujayra",
+        "Spermatozoid dumini harakatlantiruvchi mitoxondriya"
+      ],
+      "answer": 1,
+      "explain": "Spermatozoid boshchasidagi akrosoma fermentlari tuxum hujayra qobig'ini eritib kirishni ta'minlaydi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Spermatozoid boshchasi old qismida joylashib, urug'lanishda tuxum hujayra qobig'ini erituvchi fermentlar saqlovchi organoid»?",
+      "options": [
+        "Xalaza",
+        "Sentriola",
+        "Akrosoma",
+        "Mikropile"
+      ],
+      "answer": 2,
+      "explain": "Spermatozoid boshchasidagi akrosoma fermentlari tuxum hujayra qobig'ini eritib kirishni ta'minlaydi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "Spermatozoid boshchasidagi akrosoma fermentlari tuxum hujayra qobig'ini eritib kirishni ta'minlaydi.",
+      "answer": true,
+      "explain": "Spermatozoid boshchasidagi akrosoma fermentlari tuxum hujayra qobig'ini eritib kirishni ta'minlaydi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Akrosoma spermatozoidning dum qismida joylashib energiya ishlab chiqaradi.",
+      "answer": false,
+      "explain": "Noto'g'ri: energiya (ATF) bo'yin qismidagi mitoxondriyalarda, ferment saqlovchi akrosoma esa boshcha uchida joylashadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Spermatozoid boshchasi old qismida joylashib, urug'lanishda tuxum hujayra qobig'ini erituvchi fermentlar saqlovchi organoid — bu ____.",
+      "answer": "Akrosoma",
+      "explain": "Spermatozoid boshchasidagi akrosoma fermentlari tuxum hujayra qobig'ini eritib kirishni ta'minlaydi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Murtak xaltasi (7 hujayra, 8 yadro)» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Tovuq tuxumidagi havo kamerasi",
+        "Sutemizuvchilar bachadonidagi yo'ldosh",
+        "Bitta chang donasidagi 2 ta spermiy",
+        "Gulli o'simlik urug'kurtagidagi 7 hujayrali tuzilma: 1 ta tuxum hujayra (n), 1 ta markaziy hujayra (2n), 2 sinergid va 3 antipod"
+      ],
+      "answer": 3,
+      "explain": "Yopiq urug'li o'simlik urug'kurtagida 7 hujayra va 8 yadroli murtak xaltasi rivojlanadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Gulli o'simlik urug'kurtagidagi 7 hujayrali tuzilma: 1 ta tuxum hujayra (n), 1 ta markaziy hujayra (2n), 2 sinergid va 3 antipod»?",
+      "options": [
+        "Murtak xaltasi",
+        "Akrosoma",
+        "Xalaza",
+        "Endosperm"
+      ],
+      "answer": 0,
+      "explain": "Yopiq urug'li o'simlik urug'kurtagida 7 hujayra va 8 yadroli murtak xaltasi rivojlanadi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Yopiq urug'li o'simlik urug'kurtagida 7 hujayra va 8 yadroli murtak xaltasi rivojlanadi.",
+      "answer": true,
+      "explain": "Yopiq urug'li o'simlik urug'kurtagida 7 hujayra va 8 yadroli murtak xaltasi rivojlanadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Gulli o'simlik murtak xaltasidagi markaziy hujayra gaploid (n) to'plamga ega.",
+      "answer": false,
+      "explain": "Noto'g'ri: markaziy hujayra ikkita qutb yadrosining qo'shilishidan hosil bo'lgan diploid (2n) hujayradir.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Gulli o'simlik urug'kurtagidagi 7 hujayrali tuzilma: 1 ta tuxum hujayra (n), 1 ta markaziy hujayra (2n), 2 sinergid va 3 antipod — bu ____.",
+      "answer": "Murtak xaltasi",
+      "explain": "Yopiq urug'li o'simlik urug'kurtagida 7 hujayra va 8 yadroli murtak xaltasi rivojlanadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Ovogenezning o'ziga xosligi» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Erkak spermatogenezi kabi 4 ta mayda harakatchan gameta beradi",
+        "Meyoz umuman sodir bo'lmaydi",
+        "Ovogenezda har bir birlamchi jinsiy hujayradan 1 ta yirik yetuk tuxum hujayra va 3 ta mayda yo'naltiruvchi tanacha hosil bo'ladi",
+        "4 ta teng o'lchamli faol tuxum hujayra hosil bo'ladi"
+      ],
+      "answer": 2,
+      "explain": "Ovogenez natijasida bitta diploid hujayradan 1 ta yirik tuxum hujayra va 3 ta yo'naltiruvchi tanacha chiqadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Ovogenezda har bir birlamchi jinsiy hujayradan 1 ta yirik yetuk tuxum hujayra va 3 ta mayda yo'naltiruvchi tanacha hosil bo'ladi»?",
+      "options": [
+        "1 ta tuxum va 3 tanacha",
+        "2 ta tuxum hujayra",
+        "8 ta tanacha",
+        "4 ta tuxum hujayra"
+      ],
+      "answer": 0,
+      "explain": "Ovogenez natijasida bitta diploid hujayradan 1 ta yirik tuxum hujayra va 3 ta yo'naltiruvchi tanacha chiqadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "Ovogenez natijasida bitta diploid hujayradan 1 ta yirik tuxum hujayra va 3 ta yo'naltiruvchi tanacha chiqadi.",
+      "answer": true,
+      "explain": "Ovogenez natijasida bitta diploid hujayradan 1 ta yirik tuxum hujayra va 3 ta yo'naltiruvchi tanacha chiqadi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Ovogenezda birlamchi diploid hujayradan 4 ta teng yirik tuxum hujayra yetiladi.",
+      "answer": false,
+      "explain": "Noto'g'ri: spermatogenezda 4 ta teng spermatozoid, ovogenezda esa 1 ta yirik tuxum hujayra va 3 ta yo'naltiruvchi tanacha hosil bo'ladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Ovogenezda har bir birlamchi jinsiy hujayradan 1 ta yirik yetuk tuxum hujayra va 3 ta mayda yo'naltiruvchi tanacha hosil bo'ladi — bu ____.",
+      "answer": [
+        "1 ta tuxum va 3 tanacha",
+        "1 ta tuxum hujayra"
+      ],
+      "explain": "Ovogenez natijasida bitta diploid hujayradan 1 ta yirik tuxum hujayra va 3 ta yo'naltiruvchi tanacha chiqadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Shizogoniya (ko'p bo'linish)» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Klonlash bir xil genetik nusxaga ega avlodlar — klonlarni olish usulidir.",
+        "Salomalaykum o'simligi yer ostida 1 m² maydonda 1800 tagacha tuganak hosil qiladi.",
+        "Achitqi zamburug'i va gidra jinssiz kurtaklanish yo'li bilan ko'payadi.",
+        "Bezgak plazmodiysi faqat kurtaklanish usuli bilan ikkita teng bo'lakka ajraladi."
+      ],
+      "answer": 3,
+      "explain": "Noto'g'ri: bezgak plazmodiysi va xlorellada ko'p bo'linish — shizogoniya kuzatiladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Shizogoniya (ko'p bo'linish)» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Gidra va achitqi zamburug'i faqat shizogoniya yo'li bilan ko'payadi.",
+        "Xlorella, xlamidomonada va bezgak plazmodiysi shizogoniya yo'li bilan ko'payadi.",
+        "Bezgak plazmodiysi faqat kurtaklanish usuli bilan ikkita teng bo'lakka ajraladi.",
+        "Salomalaykum o'simligi faqat shamol uchiradigan mayda sporalar yordamida ko'payadi."
+      ],
+      "answer": 1,
+      "explain": "Xlorella, xlamidomonada va bezgak plazmodiysi shizogoniya yo'li bilan ko'payadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Darslik jumlasini to'ldiring: Xlorella, xlamidomonada va bezgak plazmodiysi ____ yo'li bilan ko'payadi.",
+      "answer": "Shizogoniya",
+      "explain": "Xlorella, xlamidomonada va bezgak plazmodiysi shizogoniya yo'li bilan ko'payadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Kurtaklanish» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Klonlash bir xil genetik nusxaga ega avlodlar — klonlarni olish usulidir.",
+        "Gidra va achitqi zamburug'i faqat shizogoniya yo'li bilan ko'payadi.",
+        "Salomalaykum o'simligi yer ostida 1 m² maydonda 1800 tagacha tuganak hosil qiladi.",
+        "Spermatozoid boshchasidagi akrosoma tuxum hujayra qobig'ini erituvchi ferment saqlaydi."
+      ],
+      "answer": 1,
+      "explain": "Noto'g'ri: achitqi va chuchuk suv gidrasi kurtaklanish orqali jinssiz ko'payadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Kurtaklanish» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Salomalaykum o'simligi faqat shamol uchiradigan mayda sporalar yordamida ko'payadi.",
+        "Gidra va achitqi zamburug'i faqat shizogoniya yo'li bilan ko'payadi.",
+        "Klonlashda olingan organizmlar genetik jihatdan ota-onadan keskin farq qiladi.",
+        "Achitqi zamburug'i va gidra jinssiz kurtaklanish yo'li bilan ko'payadi."
+      ],
+      "answer": 3,
+      "explain": "Achitqi zamburug'i va gidra jinssiz kurtaklanish yo'li bilan ko'payadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Darslik jumlasini to'ldiring: Achitqi zamburug'i va gidra jinssiz ____ yo'li bilan ko'payadi.",
+      "answer": "Kurtaklanish",
+      "explain": "Achitqi zamburug'i va gidra jinssiz kurtaklanish yo'li bilan ko'payadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Vegetativ ko'payish (salomalaykum)» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Tovuq tuxumida sariqlikni markazda ushlab turuvchi oqsil bog'lamlari xalaza deyiladi.",
+        "Spermatozoid boshchasidagi akrosoma tuxum hujayra qobig'ini erituvchi ferment saqlaydi.",
+        "Salomalaykum o'simligi faqat shamol uchiradigan mayda sporalar yordamida ko'payadi.",
+        "Klonlash bir xil genetik nusxaga ega avlodlar — klonlarni olish usulidir."
+      ],
+      "answer": 2,
+      "explain": "Noto'g'ri: salomalaykum ildizpoya va tuganaklari orqali juda tez vegetativ ko'payadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Vegetativ ko'payish (salomalaykum)» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Salomalaykum o'simligi yer ostida 1 m² maydonda 1800 tagacha tuganak hosil qiladi.",
+        "Salomalaykum o'simligi faqat shamol uchiradigan mayda sporalar yordamida ko'payadi.",
+        "Spermatozoidda mitoxondriyalar mutlaqo bo'lmaydi, u faqat tashqi issiqlikdan quvvat oladi.",
+        "Klonlashda olingan organizmlar genetik jihatdan ota-onadan keskin farq qiladi."
+      ],
+      "answer": 0,
+      "explain": "Salomalaykum o'simligi yer ostida 1 m² maydonda 1800 tagacha tuganak hosil qiladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Darslik jumlasini to'ldiring: ____ o'simligi yer ostida 1 m² maydonda 1800 tagacha tuganak hosil qiladi.",
+      "answer": "Salomalaykum",
+      "explain": "Salomalaykum o'simligi yer ostida 1 m² maydonda 1800 tagacha tuganak hosil qiladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Klonlash» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Tovuq tuxumida sariqlikni markazda ushlab turuvchi oqsil bog'lamlari xalaza deyiladi.",
+        "Klonlashda olingan organizmlar genetik jihatdan ota-onadan keskin farq qiladi.",
+        "Gametogenez ko'payish, o'sish, yetilish va shakllanish bosqichlaridan iborat.",
+        "Spermatozoid boshchasidagi akrosoma tuxum hujayra qobig'ini erituvchi ferment saqlaydi."
+      ],
+      "answer": 1,
+      "explain": "Noto'g'ri: jinssiz ko'payish va klonlashda olingan avlodlar genetik jihatdan aynan bir xil bo'ladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Klonlash» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Klonlash bir xil genetik nusxaga ega avlodlar — klonlarni olish usulidir.",
+        "Klonlashda olingan organizmlar genetik jihatdan ota-onadan keskin farq qiladi.",
+        "Spermatozoidda mitoxondriyalar mutlaqo bo'lmaydi, u faqat tashqi issiqlikdan quvvat oladi.",
+        "Xalaza spermatozoid boshchasining uchida joylashgan fermentli pufakchadir."
+      ],
+      "answer": 0,
+      "explain": "Klonlash bir xil genetik nusxaga ega avlodlar — klonlarni olish usulidir.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Darslik jumlasini to'ldiring: ____ bir xil genetik nusxaga ega avlodlar — klonlarni olish usulidir.",
+      "answer": "Klonlash",
+      "explain": "Klonlash bir xil genetik nusxaga ega avlodlar — klonlarni olish usulidir.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Spermatozoid tuzilishi» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Tovuq tuxumida sariqlikni markazda ushlab turuvchi oqsil bog'lamlari xalaza deyiladi.",
+        "Ovogenezda bitta yirik tuxum hujayra va uchta mayda yo'naltiruvchi tanacha hosil bo'ladi.",
+        "Spermatozoidda mitoxondriyalar mutlaqo bo'lmaydi, u faqat tashqi issiqlikdan quvvat oladi.",
+        "Gametogenez ko'payish, o'sish, yetilish va shakllanish bosqichlaridan iborat."
+      ],
+      "answer": 2,
+      "explain": "Noto'g'ri: spermatozoidning o'rta qismida harakat uchun ATF beruvchi mitoxondrial spiral joylashadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Spermatozoid tuzilishi» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Xalaza spermatozoid boshchasining uchida joylashgan fermentli pufakchadir.",
+        "Spermatozoidda mitoxondriyalar mutlaqo bo'lmaydi, u faqat tashqi issiqlikdan quvvat oladi.",
+        "Gametogenezning yetilish bosqichida xromosomalar soni ikki barobar ortadi.",
+        "Spermatozoid boshchasidagi akrosoma tuxum hujayra qobig'ini erituvchi ferment saqlaydi."
+      ],
+      "answer": 3,
+      "explain": "Spermatozoid boshchasidagi akrosoma tuxum hujayra qobig'ini erituvchi ferment saqlaydi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Darslik jumlasini to'ldiring: Spermatozoid boshchasidagi ____ tuxum hujayra qobig'ini erituvchi ferment saqlaydi.",
+      "answer": "Akrosoma",
+      "explain": "Spermatozoid boshchasidagi akrosoma tuxum hujayra qobig'ini erituvchi ferment saqlaydi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Tovuq tuxumi va xalaza» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Gametogenez ko'payish, o'sish, yetilish va shakllanish bosqichlaridan iborat.",
+        "Xalaza spermatozoid boshchasining uchida joylashgan fermentli pufakchadir.",
+        "Ovogenezda bitta yirik tuxum hujayra va uchta mayda yo'naltiruvchi tanacha hosil bo'ladi.",
+        "Ko'pchilik baliq va amfibiyalarda tashqi, sutemizuvchilarda esa ichki urug'lanish kechadi."
+      ],
+      "answer": 1,
+      "explain": "Noto'g'ri: spermatozoidda akrosoma, qush tuxumida esa sariqlikni tutuvchi xalaza bo'ladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Tovuq tuxumi va xalaza» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Xalaza spermatozoid boshchasining uchida joylashgan fermentli pufakchadir.",
+        "Ovogenezda bitta ona hujayradan to'rtta bir xil yirik tuxum hujayra yetiladi.",
+        "Tovuq tuxumida sariqlikni markazda ushlab turuvchi oqsil bog'lamlari xalaza deyiladi.",
+        "Gametogenezning yetilish bosqichida xromosomalar soni ikki barobar ortadi."
+      ],
+      "answer": 2,
+      "explain": "Tovuq tuxumida sariqlikni markazda ushlab turuvchi oqsil bog'lamlari xalaza deyiladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Darslik jumlasini to'ldiring: Tovuq tuxumida sariqlikni markazda ushlab turuvchi oqsil bog'lamlari ____ deyiladi.",
+      "answer": "Xalaza",
+      "explain": "Tovuq tuxumida sariqlikni markazda ushlab turuvchi oqsil bog'lamlari xalaza deyiladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Gametogenezning 4 bosqichi» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Ko'pchilik baliq va amfibiyalarda tashqi, sutemizuvchilarda esa ichki urug'lanish kechadi.",
+        "Ovogenezda bitta yirik tuxum hujayra va uchta mayda yo'naltiruvchi tanacha hosil bo'ladi.",
+        "Gulli o'simliklarda qo'sh urug'lanishni 1898-yilda S. G. Navashin kashf etgan.",
+        "Gametogenezning yetilish bosqichida xromosomalar soni ikki barobar ortadi."
+      ],
+      "answer": 3,
+      "explain": "Noto'g'ri: yetilish bosqichida meyoz bo'linishi sodir bo'lib, xromosomalar soni 2n dan n ga kamayadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Gametogenezning 4 bosqichi» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Gametogenez ko'payish, o'sish, yetilish va shakllanish bosqichlaridan iborat.",
+        "Barcha sutemizuvchilar va qushlarda urug'lanish suv muhitida tashqarida kechadi.",
+        "Gametogenezning yetilish bosqichida xromosomalar soni ikki barobar ortadi.",
+        "Ovogenezda bitta ona hujayradan to'rtta bir xil yirik tuxum hujayra yetiladi."
+      ],
+      "answer": 0,
+      "explain": "Gametogenez ko'payish, o'sish, yetilish va shakllanish bosqichlaridan iborat.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Darslik jumlasini to'ldiring: ____ ko'payish, o'sish, yetilish va shakllanish bosqichlaridan iborat.",
+      "answer": "Gametogenez",
+      "explain": "Gametogenez ko'payish, o'sish, yetilish va shakllanish bosqichlaridan iborat.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Spermatogenez va ovogenez farqi» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Ovogenezda bitta ona hujayradan to'rtta bir xil yirik tuxum hujayra yetiladi.",
+        "Yopiq urug'li o'simliklarning endospermi triploid (3n) xromosoma to'plamiga ega.",
+        "Ko'pchilik baliq va amfibiyalarda tashqi, sutemizuvchilarda esa ichki urug'lanish kechadi.",
+        "Gulli o'simliklarda qo'sh urug'lanishni 1898-yilda S. G. Navashin kashf etgan."
+      ],
+      "answer": 0,
+      "explain": "Noto'g'ri: barcha oziq bitta tuxum hujayrada to'planadi, qolgan uchta hujayra yo'naltiruvchi tanacha bo'lib so'rilib ketadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Spermatogenez va ovogenez farqi» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Ovogenezda bitta ona hujayradan to'rtta bir xil yirik tuxum hujayra yetiladi.",
+        "Gulli o'simliklarda markaziy hujayra urug'lanishidan diploid (2n) murtak hosil bo'ladi.",
+        "Barcha sutemizuvchilar va qushlarda urug'lanish suv muhitida tashqarida kechadi.",
+        "Ovogenezda bitta yirik tuxum hujayra va uchta mayda yo'naltiruvchi tanacha hosil bo'ladi."
+      ],
+      "answer": 3,
+      "explain": "Ovogenezda bitta yirik tuxum hujayra va uchta mayda yo'naltiruvchi tanacha hosil bo'ladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Darslik jumlasini to'ldiring: Ovogenezda bitta yirik tuxum hujayra va uchta mayda ____ hosil bo'ladi.",
+      "answer": "Yo'naltiruvchi tanacha",
+      "explain": "Ovogenezda bitta yirik tuxum hujayra va uchta mayda yo'naltiruvchi tanacha hosil bo'ladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Tashqi va ichki urug'lanish» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Gulli o'simliklarda qo'sh urug'lanishni 1898-yilda S. G. Navashin kashf etgan.",
+        "Erkak asalari (truten), shira va dafniyalarda tabiiy partenogenez kuzatiladi.",
+        "Barcha sutemizuvchilar va qushlarda urug'lanish suv muhitida tashqarida kechadi.",
+        "Yopiq urug'li o'simliklarning endospermi triploid (3n) xromosoma to'plamiga ega."
+      ],
+      "answer": 2,
+      "explain": "Noto'g'ri: sudralib yuruvchilar, qushlar va sutemizuvchilarning hammasida ichki urug'lanish bo'ladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Tashqi va ichki urug'lanish» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Gulli o'simliklarda urug' endospermi gaploid (n) xromosoma to'plamiga ega bo'ladi.",
+        "Ko'pchilik baliq va amfibiyalarda tashqi, sutemizuvchilarda esa ichki urug'lanish kechadi.",
+        "Barcha sutemizuvchilar va qushlarda urug'lanish suv muhitida tashqarida kechadi.",
+        "Gulli o'simliklarda markaziy hujayra urug'lanishidan diploid (2n) murtak hosil bo'ladi."
+      ],
+      "answer": 1,
+      "explain": "Ko'pchilik baliq va amfibiyalarda tashqi, sutemizuvchilarda esa ichki urug'lanish kechadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Gulli o'simliklarda qo'sh urug'lanish» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Erkak asalari (truten), shira va dafniyalarda tabiiy partenogenez kuzatiladi.",
+        "Yopiq urug'li o'simliklarning endospermi triploid (3n) xromosoma to'plamiga ega.",
+        "Tustovuqda va ipak qurtida sun'iy partenogenez hodisasini kuzatish mumkin.",
+        "Gulli o'simliklarda markaziy hujayra urug'lanishidan diploid (2n) murtak hosil bo'ladi."
+      ],
+      "answer": 3,
+      "explain": "Noto'g'ri: murtak tuxum hujayradan (2n), endosperm esa markaziy hujayra urug'lanishidan triploid (3n) bo'lib hosil bo'ladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Gulli o'simliklarda qo'sh urug'lanish» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Asalari oilasida ishchi va ona arilar urug'lanmagan tuxumdan, erkak ari esa urug'langan tuxumdan chiqadi.",
+        "Gulli o'simliklarda markaziy hujayra urug'lanishidan diploid (2n) murtak hosil bo'ladi.",
+        "Gulli o'simliklarda qo'sh urug'lanishni 1898-yilda S. G. Navashin kashf etgan.",
+        "Gulli o'simliklarda urug' endospermi gaploid (n) xromosoma to'plamiga ega bo'ladi."
+      ],
+      "answer": 2,
+      "explain": "Gulli o'simliklarda qo'sh urug'lanishni 1898-yilda S. G. Navashin kashf etgan.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Triploid endosperm (1915 M. S. Navashin)» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Gulli o'simliklarda urug' endospermi gaploid (n) xromosoma to'plamiga ega bo'ladi.",
+        "Jinsiy ko'payish genlar kombinatsiyasi tufayli turlarning yashovchanligini oshiradi.",
+        "Erkak asalari (truten), shira va dafniyalarda tabiiy partenogenez kuzatiladi.",
+        "Tustovuqda va ipak qurtida sun'iy partenogenez hodisasini kuzatish mumkin."
+      ],
+      "answer": 0,
+      "explain": "Noto'g'ri: ikkita markaziy yadro (2n) + spermiy (n) = triploid (3n) endosperm.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Triploid endosperm (1915 M. S. Navashin)» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Gulli o'simliklarda urug' endospermi gaploid (n) xromosoma to'plamiga ega bo'ladi.",
+        "Yopiq urug'li o'simliklarning endospermi triploid (3n) xromosoma to'plamiga ega.",
+        "Partenogenez hodisasini laboratoriya sharoitida sun'iy qo'zg'atishning iloji yo'q.",
+        "Asalari oilasida ishchi va ona arilar urug'lanmagan tuxumdan, erkak ari esa urug'langan tuxumdan chiqadi."
+      ],
+      "answer": 1,
+      "explain": "Yopiq urug'li o'simliklarning endospermi triploid (3n) xromosoma to'plamiga ega.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Tabiiy partenogenez» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Asalari oilasida ishchi va ona arilar urug'lanmagan tuxumdan, erkak ari esa urug'langan tuxumdan chiqadi.",
+        "Jinsiy ko'payish genlar kombinatsiyasi tufayli turlarning yashovchanligini oshiradi.",
+        "Tustovuqda va ipak qurtida sun'iy partenogenez hodisasini kuzatish mumkin.",
+        "Mox, qirqquloq va zamburug'larda spora jinssiz ko'payish vazifasini bajaradi."
+      ],
+      "answer": 0,
+      "explain": "Noto'g'ri: aksincha, erkak asalari (truten) urug'lanmagan tuxumdan partenogenez yo'li bilan rivojlanadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Tabiiy partenogenez» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Jinsiy ko'payishda olingan barcha avlodlar ota-onaga yuz foiz genetik nusxa bo'ladi.",
+        "Partenogenez hodisasini laboratoriya sharoitida sun'iy qo'zg'atishning iloji yo'q.",
+        "Asalari oilasida ishchi va ona arilar urug'lanmagan tuxumdan, erkak ari esa urug'langan tuxumdan chiqadi.",
+        "Erkak asalari (truten), shira va dafniyalarda tabiiy partenogenez kuzatiladi."
+      ],
+      "answer": 3,
+      "explain": "Erkak asalari (truten), shira va dafniyalarda tabiiy partenogenez kuzatiladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Darslik jumlasini to'ldiring: Erkak asalari (truten), shira va dafniyalarda tabiiy ____ kuzatiladi.",
+      "answer": "Partenogenez",
+      "explain": "Erkak asalari (truten), shira va dafniyalarda tabiiy partenogenez kuzatiladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Sun'iy partenogenez va tut ipak qurti» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Jinsiy ko'payish genlar kombinatsiyasi tufayli turlarning yashovchanligini oshiradi.",
+        "Oq planariya va ipsimon suvo'tlarning bo'laklarga ajralib ko'payishi fragmentatsiyadir.",
+        "Partenogenez hodisasini laboratoriya sharoitida sun'iy qo'zg'atishning iloji yo'q.",
+        "Mox, qirqquloq va zamburug'larda spora jinssiz ko'payish vazifasini bajaradi."
+      ],
+      "answer": 2,
+      "explain": "Noto'g'ri: harorat va kimyoviy ta'sirlar yordamida ipak qurtida sun'iy partenogenez olingan.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Sun'iy partenogenez va tut ipak qurti» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Partenogenez hodisasini laboratoriya sharoitida sun'iy qo'zg'atishning iloji yo'q.",
+        "Tustovuqda va ipak qurtida sun'iy partenogenez hodisasini kuzatish mumkin.",
+        "Bakteriyalarning sporasi ularning ko'payish organi bo'lib, sonini ko'paytiradi.",
+        "Jinsiy ko'payishda olingan barcha avlodlar ota-onaga yuz foiz genetik nusxa bo'ladi."
+      ],
+      "answer": 1,
+      "explain": "Tustovuqda va ipak qurtida sun'iy partenogenez hodisasini kuzatish mumkin.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Darslik jumlasini to'ldiring: Tustovuqda va ipak qurtida ____ hodisasini kuzatish mumkin.",
+      "answer": "Sun'iy partenogenez",
+      "explain": "Tustovuqda va ipak qurtida sun'iy partenogenez hodisasini kuzatish mumkin.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Jinsiy ko'payishning evolyutsion ustunligi» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Jinsiy ko'payishda olingan barcha avlodlar ota-onaga yuz foiz genetik nusxa bo'ladi.",
+        "Mox, qirqquloq va zamburug'larda spora jinssiz ko'payish vazifasini bajaradi.",
+        "Spermatozoid boshchasidagi akrosoma fermentlari tuxum hujayra qobig'ini eritib kirishni ta'minlaydi.",
+        "Oq planariya va ipsimon suvo'tlarning bo'laklarga ajralib ko'payishi fragmentatsiyadir."
+      ],
+      "answer": 0,
+      "explain": "Noto'g'ri: genetik nusxalar jinssiz ko'payish (klonlash) da chiqadi, jinsiy ko'payish esa xilma-xillik beradi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Jinsiy ko'payishning evolyutsion ustunligi» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Fragmentatsiya — bu bezgak paraziti yadrosining bir vaqtda o'nlab bo'lakka bo'linishidir.",
+        "Bakteriyalarning sporasi ularning ko'payish organi bo'lib, sonini ko'paytiradi.",
+        "Jinsiy ko'payishda olingan barcha avlodlar ota-onaga yuz foiz genetik nusxa bo'ladi.",
+        "Jinsiy ko'payish genlar kombinatsiyasi tufayli turlarning yashovchanligini oshiradi."
+      ],
+      "answer": 3,
+      "explain": "Jinsiy ko'payish genlar kombinatsiyasi tufayli turlarning yashovchanligini oshiradi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Spora orqali ko'payish» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Spermatozoid boshchasidagi akrosoma fermentlari tuxum hujayra qobig'ini eritib kirishni ta'minlaydi.",
+        "Yopiq urug'li o'simlik urug'kurtagida 7 hujayra va 8 yadroli murtak xaltasi rivojlanadi.",
+        "Bakteriyalarning sporasi ularning ko'payish organi bo'lib, sonini ko'paytiradi.",
+        "Oq planariya va ipsimon suvo'tlarning bo'laklarga ajralib ko'payishi fragmentatsiyadir."
+      ],
+      "answer": 2,
+      "explain": "Noto'g'ri: bakteriyalarda spora ko'payishga emas, balki noqulay sharoitni o'tkazishga xizmat qiladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Spora orqali ko'payish» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Fragmentatsiya — bu bezgak paraziti yadrosining bir vaqtda o'nlab bo'lakka bo'linishidir.",
+        "Mox, qirqquloq va zamburug'larda spora jinssiz ko'payish vazifasini bajaradi.",
+        "Bakteriyalarning sporasi ularning ko'payish organi bo'lib, sonini ko'paytiradi.",
+        "Akrosoma spermatozoidning dum qismida joylashib energiya ishlab chiqaradi."
+      ],
+      "answer": 1,
+      "explain": "Mox, qirqquloq va zamburug'larda spora jinssiz ko'payish vazifasini bajaradi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Darslik jumlasini to'ldiring: Mox, qirqquloq va zamburug'larda ____ jinssiz ko'payish vazifasini bajaradi.",
+      "answer": "Spora",
+      "explain": "Mox, qirqquloq va zamburug'larda spora jinssiz ko'payish vazifasini bajaradi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Fragmentatsiya» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Yopiq urug'li o'simlik urug'kurtagida 7 hujayra va 8 yadroli murtak xaltasi rivojlanadi.",
+        "Fragmentatsiya — bu bezgak paraziti yadrosining bir vaqtda o'nlab bo'lakka bo'linishidir.",
+        "Ovogenez natijasida bitta diploid hujayradan 1 ta yirik tuxum hujayra va 3 ta yo'naltiruvchi tanacha chiqadi.",
+        "Spermatozoid boshchasidagi akrosoma fermentlari tuxum hujayra qobig'ini eritib kirishni ta'minlaydi."
+      ],
+      "answer": 1,
+      "explain": "Noto'g'ri: yadro va sitoplazmaning ko'p bo'linishi shizogoniya; tananing bo'laklanishi fragmentatsiyadir.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Fragmentatsiya» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Oq planariya va ipsimon suvo'tlarning bo'laklarga ajralib ko'payishi fragmentatsiyadir.",
+        "Akrosoma spermatozoidning dum qismida joylashib energiya ishlab chiqaradi.",
+        "Fragmentatsiya — bu bezgak paraziti yadrosining bir vaqtda o'nlab bo'lakka bo'linishidir.",
+        "Gulli o'simlik murtak xaltasidagi markaziy hujayra gaploid (n) to'plamga ega."
+      ],
+      "answer": 0,
+      "explain": "Oq planariya va ipsimon suvo'tlarning bo'laklarga ajralib ko'payishi fragmentatsiyadir.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Akrosoma» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Yopiq urug'li o'simlik urug'kurtagida 7 hujayra va 8 yadroli murtak xaltasi rivojlanadi.",
+        "Ovogenez natijasida bitta diploid hujayradan 1 ta yirik tuxum hujayra va 3 ta yo'naltiruvchi tanacha chiqadi.",
+        "Xlorella, xlamidomonada va bezgak plazmodiysi shizogoniya yo'li bilan ko'payadi.",
+        "Akrosoma spermatozoidning dum qismida joylashib energiya ishlab chiqaradi."
+      ],
+      "answer": 3,
+      "explain": "Noto'g'ri: energiya (ATF) bo'yin qismidagi mitoxondriyalarda, ferment saqlovchi akrosoma esa boshcha uchida joylashadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Akrosoma» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Akrosoma spermatozoidning dum qismida joylashib energiya ishlab chiqaradi.",
+        "Ovogenezda birlamchi diploid hujayradan 4 ta teng yirik tuxum hujayra yetiladi.",
+        "Spermatozoid boshchasidagi akrosoma fermentlari tuxum hujayra qobig'ini eritib kirishni ta'minlaydi.",
+        "Gulli o'simlik murtak xaltasidagi markaziy hujayra gaploid (n) to'plamga ega."
+      ],
+      "answer": 2,
+      "explain": "Spermatozoid boshchasidagi akrosoma fermentlari tuxum hujayra qobig'ini eritib kirishni ta'minlaydi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Darslik jumlasini to'ldiring: Spermatozoid boshchasidagi ____ fermentlari tuxum hujayra qobig'ini eritib kirishni ta'minlaydi.",
+      "answer": "Akrosoma",
+      "explain": "Spermatozoid boshchasidagi akrosoma fermentlari tuxum hujayra qobig'ini eritib kirishni ta'minlaydi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Murtak xaltasi (7 hujayra, 8 yadro)» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Ovogenez natijasida bitta diploid hujayradan 1 ta yirik tuxum hujayra va 3 ta yo'naltiruvchi tanacha chiqadi.",
+        "Gulli o'simlik murtak xaltasidagi markaziy hujayra gaploid (n) to'plamga ega.",
+        "Achitqi zamburug'i va gidra jinssiz kurtaklanish yo'li bilan ko'payadi.",
+        "Xlorella, xlamidomonada va bezgak plazmodiysi shizogoniya yo'li bilan ko'payadi."
+      ],
+      "answer": 1,
+      "explain": "Noto'g'ri: markaziy hujayra ikkita qutb yadrosining qo'shilishidan hosil bo'lgan diploid (2n) hujayradir.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Murtak xaltasi (7 hujayra, 8 yadro)» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Yopiq urug'li o'simlik urug'kurtagida 7 hujayra va 8 yadroli murtak xaltasi rivojlanadi.",
+        "Ovogenezda birlamchi diploid hujayradan 4 ta teng yirik tuxum hujayra yetiladi.",
+        "Bezgak plazmodiysi faqat kurtaklanish usuli bilan ikkita teng bo'lakka ajraladi.",
+        "Gulli o'simlik murtak xaltasidagi markaziy hujayra gaploid (n) to'plamga ega."
+      ],
+      "answer": 0,
+      "explain": "Yopiq urug'li o'simlik urug'kurtagida 7 hujayra va 8 yadroli murtak xaltasi rivojlanadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Darslik jumlasini to'ldiring: Yopiq urug'li o'simlik urug'kurtagida 7 hujayra va 8 yadroli ____ rivojlanadi.",
+      "answer": "Murtak xaltasi",
+      "explain": "Yopiq urug'li o'simlik urug'kurtagida 7 hujayra va 8 yadroli murtak xaltasi rivojlanadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Ovogenezning o'ziga xosligi» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Xlorella, xlamidomonada va bezgak plazmodiysi shizogoniya yo'li bilan ko'payadi.",
+        "Salomalaykum o'simligi yer ostida 1 m² maydonda 1800 tagacha tuganak hosil qiladi.",
+        "Achitqi zamburug'i va gidra jinssiz kurtaklanish yo'li bilan ko'payadi.",
+        "Ovogenezda birlamchi diploid hujayradan 4 ta teng yirik tuxum hujayra yetiladi."
+      ],
+      "answer": 3,
+      "explain": "Noto'g'ri: spermatogenezda 4 ta teng spermatozoid, ovogenezda esa 1 ta yirik tuxum hujayra va 3 ta yo'naltiruvchi tanacha hosil bo'ladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Ovogenezning o'ziga xosligi» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Gidra va achitqi zamburug'i faqat shizogoniya yo'li bilan ko'payadi.",
+        "Bezgak plazmodiysi faqat kurtaklanish usuli bilan ikkita teng bo'lakka ajraladi.",
+        "Ovogenez natijasida bitta diploid hujayradan 1 ta yirik tuxum hujayra va 3 ta yo'naltiruvchi tanacha chiqadi.",
+        "Ovogenezda birlamchi diploid hujayradan 4 ta teng yirik tuxum hujayra yetiladi."
+      ],
+      "answer": 2,
+      "explain": "Ovogenez natijasida bitta diploid hujayradan 1 ta yirik tuxum hujayra va 3 ta yo'naltiruvchi tanacha chiqadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Biologiya tarixida «Yopiq urug'li (gulli) o'simliklarda qo'sh urug'lanishni kashf etish» kimning nomi bilan bog'liq?",
+      "options": [
+        "V. Betson",
+        "G. Mendel",
+        "M. S. Navashin",
+        "S. G. Navashin"
+      ],
+      "answer": 3,
+      "explain": "S. G. Navashin (1898-yil) — Yopiq urug'li (gulli) o'simliklarda qo'sh urug'lanishni kashf etish.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "S. G. Navashin (1898-yil) qaysi ilmiy yutug'i bilan mashhur?",
+      "options": [
+        "Partenogenezni ochish",
+        "Triploid endospermni isbotlash",
+        "Yopiq urug'li (gulli) o'simliklarda qo'sh urug'lanishni kashf etish",
+        "Hujayra nazariyasini yaratish"
+      ],
+      "answer": 2,
+      "explain": "S. G. Navashin (1898-yil) yopiq urug'li (gulli) o'simliklarda qo'sh urug'lanishni kashf etish bilan tanilgan.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "S. G. Navashin tomonidan yopiq urug'li (gulli) o'simliklarda qo'sh urug'lanishni kashf etish qachon amalga oshirilgan?",
+      "options": [
+        "1915-yil",
+        "1898-yil",
+        "1906-yil",
+        "1865-yil"
+      ],
+      "answer": 1,
+      "explain": "S. G. Navashin 1898-yilda bu kashfiyotni qilgan.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "S. G. Navashin ____ davrida yopiq urug'li (gulli) o'simliklarda qo'sh urug'lanishni kashf etishni amalga oshirgan.",
+      "answer": [
+        "1898-yil",
+        "1898"
+      ],
+      "explain": "S. G. Navashin (1898-yil) — Yopiq urug'li (gulli) o'simliklarda qo'sh urug'lanishni kashf etish.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "S. G. Navashin (1898-yil) yopiq urug'li (gulli) o'simliklarda qo'sh urug'lanishni kashf etishni amalga oshirgan.",
+      "answer": true,
+      "explain": "S. G. Navashin (1898-yil) — Yopiq urug'li (gulli) o'simliklarda qo'sh urug'lanishni kashf etish.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslikka ko'ra, M. S. Navashin «Yopiq urug'li (gulli) o'simliklarda qo'sh urug'lanishni kashf etish» muallifi hisoblanadi.",
+      "answer": false,
+      "explain": "Noto'g'ri: bu kashfiyot S. G. Navashin (1898-yil) nomi bilan bog'liq.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Biologiya tarixida «Gulli o'simliklarda endosperm yadrolarining triploid (3n) ekanligini aniqlash» kimning nomi bilan bog'liq?",
+      "options": [
+        "M. S. Navashin",
+        "S. G. Navashin",
+        "E. Gekkel",
+        "T. Morgan"
+      ],
+      "answer": 0,
+      "explain": "M. S. Navashin (1915-yil) — Gulli o'simliklarda endosperm yadrolarining triploid (3n) ekanligini aniqlash.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "M. S. Navashin (1915-yil) qaysi ilmiy yutug'i bilan mashhur?",
+      "options": [
+        "Biogenetik qonunni yaratish",
+        "Xemosintezni ochish",
+        "Gulli o'simliklarda endosperm yadrolarining triploid (3n) ekanligini aniqlash",
+        "Qo'sh urug'lanishni kashf etish"
+      ],
+      "answer": 2,
+      "explain": "M. S. Navashin (1915-yil) gulli o'simliklarda endosperm yadrolarining triploid (3n) ekanligini aniqlash bilan tanilgan.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "M. S. Navashin tomonidan gulli o'simliklarda endosperm yadrolarining triploid (3n) ekanligini aniqlash qachon amalga oshirilgan?",
+      "options": [
+        "1898-yil",
+        "1866-yil",
+        "1953-yil",
+        "1915-yil"
+      ],
+      "answer": 3,
+      "explain": "M. S. Navashin 1915-yilda bu kashfiyotni qilgan.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "M. S. Navashin ____ davrida gulli o'simliklarda endosperm yadrolarining triploid (3n) ekanligini aniqlashni amalga oshirgan.",
+      "answer": [
+        "1915-yil",
+        "1915"
+      ],
+      "explain": "M. S. Navashin (1915-yil) — Gulli o'simliklarda endosperm yadrolarining triploid (3n) ekanligini aniqlash.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "M. S. Navashin (1915-yil) gulli o'simliklarda endosperm yadrolarining triploid (3n) ekanligini aniqlashni amalga oshirgan.",
+      "answer": true,
+      "explain": "M. S. Navashin (1915-yil) — Gulli o'simliklarda endosperm yadrolarining triploid (3n) ekanligini aniqlash.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslikka ko'ra, S. G. Navashin «Gulli o'simliklarda endosperm yadrolarining triploid (3n) ekanligini aniqlash» muallifi hisoblanadi.",
+      "answer": false,
+      "explain": "Noto'g'ri: bu kashfiyot M. S. Navashin (1915-yil) nomi bilan bog'liq.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Darslik ma'lumotiga ko'ra, Salomalaykum o'simligining 1 m² da hosil qiladigan tuganaklar soni nechaga teng?",
+      "options": [
+        "10 000 ta",
+        "1800 tagacha",
+        "50 ta",
+        "100 ta"
+      ],
+      "answer": 1,
+      "explain": "Salomalaykum bir kvadrat metr maydonda 1800 tagacha vegetativ tuganak hosil qiladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Salomalaykum o'simligi uchun 1 m² da hosil qiladigan tuganaklar soni — ____.",
+      "answer": [
+        "1800 tagacha",
+        "1800"
+      ],
+      "explain": "Salomalaykum bir kvadrat metr maydonda 1800 tagacha vegetativ tuganak hosil qiladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "Salomalaykum bir kvadrat metr maydonda 1800 tagacha vegetativ tuganak hosil qiladi.",
+      "answer": true,
+      "explain": "Salomalaykum bir kvadrat metr maydonda 1800 tagacha vegetativ tuganak hosil qiladi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Salomalaykum bir kvadrat metrda ko'pi bilan 10 ta tuganak chiqaradi.",
+      "answer": false,
+      "explain": "Noto'g'ri: salomalaykum juda tez ko'payuvchi begona o't bo'lib, 1 m² da 1800 tagacha tuganak beradi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Salomalaykum o'simligi» ko'rsatkichiga oid NOTO'G'RI raqamli ma'lumotni aniqlang:",
+      "options": [
+        "Salomalaykum bir kvadrat metrda ko'pi bilan 10 ta tuganak chiqaradi.",
+        "Achitqi zamburug'i va gidra jinssiz kurtaklanish yo'li bilan ko'payadi.",
+        "Xlorella, xlamidomonada va bezgak plazmodiysi shizogoniya yo'li bilan ko'payadi.",
+        "Salomalaykum o'simligi yer ostida 1 m² maydonda 1800 tagacha tuganak hosil qiladi."
+      ],
+      "answer": 0,
+      "explain": "Noto'g'ri: salomalaykum juda tez ko'payuvchi begona o't bo'lib, 1 m² da 1800 tagacha tuganak beradi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Jinssiz ko'payish va Jinsiy ko'payish o'rtasidagi umumiy belgi qaysi?",
+      "options": [
+        "Endosperm hosil qilishi",
+        "Tirik organizmlarning o'zidan keyin avlod qoldirib hayotni davom ettirishi",
+        "Hamisha ikkita gameta qo'shilishini talab qilishi",
+        "Faqat bakteriyalarga xosligi"
+      ],
+      "answer": 1,
+      "explain": "Jinssiz ko'payish va Jinsiy ko'payish uchun umumiy belgi: tirik organizmlarning o'zidan keyin avlod qoldirib hayotni davom ettirishi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagilardan qaysi belgi Jinsiy ko'payishdan farqli ravishda aynan Jinssiz ko'payishga xos?",
+      "options": [
+        "Murein qobig'ini qurishi",
+        "Meyoz va urug'lanish tufayli genetik jihatdan xilma-xil avlod berishi",
+        "Kapsid hosil qilishi",
+        "Bitta organizm ishtirokida mitoz/amitoz asosida o'xshash avlod (klon) berishi"
+      ],
+      "answer": 3,
+      "explain": "Jinssiz ko'payishga xos xususiyat: bitta organizm ishtirokida mitoz/amitoz asosida o'xshash avlod (klon) berishi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagilardan qaysi xususiyat Jinssiz ko'payishdan farqli ravishda Jinsiy ko'payishga xos?",
+      "options": [
+        "Meyoz va urug'lanish tufayli genetik jihatdan xilma-xil avlod berishi",
+        "Kapsid hosil qilishi",
+        "Murein qobig'ini qurishi",
+        "Bitta organizm ishtirokida mitoz/amitoz asosida o'xshash avlod (klon) berishi"
+      ],
+      "answer": 0,
+      "explain": "Jinsiy ko'payishga xos xususiyat: meyoz va urug'lanish tufayli genetik jihatdan xilma-xil avlod berishi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Jinssiz ko'payish» va «Jinsiy ko'payish» juftligiga TEGISHLI BO'LMAGAN fikr qaysi?",
+      "options": [
+        "Tirik organizmlarning o'zidan keyin avlod qoldirib hayotni davom ettirishi",
+        "Jinsiy ko'payish: meyoz va urug'lanish tufayli genetik jihatdan xilma-xil avlod berishi",
+        "Hamisha ikkita gameta qo'shilishini talab qilishi",
+        "Jinssiz ko'payish: bitta organizm ishtirokida mitoz/amitoz asosida o'xshash avlod (klon) berishi"
+      ],
+      "answer": 2,
+      "explain": "Noto'g'ri fikr: «Hamisha ikkita gameta qo'shilishini talab qilishi» ularning hech biriga mos emas.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "Jinssiz ko'payish uchun xos xususiyat: bitta organizm ishtirokida mitoz/amitoz asosida o'xshash avlod (klon) berishi.",
+      "answer": true,
+      "explain": "Jinssiz ko'payish — bitta organizm ishtirokida mitoz/amitoz asosida o'xshash avlod (klon) berishi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Jinsiy ko'payish uchun xos xususiyat: meyoz va urug'lanish tufayli genetik jihatdan xilma-xil avlod berishi.",
+      "answer": true,
+      "explain": "Jinsiy ko'payish — meyoz va urug'lanish tufayli genetik jihatdan xilma-xil avlod berishi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Jinsiy ko'payish uchun xos belgi aynan «bitta organizm ishtirokida mitoz/amitoz asosida o'xshash avlod (klon) berishi» hisoblanadi.",
+      "answer": false,
+      "explain": "Noto'g'ri: bu xususiyat Jinssiz ko'payishga xos, Jinsiy ko'payishga esa «meyoz va urug'lanish tufayli genetik jihatdan xilma-xil avlod berishi» xos.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Spermatozoid va Tuxum hujayra o'rtasidagi umumiy belgi qaysi?",
+      "options": [
+        "Diploid (2n) to'plamga egaligi",
+        "Harakatchan dumga egaligi",
+        "Meyoz natijasida hosil bo'lgan gaploid (n) jinsiy hujayralar (gametalar) ekanligi",
+        "Akrosoma saqlashi"
+      ],
+      "answer": 2,
+      "explain": "Spermatozoid va Tuxum hujayra uchun umumiy belgi: meyoz natijasida hosil bo'lgan gaploid (n) jinsiy hujayralar (gametalar) ekanligi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagilardan qaysi belgi Tuxum hujayradan farqli ravishda aynan Spermatozoidga xos?",
+      "options": [
+        "Kraxmal sintezlashi",
+        "Xitin qobiqli bo'lishi",
+        "Oziq zaxirasiga boy yirik, odatda harakatsiz gameta ekanligi",
+        "Kichik o'lchamli, akrosoma va dumi bor harakatchan gameta ekanligi"
+      ],
+      "answer": 3,
+      "explain": "Spermatozoidga xos xususiyat: kichik o'lchamli, akrosoma va dumi bor harakatchan gameta ekanligi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagilardan qaysi xususiyat Spermatozoiddan farqli ravishda Tuxum hujayraga xos?",
+      "options": [
+        "Oziq zaxirasiga boy yirik, odatda harakatsiz gameta ekanligi",
+        "Kichik o'lchamli, akrosoma va dumi bor harakatchan gameta ekanligi",
+        "Kraxmal sintezlashi",
+        "Xitin qobiqli bo'lishi"
+      ],
+      "answer": 0,
+      "explain": "Tuxum hujayraga xos xususiyat: oziq zaxirasiga boy yirik, odatda harakatsiz gameta ekanligi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Spermatozoid» va «Tuxum hujayra» juftligiga TEGISHLI BO'LMAGAN fikr qaysi?",
+      "options": [
+        "Tuxum hujayra: oziq zaxirasiga boy yirik, odatda harakatsiz gameta ekanligi",
+        "Diploid (2n) to'plamga egaligi",
+        "Meyoz natijasida hosil bo'lgan gaploid (n) jinsiy hujayralar (gametalar) ekanligi",
+        "Spermatozoid: kichik o'lchamli, akrosoma va dumi bor harakatchan gameta ekanligi"
+      ],
+      "answer": 1,
+      "explain": "Noto'g'ri fikr: «Diploid (2n) to'plamga egaligi» ularning hech biriga mos emas.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "Spermatozoid uchun xos xususiyat: kichik o'lchamli, akrosoma va dumi bor harakatchan gameta ekanligi.",
+      "answer": true,
+      "explain": "Spermatozoid — kichik o'lchamli, akrosoma va dumi bor harakatchan gameta ekanligi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Tuxum hujayra uchun xos xususiyat: oziq zaxirasiga boy yirik, odatda harakatsiz gameta ekanligi.",
+      "answer": true,
+      "explain": "Tuxum hujayra — oziq zaxirasiga boy yirik, odatda harakatsiz gameta ekanligi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Tuxum hujayra uchun xos belgi aynan «kichik o'lchamli, akrosoma va dumi bor harakatchan gameta ekanligi» hisoblanadi.",
+      "answer": false,
+      "explain": "Noto'g'ri: bu xususiyat Spermatozoidga xos, Tuxum hujayraga esa «oziq zaxirasiga boy yirik, odatda harakatsiz gameta ekanligi» xos.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Agar gulli o'simlikning barg hujayralarida 2n = 24 ta xromosoma bo'lsa, uning chang donidagi spermiy, tuxum hujayra va endosperm hujayralarida xromosomalar soni nechta bo'ladi?",
+      "options": [
+        "Spermiyda 12 ta, tuxum hujayrada 12 ta, endospermda 36 ta",
+        "Spermiyda 24 ta, tuxumda 24 ta, endospermda 48 ta",
+        "Spermiyda 12 ta, tuxumda 12 ta, endospermda 24 ta",
+        "Spermiyda 6 ta, tuxumda 12 ta, endospermda 36 ta"
+      ],
+      "answer": 0,
+      "explain": "Gametalar gaploid n=12; markaziy hujayra 2n=24 + spermiy n=12 → endosperm 3n=36 ta xromosoma.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Bug'doy murtak xaltasidagi markaziy hujayrada 28 ta xromosoma bor (2n=28) bo'lsa, uning zigotasi va endospermida nechta xromosoma bo'ladi?",
+      "options": [
+        "Zigotada 14 ta, endospermda 28 ta",
+        "Zigotada 28 ta, endospermda 42 ta",
+        "Zigotada 28 ta, endospermda 56 ta",
+        "Zigotada 42 ta, endospermda 28 ta"
+      ],
+      "answer": 1,
+      "explain": "2n=28, n=14. Zigota (2n)=28, triploid endosperm (3n)=42.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Gametogenezning qaysi bosqichida jinsiy hujayralarda xromosomalar soni ikki barobar kamayadi (reduksiya)?",
+      "options": [
+        "O'sish bosqichida",
+        "Shakllanish bosqichida",
+        "Ko'payish bosqichida",
+        "Yetilish bosqichida (meyoz bo'linishi tufayli)"
+      ],
+      "answer": 3,
+      "explain": "Ko'payishda mitoz, o'sishda interfaza, yetilishda esa meyoz sodir bo'ladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Spermatozoidning tuxum hujayra qobig'ini eritib ichkariga kirishida uning qaysi qismi asosiy rol o'ynaydi?",
+      "options": [
+        "Bo'yin qismidagi sentriolalar",
+        "Dum qismidagi mikronaychalar",
+        "Bosh qismining uchidagi akrosoma (Golji majmuasidan shakllangan fermentli pufakcha)",
+        "O'rta qismidagi mitoxondrial spiral"
+      ],
+      "answer": 2,
+      "explain": "Akrosoma maxsus fermentlar chiqarib, tuxum hujayra qobig'ini eritadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «Shizogoniya» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "Spermatozoid qobiq erituvchi qismi",
+        "Bir xil genetik nusxalar olish",
+        "Gidra va achitqi ko'payish usuli",
+        "Yadroning ko'p marta bo'linishi"
+      ],
+      "answer": 3,
+      "explain": "Shizogoniya — yadroning ko'p marta bo'linishi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«Yadroning ko'p marta bo'linishi» izohi qaysi atama yoki ko'rsatkichga tegishli?",
+      "options": [
+        "Kurtaklanish",
+        "Shizogoniya",
+        "Klonlash",
+        "Akrosoma"
+      ],
+      "answer": 1,
+      "explain": "Shizogoniya — yadroning ko'p marta bo'linishi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Shizogoniya» — yadroning ko'p marta bo'linishi.",
+      "answer": true,
+      "explain": "Shizogoniya — yadroning ko'p marta bo'linishi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «Kurtaklanish» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "Bir xil genetik nusxalar olish",
+        "Spermatozoid qobiq erituvchi qismi",
+        "Gidra va achitqi ko'payish usuli",
+        "Yadroning ko'p marta bo'linishi"
+      ],
+      "answer": 2,
+      "explain": "Kurtaklanish — gidra va achitqi ko'payish usuli.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«Gidra va achitqi ko'payish usuli» izohi qaysi atama yoki ko'rsatkichga tegishli?",
+      "options": [
+        "Kurtaklanish",
+        "Klonlash",
+        "Shizogoniya",
+        "Akrosoma"
+      ],
+      "answer": 0,
+      "explain": "Kurtaklanish — gidra va achitqi ko'payish usuli.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Kurtaklanish» — gidra va achitqi ko'payish usuli.",
+      "answer": true,
+      "explain": "Kurtaklanish — gidra va achitqi ko'payish usuli.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «Klonlash» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "Gidra va achitqi ko'payish usuli",
+        "Spermatozoid qobiq erituvchi qismi",
+        "Yadroning ko'p marta bo'linishi",
+        "Bir xil genetik nusxalar olish"
+      ],
+      "answer": 3,
+      "explain": "Klonlash — bir xil genetik nusxalar olish.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«Bir xil genetik nusxalar olish» izohi qaysi atama yoki ko'rsatkichga tegishli?",
+      "options": [
+        "Klonlash",
+        "Shizogoniya",
+        "Kurtaklanish",
+        "Akrosoma"
+      ],
+      "answer": 0,
+      "explain": "Klonlash — bir xil genetik nusxalar olish.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Klonlash» — bir xil genetik nusxalar olish.",
+      "answer": true,
+      "explain": "Klonlash — bir xil genetik nusxalar olish.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «Akrosoma» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "Bir xil genetik nusxalar olish",
+        "Spermatozoid qobiq erituvchi qismi",
+        "Yadroning ko'p marta bo'linishi",
+        "Gidra va achitqi ko'payish usuli"
+      ],
+      "answer": 1,
+      "explain": "Akrosoma — spermatozoid qobiq erituvchi qismi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«Spermatozoid qobiq erituvchi qismi» izohi qaysi atama yoki ko'rsatkichga tegishli?",
+      "options": [
+        "Shizogoniya",
+        "Klonlash",
+        "Akrosoma",
+        "Kurtaklanish"
+      ],
+      "answer": 2,
+      "explain": "Akrosoma — spermatozoid qobiq erituvchi qismi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Akrosoma» — spermatozoid qobiq erituvchi qismi.",
+      "answer": true,
+      "explain": "Akrosoma — spermatozoid qobiq erituvchi qismi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «Xalaza» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "Gidra va achitqi ko'payish usuli",
+        "Tuxum sariqligini tutuvchi ip",
+        "Bir xil genetik nusxalar olish",
+        "Yadroning ko'p marta bo'linishi"
+      ],
+      "answer": 1,
+      "explain": "Xalaza — tuxum sariqligini tutuvchi ip.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«Tuxum sariqligini tutuvchi ip» izohi qaysi atama yoki ko'rsatkichga tegishli?",
+      "options": [
+        "Xalaza",
+        "Shizogoniya",
+        "Kurtaklanish",
+        "Klonlash"
+      ],
+      "answer": 0,
+      "explain": "Xalaza — tuxum sariqligini tutuvchi ip.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Xalaza» — tuxum sariqligini tutuvchi ip.",
+      "answer": true,
+      "explain": "Xalaza — tuxum sariqligini tutuvchi ip.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «Gametogenez» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "Gidra va achitqi ko'payish usuli",
+        "Yadroning ko'p marta bo'linishi",
+        "Bir xil genetik nusxalar olish",
+        "4 bosqichli gameta yetilishi"
+      ],
+      "answer": 3,
+      "explain": "Gametogenez — 4 bosqichli gameta yetilishi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«4 bosqichli gameta yetilishi» izohi qaysi atama yoki ko'rsatkichga tegishli?",
+      "options": [
+        "Kurtaklanish",
+        "Klonlash",
+        "Gametogenez",
+        "Shizogoniya"
+      ],
+      "answer": 2,
+      "explain": "Gametogenez — 4 bosqichli gameta yetilishi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Gametogenez» — 4 bosqichli gameta yetilishi.",
+      "answer": true,
+      "explain": "Gametogenez — 4 bosqichli gameta yetilishi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «Qo'sh urug'lanish» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "Bir xil genetik nusxalar olish",
+        "Gidra va achitqi ko'payish usuli",
+        "Yadroning ko'p marta bo'linishi",
+        "1898-yilda S. G. Navashin kashfiyoti"
+      ],
+      "answer": 3,
+      "explain": "Qo'sh urug'lanish — 1898-yilda S. G. Navashin kashfiyoti.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«1898-yilda S. G. Navashin kashfiyoti» izohi qaysi atama yoki ko'rsatkichga tegishli?",
+      "options": [
+        "Shizogoniya",
+        "Kurtaklanish",
+        "Qo'sh urug'lanish",
+        "Klonlash"
+      ],
+      "answer": 2,
+      "explain": "Qo'sh urug'lanish — 1898-yilda S. G. Navashin kashfiyoti.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Qo'sh urug'lanish» — 1898-yilda S. G. Navashin kashfiyoti.",
+      "answer": true,
+      "explain": "Qo'sh urug'lanish — 1898-yilda S. G. Navashin kashfiyoti.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «3n endosperm» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "Bir xil genetik nusxalar olish",
+        "1915-yilda M. S. Navashin isboti",
+        "Yadroning ko'p marta bo'linishi",
+        "Gidra va achitqi ko'payish usuli"
+      ],
+      "answer": 1,
+      "explain": "3n endosperm — 1915-yilda M. S. Navashin isboti.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«1915-yilda M. S. Navashin isboti» izohi qaysi atama yoki ko'rsatkichga tegishli?",
+      "options": [
+        "3n endosperm",
+        "Kurtaklanish",
+        "Shizogoniya",
+        "Klonlash"
+      ],
+      "answer": 0,
+      "explain": "3n endosperm — 1915-yilda M. S. Navashin isboti.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «3n endosperm» — 1915-yilda M. S. Navashin isboti.",
+      "answer": true,
+      "explain": "3n endosperm — 1915-yilda M. S. Navashin isboti.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «Partenogenez» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "Bir xil genetik nusxalar olish",
+        "Gidra va achitqi ko'payish usuli",
+        "Urug'lanmagan tuxumdan rivojlanish",
+        "Yadroning ko'p marta bo'linishi"
+      ],
+      "answer": 2,
+      "explain": "Partenogenez — urug'lanmagan tuxumdan rivojlanish.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«Urug'lanmagan tuxumdan rivojlanish» izohi qaysi atama yoki ko'rsatkichga tegishli?",
+      "options": [
+        "Klonlash",
+        "Kurtaklanish",
+        "Shizogoniya",
+        "Partenogenez"
+      ],
+      "answer": 3,
+      "explain": "Partenogenez — urug'lanmagan tuxumdan rivojlanish.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Partenogenez» — urug'lanmagan tuxumdan rivojlanish.",
+      "answer": true,
+      "explain": "Partenogenez — urug'lanmagan tuxumdan rivojlanish.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «Salomalaykum» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "Yadroning ko'p marta bo'linishi",
+        "1 m² da 1800 tuganak beruvchi o't",
+        "Bir xil genetik nusxalar olish",
+        "Gidra va achitqi ko'payish usuli"
+      ],
+      "answer": 1,
+      "explain": "Salomalaykum — 1 m² da 1800 tuganak beruvchi o't.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«1 m² da 1800 tuganak beruvchi o't» izohi qaysi atama yoki ko'rsatkichga tegishli?",
+      "options": [
+        "Salomalaykum",
+        "Klonlash",
+        "Kurtaklanish",
+        "Shizogoniya"
+      ],
+      "answer": 0,
+      "explain": "Salomalaykum — 1 m² da 1800 tuganak beruvchi o't.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Salomalaykum» — 1 m² da 1800 tuganak beruvchi o't.",
+      "answer": true,
+      "explain": "Salomalaykum — 1 m² da 1800 tuganak beruvchi o't.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«Tuxum qobig'ini erituvchi organoid» izohi qaysi atama yoki ko'rsatkichga tegishli?",
+      "options": [
+        "Kurtaklanish",
+        "Klonlash",
+        "Akrosoma",
+        "Shizogoniya"
+      ],
+      "answer": 2,
+      "explain": "Akrosoma — tuxum qobig'ini erituvchi organoid.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Akrosoma» — tuxum qobig'ini erituvchi organoid.",
+      "answer": true,
+      "explain": "Akrosoma — tuxum qobig'ini erituvchi organoid.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «Murtak xaltasi» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "Yadroning ko'p marta bo'linishi",
+        "7 hujayra, 8 yadroli tuzilma",
+        "Bir xil genetik nusxalar olish",
+        "Gidra va achitqi ko'payish usuli"
+      ],
+      "answer": 1,
+      "explain": "Murtak xaltasi — 7 hujayra, 8 yadroli tuzilma.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«7 hujayra, 8 yadroli tuzilma» izohi qaysi atama yoki ko'rsatkichga tegishli?",
+      "options": [
+        "Murtak xaltasi",
+        "Klonlash",
+        "Kurtaklanish",
+        "Shizogoniya"
+      ],
+      "answer": 0,
+      "explain": "Murtak xaltasi — 7 hujayra, 8 yadroli tuzilma.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Murtak xaltasi» — 7 hujayra, 8 yadroli tuzilma.",
+      "answer": true,
+      "explain": "Murtak xaltasi — 7 hujayra, 8 yadroli tuzilma.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «Fragmentatsiya» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "Bir xil genetik nusxalar olish",
+        "Gidra va achitqi ko'payish usuli",
+        "Yadroning ko'p marta bo'linishi",
+        "Tana bo'laklaridan jinssiz ko'payish"
+      ],
+      "answer": 3,
+      "explain": "Fragmentatsiya — tana bo'laklaridan jinssiz ko'payish.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«Tana bo'laklaridan jinssiz ko'payish» izohi qaysi atama yoki ko'rsatkichga tegishli?",
+      "options": [
+        "Kurtaklanish",
+        "Klonlash",
+        "Fragmentatsiya",
+        "Shizogoniya"
+      ],
+      "answer": 2,
+      "explain": "Fragmentatsiya — tana bo'laklaridan jinssiz ko'payish.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Fragmentatsiya» — tana bo'laklaridan jinssiz ko'payish.",
+      "answer": true,
+      "explain": "Fragmentatsiya — tana bo'laklaridan jinssiz ko'payish.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «Spora» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "Gidra va achitqi ko'payish usuli",
+        "Bir xil genetik nusxalar olish",
+        "Yadroning ko'p marta bo'linishi",
+        "Mox va qirqquloq ko'payish hujayrasi"
+      ],
+      "answer": 3,
+      "explain": "Spora — mox va qirqquloq ko'payish hujayrasi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«Mox va qirqquloq ko'payish hujayrasi» izohi qaysi atama yoki ko'rsatkichga tegishli?",
+      "options": [
+        "Spora",
+        "Kurtaklanish",
+        "Klonlash",
+        "Shizogoniya"
+      ],
+      "answer": 0,
+      "explain": "Spora — mox va qirqquloq ko'payish hujayrasi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Spora» — mox va qirqquloq ko'payish hujayrasi.",
+      "answer": true,
+      "explain": "Spora — mox va qirqquloq ko'payish hujayrasi.",
+      "difficulty": "easy"
+    }
+  ],
+  "cards": [
+    [
+      "Shizogoniya",
+      "Yadro bir necha marta bo'linib"
+    ],
+    [
+      "Kurtaklanish",
+      "Ona organizm tanasida bo'rtma"
+    ],
+    [
+      "Salomalaykum",
+      "O'simlikning vegetativ organlari"
+    ],
+    [
+      "Klonlash",
+      "Bitta somatik hujayradan yoki bitta individning genetik nusxasidan bir"
+    ],
+    [
+      "Akrosoma",
+      "Bosh qismida yadro va tuxum qobig'ini erituvchi akrosoma"
+    ],
+    [
+      "Xalaza",
+      "Oziq moddaga boy sariqlik"
+    ],
+    [
+      "Gametogenez",
+      "Jinsiy bezlarda gametalar yetilishining to'rt davri: ko'payish"
+    ],
+    [
+      "Yo'naltiruvchi tanacha",
+      "Spermatogenezda 1 hujayradan 4 ta teng spermatozoid"
+    ],
+    [
+      "Tashqi urug'lanish",
+      "Suvda yashovchi baliq va amfibiyalarda tashqi urug'lanish"
+    ],
+    [
+      "Qo'sh urug'lanish",
+      "1898-yilda S. G. Navashin kashf etgan: bir spermiy tuxumni"
+    ],
+    [
+      "Triploid (3n)",
+      "Markaziy diploid"
+    ],
+    [
+      "Partenogenez",
+      "Urug'lanmagan tuxum hujayradan yangi organizm rivojlanishi"
+    ],
+    [
+      "Sun'iy partenogenez",
+      "B. L. Astaurov tomonidan ipak qurti tuxumini issiqlik yoki kimyoviy"
+    ],
+    [
+      "Kombinatsiya",
+      "Ota va ona belgilarining birikishi hisobiga genetik jihatdan xilma-xil"
+    ],
+    [
+      "Spora",
+      "Zamburug'lar"
+    ],
+    [
+      "Fragmentatsiya",
+      "Yassi chuvalchanglar"
+    ],
+    [
+      "Murtak xaltasi",
+      "Gulli o'simlik urug'kurtagidagi 7 hujayrali tuzilma: 1 ta tuxum"
+    ],
+    [
+      "1 ta tuxum va 3 tanacha",
+      "Ovogenezda har bir birlamchi jinsiy hujayradan 1 ta yirik yetuk tuxum"
+    ],
+    [
+      "S. G. Navashin",
+      "1898-yil: Yopiq urug'li (gulli) o'simliklarda qo'sh urug'lanishni kash"
+    ],
+    [
+      "M. S. Navashin",
+      "1915-yil: Gulli o'simliklarda endosperm yadrolarining triploid (3n) ek"
+    ],
+    [
+      "Salomalaykum o'simligi",
+      "1800 tagacha"
+    ],
+    [
+      "3n endosperm",
+      "1915-yilda M. S. Navashin isboti"
+    ]
+  ]
+}

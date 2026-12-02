@@ -1,0 +1,2702 @@
+{
+  "id": "g9-uz-biologiya-16-diduragay-poliduragay-chatishtirish",
+  "subjectId": "g9-uz-biologiya",
+  "grade": "9",
+  "lang": "uz",
+  "subjectName": "Biologiya",
+  "topicTitle": "50–52-§. Diduragay va poliduragay chatishtirish, Mendelning III qonuni",
+  "title": "50–52-§. Diduragay va poliduragay chatishtirish, Mendelning III qonuni",
+  "source": "Biologiya 9-sinf (2019), VII bob, 50–52-§, 138–143-betlar",
+  "questions": [
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Diduragay chatishtirish» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Vegetativ payvandlash usuli",
+        "Ikki juft muqobil belgilari (masalan, no'xatning urug' rangi va shakli) bilan farq qiluvchi organizmlarni chatishtirish",
+        "Faqat bitta belgi bo'yicha chatishtirish",
+        "Bitta genning ko'p belgilarga ta'sirini o'rganish"
+      ],
+      "answer": 1,
+      "explain": "Ikki juft muqobil belgi bo'yicha olib boriladigan chatishtirish diduragay deyiladi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Ikki juft muqobil belgilari (masalan, no'xatning urug' rangi va shakli) bilan farq qiluvchi organizmlarni chatishtirish»?",
+      "options": [
+        "Diduragay",
+        "Tahliliy",
+        "Monoduragay",
+        "Bekkross"
+      ],
+      "answer": 0,
+      "explain": "Ikki juft muqobil belgi bo'yicha olib boriladigan chatishtirish diduragay deyiladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Ikki juft muqobil belgi bo'yicha olib boriladigan chatishtirish diduragay deyiladi.",
+      "answer": true,
+      "explain": "Ikki juft muqobil belgi bo'yicha olib boriladigan chatishtirish diduragay deyiladi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Diduragay chatishtirishda ota-onalar faqat bitta gen bo'yicha farqlanadi.",
+      "answer": false,
+      "explain": "Noto'g'ri: bir juft belgi bo'yicha monoduragay, ikki juft belgi bo'yicha diduragay chatishtirish deyiladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Ikki juft muqobil belgilari (masalan, no'xatning urug' rangi va shakli) bilan farq qiluvchi organizmlarni chatishtirish — bu ____.",
+      "answer": "Diduragay",
+      "explain": "Ikki juft muqobil belgi bo'yicha olib boriladigan chatishtirish diduragay deyiladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Mendelning III qonuni (mustaqil irsiylanish)» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Somatik hujayrada genlarning almashishi",
+        "F1 duragaylarining bir xil bo'lishi",
+        "Bitta xromosomadagi genlarning birga irsiylanishi",
+        "Turli gomologik xromosomalarda joylashgan ikki va undan ortiq juft belgilarning avlodga mustaqil ravishda taqsimlanib o'tishi"
+      ],
+      "answer": 3,
+      "explain": "Mendelning III qonuniga ko'ra turli xromosomalardagi belgilar mustaqil irsiylanadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Turli gomologik xromosomalarda joylashgan ikki va undan ortiq juft belgilarning avlodga mustaqil ravishda taqsimlanib o'tishi»?",
+      "options": [
+        "Krossingover",
+        "Dominantlik",
+        "Mustaqil irsiylanish",
+        "Birikkan irsiylanish"
+      ],
+      "answer": 2,
+      "explain": "Mendelning III qonuniga ko'ra turli xromosomalardagi belgilar mustaqil irsiylanadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "Mendelning III qonuniga ko'ra turli xromosomalardagi belgilar mustaqil irsiylanadi.",
+      "answer": true,
+      "explain": "Mendelning III qonuniga ko'ra turli xromosomalardagi belgilar mustaqil irsiylanadi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Mendelning III qonuni bitta xromosomada joylashgan barcha genlar uchun ham amal qiladi.",
+      "answer": false,
+      "explain": "Noto'g'ri: mustaqil irsiylanish turli gomologik xromosomalardagi genlarga xos; bitta xromosomadagilar birikib irsiylanadi (Morgan).",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Turli gomologik xromosomalarda joylashgan ikki va undan ortiq juft belgilarning avlodga mustaqil ravishda taqsimlanib o'tishi — bu ____.",
+      "answer": "Mustaqil irsiylanish",
+      "explain": "Mendelning III qonuniga ko'ra turli xromosomalardagi belgilar mustaqil irsiylanadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Diduragay F2 fenotip nisbati (9:3:3:1)» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "F2 avlodda 1:1:1:1 nisbat olinishi",
+        "AaBb × AaBb chatishtirishida F2 avlodda 16 ta kombinatsiyada 9:3:3:1 nisbatda to'rt xil fenotip hosil bo'lishi",
+        "F2 avlodda 3:1 nisbat olinishi",
+        "F2 avlodda faqat ikkita fenotip chiqishi"
+      ],
+      "answer": 1,
+      "explain": "Diduragay chatishtirish F2 avlodida fenotipik nisbat 9:3:3:1 ni tashkil etadi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «AaBb × AaBb chatishtirishida F2 avlodda 16 ta kombinatsiyada 9:3:3:1 nisbatda to'rt xil fenotip hosil bo'lishi»?",
+      "options": [
+        "1:2:1",
+        "1:1:1:1",
+        "3:1",
+        "9:3:3:1"
+      ],
+      "answer": 3,
+      "explain": "Diduragay chatishtirish F2 avlodida fenotipik nisbat 9:3:3:1 ni tashkil etadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Diduragay chatishtirish F2 avlodida fenotipik nisbat 9:3:3:1 ni tashkil etadi.",
+      "answer": true,
+      "explain": "Diduragay chatishtirish F2 avlodida fenotipik nisbat 9:3:3:1 ni tashkil etadi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Diduragay chatishtirishda AaBb × AaBb dan F2 avlodda faqat ikkita fenotipik sinf olinadi.",
+      "answer": false,
+      "explain": "Noto'g'ri: 9 (AB) : 3 (Ab) : 3 (aB) : 1 (ab) — to'rtta fenotipik sinf hosil bo'ladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: AaBb × AaBb chatishtirishida F2 avlodda 16 ta kombinatsiyada 9:3:3:1 nisbatda to'rt xil fenotip hosil bo'lishi — bu ____.",
+      "answer": "9:3:3:1",
+      "explain": "Diduragay chatishtirish F2 avlodida fenotipik nisbat 9:3:3:1 ni tashkil etadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Pennet katakchasi» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Suyuqlik namligini o'lchaydigan asbob",
+        "Mikroskopda xromosoma sanash oynasi",
+        "Ota va ona gametalari hamda ulardan hosil bo'ladigan F2 zigota genotiplarini qulay aniqlash uchun ingliz olimi R. Pennet taklif etgan jadval",
+        "Sentrifuganing maxsus probirkasi"
+      ],
+      "answer": 2,
+      "explain": "Pennet katakchasi chatishtirishda gameta kombinatsiyalarini aniq hisoblash uchun qo'llaniladi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Ota va ona gametalari hamda ulardan hosil bo'ladigan F2 zigota genotiplarini qulay aniqlash uchun ingliz olimi R. Pennet taklif etgan jadval»?",
+      "options": [
+        "Pennet katakchasi",
+        "Kariotip",
+        "Kalorimetr",
+        "Psixrometr"
+      ],
+      "answer": 0,
+      "explain": "Pennet katakchasi chatishtirishda gameta kombinatsiyalarini aniq hisoblash uchun qo'llaniladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Pennet katakchasi chatishtirishda gameta kombinatsiyalarini aniq hisoblash uchun qo'llaniladi.",
+      "answer": true,
+      "explain": "Pennet katakchasi chatishtirishda gameta kombinatsiyalarini aniq hisoblash uchun qo'llaniladi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Pennet katakchasi hujayradagi aminokislotalar sonini o'lchash uchun ishlatiladi.",
+      "answer": false,
+      "explain": "Noto'g'ri: Pennet katakchasi duragaylashdagi gameta va genotip kombinatsiyalarini jadvalda topish usulidir.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Ota va ona gametalari hamda ulardan hosil bo'ladigan F2 zigota genotiplarini qulay aniqlash uchun ingliz olimi R. Pennet taklif etgan jadval — bu ____.",
+      "answer": "Pennet katakchasi",
+      "explain": "Pennet katakchasi chatishtirishda gameta kombinatsiyalarini aniq hisoblash uchun qo'llaniladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «2^n gameta formulasi» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Organizm genotipidagi geterozigota juftlar soni n ga teng bo'lsa, u hosil qiladigan turli xil gametalar soni 2^n ga tengligi",
+        "Har bir geterozigota hamisha atigi 2 ta gameta berishi",
+        "Gametalar soni 3^n formulasi bilan topilishi",
+        "Gametalar soni genotip sonidan ko'p bo'lishi"
+      ],
+      "answer": 0,
+      "explain": "Geterozigota genlar soni n bo'lganda hosil bo'ladigan gametalar turi 2^n ga teng.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Organizm genotipidagi geterozigota juftlar soni n ga teng bo'lsa, u hosil qiladigan turli xil gametalar soni 2^n ga tengligi»?",
+      "options": [
+        "4^n",
+        "2^n",
+        "n^2",
+        "3^n"
+      ],
+      "answer": 1,
+      "explain": "Geterozigota genlar soni n bo'lganda hosil bo'ladigan gametalar turi 2^n ga teng.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "Geterozigota genlar soni n bo'lganda hosil bo'ladigan gametalar turi 2^n ga teng.",
+      "answer": true,
+      "explain": "Geterozigota genlar soni n bo'lganda hosil bo'ladigan gametalar turi 2^n ga teng.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "AaBbCc genotipli organizm 2×3 = 6 xil gameta hosil qiladi.",
+      "answer": false,
+      "explain": "Noto'g'ri: 3 juft geterozigota (n=3) uchun gametalar soni 2³ = 8 xil bo'ladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Organizm genotipidagi geterozigota juftlar soni n ga teng bo'lsa, u hosil qiladigan turli xil gametalar soni 2^n ga tengligi — bu ____.",
+      "answer": [
+        "2^n",
+        "2ⁿ"
+      ],
+      "explain": "Geterozigota genlar soni n bo'lganda hosil bo'ladigan gametalar turi 2^n ga teng.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Diduragay genotip nisbati» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Faqat 3 xil genotip hosil bo'lishi",
+        "Jami 16 xil har xil genotip hosil bo'lishi",
+        "AaBb × AaBb da 16 ta kombinatsiya ichida 9 xil genotip (1:2:2:4:1:2:1:2:1) hosil bo'lishi",
+        "Atigi 4 xil genotip hosil bo'lishi"
+      ],
+      "answer": 2,
+      "explain": "AaBb × AaBb chatishtirishida 16 katakda 9 xil genotip va 4 xil fenotip olinadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «AaBb × AaBb da 16 ta kombinatsiya ichida 9 xil genotip (1:2:2:4:1:2:1:2:1) hosil bo'lishi»?",
+      "options": [
+        "16 xil",
+        "4 xil",
+        "3 xil",
+        "9 xil genotip"
+      ],
+      "answer": 3,
+      "explain": "AaBb × AaBb chatishtirishida 16 katakda 9 xil genotip va 4 xil fenotip olinadi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "AaBb × AaBb chatishtirishida 16 katakda 9 xil genotip va 4 xil fenotip olinadi.",
+      "answer": true,
+      "explain": "AaBb × AaBb chatishtirishida 16 katakda 9 xil genotip va 4 xil fenotip olinadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Diduragay chatishtirish F2 avlodida 16 ta katakning har biri boshqa-boshqa 16 xil genotipga ega bo'ladi.",
+      "answer": false,
+      "explain": "Noto'g'ri: 16 ta kombinatsiyada takrorlanishlar hisobiga jami 9 xil genotip (3² = 9) bo'ladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: AaBb × AaBb da 16 ta kombinatsiya ichida 9 xil genotip (1:2:2:4:1:2:1:2:1) hosil bo'lishi — bu ____.",
+      "answer": [
+        "9 xil genotip",
+        "9",
+        "9 ta"
+      ],
+      "explain": "AaBb × AaBb chatishtirishida 16 katakda 9 xil genotip va 4 xil fenotip olinadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Diduragay tahliliy chatishtirish (1:1:1:1)» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "AaBb × aabb chatishtirilganda avlodda teng 1:1:1:1 nisbatda 4 ta fenotip va 4 ta genotip hosil bo'lishi",
+        "Barcha avlodning bir xil AaBb bo'lishi",
+        "9:3:3:1 nisbat olinishi",
+        "3:1 nisbat olinishi"
+      ],
+      "answer": 0,
+      "explain": "Diduragay tahliliy chatishtirishda (AaBb × aabb) avlod 1:1:1:1 nisbatda ajraladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «AaBb × aabb chatishtirilganda avlodda teng 1:1:1:1 nisbatda 4 ta fenotip va 4 ta genotip hosil bo'lishi»?",
+      "options": [
+        "1:2:1",
+        "3:1",
+        "1:1:1:1",
+        "9:3:3:1"
+      ],
+      "answer": 2,
+      "explain": "Diduragay tahliliy chatishtirishda (AaBb × aabb) avlod 1:1:1:1 nisbatda ajraladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "Diduragay tahliliy chatishtirishda (AaBb × aabb) avlod 1:1:1:1 nisbatda ajraladi.",
+      "answer": true,
+      "explain": "Diduragay tahliliy chatishtirishda (AaBb × aabb) avlod 1:1:1:1 nisbatda ajraladi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "AaBb × aabb tahliliy chatishtirishida Fb avlodda 9:3:3:1 nisbat kuzatiladi.",
+      "answer": false,
+      "explain": "Noto'g'ri: AaBb (4 gameta) × aabb (1 gameta) → 4 ta teng 1:1:1:1 nisbatli avlod beradi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: AaBb × aabb chatishtirilganda avlodda teng 1:1:1:1 nisbatda 4 ta fenotip va 4 ta genotip hosil bo'lishi — bu ____.",
+      "answer": "1:1:1:1",
+      "explain": "Diduragay tahliliy chatishtirishda (AaBb × aabb) avlod 1:1:1:1 nisbatda ajraladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Poliduragay chatishtirish» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Bir juft allelning o'zaro ta'siri",
+        "Faqat bitta belgi bo'yicha chatishtirish",
+        "Somatik hujayralarni qo'shish",
+        "Uch va undan ortiq juft belgilari bilan farq qiluvchi (masalan, AaBbCc × AaBbCc) organizmlarni chatishtirish"
+      ],
+      "answer": 3,
+      "explain": "Uch va undan ko'p belgi bo'yicha chatishtirish poliduragay chatishtirish deyiladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Uch va undan ortiq juft belgilari bilan farq qiluvchi (masalan, AaBbCc × AaBbCc) organizmlarni chatishtirish»?",
+      "options": [
+        "Partenogenez",
+        "Poliduragay",
+        "Monoduragay",
+        "Diduragay"
+      ],
+      "answer": 1,
+      "explain": "Uch va undan ko'p belgi bo'yicha chatishtirish poliduragay chatishtirish deyiladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "Uch va undan ko'p belgi bo'yicha chatishtirish poliduragay chatishtirish deyiladi.",
+      "answer": true,
+      "explain": "Uch va undan ko'p belgi bo'yicha chatishtirish poliduragay chatishtirish deyiladi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Triduragay AaBbCc × AaBbCc chatishtirishda Pennet jadvalida 16 ta katak bo'ladi.",
+      "answer": false,
+      "explain": "Noto'g'ri: AaBbCc 8 xil gameta beradi, shuning uchun 8 × 8 = 64 katakli Pennet jadvali tuziladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Uch va undan ortiq juft belgilari bilan farq qiluvchi (masalan, AaBbCc × AaBbCc) organizmlarni chatishtirish — bu ____.",
+      "answer": "Poliduragay",
+      "explain": "Uch va undan ko'p belgi bo'yicha chatishtirish poliduragay chatishtirish deyiladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «No'xatning ikki juft belgisi» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "F1 da barchasining yashil burishgan chiqishi",
+        "Yashil va burishganlikning dominant ekanligi",
+        "F1 da yarim sariq, yarim yashil bo'lishi",
+        "Sariq silliq (AABB) va yashil burishgan (aabb) no'xatlar F1 da barchasi sariq silliq (AaBb) bo'lishi"
+      ],
+      "answer": 3,
+      "explain": "Sariq silliq va yashil burishgan no'xatlarning F1 duragayi sariq silliq (AaBb) bo'ladi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Sariq silliq (AABB) va yashil burishgan (aabb) no'xatlar F1 da barchasi sariq silliq (AaBb) bo'lishi»?",
+      "options": [
+        "Yashil silliq",
+        "Sariq silliq",
+        "Sariq burishgan",
+        "Yashil burishgan"
+      ],
+      "answer": 1,
+      "explain": "Sariq silliq va yashil burishgan no'xatlarning F1 duragayi sariq silliq (AaBb) bo'ladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Sariq silliq va yashil burishgan no'xatlarning F1 duragayi sariq silliq (AaBb) bo'ladi.",
+      "answer": true,
+      "explain": "Sariq silliq va yashil burishgan no'xatlarning F1 duragayi sariq silliq (AaBb) bo'ladi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "No'xatda urug'ning burishgan shakli silliq shakli ustidan dominantlik qiladi.",
+      "answer": false,
+      "explain": "Noto'g'ri: silliq shakl (B) va sariq rang (A) dominant, burishgan (b) va yashil (a) esa retsessivdir.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Sariq silliq (AABB) va yashil burishgan (aabb) no'xatlar F1 da barchasi sariq silliq (AaBb) bo'lishi — bu ____.",
+      "answer": "Sariq silliq",
+      "explain": "Sariq silliq va yashil burishgan no'xatlarning F1 duragayi sariq silliq (AaBb) bo'ladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Yangi rekombinant shakllar (Ab, aB)» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Diduragay F2 da ota-onalardan farqli sariq burishgan (3/16) va yashil silliq (3/16) kabi yangi belgilar kombinatsiyasi chiqishi",
+        "Mutlaqo yangi uchinchi rang paydo bo'lishi",
+        "Avlodda faqat ota-onaga aynan o'xshash AB va ab chiqishi",
+        "Yashil burishganning 9/16 qism bo'lishi"
+      ],
+      "answer": 0,
+      "explain": "Mustaqil irsiylanish tufayli F2 da ota-onada bo'lmagan sariq burishgan va yashil silliq formalar chiqadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Diduragay F2 da ota-onalardan farqli sariq burishgan (3/16) va yashil silliq (3/16) kabi yangi belgilar kombinatsiyasi chiqishi»?",
+      "options": [
+        "Gomozigota",
+        "Mutant",
+        "Rekombinant",
+        "Letal"
+      ],
+      "answer": 2,
+      "explain": "Mustaqil irsiylanish tufayli F2 da ota-onada bo'lmagan sariq burishgan va yashil silliq formalar chiqadi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Mustaqil irsiylanish tufayli F2 da ota-onada bo'lmagan sariq burishgan va yashil silliq formalar chiqadi.",
+      "answer": true,
+      "explain": "Mustaqil irsiylanish tufayli F2 da ota-onada bo'lmagan sariq burishgan va yashil silliq formalar chiqadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Mendelning III qonuniga ko'ra ota-ona belgilaridan yangi kombinatsiyalar hech qachon yuzaga kelmaydi.",
+      "answer": false,
+      "explain": "Noto'g'ri: sariq burishgan (3/16) va yashil silliq (3/16) aynan mustaqil taqsimlanishdan chiqadigan yangi kombinatsiyalardir.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Diduragay F2 da ota-onalardan farqli sariq burishgan (3/16) va yashil silliq (3/16) kabi yangi belgilar kombinatsiyasi chiqishi — bu ____.",
+      "answer": "Rekombinant",
+      "explain": "Mustaqil irsiylanish tufayli F2 da ota-onada bo'lmagan sariq burishgan va yashil silliq formalar chiqadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «3^n genotiplar formulasi» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Genotiplar soni 2^n ga tengligi",
+        "Diduragayda atigi 4 xil genotip chiqishi",
+        "Triduragayda 64 xil genotip chiqishi",
+        "n juft belgi bo'yicha geterozigotalar chatishtirilganda F2 da hosil bo'ladigan xilma-xil genotiplar soni 3^n (n=2 da 9 xil, n=3 da 27 xil)"
+      ],
+      "answer": 3,
+      "explain": "n juft belgi bo'yicha F2 da hosil bo'ladigan har xil genotiplar soni 3^n formula bilan topiladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «n juft belgi bo'yicha geterozigotalar chatishtirilganda F2 da hosil bo'ladigan xilma-xil genotiplar soni 3^n (n=2 da 9 xil, n=3 da 27 xil)»?",
+      "options": [
+        "3^n",
+        "2^n",
+        "n^3",
+        "4^n"
+      ],
+      "answer": 0,
+      "explain": "n juft belgi bo'yicha F2 da hosil bo'ladigan har xil genotiplar soni 3^n formula bilan topiladi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "n juft belgi bo'yicha F2 da hosil bo'ladigan har xil genotiplar soni 3^n formula bilan topiladi.",
+      "answer": true,
+      "explain": "n juft belgi bo'yicha F2 da hosil bo'ladigan har xil genotiplar soni 3^n formula bilan topiladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Triduragay AaBbCc × AaBbCc chatishtirishida F2 avlodda 3^3 = 9 xil genotip hosil bo'ladi.",
+      "answer": false,
+      "explain": "Noto'g'ri: n=3 uchun 3³ = 27 xil genotip hosil bo'ladi (9 xil n=2 ga tegishli).",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: n juft belgi bo'yicha geterozigotalar chatishtirilganda F2 da hosil bo'ladigan xilma-xil genotiplar soni 3^n (n=2 da 9 xil, n=3 da 27 xil) — bu ____.",
+      "answer": [
+        "3^n",
+        "3ⁿ"
+      ],
+      "explain": "n juft belgi bo'yicha F2 da hosil bo'ladigan har xil genotiplar soni 3^n formula bilan topiladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «4^n kombinatsiyalar formulasi» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Triduragayda jami 12 ta katak bo'lishi",
+        "Diduragayda jami 8 ta katak bo'lishi",
+        "Pennet katakchasidagi jami zigota kombinatsiyalari soni 4^n ga teng (monoduragayda 4, diduragayda 16, triduragayda 64)",
+        "Kombinatsiyalar soni 2^n ga tengligi"
+      ],
+      "answer": 2,
+      "explain": "n juft belgi bo'yicha Pennet jadvalidagi barcha kombinatsiyalar soni 4^n ga teng.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Pennet katakchasidagi jami zigota kombinatsiyalari soni 4^n ga teng (monoduragayda 4, diduragayda 16, triduragayda 64)»?",
+      "options": [
+        "2^n",
+        "4^n",
+        "6^n",
+        "3^n"
+      ],
+      "answer": 1,
+      "explain": "n juft belgi bo'yicha Pennet jadvalidagi barcha kombinatsiyalar soni 4^n ga teng.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "n juft belgi bo'yicha Pennet jadvalidagi barcha kombinatsiyalar soni 4^n ga teng.",
+      "answer": true,
+      "explain": "n juft belgi bo'yicha Pennet jadvalidagi barcha kombinatsiyalar soni 4^n ga teng.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Triduragay (AaBbCc × AaBbCc) chatishtirishida jami 32 ta kombinatsiya hosil bo'ladi.",
+      "answer": false,
+      "explain": "Noto'g'ri: 8 × 8 = 4³ = 64 ta kombinatsiya hosil bo'ladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Pennet katakchasidagi jami zigota kombinatsiyalari soni 4^n ga teng (monoduragayda 4, diduragayda 16, triduragayda 64) — bu ____.",
+      "answer": [
+        "4^n",
+        "4ⁿ"
+      ],
+      "explain": "n juft belgi bo'yicha Pennet jadvalidagi barcha kombinatsiyalar soni 4^n ga teng.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Mendelning 556 no'xat tajribasi» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Faqat 2 xil fenotip chiqishi",
+        "278 ta sariq va 278 ta yashil chiqishi",
+        "Barcha 556 urug'ning hammasining bir xil sariq silliq chiqishi",
+        "Mendel diduragay F2 da olgan 556 urug'dan 315 sariq silliq, 108 sariq burishgan, 101 yashil silliq va 32 yashil burishgan (≈ 9:3:3:1) chiqqan"
+      ],
+      "answer": 3,
+      "explain": "Mendelning 556 no'xat urug'idagi tajribasi amalda 9:3:3:1 nisbatini tasdiqlagan.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Mendel diduragay F2 da olgan 556 urug'dan 315 sariq silliq, 108 sariq burishgan, 101 yashil silliq va 32 yashil burishgan (≈ 9:3:3:1) chiqqan»?",
+      "options": [
+        "315 : 108 : 101 : 32",
+        "300:100",
+        "100:100:100:100",
+        "1:1:1:1"
+      ],
+      "answer": 0,
+      "explain": "Mendelning 556 no'xat urug'idagi tajribasi amalda 9:3:3:1 nisbatini tasdiqlagan.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Mendelning 556 no'xat urug'idagi tajribasi amalda 9:3:3:1 nisbatini tasdiqlagan.",
+      "answer": true,
+      "explain": "Mendelning 556 no'xat urug'idagi tajribasi amalda 9:3:3:1 nisbatini tasdiqlagan.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Mendelning diduragay tajribasida yashil burishgan urug'lar eng ko'p (315 ta) chiqqan.",
+      "answer": false,
+      "explain": "Noto'g'ri: eng ko'p (315 ta — 9/16) ikkala dominant belgi (sariq silliq), eng kam (32 ta — 1/16) esa yashil burishgan bo'lgan.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Mendel diduragay F2 da olgan 556 urug'dan 315 sariq silliq, 108 sariq burishgan, 101 yashil silliq va 32 yashil burishgan (≈ 9:3:3:1) chiqqan — bu ____.",
+      "answer": [
+        "315 : 108 : 101 : 32",
+        "556 ta"
+      ],
+      "explain": "Mendelning 556 no'xat urug'idagi tajribasi amalda 9:3:3:1 nisbatini tasdiqlagan.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «27:9:9:9:3:3:3:1 (Triduragay F2)» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "3 xil fenotip va 1:2:1 nisbat",
+        "Uch juft mustaqil belgili triduragay (AaBbCc × AaBbCc) F2 avlodida 2³ = 8 xil fenotip va 27:9:9:9:3:3:3:1 ajralish nisbati",
+        "Faqat 4 xil fenotip va 9:3:3:1 nisbat",
+        "8 ta bir xil 1:1:1:1:1:1:1:1 nisbat"
+      ],
+      "answer": 1,
+      "explain": "Triduragay F2 avlodda 8 xil fenotip (27:9:9:9:3:3:3:1) va 27 xil genotip hosil bo'ladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Uch juft mustaqil belgili triduragay (AaBbCc × AaBbCc) F2 avlodida 2³ = 8 xil fenotip va 27:9:9:9:3:3:3:1 ajralish nisbati»?",
+      "options": [
+        "27 xil",
+        "4 xil",
+        "8 xil fenotip",
+        "64 xil"
+      ],
+      "answer": 2,
+      "explain": "Triduragay F2 avlodda 8 xil fenotip (27:9:9:9:3:3:3:1) va 27 xil genotip hosil bo'ladi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Triduragay F2 avlodda 8 xil fenotip (27:9:9:9:3:3:3:1) va 27 xil genotip hosil bo'ladi.",
+      "answer": true,
+      "explain": "Triduragay F2 avlodda 8 xil fenotip (27:9:9:9:3:3:3:1) va 27 xil genotip hosil bo'ladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Triduragay chatishtirish F2 avlodida atigi 3 xil fenotipik sinf kuzatiladi.",
+      "answer": false,
+      "explain": "Noto'g'ri: triduragayda fenotiplar soni 2³ = 8 xil, genotiplar soni esa 3³ = 27 xil bo'ladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Uch juft mustaqil belgili triduragay (AaBbCc × AaBbCc) F2 avlodida 2³ = 8 xil fenotip va 27:9:9:9:3:3:3:1 ajralish nisbati — bu ____.",
+      "answer": [
+        "8 xil fenotip",
+        "8 xil"
+      ],
+      "explain": "Triduragay F2 avlodda 8 xil fenotip (27:9:9:9:3:3:3:1) va 27 xil genotip hosil bo'ladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «AaBb gameta turlari» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Faqat AB va ab gametalarini berishi",
+        "Jami 8 xil gameta berishi",
+        "Aa va Bb ko'rinishidagi diploid gametalarni berishi",
+        "Digeterozigota AaBb organizm meyozda mustaqil taqsimlanish tufayli teng 25% ehtimol bilan AB, Ab, aB, ab gametalarini beradi"
+      ],
+      "answer": 3,
+      "explain": "AaBb digeterozigota teng miqdorda 4 xil (AB, Ab, aB, ab) gameta hosil qiladi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Digeterozigota AaBb organizm meyozda mustaqil taqsimlanish tufayli teng 25% ehtimol bilan AB, Ab, aB, ab gametalarini beradi»?",
+      "options": [
+        "AB, ab",
+        "AB, Ab, aB, ab",
+        "Diduragay",
+        "Aa, Bb"
+      ],
+      "answer": 1,
+      "explain": "AaBb digeterozigota teng miqdorda 4 xil (AB, Ab, aB, ab) gameta hosil qiladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "AaBb digeterozigota teng miqdorda 4 xil (AB, Ab, aB, ab) gameta hosil qiladi.",
+      "answer": true,
+      "explain": "AaBb digeterozigota teng miqdorda 4 xil (AB, Ab, aB, ab) gameta hosil qiladi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "AaBb organizm hosil qiladigan gametalar tarkibida Aa va Bb allel juftlari ham uchraydi.",
+      "answer": false,
+      "explain": "Noto'g'ri: gametalar sofligi qonuniga ko'ra bir gametada har juftdan bitta allel (A yoki a, B yoki b) bo'ladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Digeterozigota AaBb organizm meyozda mustaqil taqsimlanish tufayli teng 25% ehtimol bilan AB, Ab, aB, ab gametalarini beradi — bu ____.",
+      "answer": "AB, Ab, aB, ab",
+      "explain": "AaBb digeterozigota teng miqdorda 4 xil (AB, Ab, aB, ab) gameta hosil qiladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Mustaqil irsiylanish sharti» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Organizm mitoz bilan ko'payganda bajarilishi",
+        "Chala dominantlikda ham doimo 9:3:3:1 chiqishi",
+        "Mendelning III qonuni (9:3:3:1) faqat o'rganilayotgan ikki gen turli nohomologik xromosomalarda joylashgan taqdirdagina bajariladi",
+        "Genlar bitta xromosomada yonma-yon turganda bajarilishi"
+      ],
+      "answer": 2,
+      "explain": "Mendelning III qonuni genlar turli xromosomalarda joylashgandagina aniq amal qiladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Mendelning III qonuni (9:3:3:1) faqat o'rganilayotgan ikki gen turli nohomologik xromosomalarda joylashgan taqdirdagina bajariladi»?",
+      "options": [
+        "Turli xromosomalar",
+        "Sitoplazma",
+        "Bitta xromosoma",
+        "Ribosoma"
+      ],
+      "answer": 0,
+      "explain": "Mendelning III qonuni genlar turli xromosomalarda joylashgandagina aniq amal qiladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "Mendelning III qonuni genlar turli xromosomalarda joylashgandagina aniq amal qiladi.",
+      "answer": true,
+      "explain": "Mendelning III qonuni genlar turli xromosomalarda joylashgandagina aniq amal qiladi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Ikkita gen bitta xromosomada juda yaqin joylashsa ham 9:3:3:1 mustaqil taqsimlanish albatta saqlanadi.",
+      "answer": false,
+      "explain": "Noto'g'ri: bitta xromosomadagi genlar T. Morgan qonuni bo'yicha birikib irsiylanadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Mendelning III qonuni (9:3:3:1) faqat o'rganilayotgan ikki gen turli nohomologik xromosomalarda joylashgan taqdirdagina bajariladi — bu ____.",
+      "answer": "Turli xromosomalar",
+      "explain": "Mendelning III qonuni genlar turli xromosomalarda joylashgandagina aniq amal qiladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Diduragayda chala dominantlik (3:6:3:1:2:1)» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Doimo faqat 2 xil fenotip chiqishi",
+        "Barcha avlod bir xil pushti chiqishi",
+        "F2 da 1:1 nisbat olinishi",
+        "Agar bir belgi to'liq, ikkinchi belgi chala dominantlik bo'yicha irsiylansa, F2 da 4 ta emas 6 xil fenotip hosil bo'ladi"
+      ],
+      "answer": 3,
+      "explain": "Diduragayda bir belgi to'liq, ikkinchisi chala dominant bo'lsa F2 da 6 xil fenotip chiqadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Agar bir belgi to'liq, ikkinchi belgi chala dominantlik bo'yicha irsiylansa, F2 da 4 ta emas 6 xil fenotip hosil bo'ladi»?",
+      "options": [
+        "16 xil",
+        "6 xil fenotip",
+        "2 xil",
+        "4 xil"
+      ],
+      "answer": 1,
+      "explain": "Diduragayda bir belgi to'liq, ikkinchisi chala dominant bo'lsa F2 da 6 xil fenotip chiqadi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Diduragayda bir belgi to'liq, ikkinchisi chala dominant bo'lsa F2 da 6 xil fenotip chiqadi.",
+      "answer": true,
+      "explain": "Diduragayda bir belgi to'liq, ikkinchisi chala dominant bo'lsa F2 da 6 xil fenotip chiqadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Ikkala belgi ham chala dominantlikda bo'lganda F2 da atigi 4 xil fenotip olinadi.",
+      "answer": false,
+      "explain": "Noto'g'ri: bitta chala + bitta to'liq = 3×2 = 6 fenotip; ikkala chala dominantlikda = 3×3 = 9 fenotip chiqadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Agar bir belgi to'liq, ikkinchi belgi chala dominantlik bo'yicha irsiylansa, F2 da 4 ta emas 6 xil fenotip hosil bo'ladi — bu ____.",
+      "answer": "6 xil fenotip",
+      "explain": "Diduragayda bir belgi to'liq, ikkinchisi chala dominant bo'lsa F2 da 6 xil fenotip chiqadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Diduragay chatishtirish» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Diduragay chatishtirishda ota-onalar faqat bitta gen bo'yicha farqlanadi.",
+        "Mendelning III qonuniga ko'ra turli xromosomalardagi belgilar mustaqil irsiylanadi.",
+        "Diduragay chatishtirish F2 avlodida fenotipik nisbat 9:3:3:1 ni tashkil etadi.",
+        "Pennet katakchasi chatishtirishda gameta kombinatsiyalarini aniq hisoblash uchun qo'llaniladi."
+      ],
+      "answer": 0,
+      "explain": "Noto'g'ri: bir juft belgi bo'yicha monoduragay, ikki juft belgi bo'yicha diduragay chatishtirish deyiladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Diduragay chatishtirish» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Diduragay chatishtirishda AaBb × AaBb dan F2 avlodda faqat ikkita fenotipik sinf olinadi.",
+        "Diduragay chatishtirishda ota-onalar faqat bitta gen bo'yicha farqlanadi.",
+        "Ikki juft muqobil belgi bo'yicha olib boriladigan chatishtirish diduragay deyiladi.",
+        "Mendelning III qonuni bitta xromosomada joylashgan barcha genlar uchun ham amal qiladi."
+      ],
+      "answer": 2,
+      "explain": "Ikki juft muqobil belgi bo'yicha olib boriladigan chatishtirish diduragay deyiladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Darslik jumlasini to'ldiring: Ikki juft muqobil belgi bo'yicha olib boriladigan chatishtirish ____ deyiladi.",
+      "answer": "Diduragay",
+      "explain": "Ikki juft muqobil belgi bo'yicha olib boriladigan chatishtirish diduragay deyiladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Mendelning III qonuni (mustaqil irsiylanish)» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Mendelning III qonuni bitta xromosomada joylashgan barcha genlar uchun ham amal qiladi.",
+        "Diduragay chatishtirish F2 avlodida fenotipik nisbat 9:3:3:1 ni tashkil etadi.",
+        "Geterozigota genlar soni n bo'lganda hosil bo'ladigan gametalar turi 2^n ga teng.",
+        "Pennet katakchasi chatishtirishda gameta kombinatsiyalarini aniq hisoblash uchun qo'llaniladi."
+      ],
+      "answer": 0,
+      "explain": "Noto'g'ri: mustaqil irsiylanish turli gomologik xromosomalardagi genlarga xos; bitta xromosomadagilar birikib irsiylanadi (Morgan).",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Mendelning III qonuni (mustaqil irsiylanish)» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Pennet katakchasi hujayradagi aminokislotalar sonini o'lchash uchun ishlatiladi.",
+        "Mendelning III qonuni bitta xromosomada joylashgan barcha genlar uchun ham amal qiladi.",
+        "Mendelning III qonuniga ko'ra turli xromosomalardagi belgilar mustaqil irsiylanadi.",
+        "Diduragay chatishtirishda AaBb × AaBb dan F2 avlodda faqat ikkita fenotipik sinf olinadi."
+      ],
+      "answer": 2,
+      "explain": "Mendelning III qonuniga ko'ra turli xromosomalardagi belgilar mustaqil irsiylanadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Diduragay F2 fenotip nisbati (9:3:3:1)» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Pennet katakchasi chatishtirishda gameta kombinatsiyalarini aniq hisoblash uchun qo'llaniladi.",
+        "AaBb × AaBb chatishtirishida 16 katakda 9 xil genotip va 4 xil fenotip olinadi.",
+        "Geterozigota genlar soni n bo'lganda hosil bo'ladigan gametalar turi 2^n ga teng.",
+        "Diduragay chatishtirishda AaBb × AaBb dan F2 avlodda faqat ikkita fenotipik sinf olinadi."
+      ],
+      "answer": 3,
+      "explain": "Noto'g'ri: 9 (AB) : 3 (Ab) : 3 (aB) : 1 (ab) — to'rtta fenotipik sinf hosil bo'ladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Diduragay F2 fenotip nisbati (9:3:3:1)» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Pennet katakchasi hujayradagi aminokislotalar sonini o'lchash uchun ishlatiladi.",
+        "Diduragay chatishtirish F2 avlodida fenotipik nisbat 9:3:3:1 ni tashkil etadi.",
+        "Diduragay chatishtirishda AaBb × AaBb dan F2 avlodda faqat ikkita fenotipik sinf olinadi.",
+        "AaBbCc genotipli organizm 2×3 = 6 xil gameta hosil qiladi."
+      ],
+      "answer": 1,
+      "explain": "Diduragay chatishtirish F2 avlodida fenotipik nisbat 9:3:3:1 ni tashkil etadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Darslik jumlasini to'ldiring: Diduragay chatishtirish F2 avlodida fenotipik nisbat ____ ni tashkil etadi.",
+      "answer": "9:3:3:1",
+      "explain": "Diduragay chatishtirish F2 avlodida fenotipik nisbat 9:3:3:1 ni tashkil etadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Pennet katakchasi» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Diduragay tahliliy chatishtirishda (AaBb × aabb) avlod 1:1:1:1 nisbatda ajraladi.",
+        "AaBb × AaBb chatishtirishida 16 katakda 9 xil genotip va 4 xil fenotip olinadi.",
+        "Pennet katakchasi hujayradagi aminokislotalar sonini o'lchash uchun ishlatiladi.",
+        "Geterozigota genlar soni n bo'lganda hosil bo'ladigan gametalar turi 2^n ga teng."
+      ],
+      "answer": 2,
+      "explain": "Noto'g'ri: Pennet katakchasi duragaylashdagi gameta va genotip kombinatsiyalarini jadvalda topish usulidir.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Pennet katakchasi» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Diduragay chatishtirish F2 avlodida 16 ta katakning har biri boshqa-boshqa 16 xil genotipga ega bo'ladi.",
+        "AaBbCc genotipli organizm 2×3 = 6 xil gameta hosil qiladi.",
+        "Pennet katakchasi hujayradagi aminokislotalar sonini o'lchash uchun ishlatiladi.",
+        "Pennet katakchasi chatishtirishda gameta kombinatsiyalarini aniq hisoblash uchun qo'llaniladi."
+      ],
+      "answer": 3,
+      "explain": "Pennet katakchasi chatishtirishda gameta kombinatsiyalarini aniq hisoblash uchun qo'llaniladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Darslik jumlasini to'ldiring: ____ chatishtirishda gameta kombinatsiyalarini aniq hisoblash uchun qo'llaniladi.",
+      "answer": "Pennet katakchasi",
+      "explain": "Pennet katakchasi chatishtirishda gameta kombinatsiyalarini aniq hisoblash uchun qo'llaniladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«2^n gameta formulasi» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "AaBb × AaBb chatishtirishida 16 katakda 9 xil genotip va 4 xil fenotip olinadi.",
+        "AaBbCc genotipli organizm 2×3 = 6 xil gameta hosil qiladi.",
+        "Diduragay tahliliy chatishtirishda (AaBb × aabb) avlod 1:1:1:1 nisbatda ajraladi.",
+        "Uch va undan ko'p belgi bo'yicha chatishtirish poliduragay chatishtirish deyiladi."
+      ],
+      "answer": 1,
+      "explain": "Noto'g'ri: 3 juft geterozigota (n=3) uchun gametalar soni 2³ = 8 xil bo'ladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«2^n gameta formulasi» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Geterozigota genlar soni n bo'lganda hosil bo'ladigan gametalar turi 2^n ga teng.",
+        "AaBbCc genotipli organizm 2×3 = 6 xil gameta hosil qiladi.",
+        "AaBb × aabb tahliliy chatishtirishida Fb avlodda 9:3:3:1 nisbat kuzatiladi.",
+        "Diduragay chatishtirish F2 avlodida 16 ta katakning har biri boshqa-boshqa 16 xil genotipga ega bo'ladi."
+      ],
+      "answer": 0,
+      "explain": "Geterozigota genlar soni n bo'lganda hosil bo'ladigan gametalar turi 2^n ga teng.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Diduragay genotip nisbati» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Diduragay chatishtirish F2 avlodida 16 ta katakning har biri boshqa-boshqa 16 xil genotipga ega bo'ladi.",
+        "Sariq silliq va yashil burishgan no'xatlarning F1 duragayi sariq silliq (AaBb) bo'ladi.",
+        "Diduragay tahliliy chatishtirishda (AaBb × aabb) avlod 1:1:1:1 nisbatda ajraladi.",
+        "Uch va undan ko'p belgi bo'yicha chatishtirish poliduragay chatishtirish deyiladi."
+      ],
+      "answer": 0,
+      "explain": "Noto'g'ri: 16 ta kombinatsiyada takrorlanishlar hisobiga jami 9 xil genotip (3² = 9) bo'ladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Diduragay genotip nisbati» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Diduragay chatishtirish F2 avlodida 16 ta katakning har biri boshqa-boshqa 16 xil genotipga ega bo'ladi.",
+        "AaBb × aabb tahliliy chatishtirishida Fb avlodda 9:3:3:1 nisbat kuzatiladi.",
+        "Triduragay AaBbCc × AaBbCc chatishtirishda Pennet jadvalida 16 ta katak bo'ladi.",
+        "AaBb × AaBb chatishtirishida 16 katakda 9 xil genotip va 4 xil fenotip olinadi."
+      ],
+      "answer": 3,
+      "explain": "AaBb × AaBb chatishtirishida 16 katakda 9 xil genotip va 4 xil fenotip olinadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Darslik jumlasini to'ldiring: AaBb × AaBb chatishtirishida 16 katakda ____ va 4 xil fenotip olinadi.",
+      "answer": [
+        "9 xil genotip",
+        "9",
+        "9 ta"
+      ],
+      "explain": "AaBb × AaBb chatishtirishida 16 katakda 9 xil genotip va 4 xil fenotip olinadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Diduragay tahliliy chatishtirish (1:1:1:1)» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Uch va undan ko'p belgi bo'yicha chatishtirish poliduragay chatishtirish deyiladi.",
+        "AaBb × aabb tahliliy chatishtirishida Fb avlodda 9:3:3:1 nisbat kuzatiladi.",
+        "Mustaqil irsiylanish tufayli F2 da ota-onada bo'lmagan sariq burishgan va yashil silliq formalar chiqadi.",
+        "Sariq silliq va yashil burishgan no'xatlarning F1 duragayi sariq silliq (AaBb) bo'ladi."
+      ],
+      "answer": 1,
+      "explain": "Noto'g'ri: AaBb (4 gameta) × aabb (1 gameta) → 4 ta teng 1:1:1:1 nisbatli avlod beradi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Diduragay tahliliy chatishtirish (1:1:1:1)» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Triduragay AaBbCc × AaBbCc chatishtirishda Pennet jadvalida 16 ta katak bo'ladi.",
+        "AaBb × aabb tahliliy chatishtirishida Fb avlodda 9:3:3:1 nisbat kuzatiladi.",
+        "Diduragay tahliliy chatishtirishda (AaBb × aabb) avlod 1:1:1:1 nisbatda ajraladi.",
+        "No'xatda urug'ning burishgan shakli silliq shakli ustidan dominantlik qiladi."
+      ],
+      "answer": 2,
+      "explain": "Diduragay tahliliy chatishtirishda (AaBb × aabb) avlod 1:1:1:1 nisbatda ajraladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Darslik jumlasini to'ldiring: Diduragay tahliliy chatishtirishda (AaBb × aabb) avlod ____ nisbatda ajraladi.",
+      "answer": "1:1:1:1",
+      "explain": "Diduragay tahliliy chatishtirishda (AaBb × aabb) avlod 1:1:1:1 nisbatda ajraladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Poliduragay chatishtirish» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Sariq silliq va yashil burishgan no'xatlarning F1 duragayi sariq silliq (AaBb) bo'ladi.",
+        "Mustaqil irsiylanish tufayli F2 da ota-onada bo'lmagan sariq burishgan va yashil silliq formalar chiqadi.",
+        "n juft belgi bo'yicha F2 da hosil bo'ladigan har xil genotiplar soni 3^n formula bilan topiladi.",
+        "Triduragay AaBbCc × AaBbCc chatishtirishda Pennet jadvalida 16 ta katak bo'ladi."
+      ],
+      "answer": 3,
+      "explain": "Noto'g'ri: AaBbCc 8 xil gameta beradi, shuning uchun 8 × 8 = 64 katakli Pennet jadvali tuziladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Poliduragay chatishtirish» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "No'xatda urug'ning burishgan shakli silliq shakli ustidan dominantlik qiladi.",
+        "Mendelning III qonuniga ko'ra ota-ona belgilaridan yangi kombinatsiyalar hech qachon yuzaga kelmaydi.",
+        "Uch va undan ko'p belgi bo'yicha chatishtirish poliduragay chatishtirish deyiladi.",
+        "Triduragay AaBbCc × AaBbCc chatishtirishda Pennet jadvalida 16 ta katak bo'ladi."
+      ],
+      "answer": 2,
+      "explain": "Uch va undan ko'p belgi bo'yicha chatishtirish poliduragay chatishtirish deyiladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Darslik jumlasini to'ldiring: Uch va undan ko'p belgi bo'yicha chatishtirish ____ chatishtirish deyiladi.",
+      "answer": "Poliduragay",
+      "explain": "Uch va undan ko'p belgi bo'yicha chatishtirish poliduragay chatishtirish deyiladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«No'xatning ikki juft belgisi» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Mustaqil irsiylanish tufayli F2 da ota-onada bo'lmagan sariq burishgan va yashil silliq formalar chiqadi.",
+        "No'xatda urug'ning burishgan shakli silliq shakli ustidan dominantlik qiladi.",
+        "n juft belgi bo'yicha F2 da hosil bo'ladigan har xil genotiplar soni 3^n formula bilan topiladi.",
+        "n juft belgi bo'yicha Pennet jadvalidagi barcha kombinatsiyalar soni 4^n ga teng."
+      ],
+      "answer": 1,
+      "explain": "Noto'g'ri: silliq shakl (B) va sariq rang (A) dominant, burishgan (b) va yashil (a) esa retsessivdir.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«No'xatning ikki juft belgisi» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Sariq silliq va yashil burishgan no'xatlarning F1 duragayi sariq silliq (AaBb) bo'ladi.",
+        "Mendelning III qonuniga ko'ra ota-ona belgilaridan yangi kombinatsiyalar hech qachon yuzaga kelmaydi.",
+        "Triduragay AaBbCc × AaBbCc chatishtirishida F2 avlodda 3^3 = 9 xil genotip hosil bo'ladi.",
+        "No'xatda urug'ning burishgan shakli silliq shakli ustidan dominantlik qiladi."
+      ],
+      "answer": 0,
+      "explain": "Sariq silliq va yashil burishgan no'xatlarning F1 duragayi sariq silliq (AaBb) bo'ladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Darslik jumlasini to'ldiring: ____ va yashil burishgan no'xatlarning F1 duragayi sariq silliq (AaBb) bo'ladi.",
+      "answer": "Sariq silliq",
+      "explain": "Sariq silliq va yashil burishgan no'xatlarning F1 duragayi sariq silliq (AaBb) bo'ladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Yangi rekombinant shakllar (Ab, aB)» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "n juft belgi bo'yicha F2 da hosil bo'ladigan har xil genotiplar soni 3^n formula bilan topiladi.",
+        "Mendelning 556 no'xat urug'idagi tajribasi amalda 9:3:3:1 nisbatini tasdiqlagan.",
+        "n juft belgi bo'yicha Pennet jadvalidagi barcha kombinatsiyalar soni 4^n ga teng.",
+        "Mendelning III qonuniga ko'ra ota-ona belgilaridan yangi kombinatsiyalar hech qachon yuzaga kelmaydi."
+      ],
+      "answer": 3,
+      "explain": "Noto'g'ri: sariq burishgan (3/16) va yashil silliq (3/16) aynan mustaqil taqsimlanishdan chiqadigan yangi kombinatsiyalardir.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Yangi rekombinant shakllar (Ab, aB)» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Triduragay AaBbCc × AaBbCc chatishtirishida F2 avlodda 3^3 = 9 xil genotip hosil bo'ladi.",
+        "Mendelning III qonuniga ko'ra ota-ona belgilaridan yangi kombinatsiyalar hech qachon yuzaga kelmaydi.",
+        "Mustaqil irsiylanish tufayli F2 da ota-onada bo'lmagan sariq burishgan va yashil silliq formalar chiqadi.",
+        "Triduragay (AaBbCc × AaBbCc) chatishtirishida jami 32 ta kombinatsiya hosil bo'ladi."
+      ],
+      "answer": 2,
+      "explain": "Mustaqil irsiylanish tufayli F2 da ota-onada bo'lmagan sariq burishgan va yashil silliq formalar chiqadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«3^n genotiplar formulasi» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Triduragay AaBbCc × AaBbCc chatishtirishida F2 avlodda 3^3 = 9 xil genotip hosil bo'ladi.",
+        "Triduragay F2 avlodda 8 xil fenotip (27:9:9:9:3:3:3:1) va 27 xil genotip hosil bo'ladi.",
+        "n juft belgi bo'yicha Pennet jadvalidagi barcha kombinatsiyalar soni 4^n ga teng.",
+        "Mendelning 556 no'xat urug'idagi tajribasi amalda 9:3:3:1 nisbatini tasdiqlagan."
+      ],
+      "answer": 0,
+      "explain": "Noto'g'ri: n=3 uchun 3³ = 27 xil genotip hosil bo'ladi (9 xil n=2 ga tegishli).",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«3^n genotiplar formulasi» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Triduragay (AaBbCc × AaBbCc) chatishtirishida jami 32 ta kombinatsiya hosil bo'ladi.",
+        "n juft belgi bo'yicha F2 da hosil bo'ladigan har xil genotiplar soni 3^n formula bilan topiladi.",
+        "Mendelning diduragay tajribasida yashil burishgan urug'lar eng ko'p (315 ta) chiqqan.",
+        "Triduragay AaBbCc × AaBbCc chatishtirishida F2 avlodda 3^3 = 9 xil genotip hosil bo'ladi."
+      ],
+      "answer": 1,
+      "explain": "n juft belgi bo'yicha F2 da hosil bo'ladigan har xil genotiplar soni 3^n formula bilan topiladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«4^n kombinatsiyalar formulasi» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Triduragay F2 avlodda 8 xil fenotip (27:9:9:9:3:3:3:1) va 27 xil genotip hosil bo'ladi.",
+        "Mendelning 556 no'xat urug'idagi tajribasi amalda 9:3:3:1 nisbatini tasdiqlagan.",
+        "Triduragay (AaBbCc × AaBbCc) chatishtirishida jami 32 ta kombinatsiya hosil bo'ladi.",
+        "AaBb digeterozigota teng miqdorda 4 xil (AB, Ab, aB, ab) gameta hosil qiladi."
+      ],
+      "answer": 2,
+      "explain": "Noto'g'ri: 8 × 8 = 4³ = 64 ta kombinatsiya hosil bo'ladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«4^n kombinatsiyalar formulasi» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Mendelning diduragay tajribasida yashil burishgan urug'lar eng ko'p (315 ta) chiqqan.",
+        "n juft belgi bo'yicha Pennet jadvalidagi barcha kombinatsiyalar soni 4^n ga teng.",
+        "Triduragay (AaBbCc × AaBbCc) chatishtirishida jami 32 ta kombinatsiya hosil bo'ladi.",
+        "Triduragay chatishtirish F2 avlodida atigi 3 xil fenotipik sinf kuzatiladi."
+      ],
+      "answer": 1,
+      "explain": "n juft belgi bo'yicha Pennet jadvalidagi barcha kombinatsiyalar soni 4^n ga teng.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Mendelning 556 no'xat tajribasi» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "AaBb digeterozigota teng miqdorda 4 xil (AB, Ab, aB, ab) gameta hosil qiladi.",
+        "Triduragay F2 avlodda 8 xil fenotip (27:9:9:9:3:3:3:1) va 27 xil genotip hosil bo'ladi.",
+        "Mendelning III qonuni genlar turli xromosomalarda joylashgandagina aniq amal qiladi.",
+        "Mendelning diduragay tajribasida yashil burishgan urug'lar eng ko'p (315 ta) chiqqan."
+      ],
+      "answer": 3,
+      "explain": "Noto'g'ri: eng ko'p (315 ta — 9/16) ikkala dominant belgi (sariq silliq), eng kam (32 ta — 1/16) esa yashil burishgan bo'lgan.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Mendelning 556 no'xat tajribasi» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Mendelning 556 no'xat urug'idagi tajribasi amalda 9:3:3:1 nisbatini tasdiqlagan.",
+        "Triduragay chatishtirish F2 avlodida atigi 3 xil fenotipik sinf kuzatiladi.",
+        "Mendelning diduragay tajribasida yashil burishgan urug'lar eng ko'p (315 ta) chiqqan.",
+        "AaBb organizm hosil qiladigan gametalar tarkibida Aa va Bb allel juftlari ham uchraydi."
+      ],
+      "answer": 0,
+      "explain": "Mendelning 556 no'xat urug'idagi tajribasi amalda 9:3:3:1 nisbatini tasdiqlagan.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«27:9:9:9:3:3:3:1 (Triduragay F2)» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Diduragayda bir belgi to'liq, ikkinchisi chala dominant bo'lsa F2 da 6 xil fenotip chiqadi.",
+        "Mendelning III qonuni genlar turli xromosomalarda joylashgandagina aniq amal qiladi.",
+        "AaBb digeterozigota teng miqdorda 4 xil (AB, Ab, aB, ab) gameta hosil qiladi.",
+        "Triduragay chatishtirish F2 avlodida atigi 3 xil fenotipik sinf kuzatiladi."
+      ],
+      "answer": 3,
+      "explain": "Noto'g'ri: triduragayda fenotiplar soni 2³ = 8 xil, genotiplar soni esa 3³ = 27 xil bo'ladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«27:9:9:9:3:3:3:1 (Triduragay F2)» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Ikkita gen bitta xromosomada juda yaqin joylashsa ham 9:3:3:1 mustaqil taqsimlanish albatta saqlanadi.",
+        "Triduragay F2 avlodda 8 xil fenotip (27:9:9:9:3:3:3:1) va 27 xil genotip hosil bo'ladi.",
+        "Triduragay chatishtirish F2 avlodida atigi 3 xil fenotipik sinf kuzatiladi.",
+        "AaBb organizm hosil qiladigan gametalar tarkibida Aa va Bb allel juftlari ham uchraydi."
+      ],
+      "answer": 1,
+      "explain": "Triduragay F2 avlodda 8 xil fenotip (27:9:9:9:3:3:3:1) va 27 xil genotip hosil bo'ladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Darslik jumlasini to'ldiring: Triduragay F2 avlodda ____ (27:9:9:9:3:3:3:1) va 27 xil genotip hosil bo'ladi.",
+      "answer": [
+        "8 xil fenotip",
+        "8 xil"
+      ],
+      "explain": "Triduragay F2 avlodda 8 xil fenotip (27:9:9:9:3:3:3:1) va 27 xil genotip hosil bo'ladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«AaBb gameta turlari» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Diduragayda bir belgi to'liq, ikkinchisi chala dominant bo'lsa F2 da 6 xil fenotip chiqadi.",
+        "Mendelning III qonuni genlar turli xromosomalarda joylashgandagina aniq amal qiladi.",
+        "AaBb organizm hosil qiladigan gametalar tarkibida Aa va Bb allel juftlari ham uchraydi.",
+        "Ikki juft muqobil belgi bo'yicha olib boriladigan chatishtirish diduragay deyiladi."
+      ],
+      "answer": 2,
+      "explain": "Noto'g'ri: gametalar sofligi qonuniga ko'ra bir gametada har juftdan bitta allel (A yoki a, B yoki b) bo'ladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«AaBb gameta turlari» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "AaBb digeterozigota teng miqdorda 4 xil (AB, Ab, aB, ab) gameta hosil qiladi.",
+        "Ikkala belgi ham chala dominantlikda bo'lganda F2 da atigi 4 xil fenotip olinadi.",
+        "Ikkita gen bitta xromosomada juda yaqin joylashsa ham 9:3:3:1 mustaqil taqsimlanish albatta saqlanadi.",
+        "AaBb organizm hosil qiladigan gametalar tarkibida Aa va Bb allel juftlari ham uchraydi."
+      ],
+      "answer": 0,
+      "explain": "AaBb digeterozigota teng miqdorda 4 xil (AB, Ab, aB, ab) gameta hosil qiladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Mustaqil irsiylanish sharti» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Mendelning III qonuniga ko'ra turli xromosomalardagi belgilar mustaqil irsiylanadi.",
+        "Ikkita gen bitta xromosomada juda yaqin joylashsa ham 9:3:3:1 mustaqil taqsimlanish albatta saqlanadi.",
+        "Diduragayda bir belgi to'liq, ikkinchisi chala dominant bo'lsa F2 da 6 xil fenotip chiqadi.",
+        "Ikki juft muqobil belgi bo'yicha olib boriladigan chatishtirish diduragay deyiladi."
+      ],
+      "answer": 1,
+      "explain": "Noto'g'ri: bitta xromosomadagi genlar T. Morgan qonuni bo'yicha birikib irsiylanadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Mustaqil irsiylanish sharti» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Ikkita gen bitta xromosomada juda yaqin joylashsa ham 9:3:3:1 mustaqil taqsimlanish albatta saqlanadi.",
+        "Ikkala belgi ham chala dominantlikda bo'lganda F2 da atigi 4 xil fenotip olinadi.",
+        "Mendelning III qonuni genlar turli xromosomalarda joylashgandagina aniq amal qiladi.",
+        "Diduragay chatishtirishda ota-onalar faqat bitta gen bo'yicha farqlanadi."
+      ],
+      "answer": 2,
+      "explain": "Mendelning III qonuni genlar turli xromosomalarda joylashgandagina aniq amal qiladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Diduragayda chala dominantlik (3:6:3:1:2:1)» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Ikkala belgi ham chala dominantlikda bo'lganda F2 da atigi 4 xil fenotip olinadi.",
+        "Diduragay chatishtirish F2 avlodida fenotipik nisbat 9:3:3:1 ni tashkil etadi.",
+        "Mendelning III qonuniga ko'ra turli xromosomalardagi belgilar mustaqil irsiylanadi.",
+        "Ikki juft muqobil belgi bo'yicha olib boriladigan chatishtirish diduragay deyiladi."
+      ],
+      "answer": 0,
+      "explain": "Noto'g'ri: bitta chala + bitta to'liq = 3×2 = 6 fenotip; ikkala chala dominantlikda = 3×3 = 9 fenotip chiqadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Diduragayda chala dominantlik (3:6:3:1:2:1)» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Diduragay chatishtirishda ota-onalar faqat bitta gen bo'yicha farqlanadi.",
+        "Ikkala belgi ham chala dominantlikda bo'lganda F2 da atigi 4 xil fenotip olinadi.",
+        "Mendelning III qonuni bitta xromosomada joylashgan barcha genlar uchun ham amal qiladi.",
+        "Diduragayda bir belgi to'liq, ikkinchisi chala dominant bo'lsa F2 da 6 xil fenotip chiqadi."
+      ],
+      "answer": 3,
+      "explain": "Diduragayda bir belgi to'liq, ikkinchisi chala dominant bo'lsa F2 da 6 xil fenotip chiqadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Darslik jumlasini to'ldiring: Diduragayda bir belgi to'liq, ikkinchisi chala dominant bo'lsa F2 da ____ chiqadi.",
+      "answer": "6 xil fenotip",
+      "explain": "Diduragayda bir belgi to'liq, ikkinchisi chala dominant bo'lsa F2 da 6 xil fenotip chiqadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslik ma'lumotiga ko'ra, AaBb × AaBb Pennet katakchasining jami kombinatsiyalar va ikki dominant (A-B-) ulushi nechaga teng?",
+      "options": [
+        "8 ta katak, 1/2",
+        "64 ta katak, 27/64",
+        "16 ta katak, 9/16 ikki dominant",
+        "4 ta katak, 3/4"
+      ],
+      "answer": 2,
+      "explain": "Diduragay chatishtirishning 16 katakli Pennet jadvalida 9/16 qismi ikki dominant belgili bo'ladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "AaBb × AaBb Pennet katakchasi uchun jami kombinatsiyalar va ikki dominant (A-B-) ulushi — ____.",
+      "answer": [
+        "16 ta katak, 9/16 ikki dominant",
+        "16",
+        "9/16"
+      ],
+      "explain": "Diduragay chatishtirishning 16 katakli Pennet jadvalida 9/16 qismi ikki dominant belgili bo'ladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "Diduragay chatishtirishning 16 katakli Pennet jadvalida 9/16 qismi ikki dominant belgili bo'ladi.",
+      "answer": true,
+      "explain": "Diduragay chatishtirishning 16 katakli Pennet jadvalida 9/16 qismi ikki dominant belgili bo'ladi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "AaBb × AaBb chatishtirishida ikkala belgi bo'yicha retsessiv (aabb) formalar 9/16 qismni tashkil qiladi.",
+      "answer": false,
+      "explain": "Noto'g'ri: aabb atigi 1/16 qismni, ikki dominantli A-B- formalar esa 9/16 qismni egallaydi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«AaBb × AaBb Pennet katakchasi» ko'rsatkichiga oid NOTO'G'RI raqamli ma'lumotni aniqlang:",
+      "options": [
+        "Mendelning III qonuniga ko'ra turli xromosomalardagi belgilar mustaqil irsiylanadi.",
+        "AaBb × AaBb chatishtirishida ikkala belgi bo'yicha retsessiv (aabb) formalar 9/16 qismni tashkil qiladi.",
+        "Ikki juft muqobil belgi bo'yicha olib boriladigan chatishtirish diduragay deyiladi.",
+        "Diduragay chatishtirish F2 avlodida fenotipik nisbat 9:3:3:1 ni tashkil etadi."
+      ],
+      "answer": 1,
+      "explain": "Noto'g'ri: aabb atigi 1/16 qismni, ikki dominantli A-B- formalar esa 9/16 qismni egallaydi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslik ma'lumotiga ko'ra, Triduragay (AaBbCc) organizmning hosil qiladigan har xil gametalar soni nechaga teng?",
+      "options": [
+        "4 xil",
+        "6 xil",
+        "16 xil",
+        "8 xil (2³)"
+      ],
+      "answer": 3,
+      "explain": "Uch juft belgi bo'yicha geterozigota AaBbCc organizm 2³ = 8 xil gameta beradi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Triduragay (AaBbCc) organizm uchun hosil qiladigan har xil gametalar soni — ____.",
+      "answer": [
+        "8 xil (2³)",
+        "8",
+        "8 xil"
+      ],
+      "explain": "Uch juft belgi bo'yicha geterozigota AaBbCc organizm 2³ = 8 xil gameta beradi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "Uch juft belgi bo'yicha geterozigota AaBbCc organizm 2³ = 8 xil gameta beradi.",
+      "answer": true,
+      "explain": "Uch juft belgi bo'yicha geterozigota AaBbCc organizm 2³ = 8 xil gameta beradi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "AaBbCc organizm hosil qiladigan turli gametalar soni 6 xilga teng.",
+      "answer": false,
+      "explain": "Noto'g'ri: gametalar turi soni 2^n = 2³ = 8 xil bo'ladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Triduragay (AaBbCc) organizm» ko'rsatkichiga oid NOTO'G'RI raqamli ma'lumotni aniqlang:",
+      "options": [
+        "AaBbCc organizm hosil qiladigan turli gametalar soni 6 xilga teng.",
+        "Diduragay chatishtirish F2 avlodida fenotipik nisbat 9:3:3:1 ni tashkil etadi.",
+        "Pennet katakchasi chatishtirishda gameta kombinatsiyalarini aniq hisoblash uchun qo'llaniladi.",
+        "Mendelning III qonuniga ko'ra turli xromosomalardagi belgilar mustaqil irsiylanadi."
+      ],
+      "answer": 0,
+      "explain": "Noto'g'ri: gametalar turi soni 2^n = 2³ = 8 xil bo'ladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Monoduragay chatishtirish va Diduragay chatishtirish o'rtasidagi umumiy belgi qaysi?",
+      "options": [
+        "64 ta katak hosil qilishi",
+        "Faqat noallel epistasizda borishi",
+        "Mendel qonuniyatlariga bo'ysunuvchi gibridologik tahlil usuli ekanligi",
+        "Jinsga birikkanligi"
+      ],
+      "answer": 2,
+      "explain": "Monoduragay chatishtirish va Diduragay chatishtirish uchun umumiy belgi: mendel qonuniyatlariga bo'ysunuvchi gibridologik tahlil usuli ekanligi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagilardan qaysi belgi Diduragay chatishtirishdan farqli ravishda aynan Monoduragay chatishtirishga xos?",
+      "options": [
+        "Bitta belgi bo'yicha F2 da 4 katak (3:1 fenotip, 1:2:1 genotip) berishi",
+        "Endosperm yaratishi",
+        "Ikki belgi bo'yicha F2 da 16 katak (9:3:3:1 fenotip, 9 xil genotip) berishi",
+        "Krossingoversiz bo'lmasligi"
+      ],
+      "answer": 0,
+      "explain": "Monoduragay chatishtirishga xos xususiyat: bitta belgi bo'yicha F2 da 4 katak (3:1 fenotip, 1:2:1 genotip) berishi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagilardan qaysi xususiyat Monoduragay chatishtirishdan farqli ravishda Diduragay chatishtirishga xos?",
+      "options": [
+        "Krossingoversiz bo'lmasligi",
+        "Ikki belgi bo'yicha F2 da 16 katak (9:3:3:1 fenotip, 9 xil genotip) berishi",
+        "Bitta belgi bo'yicha F2 da 4 katak (3:1 fenotip, 1:2:1 genotip) berishi",
+        "Endosperm yaratishi"
+      ],
+      "answer": 1,
+      "explain": "Diduragay chatishtirishga xos xususiyat: ikki belgi bo'yicha F2 da 16 katak (9:3:3:1 fenotip, 9 xil genotip) berishi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Monoduragay chatishtirish» va «Diduragay chatishtirish» juftligiga TEGISHLI BO'LMAGAN fikr qaysi?",
+      "options": [
+        "Monoduragay chatishtirish: bitta belgi bo'yicha F2 da 4 katak (3:1 fenotip, 1:2:1 genotip) berishi",
+        "Diduragay chatishtirish: ikki belgi bo'yicha F2 da 16 katak (9:3:3:1 fenotip, 9 xil genotip) berishi",
+        "Mendel qonuniyatlariga bo'ysunuvchi gibridologik tahlil usuli ekanligi",
+        "64 ta katak hosil qilishi"
+      ],
+      "answer": 3,
+      "explain": "Noto'g'ri fikr: «64 ta katak hosil qilishi» ularning hech biriga mos emas.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "Monoduragay chatishtirish uchun xos xususiyat: bitta belgi bo'yicha F2 da 4 katak (3:1 fenotip, 1:2:1 genotip) berishi.",
+      "answer": true,
+      "explain": "Monoduragay chatishtirish — bitta belgi bo'yicha F2 da 4 katak (3:1 fenotip, 1:2:1 genotip) berishi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Diduragay chatishtirish uchun xos xususiyat: ikki belgi bo'yicha F2 da 16 katak (9:3:3:1 fenotip, 9 xil genotip) berishi.",
+      "answer": true,
+      "explain": "Diduragay chatishtirish — ikki belgi bo'yicha F2 da 16 katak (9:3:3:1 fenotip, 9 xil genotip) berishi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Diduragay chatishtirish uchun xos belgi aynan «bitta belgi bo'yicha F2 da 4 katak (3:1 fenotip, 1:2:1 genotip) berishi» hisoblanadi.",
+      "answer": false,
+      "explain": "Noto'g'ri: bu xususiyat Monoduragay chatishtirishga xos, Diduragay chatishtirishga esa «ikki belgi bo'yicha F2 da 16 katak (9:3:3:1 fenotip, 9 xil genotip) berishi» xos.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "1-amaliy va 7-laboratoriya masalalariga o'xshash: AABbCc genotipli organizm nechta har xil turdagi gameta hosil qiladi?",
+      "options": [
+        "6 xil",
+        "4 xil (ABc, ABC, AbC, Abc)",
+        "8 xil",
+        "2 xil"
+      ],
+      "answer": 1,
+      "explain": "Geterozigota juftlar soni n=2 (Bb va Cc; AA gomozigota). Shuning uchun 2² = 4 xil gameta.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Sariq silliq no'xatlar (AaBb × AaBb) chatishtirilishidan F2 avlodda jami 1600 ta don olindi. Shundan nechtasi ikkala belgi bo'yicha ham gomozigota (AABB, AAbb, aaBB, aabb) bo'ladi?",
+      "options": [
+        "400 tasi (4/16 ya'ni 1/4 qismi)",
+        "900 tasi",
+        "800 tasi",
+        "100 tasi"
+      ],
+      "answer": 0,
+      "explain": "16 ta katakdan 4 tasi (AABB, AAbb, aaBB, aabb) to'liq gomozigotadir: 1600 × 4/16 = 400 ta.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Agar odamda qo'ng'ir ko'z (A) ko'k ko'z (a) ustidan, o'ngaqaylik (B) chapaqaylik (b) ustidan dominant bo'lsa, AaBb × aabb nikohdan ko'k ko'zli o'ngaqay (aaBb) farzand tug'ilish ehtimoli necha foiz?",
+      "options": [
+        "50%",
+        "12,5%",
+        "75%",
+        "25% (1/4)"
+      ],
+      "answer": 3,
+      "explain": "AaBb (4 gameta: AB, Ab, aB, ab) × aabb (ab) → 1 AaBb : 1 Aabb : 1 aaBb : 1 aabb; shundan aaBb = 1/4 = 25%.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Diduragay F2 avlodda (16 katakda) aynan ikkala belgi bo'yicha ham geterozigota (AaBb) bo'lgan individlar necha qismni (foizni) tashkil etadi?",
+      "options": [
+        "9/16 (56,25%)",
+        "1/16 (6,25%)",
+        "4/16 (25%)",
+        "2/16 (12,5%)"
+      ],
+      "answer": 2,
+      "explain": "Pennet jadvalining bosh diagonalida 4 ta AaBb joylashadi: 4/16 = 1/4 = 25%.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "AaBbCc × AaBbCc triduragay chatishtirishda F2 avlodda uchala belgi bo'yicha ham retsessiv gomozigota (aabbcc) individ uchrash ehtimoli qancha?",
+      "options": [
+        "1/64",
+        "1/32",
+        "1/16",
+        "27/64"
+      ],
+      "answer": 0,
+      "explain": "8 xil × 8 xil = 64 ta kombinatsiya ichida faqat 1 tasi (abc × abc = aabbcc) bo'ladi → 1/64.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "No'xatning sariq silliq (AaBb) va sariq burishgan (Aabb) shakllari chatishtirilsa, avlodda yashil burishgan (aabb) no'xatlar chiqish ehtimoli qancha?",
+      "options": [
+        "1/2",
+        "1/8 (12,5%)",
+        "1/4",
+        "1/16"
+      ],
+      "answer": 1,
+      "explain": "Aa × Aa dan aa chiqishi = 1/4; Bb × bb dan bb chiqishi = 1/2. Jami: 1/4 × 1/2 = 1/8.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «Diduragay» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "Diduragay tahliliy chatishtirish nisbati",
+        "Diduragay F2 fenotip nisbati",
+        "Ikki belgi bo'yicha chatishtirish",
+        "Gameta kombinatsiyalari jadvali"
+      ],
+      "answer": 2,
+      "explain": "Diduragay — ikki belgi bo'yicha chatishtirish.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«Ikki belgi bo'yicha chatishtirish» izohi qaysi atama yoki ko'rsatkichga tegishli?",
+      "options": [
+        "1:1:1:1",
+        "Pennet katakchasi",
+        "9:3:3:1",
+        "Diduragay"
+      ],
+      "answer": 3,
+      "explain": "Diduragay — ikki belgi bo'yicha chatishtirish.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Diduragay» — ikki belgi bo'yicha chatishtirish.",
+      "answer": true,
+      "explain": "Diduragay — ikki belgi bo'yicha chatishtirish.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «9:3:3:1» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "Ikki belgi bo'yicha chatishtirish",
+        "Diduragay tahliliy chatishtirish nisbati",
+        "Diduragay F2 fenotip nisbati",
+        "Gameta kombinatsiyalari jadvali"
+      ],
+      "answer": 2,
+      "explain": "9:3:3:1 — diduragay F2 fenotip nisbati.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«Diduragay F2 fenotip nisbati» izohi qaysi atama yoki ko'rsatkichga tegishli?",
+      "options": [
+        "Pennet katakchasi",
+        "9:3:3:1",
+        "1:1:1:1",
+        "Diduragay"
+      ],
+      "answer": 1,
+      "explain": "9:3:3:1 — diduragay F2 fenotip nisbati.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «9:3:3:1» — diduragay F2 fenotip nisbati.",
+      "answer": true,
+      "explain": "9:3:3:1 — diduragay F2 fenotip nisbati.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «1:1:1:1» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "Diduragay F2 fenotip nisbati",
+        "Gameta kombinatsiyalari jadvali",
+        "Ikki belgi bo'yicha chatishtirish",
+        "Diduragay tahliliy chatishtirish nisbati"
+      ],
+      "answer": 3,
+      "explain": "1:1:1:1 — diduragay tahliliy chatishtirish nisbati.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«Diduragay tahliliy chatishtirish nisbati» izohi qaysi atama yoki ko'rsatkichga tegishli?",
+      "options": [
+        "1:1:1:1",
+        "9:3:3:1",
+        "Diduragay",
+        "Pennet katakchasi"
+      ],
+      "answer": 0,
+      "explain": "1:1:1:1 — diduragay tahliliy chatishtirish nisbati.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «1:1:1:1» — diduragay tahliliy chatishtirish nisbati.",
+      "answer": true,
+      "explain": "1:1:1:1 — diduragay tahliliy chatishtirish nisbati.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «Pennet katakchasi» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "Diduragay tahliliy chatishtirish nisbati",
+        "Diduragay F2 fenotip nisbati",
+        "Gameta kombinatsiyalari jadvali",
+        "Ikki belgi bo'yicha chatishtirish"
+      ],
+      "answer": 2,
+      "explain": "Pennet katakchasi — gameta kombinatsiyalari jadvali.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«Gameta kombinatsiyalari jadvali» izohi qaysi atama yoki ko'rsatkichga tegishli?",
+      "options": [
+        "Diduragay",
+        "Pennet katakchasi",
+        "9:3:3:1",
+        "1:1:1:1"
+      ],
+      "answer": 1,
+      "explain": "Pennet katakchasi — gameta kombinatsiyalari jadvali.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Pennet katakchasi» — gameta kombinatsiyalari jadvali.",
+      "answer": true,
+      "explain": "Pennet katakchasi — gameta kombinatsiyalari jadvali.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «2^n» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "Ikki belgi bo'yicha chatishtirish",
+        "Diduragay tahliliy chatishtirish nisbati",
+        "Diduragay F2 fenotip nisbati",
+        "Geterozigota gametalar soni formulasi"
+      ],
+      "answer": 3,
+      "explain": "2^n — geterozigota gametalar soni formulasi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«Geterozigota gametalar soni formulasi» izohi qaysi atama yoki ko'rsatkichga tegishli?",
+      "options": [
+        "2^n",
+        "Diduragay",
+        "1:1:1:1",
+        "9:3:3:1"
+      ],
+      "answer": 0,
+      "explain": "2^n — geterozigota gametalar soni formulasi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «2^n» — geterozigota gametalar soni formulasi.",
+      "answer": true,
+      "explain": "2^n — geterozigota gametalar soni formulasi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «8 xil» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "AaBbCc beradigan gametalar soni",
+        "Ikki belgi bo'yicha chatishtirish",
+        "Diduragay tahliliy chatishtirish nisbati",
+        "Diduragay F2 fenotip nisbati"
+      ],
+      "answer": 0,
+      "explain": "8 xil — aaBbCc beradigan gametalar soni.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«AaBbCc beradigan gametalar soni» izohi qaysi atama yoki ko'rsatkichga tegishli?",
+      "options": [
+        "Diduragay",
+        "1:1:1:1",
+        "9:3:3:1",
+        "8 xil"
+      ],
+      "answer": 3,
+      "explain": "8 xil — aaBbCc beradigan gametalar soni.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «8 xil» — aaBbCc beradigan gametalar soni.",
+      "answer": true,
+      "explain": "8 xil — aaBbCc beradigan gametalar soni.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «4/16 (25%)» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "Diduragay F2 fenotip nisbati",
+        "F2 dagi AaBb geterozigota ulushi",
+        "Diduragay tahliliy chatishtirish nisbati",
+        "Ikki belgi bo'yicha chatishtirish"
+      ],
+      "answer": 1,
+      "explain": "4/16 (25%) — f2 dagi AaBb geterozigota ulushi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«F2 dagi AaBb geterozigota ulushi» izohi qaysi atama yoki ko'rsatkichga tegishli?",
+      "options": [
+        "9:3:3:1",
+        "1:1:1:1",
+        "4/16 (25%)",
+        "Diduragay"
+      ],
+      "answer": 2,
+      "explain": "4/16 (25%) — f2 dagi AaBb geterozigota ulushi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «4/16 (25%)» — f2 dagi AaBb geterozigota ulushi.",
+      "answer": true,
+      "explain": "4/16 (25%) — f2 dagi AaBb geterozigota ulushi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «1/16» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "Ikki belgi bo'yicha chatishtirish",
+        "Diduragay F2 fenotip nisbati",
+        "Diduragay tahliliy chatishtirish nisbati",
+        "Diduragay F2 dagi aabb ulushi"
+      ],
+      "answer": 3,
+      "explain": "1/16 — diduragay F2 dagi aabb ulushi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«Diduragay F2 dagi aabb ulushi» izohi qaysi atama yoki ko'rsatkichga tegishli?",
+      "options": [
+        "1/16",
+        "9:3:3:1",
+        "1:1:1:1",
+        "Diduragay"
+      ],
+      "answer": 0,
+      "explain": "1/16 — diduragay F2 dagi aabb ulushi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «1/16» — diduragay F2 dagi aabb ulushi.",
+      "answer": true,
+      "explain": "1/16 — diduragay F2 dagi aabb ulushi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «Mendel III qonuni» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "Ikki belgi bo'yicha chatishtirish",
+        "Belgilarning mustaqil irsiylanishi",
+        "Diduragay F2 fenotip nisbati",
+        "Diduragay tahliliy chatishtirish nisbati"
+      ],
+      "answer": 1,
+      "explain": "Mendel III qonuni — belgilarning mustaqil irsiylanishi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«Belgilarning mustaqil irsiylanishi» izohi qaysi atama yoki ko'rsatkichga tegishli?",
+      "options": [
+        "Diduragay",
+        "1:1:1:1",
+        "Mendel III qonuni",
+        "9:3:3:1"
+      ],
+      "answer": 2,
+      "explain": "Mendel III qonuni — belgilarning mustaqil irsiylanishi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Mendel III qonuni» — belgilarning mustaqil irsiylanishi.",
+      "answer": true,
+      "explain": "Mendel III qonuni — belgilarning mustaqil irsiylanishi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «Poliduragay» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "Uch va ko'p belgili chatishtirish",
+        "Diduragay F2 fenotip nisbati",
+        "Diduragay tahliliy chatishtirish nisbati",
+        "Ikki belgi bo'yicha chatishtirish"
+      ],
+      "answer": 0,
+      "explain": "Poliduragay — uch va ko'p belgili chatishtirish.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«Uch va ko'p belgili chatishtirish» izohi qaysi atama yoki ko'rsatkichga tegishli?",
+      "options": [
+        "9:3:3:1",
+        "Poliduragay",
+        "Diduragay",
+        "1:1:1:1"
+      ],
+      "answer": 1,
+      "explain": "Poliduragay — uch va ko'p belgili chatishtirish.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Poliduragay» — uch va ko'p belgili chatishtirish.",
+      "answer": true,
+      "explain": "Poliduragay — uch va ko'p belgili chatishtirish.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «3^n» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "Diduragay tahliliy chatishtirish nisbati",
+        "Ikki belgi bo'yicha chatishtirish",
+        "Geterozigotalar F2 genotiplar soni",
+        "Diduragay F2 fenotip nisbati"
+      ],
+      "answer": 2,
+      "explain": "3^n — geterozigotalar F2 genotiplar soni.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«Geterozigotalar F2 genotiplar soni» izohi qaysi atama yoki ko'rsatkichga tegishli?",
+      "options": [
+        "1:1:1:1",
+        "Diduragay",
+        "9:3:3:1",
+        "3^n"
+      ],
+      "answer": 3,
+      "explain": "3^n — geterozigotalar F2 genotiplar soni.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «3^n» — geterozigotalar F2 genotiplar soni.",
+      "answer": true,
+      "explain": "3^n — geterozigotalar F2 genotiplar soni.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «4^n» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "Pennet katakchasi kombinatsiyalari",
+        "Ikki belgi bo'yicha chatishtirish",
+        "Diduragay F2 fenotip nisbati",
+        "Diduragay tahliliy chatishtirish nisbati"
+      ],
+      "answer": 0,
+      "explain": "4^n — pennet katakchasi kombinatsiyalari.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«Pennet katakchasi kombinatsiyalari» izohi qaysi atama yoki ko'rsatkichga tegishli?",
+      "options": [
+        "Diduragay",
+        "4^n",
+        "1:1:1:1",
+        "9:3:3:1"
+      ],
+      "answer": 1,
+      "explain": "4^n — pennet katakchasi kombinatsiyalari.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «4^n» — pennet katakchasi kombinatsiyalari.",
+      "answer": true,
+      "explain": "4^n — pennet katakchasi kombinatsiyalari.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «AB, Ab, aB, ab» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "Ikki belgi bo'yicha chatishtirish",
+        "Diduragay tahliliy chatishtirish nisbati",
+        "AaBb beradigan 4 xil gameta",
+        "Diduragay F2 fenotip nisbati"
+      ],
+      "answer": 2,
+      "explain": "AB, Ab, aB, ab — aaBb beradigan 4 xil gameta.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«AaBb beradigan 4 xil gameta» izohi qaysi atama yoki ko'rsatkichga tegishli?",
+      "options": [
+        "9:3:3:1",
+        "Diduragay",
+        "1:1:1:1",
+        "AB, Ab, aB, ab"
+      ],
+      "answer": 3,
+      "explain": "AB, Ab, aB, ab — aaBb beradigan 4 xil gameta.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «AB, Ab, aB, ab» — aaBb beradigan 4 xil gameta.",
+      "answer": true,
+      "explain": "AB, Ab, aB, ab — aaBb beradigan 4 xil gameta.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «27 xil» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "Diduragay tahliliy chatishtirish nisbati",
+        "Diduragay F2 fenotip nisbati",
+        "Triduragay F2 genotiplar soni",
+        "Ikki belgi bo'yicha chatishtirish"
+      ],
+      "answer": 2,
+      "explain": "27 xil — triduragay F2 genotiplar soni.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«Triduragay F2 genotiplar soni» izohi qaysi atama yoki ko'rsatkichga tegishli?",
+      "options": [
+        "9:3:3:1",
+        "27 xil",
+        "1:1:1:1",
+        "Diduragay"
+      ],
+      "answer": 1,
+      "explain": "27 xil — triduragay F2 genotiplar soni.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «27 xil» — triduragay F2 genotiplar soni.",
+      "answer": true,
+      "explain": "27 xil — triduragay F2 genotiplar soni.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «Gameta» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "Gaploid jinsiy hujayra",
+        "Ikki belgi bo'yicha chatishtirish",
+        "Diduragay tahliliy chatishtirish nisbati",
+        "Diduragay F2 fenotip nisbati"
+      ],
+      "answer": 0,
+      "explain": "Gameta — gaploid jinsiy hujayra.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«Gaploid jinsiy hujayra» izohi qaysi atama yoki ko'rsatkichga tegishli?",
+      "options": [
+        "9:3:3:1",
+        "1:1:1:1",
+        "Diduragay",
+        "Gameta"
+      ],
+      "answer": 3,
+      "explain": "Gameta — gaploid jinsiy hujayra.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Gameta» — gaploid jinsiy hujayra.",
+      "answer": true,
+      "explain": "Gameta — gaploid jinsiy hujayra.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «Zigota» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "Urug'langan diploid hujayra",
+        "Diduragay tahliliy chatishtirish nisbati",
+        "Ikki belgi bo'yicha chatishtirish",
+        "Diduragay F2 fenotip nisbati"
+      ],
+      "answer": 0,
+      "explain": "Zigota — urug'langan diploid hujayra.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«Urug'langan diploid hujayra» izohi qaysi atama yoki ko'rsatkichga tegishli?",
+      "options": [
+        "Diduragay",
+        "9:3:3:1",
+        "Zigota",
+        "1:1:1:1"
+      ],
+      "answer": 2,
+      "explain": "Zigota — urug'langan diploid hujayra.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Zigota» — urug'langan diploid hujayra.",
+      "answer": true,
+      "explain": "Zigota — urug'langan diploid hujayra.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «Duragay» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "Diduragay tahliliy chatishtirish nisbati",
+        "Chatishtirishdan olingan avlod",
+        "Ikki belgi bo'yicha chatishtirish",
+        "Diduragay F2 fenotip nisbati"
+      ],
+      "answer": 1,
+      "explain": "Duragay — chatishtirishdan olingan avlod.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«Chatishtirishdan olingan avlod» izohi qaysi atama yoki ko'rsatkichga tegishli?",
+      "options": [
+        "1:1:1:1",
+        "9:3:3:1",
+        "Diduragay",
+        "Duragay"
+      ],
+      "answer": 3,
+      "explain": "Duragay — chatishtirishdan olingan avlod.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Duragay» — chatishtirishdan olingan avlod.",
+      "answer": true,
+      "explain": "Duragay — chatishtirishdan olingan avlod.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «Pennet» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "Ikki belgi bo'yicha chatishtirish",
+        "Kombinatsiyalar jadvali muallifi",
+        "Diduragay tahliliy chatishtirish nisbati",
+        "Diduragay F2 fenotip nisbati"
+      ],
+      "answer": 1,
+      "explain": "Pennet — kombinatsiyalar jadvali muallifi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«Kombinatsiyalar jadvali muallifi» izohi qaysi atama yoki ko'rsatkichga tegishli?",
+      "options": [
+        "Pennet",
+        "1:1:1:1",
+        "9:3:3:1",
+        "Diduragay"
+      ],
+      "answer": 0,
+      "explain": "Pennet — kombinatsiyalar jadvali muallifi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Pennet» — kombinatsiyalar jadvali muallifi.",
+      "answer": true,
+      "explain": "Pennet — kombinatsiyalar jadvali muallifi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «No'xat» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "Diduragay tahliliy chatishtirish nisbati",
+        "Ikki belgi bo'yicha chatishtirish",
+        "Diduragay F2 fenotip nisbati",
+        "Mendel tajriba o'simligi"
+      ],
+      "answer": 3,
+      "explain": "No'xat — mendel tajriba o'simligi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«Mendel tajriba o'simligi» izohi qaysi atama yoki ko'rsatkichga tegishli?",
+      "options": [
+        "1:1:1:1",
+        "Diduragay",
+        "No'xat",
+        "9:3:3:1"
+      ],
+      "answer": 2,
+      "explain": "No'xat — mendel tajriba o'simligi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «No'xat» — mendel tajriba o'simligi.",
+      "answer": true,
+      "explain": "No'xat — mendel tajriba o'simligi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«Bir lokusdagi muqobil genlar» izohi qaysi atama yoki ko'rsatkichga tegishli?",
+      "options": [
+        "Diduragay",
+        "1:1:1:1",
+        "9:3:3:1",
+        "Allel"
+      ],
+      "answer": 3,
+      "explain": "Allel — bir lokusdagi muqobil genlar.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Allel» — bir lokusdagi muqobil genlar.",
+      "answer": true,
+      "explain": "Allel — bir lokusdagi muqobil genlar.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Mendelning III qonuni (mustaqil irsiylanish)», «Diduragay F2 fenotip nisbati (9:3:3:1)» yoki «Pennet katakchasi»ga emas, balki «Diduragay chatishtirish»ga tegishli?",
+      "options": [
+        "Turli gomologik xromosomalarda joylashgan ikki va undan ortiq juft belgilarning avlodga mustaqil ravishda taqsimlanib o'tishi",
+        "Ota va ona gametalari hamda ulardan hosil bo'ladigan F2 zigota genotiplarini qulay aniqlash uchun ingliz olimi R. Pennet taklif etgan jadval",
+        "Ikki juft muqobil belgilari (masalan, no'xatning urug' rangi va shakli) bilan farq qiluvchi organizmlarni chatishtirish",
+        "AaBb × AaBb chatishtirishida F2 avlodda 16 ta kombinatsiyada 9:3:3:1 nisbatda to'rt xil fenotip hosil bo'lishi"
+      ],
+      "answer": 2,
+      "explain": "Ikki juft muqobil belgi bo'yicha olib boriladigan chatishtirish diduragay deyiladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Diduragay va poliduragay chatishtirish, Mendelning III qonuni» mavzusida qaysi tushuncha «ikki juft muqobil belgilari (masalan, no'xatning urug' rangi va shakli) bilan farq qiluvchi organizmlarni chatishtirish» mazmunini ifodalaydi?",
+      "options": [
+        "Mendelning III qonuni (mustaqil irsiylanish)",
+        "Diduragay chatishtirish",
+        "Pennet katakchasi",
+        "Diduragay F2 fenotip nisbati (9:3:3:1)"
+      ],
+      "answer": 1,
+      "explain": "Ikki juft muqobil belgi bo'yicha olib boriladigan chatishtirish diduragay deyiladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Diduragay F2 fenotip nisbati (9:3:3:1)», «Pennet katakchasi» yoki «2^n gameta formulasi»ga emas, balki «Mendelning III qonuni (mustaqil irsiylanish)»ga tegishli?",
+      "options": [
+        "Turli gomologik xromosomalarda joylashgan ikki va undan ortiq juft belgilarning avlodga mustaqil ravishda taqsimlanib o'tishi",
+        "AaBb × AaBb chatishtirishida F2 avlodda 16 ta kombinatsiyada 9:3:3:1 nisbatda to'rt xil fenotip hosil bo'lishi",
+        "Organizm genotipidagi geterozigota juftlar soni n ga teng bo'lsa, u hosil qiladigan turli xil gametalar soni 2^n ga tengligi",
+        "Ota va ona gametalari hamda ulardan hosil bo'ladigan F2 zigota genotiplarini qulay aniqlash uchun ingliz olimi R. Pennet taklif etgan jadval"
+      ],
+      "answer": 0,
+      "explain": "Mendelning III qonuniga ko'ra turli xromosomalardagi belgilar mustaqil irsiylanadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Diduragay va poliduragay chatishtirish, Mendelning III qonuni» mavzusida qaysi tushuncha «turli gomologik xromosomalarda joylashgan ikki va undan ortiq juft belgilarning avlodga mustaqil ravishda taqsimlanib o'tishi» mazmunini ifodalaydi?",
+      "options": [
+        "Pennet katakchasi",
+        "2^n gameta formulasi",
+        "Mendelning III qonuni (mustaqil irsiylanish)",
+        "Diduragay F2 fenotip nisbati (9:3:3:1)"
+      ],
+      "answer": 2,
+      "explain": "Mendelning III qonuniga ko'ra turli xromosomalardagi belgilar mustaqil irsiylanadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Pennet katakchasi», «2^n gameta formulasi» yoki «Diduragay genotip nisbati»ga emas, balki «Diduragay F2 fenotip nisbati (9:3:3:1)»ga tegishli?",
+      "options": [
+        "AaBb × AaBb da 16 ta kombinatsiya ichida 9 xil genotip (1:2:2:4:1:2:1:2:1) hosil bo'lishi",
+        "Organizm genotipidagi geterozigota juftlar soni n ga teng bo'lsa, u hosil qiladigan turli xil gametalar soni 2^n ga tengligi",
+        "Ota va ona gametalari hamda ulardan hosil bo'ladigan F2 zigota genotiplarini qulay aniqlash uchun ingliz olimi R. Pennet taklif etgan jadval",
+        "AaBb × AaBb chatishtirishida F2 avlodda 16 ta kombinatsiyada 9:3:3:1 nisbatda to'rt xil fenotip hosil bo'lishi"
+      ],
+      "answer": 3,
+      "explain": "Diduragay chatishtirish F2 avlodida fenotipik nisbat 9:3:3:1 ni tashkil etadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Diduragay va poliduragay chatishtirish, Mendelning III qonuni» mavzusida qaysi tushuncha «aaBb × AaBb chatishtirishida F2 avlodda 16 ta kombinatsiyada 9:3:3:1 nisbatda to'rt xil fenotip hosil bo'lishi» mazmunini ifodalaydi?",
+      "options": [
+        "Diduragay F2 fenotip nisbati (9:3:3:1)",
+        "2^n gameta formulasi",
+        "Diduragay genotip nisbati",
+        "Pennet katakchasi"
+      ],
+      "answer": 0,
+      "explain": "Diduragay chatishtirish F2 avlodida fenotipik nisbat 9:3:3:1 ni tashkil etadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «2^n gameta formulasi», «Diduragay genotip nisbati» yoki «Diduragay tahliliy chatishtirish (1:1:1:1)»ga emas, balki «Pennet katakchasi»ga tegishli?",
+      "options": [
+        "AaBb × aabb chatishtirilganda avlodda teng 1:1:1:1 nisbatda 4 ta fenotip va 4 ta genotip hosil bo'lishi",
+        "Ota va ona gametalari hamda ulardan hosil bo'ladigan F2 zigota genotiplarini qulay aniqlash uchun ingliz olimi R. Pennet taklif etgan jadval",
+        "AaBb × AaBb da 16 ta kombinatsiya ichida 9 xil genotip (1:2:2:4:1:2:1:2:1) hosil bo'lishi",
+        "Organizm genotipidagi geterozigota juftlar soni n ga teng bo'lsa, u hosil qiladigan turli xil gametalar soni 2^n ga tengligi"
+      ],
+      "answer": 1,
+      "explain": "Pennet katakchasi chatishtirishda gameta kombinatsiyalarini aniq hisoblash uchun qo'llaniladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Diduragay va poliduragay chatishtirish, Mendelning III qonuni» mavzusida qaysi tushuncha «ota va ona gametalari hamda ulardan hosil bo'ladigan F2 zigota genotiplarini qulay aniqlash uchun ingliz olimi R. Pennet taklif etgan jadval» mazmunini ifodalaydi?",
+      "options": [
+        "Pennet katakchasi",
+        "Diduragay tahliliy chatishtirish (1:1:1:1)",
+        "Diduragay genotip nisbati",
+        "2^n gameta formulasi"
+      ],
+      "answer": 0,
+      "explain": "Pennet katakchasi chatishtirishda gameta kombinatsiyalarini aniq hisoblash uchun qo'llaniladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Diduragay genotip nisbati», «Diduragay tahliliy chatishtirish (1:1:1:1)» yoki «Poliduragay chatishtirish»ga emas, balki «2^n gameta formulasi»ga tegishli?",
+      "options": [
+        "Uch va undan ortiq juft belgilari bilan farq qiluvchi (masalan, AaBbCc × AaBbCc) organizmlarni chatishtirish",
+        "Organizm genotipidagi geterozigota juftlar soni n ga teng bo'lsa, u hosil qiladigan turli xil gametalar soni 2^n ga tengligi",
+        "AaBb × aabb chatishtirilganda avlodda teng 1:1:1:1 nisbatda 4 ta fenotip va 4 ta genotip hosil bo'lishi",
+        "AaBb × AaBb da 16 ta kombinatsiya ichida 9 xil genotip (1:2:2:4:1:2:1:2:1) hosil bo'lishi"
+      ],
+      "answer": 1,
+      "explain": "Geterozigota genlar soni n bo'lganda hosil bo'ladigan gametalar turi 2^n ga teng.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Diduragay va poliduragay chatishtirish, Mendelning III qonuni» mavzusida qaysi tushuncha «organizm genotipidagi geterozigota juftlar soni n ga teng bo'lsa, u hosil qiladigan turli xil gametalar soni 2^n ga tengligi» mazmunini ifodalaydi?",
+      "options": [
+        "Diduragay tahliliy chatishtirish (1:1:1:1)",
+        "Poliduragay chatishtirish",
+        "2^n gameta formulasi",
+        "Diduragay genotip nisbati"
+      ],
+      "answer": 2,
+      "explain": "Geterozigota genlar soni n bo'lganda hosil bo'ladigan gametalar turi 2^n ga teng.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Diduragay tahliliy chatishtirish (1:1:1:1)», «Poliduragay chatishtirish» yoki «No'xatning ikki juft belgisi»ga emas, balki «Diduragay genotip nisbati»ga tegishli?",
+      "options": [
+        "AaBb × aabb chatishtirilganda avlodda teng 1:1:1:1 nisbatda 4 ta fenotip va 4 ta genotip hosil bo'lishi",
+        "Uch va undan ortiq juft belgilari bilan farq qiluvchi (masalan, AaBbCc × AaBbCc) organizmlarni chatishtirish",
+        "Sariq silliq (AABB) va yashil burishgan (aabb) no'xatlar F1 da barchasi sariq silliq (AaBb) bo'lishi",
+        "AaBb × AaBb da 16 ta kombinatsiya ichida 9 xil genotip (1:2:2:4:1:2:1:2:1) hosil bo'lishi"
+      ],
+      "answer": 3,
+      "explain": "AaBb × AaBb chatishtirishida 16 katakda 9 xil genotip va 4 xil fenotip olinadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Diduragay va poliduragay chatishtirish, Mendelning III qonuni» mavzusida qaysi tushuncha «aaBb × AaBb da 16 ta kombinatsiya ichida 9 xil genotip (1:2:2:4:1:2:1:2:1) hosil bo'lishi» mazmunini ifodalaydi?",
+      "options": [
+        "Diduragay tahliliy chatishtirish (1:1:1:1)",
+        "Poliduragay chatishtirish",
+        "No'xatning ikki juft belgisi",
+        "Diduragay genotip nisbati"
+      ],
+      "answer": 3,
+      "explain": "AaBb × AaBb chatishtirishida 16 katakda 9 xil genotip va 4 xil fenotip olinadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Poliduragay chatishtirish», «No'xatning ikki juft belgisi» yoki «Yangi rekombinant shakllar (Ab, aB)»ga emas, balki «Diduragay tahliliy chatishtirish (1:1:1:1)»ga tegishli?",
+      "options": [
+        "Uch va undan ortiq juft belgilari bilan farq qiluvchi (masalan, AaBbCc × AaBbCc) organizmlarni chatishtirish",
+        "AaBb × aabb chatishtirilganda avlodda teng 1:1:1:1 nisbatda 4 ta fenotip va 4 ta genotip hosil bo'lishi",
+        "Diduragay F2 da ota-onalardan farqli sariq burishgan (3/16) va yashil silliq (3/16) kabi yangi belgilar kombinatsiyasi chiqishi",
+        "Sariq silliq (AABB) va yashil burishgan (aabb) no'xatlar F1 da barchasi sariq silliq (AaBb) bo'lishi"
+      ],
+      "answer": 1,
+      "explain": "Diduragay tahliliy chatishtirishda (AaBb × aabb) avlod 1:1:1:1 nisbatda ajraladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Diduragay va poliduragay chatishtirish, Mendelning III qonuni» mavzusida qaysi tushuncha «aaBb × aabb chatishtirilganda avlodda teng 1:1:1:1 nisbatda 4 ta fenotip va 4 ta genotip hosil bo'lishi» mazmunini ifodalaydi?",
+      "options": [
+        "No'xatning ikki juft belgisi",
+        "Yangi rekombinant shakllar (Ab, aB)",
+        "Diduragay tahliliy chatishtirish (1:1:1:1)",
+        "Poliduragay chatishtirish"
+      ],
+      "answer": 2,
+      "explain": "Diduragay tahliliy chatishtirishda (AaBb × aabb) avlod 1:1:1:1 nisbatda ajraladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «No'xatning ikki juft belgisi», «Yangi rekombinant shakllar (Ab, aB)» yoki «3^n genotiplar formulasi»ga emas, balki «Poliduragay chatishtirish»ga tegishli?",
+      "options": [
+        "Uch va undan ortiq juft belgilari bilan farq qiluvchi (masalan, AaBbCc × AaBbCc) organizmlarni chatishtirish",
+        "Sariq silliq (AABB) va yashil burishgan (aabb) no'xatlar F1 da barchasi sariq silliq (AaBb) bo'lishi",
+        "Diduragay F2 da ota-onalardan farqli sariq burishgan (3/16) va yashil silliq (3/16) kabi yangi belgilar kombinatsiyasi chiqishi",
+        "n juft belgi bo'yicha geterozigotalar chatishtirilganda F2 da hosil bo'ladigan xilma-xil genotiplar soni 3^n (n=2 da 9 xil, n=3 da 27 xil)"
+      ],
+      "answer": 0,
+      "explain": "Uch va undan ko'p belgi bo'yicha chatishtirish poliduragay chatishtirish deyiladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Diduragay va poliduragay chatishtirish, Mendelning III qonuni» mavzusida qaysi tushuncha «uch va undan ortiq juft belgilari bilan farq qiluvchi (masalan, AaBbCc × AaBbCc) organizmlarni chatishtirish» mazmunini ifodalaydi?",
+      "options": [
+        "Yangi rekombinant shakllar (Ab, aB)",
+        "Poliduragay chatishtirish",
+        "3^n genotiplar formulasi",
+        "No'xatning ikki juft belgisi"
+      ],
+      "answer": 1,
+      "explain": "Uch va undan ko'p belgi bo'yicha chatishtirish poliduragay chatishtirish deyiladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Yangi rekombinant shakllar (Ab, aB)», «3^n genotiplar formulasi» yoki «4^n kombinatsiyalar formulasi»ga emas, balki «No'xatning ikki juft belgisi»ga tegishli?",
+      "options": [
+        "Pennet katakchasidagi jami zigota kombinatsiyalari soni 4^n ga teng (monoduragayda 4, diduragayda 16, triduragayda 64)",
+        "Diduragay F2 da ota-onalardan farqli sariq burishgan (3/16) va yashil silliq (3/16) kabi yangi belgilar kombinatsiyasi chiqishi",
+        "n juft belgi bo'yicha geterozigotalar chatishtirilganda F2 da hosil bo'ladigan xilma-xil genotiplar soni 3^n (n=2 da 9 xil, n=3 da 27 xil)",
+        "Sariq silliq (AABB) va yashil burishgan (aabb) no'xatlar F1 da barchasi sariq silliq (AaBb) bo'lishi"
+      ],
+      "answer": 3,
+      "explain": "Sariq silliq va yashil burishgan no'xatlarning F1 duragayi sariq silliq (AaBb) bo'ladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Diduragay va poliduragay chatishtirish, Mendelning III qonuni» mavzusida qaysi tushuncha «sariq silliq (AABB) va yashil burishgan (aabb) no'xatlar F1 da barchasi sariq silliq (AaBb) bo'lishi» mazmunini ifodalaydi?",
+      "options": [
+        "No'xatning ikki juft belgisi",
+        "4^n kombinatsiyalar formulasi",
+        "Yangi rekombinant shakllar (Ab, aB)",
+        "3^n genotiplar formulasi"
+      ],
+      "answer": 0,
+      "explain": "Sariq silliq va yashil burishgan no'xatlarning F1 duragayi sariq silliq (AaBb) bo'ladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «3^n genotiplar formulasi», «4^n kombinatsiyalar formulasi» yoki «Mendelning 556 no'xat tajribasi»ga emas, balki «Yangi rekombinant shakllar (Ab, aB)»ga tegishli?",
+      "options": [
+        "Mendel diduragay F2 da olgan 556 urug'dan 315 sariq silliq, 108 sariq burishgan, 101 yashil silliq va 32 yashil burishgan (≈ 9:3:3:1) chiqqan",
+        "n juft belgi bo'yicha geterozigotalar chatishtirilganda F2 da hosil bo'ladigan xilma-xil genotiplar soni 3^n (n=2 da 9 xil, n=3 da 27 xil)",
+        "Diduragay F2 da ota-onalardan farqli sariq burishgan (3/16) va yashil silliq (3/16) kabi yangi belgilar kombinatsiyasi chiqishi",
+        "Pennet katakchasidagi jami zigota kombinatsiyalari soni 4^n ga teng (monoduragayda 4, diduragayda 16, triduragayda 64)"
+      ],
+      "answer": 2,
+      "explain": "Mustaqil irsiylanish tufayli F2 da ota-onada bo'lmagan sariq burishgan va yashil silliq formalar chiqadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Diduragay va poliduragay chatishtirish, Mendelning III qonuni» mavzusida qaysi tushuncha «diduragay F2 da ota-onalardan farqli sariq burishgan (3/16) va yashil silliq (3/16) kabi yangi belgilar kombinatsiyasi chiqishi» mazmunini ifodalaydi?",
+      "options": [
+        "Mendelning 556 no'xat tajribasi",
+        "Yangi rekombinant shakllar (Ab, aB)",
+        "4^n kombinatsiyalar formulasi",
+        "3^n genotiplar formulasi"
+      ],
+      "answer": 1,
+      "explain": "Mustaqil irsiylanish tufayli F2 da ota-onada bo'lmagan sariq burishgan va yashil silliq formalar chiqadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «4^n kombinatsiyalar formulasi», «Mendelning 556 no'xat tajribasi» yoki «27:9:9:9:3:3:3:1 (Triduragay F2)»ga emas, balki «3^n genotiplar formulasi»ga tegishli?",
+      "options": [
+        "Mendel diduragay F2 da olgan 556 urug'dan 315 sariq silliq, 108 sariq burishgan, 101 yashil silliq va 32 yashil burishgan (≈ 9:3:3:1) chiqqan",
+        "Pennet katakchasidagi jami zigota kombinatsiyalari soni 4^n ga teng (monoduragayda 4, diduragayda 16, triduragayda 64)",
+        "n juft belgi bo'yicha geterozigotalar chatishtirilganda F2 da hosil bo'ladigan xilma-xil genotiplar soni 3^n (n=2 da 9 xil, n=3 da 27 xil)",
+        "Uch juft mustaqil belgili triduragay (AaBbCc × AaBbCc) F2 avlodida 2³ = 8 xil fenotip va 27:9:9:9:3:3:3:1 ajralish nisbati"
+      ],
+      "answer": 2,
+      "explain": "n juft belgi bo'yicha F2 da hosil bo'ladigan har xil genotiplar soni 3^n formula bilan topiladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Diduragay va poliduragay chatishtirish, Mendelning III qonuni» mavzusida qaysi tushuncha «n juft belgi bo'yicha geterozigotalar chatishtirilganda F2 da hosil bo'ladigan xilma-xil genotiplar soni 3^n (n=2 da 9 xil, n=3 da 27 xil)» mazmunini ifodalaydi?",
+      "options": [
+        "3^n genotiplar formulasi",
+        "27:9:9:9:3:3:3:1 (Triduragay F2)",
+        "Mendelning 556 no'xat tajribasi",
+        "4^n kombinatsiyalar formulasi"
+      ],
+      "answer": 0,
+      "explain": "n juft belgi bo'yicha F2 da hosil bo'ladigan har xil genotiplar soni 3^n formula bilan topiladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Mendelning 556 no'xat tajribasi», «27:9:9:9:3:3:3:1 (Triduragay F2)» yoki «AaBb gameta turlari»ga emas, balki «4^n kombinatsiyalar formulasi»ga tegishli?",
+      "options": [
+        "Mendel diduragay F2 da olgan 556 urug'dan 315 sariq silliq, 108 sariq burishgan, 101 yashil silliq va 32 yashil burishgan (≈ 9:3:3:1) chiqqan",
+        "Uch juft mustaqil belgili triduragay (AaBbCc × AaBbCc) F2 avlodida 2³ = 8 xil fenotip va 27:9:9:9:3:3:3:1 ajralish nisbati",
+        "Digeterozigota AaBb organizm meyozda mustaqil taqsimlanish tufayli teng 25% ehtimol bilan AB, Ab, aB, ab gametalarini beradi",
+        "Pennet katakchasidagi jami zigota kombinatsiyalari soni 4^n ga teng (monoduragayda 4, diduragayda 16, triduragayda 64)"
+      ],
+      "answer": 3,
+      "explain": "n juft belgi bo'yicha Pennet jadvalidagi barcha kombinatsiyalar soni 4^n ga teng.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Diduragay va poliduragay chatishtirish, Mendelning III qonuni» mavzusida qaysi tushuncha «pennet katakchasidagi jami zigota kombinatsiyalari soni 4^n ga teng (monoduragayda 4, diduragayda 16, triduragayda 64)» mazmunini ifodalaydi?",
+      "options": [
+        "Mendelning 556 no'xat tajribasi",
+        "AaBb gameta turlari",
+        "27:9:9:9:3:3:3:1 (Triduragay F2)",
+        "4^n kombinatsiyalar formulasi"
+      ],
+      "answer": 3,
+      "explain": "n juft belgi bo'yicha Pennet jadvalidagi barcha kombinatsiyalar soni 4^n ga teng.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «27:9:9:9:3:3:3:1 (Triduragay F2)», «AaBb gameta turlari» yoki «Mustaqil irsiylanish sharti»ga emas, balki «Mendelning 556 no'xat tajribasi»ga tegishli?",
+      "options": [
+        "Mendel diduragay F2 da olgan 556 urug'dan 315 sariq silliq, 108 sariq burishgan, 101 yashil silliq va 32 yashil burishgan (≈ 9:3:3:1) chiqqan",
+        "Digeterozigota AaBb organizm meyozda mustaqil taqsimlanish tufayli teng 25% ehtimol bilan AB, Ab, aB, ab gametalarini beradi",
+        "Uch juft mustaqil belgili triduragay (AaBbCc × AaBbCc) F2 avlodida 2³ = 8 xil fenotip va 27:9:9:9:3:3:3:1 ajralish nisbati",
+        "Mendelning III qonuni (9:3:3:1) faqat o'rganilayotgan ikki gen turli nohomologik xromosomalarda joylashgan taqdirdagina bajariladi"
+      ],
+      "answer": 0,
+      "explain": "Mendelning 556 no'xat urug'idagi tajribasi amalda 9:3:3:1 nisbatini tasdiqlagan.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Diduragay va poliduragay chatishtirish, Mendelning III qonuni» mavzusida qaysi tushuncha «mendel diduragay F2 da olgan 556 urug'dan 315 sariq silliq, 108 sariq burishgan, 101 yashil silliq va 32 yashil burishgan (≈ 9:3:3:1) chiqqan» mazmunini ifodalaydi?",
+      "options": [
+        "27:9:9:9:3:3:3:1 (Triduragay F2)",
+        "Mustaqil irsiylanish sharti",
+        "Mendelning 556 no'xat tajribasi",
+        "AaBb gameta turlari"
+      ],
+      "answer": 2,
+      "explain": "Mendelning 556 no'xat urug'idagi tajribasi amalda 9:3:3:1 nisbatini tasdiqlagan.",
+      "difficulty": "medium"
+    }
+  ],
+  "cards": [
+    [
+      "Diduragay",
+      "Ikki juft muqobil belgilari"
+    ],
+    [
+      "Mustaqil irsiylanish",
+      "Turli gomologik xromosomalarda joylashgan ikki va undan ortiq juft"
+    ],
+    [
+      "9:3:3:1",
+      "AaBb × AaBb chatishtirishida F2 avlodda 16 ta kombinatsiyada 9:3:3:1"
+    ],
+    [
+      "Pennet katakchasi",
+      "Ota va ona gametalari hamda ulardan hosil bo'ladigan F2 zigota"
+    ],
+    [
+      "2^n",
+      "Organizm genotipidagi geterozigota juftlar soni n ga teng bo'lsa"
+    ],
+    [
+      "9 xil genotip",
+      "AaBb × AaBb da 16 ta kombinatsiya ichida 9 xil genotip"
+    ],
+    [
+      "1:1:1:1",
+      "AaBb × aabb chatishtirilganda avlodda teng 1:1:1:1 nisbatda 4 ta"
+    ],
+    [
+      "Poliduragay",
+      "Uch va undan ortiq juft belgilari bilan farq qiluvchi"
+    ],
+    [
+      "Sariq silliq",
+      "Sariq silliq"
+    ],
+    [
+      "Rekombinant",
+      "Diduragay F2 da ota-onalardan farqli sariq burishgan"
+    ],
+    [
+      "3^n",
+      "n juft belgi bo'yicha geterozigotalar chatishtirilganda F2 da hosil"
+    ],
+    [
+      "4^n",
+      "Pennet katakchasidagi jami zigota kombinatsiyalari soni 4^n ga teng"
+    ],
+    [
+      "315 : 108 : 101 : 32",
+      "Mendel diduragay F2 da olgan 556 urug'dan 315 sariq silliq"
+    ],
+    [
+      "8 xil fenotip",
+      "Uch juft mustaqil belgili triduragay"
+    ],
+    [
+      "AB, Ab, aB, ab",
+      "Digeterozigota AaBb organizm meyozda mustaqil taqsimlanish tufayli"
+    ],
+    [
+      "Turli xromosomalar",
+      "Mendelning III qonuni"
+    ],
+    [
+      "6 xil fenotip",
+      "Agar bir belgi to'liq"
+    ],
+    [
+      "AaBb × AaBb Pennet katakchasi",
+      "16 ta katak, 9/16 ikki dominant"
+    ],
+    [
+      "Triduragay (AaBbCc) organizm",
+      "8 xil (2³)"
+    ],
+    [
+      "8 xil",
+      "AaBbCc beradigan gametalar soni"
+    ],
+    [
+      "4/16 (25%)",
+      "F2 dagi AaBb geterozigota ulushi"
+    ],
+    [
+      "1/16",
+      "Diduragay F2 dagi aabb ulushi"
+    ],
+    [
+      "Mendel III qonuni",
+      "Belgilarning mustaqil irsiylanishi"
+    ],
+    [
+      "27 xil",
+      "Triduragay F2 genotiplar soni"
+    ],
+    [
+      "Gameta",
+      "Gaploid jinsiy hujayra"
+    ],
+    [
+      "Zigota",
+      "Urug'langan diploid hujayra"
+    ],
+    [
+      "Duragay",
+      "Chatishtirishdan olingan avlod"
+    ],
+    [
+      "Pennet",
+      "Kombinatsiyalar jadvali muallifi"
+    ],
+    [
+      "No'xat",
+      "Mendel tajriba o'simligi"
+    ],
+    [
+      "Allel",
+      "Bir lokusdagi muqobil genlar"
+    ]
+  ]
+}

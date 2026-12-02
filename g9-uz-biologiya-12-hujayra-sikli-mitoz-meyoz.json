@@ -1,0 +1,2601 @@
+{
+  "id": "g9-uz-biologiya-12-hujayra-sikli-mitoz-meyoz",
+  "subjectId": "g9-uz-biologiya",
+  "grade": "9",
+  "lang": "uz",
+  "subjectName": "Biologiya",
+  "topicTitle": "38–39-§. Hujayraning hayot sikli, interfaza, mitoz va meyoz bo'linishi",
+  "title": "38–39-§. Hujayraning hayot sikli, interfaza, mitoz va meyoz bo'linishi",
+  "source": "Biologiya 9-sinf (2019), VI bob, 38–39-§, 95–102-betlar",
+  "questions": [
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Interfaza (G1, S, G2)» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Hujayraning ikki bo'linishi orasidagi tayyorgarlik davri bo'lib, S (sintetik) davrida DNK ikki hissa ortadi",
+        "Faqat jinsiy hujayralarda krossingover kechadigan davr",
+        "Xromosomalarning hujayra ekvatoriga terilish bosqichi",
+        "Sitokinezda sitoplazmaning ikkiga ajralishi"
+      ],
+      "answer": 0,
+      "explain": "Interfazaning S davrida hujayra yadrosidagi DNK molekulalari ikki hissa ortadi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Hujayraning ikki bo'linishi orasidagi tayyorgarlik davri bo'lib, S (sintetik) davrida DNK ikki hissa ortadi»?",
+      "options": [
+        "Metafaza",
+        "Interfaza",
+        "Telofaza",
+        "Anafaza"
+      ],
+      "answer": 1,
+      "explain": "Interfazaning S davrida hujayra yadrosidagi DNK molekulalari ikki hissa ortadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Interfazaning S davrida hujayra yadrosidagi DNK molekulalari ikki hissa ortadi.",
+      "answer": true,
+      "explain": "Interfazaning S davrida hujayra yadrosidagi DNK molekulalari ikki hissa ortadi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "DNK ikki hissa ortishi (replikatsiya) mitozning metafaza bosqichida sodir bo'ladi.",
+      "answer": false,
+      "explain": "Noto'g'ri: DNK ikkilanishi bo'linishdan oldingi tayyorgarlik davri — interfazaning S davrida kechadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Hujayraning ikki bo'linishi orasidagi tayyorgarlik davri bo'lib, S (sintetik) davrida DNK ikki hissa ortadi — bu ____.",
+      "answer": "Interfaza",
+      "explain": "Interfazaning S davrida hujayra yadrosidagi DNK molekulalari ikki hissa ortadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «G1 va G2 davrlar» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "G1 da gametalar qo'shilib zigota hosil qiladi",
+        "G2 da yadro membranasi butunlay erib ketadi",
+        "G1 da xromatidlar qutblarga tortiladi",
+        "G1 (presintetik) da hujayra o'sib organoidlar ko'payadi; G2 (postsintetik) da oqsil va ATF to'planib bo'linishga tayyorlanadi"
+      ],
+      "answer": 3,
+      "explain": "Interfaza G1 (presintetik), S (sintetik) va G2 (postsintetik) davrlardan iborat.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «G1 (presintetik) da hujayra o'sib organoidlar ko'payadi; G2 (postsintetik) da oqsil va ATF to'planib bo'linishga tayyorlanadi»?",
+      "options": [
+        "Sitokinez",
+        "Anafaza",
+        "G2 davr",
+        "Profaza"
+      ],
+      "answer": 2,
+      "explain": "Interfaza G1 (presintetik), S (sintetik) va G2 (postsintetik) davrlardan iborat.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "Interfaza G1 (presintetik), S (sintetik) va G2 (postsintetik) davrlardan iborat.",
+      "answer": true,
+      "explain": "Interfaza G1 (presintetik), S (sintetik) va G2 (postsintetik) davrlardan iborat.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "S (sintetik) davrda xromosomalar o'lchami kichrayib, DNK miqdori ikki barobar kamayadi.",
+      "answer": false,
+      "explain": "Noto'g'ri: S davrda DNK miqdori ikki barobar ortadi (2c → 4c).",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: G1 (presintetik) da hujayra o'sib organoidlar ko'payadi; G2 (postsintetik) da oqsil va ATF to'planib bo'linishga tayyorlanadi — bu ____.",
+      "answer": "G2 davr",
+      "explain": "Interfaza G1 (presintetik), S (sintetik) va G2 (postsintetik) davrlardan iborat.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Mitoz bo'linishi» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Tovuq tuxumining maydalanishsiz o'sishi",
+        "Bakteriyalarning oddiy ikkiga bo'linishi",
+        "Jinsiy hujayralar hosil bo'ladigan xromosoma sonini kamaytiruvchi bo'linish",
+        "Somatik hujayralarda 30 daqiqa – 3 soat davom etib, ona hujayradan aynan bir xil 2n xromosomali ikkita qiz hujayra beradigan bo'linish"
+      ],
+      "answer": 3,
+      "explain": "Mitoz natijasida bitta diploid hujayradan xromosoma soni o'zgarmagan ikkita hujayra chiqadi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Somatik hujayralarda 30 daqiqa – 3 soat davom etib, ona hujayradan aynan bir xil 2n xromosomali ikkita qiz hujayra beradigan bo'linish»?",
+      "options": [
+        "Meyoz",
+        "Amitoz",
+        "Mitoz",
+        "Partenogenez"
+      ],
+      "answer": 2,
+      "explain": "Mitoz natijasida bitta diploid hujayradan xromosoma soni o'zgarmagan ikkita hujayra chiqadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Mitoz natijasida bitta diploid hujayradan xromosoma soni o'zgarmagan ikkita hujayra chiqadi.",
+      "answer": true,
+      "explain": "Mitoz natijasida bitta diploid hujayradan xromosoma soni o'zgarmagan ikkita hujayra chiqadi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Mitoz bo'linishi natijasida qiz hujayralarda xromosomalar soni ikki barobar kamayadi.",
+      "answer": false,
+      "explain": "Noto'g'ri: xromosomalar soni ikki barobar kamayadigan bo'linish meyoz, saqlanib qoladigani esa mitozdir.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Somatik hujayralarda 30 daqiqa – 3 soat davom etib, ona hujayradan aynan bir xil 2n xromosomali ikkita qiz hujayra beradigan bo'linish — bu ____.",
+      "answer": "Mitoz",
+      "explain": "Mitoz natijasida bitta diploid hujayradan xromosoma soni o'zgarmagan ikkita hujayra chiqadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Mitozning profaza bosqichi» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Xromatidlar qutblarga tortilib alohida xromosomaga aylanadi",
+        "Xromosomalar spirallashib yo'g'onlashadi, yadrocha va yadro qobig'i eriydi, sentriolalar qutblarga tarqaladi",
+        "Yangi yadro qobig'i va yadrocha qayta shakllanadi",
+        "Xromosomalar hujayra markazi — ekvatorda bitta qator bo'lib teriladi"
+      ],
+      "answer": 1,
+      "explain": "Mitoz profazasida xromosomalar spirallashadi va yadro qobig'i erib ketadi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Xromosomalar spirallashib yo'g'onlashadi, yadrocha va yadro qobig'i eriydi, sentriolalar qutblarga tarqaladi»?",
+      "options": [
+        "Profaza",
+        "Telofaza",
+        "Anafaza",
+        "Metafaza"
+      ],
+      "answer": 0,
+      "explain": "Mitoz profazasida xromosomalar spirallashadi va yadro qobig'i erib ketadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Mitoz profazasida xromosomalar spirallashadi va yadro qobig'i erib ketadi.",
+      "answer": true,
+      "explain": "Mitoz profazasida xromosomalar spirallashadi va yadro qobig'i erib ketadi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Profaza bosqichida yangi yadro qobig'i va yadrocha qaytadan hosil bo'ladi.",
+      "answer": false,
+      "explain": "Noto'g'ri: yadro qobig'i va yadrocha profazada eriydi, telofazada esa qayta tiklanadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Xromosomalar spirallashib yo'g'onlashadi, yadrocha va yadro qobig'i eriydi, sentriolalar qutblarga tarqaladi — bu ____.",
+      "answer": "Profaza",
+      "explain": "Mitoz profazasida xromosomalar spirallashadi va yadro qobig'i erib ketadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Mitozning metafaza bosqichi» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Sentromeralar bo'linib qiz xromatidlar qutblarga ajraladi",
+        "DNK sintezi S davrda boshlanadi",
+        "Xromosomalar maksimal spirallashib hujayra ekvator tekisligiga teriladi va ularga bo'linish urchug'i iplari birikadi",
+        "Sitoplazma ikkiga bo'linadi"
+      ],
+      "answer": 2,
+      "explain": "Metafazada xromosomalar ekvator tekisligida tartibli joylashib kariotip o'rganiladi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Xromosomalar maksimal spirallashib hujayra ekvator tekisligiga teriladi va ularga bo'linish urchug'i iplari birikadi»?",
+      "options": [
+        "Anafaza",
+        "Profaza",
+        "Telofaza",
+        "Metafaza"
+      ],
+      "answer": 3,
+      "explain": "Metafazada xromosomalar ekvator tekisligida tartibli joylashib kariotip o'rganiladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Metafazada xromosomalar ekvator tekisligida tartibli joylashib kariotip o'rganiladi.",
+      "answer": true,
+      "explain": "Metafazada xromosomalar ekvator tekisligida tartibli joylashib kariotip o'rganiladi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Metafazada xromosomalar butunlay yoyilib mikroskopda ko'rinmay qoladi.",
+      "answer": false,
+      "explain": "Noto'g'ri: metafazada xromosomalar eng zich va aniq ko'rinadigan holatda ekvatorda teriladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Xromosomalar maksimal spirallashib hujayra ekvator tekisligiga teriladi va ularga bo'linish urchug'i iplari birikadi — bu ____.",
+      "answer": "Metafaza",
+      "explain": "Metafazada xromosomalar ekvator tekisligida tartibli joylashib kariotip o'rganiladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Mitozning anafaza bosqichi» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Sentromeralar ajralib, qiz xromatidalarning bo'linish urchug'i yordamida qarama-qarshi qutblarga tortilish bosqichi",
+        "Krossingover orqali gen almashishi",
+        "Yadro qobig'i qaytadan o'ralib sitokinez boshlanishi",
+        "Xromosomalar ekvator tekisligida tinch turadigan bosqich"
+      ],
+      "answer": 0,
+      "explain": "Anafazada qiz xromatidalar hujayraning qarama-qarshi qutblariga tortiladi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Sentromeralar ajralib, qiz xromatidalarning bo'linish urchug'i yordamida qarama-qarshi qutblarga tortilish bosqichi»?",
+      "options": [
+        "Telofaza",
+        "Anafaza",
+        "Profaza",
+        "Metafaza"
+      ],
+      "answer": 1,
+      "explain": "Anafazada qiz xromatidalar hujayraning qarama-qarshi qutblariga tortiladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Anafazada qiz xromatidalar hujayraning qarama-qarshi qutblariga tortiladi.",
+      "answer": true,
+      "explain": "Anafazada qiz xromatidalar hujayraning qarama-qarshi qutblariga tortiladi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Mitoz anafazasida gomologik xromosomalar juftlashib kon'yugatsiyaga kirishadi.",
+      "answer": false,
+      "explain": "Noto'g'ri: kon'yugatsiya meyozning profaza I bosqichida kechadi; mitoz anafazasida qiz xromatidlar ajraladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Sentromeralar ajralib, qiz xromatidalarning bo'linish urchug'i yordamida qarama-qarshi qutblarga tortilish bosqichi — bu ____.",
+      "answer": "Anafaza",
+      "explain": "Anafazada qiz xromatidalar hujayraning qarama-qarshi qutblariga tortiladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Telofaza va sitokinez» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Qutblarga borgan xromosomalar despirallashadi, yadro qobig'i tiklanadi va sitokinezda sitoplazma ikkiga bo'linadi",
+        "Xromosomalar ekvatorda juftlashib turadi",
+        "Yadrocha erib sentriolalar qutblarga ketadi",
+        "DNK molekulalari ikkilanadi"
+      ],
+      "answer": 0,
+      "explain": "Telofazada yadro tiklanadi va sitokinez orqali ikkita qiz hujayra ajraladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Qutblarga borgan xromosomalar despirallashadi, yadro qobig'i tiklanadi va sitokinezda sitoplazma ikkiga bo'linadi»?",
+      "options": [
+        "Krossingover",
+        "Sitokinez",
+        "Kariokinez",
+        "Kon'yugatsiya"
+      ],
+      "answer": 1,
+      "explain": "Telofazada yadro tiklanadi va sitokinez orqali ikkita qiz hujayra ajraladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "Telofazada yadro tiklanadi va sitokinez orqali ikkita qiz hujayra ajraladi.",
+      "answer": true,
+      "explain": "Telofazada yadro tiklanadi va sitokinez orqali ikkita qiz hujayra ajraladi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "O'simlik va hayvon hujayralarida sitokinez bir xil — membrana tashqaridan botib kirishi bilan kechadi.",
+      "answer": false,
+      "explain": "Noto'g'ri: hayvonda membrana o'rtadan qisiladi, qattiq qobiqli o'simlikda esa o'rtadan to'siq (plastinka) hosil bo'ladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Qutblarga borgan xromosomalar despirallashadi, yadro qobig'i tiklanadi va sitokinezda sitoplazma ikkiga bo'linadi — bu ____.",
+      "answer": "Sitokinez",
+      "explain": "Telofazada yadro tiklanadi va sitokinez orqali ikkita qiz hujayra ajraladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Meyoz (reduksion bo'linish)» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Faqat ikkita gaploid hujayra beradigan amitoz",
+        "Ikkita diploid somatik hujayra hosil qiluvchi bo'linish",
+        "Ikkita ketma-ket bo'linish (Meyoz I va II) natijasida bitta diploid hujayradan 4 ta gaploid (n) gameta hosil bo'lishi",
+        "Bakteriyalarda xromosoma saqlovchi bo'linish"
+      ],
+      "answer": 2,
+      "explain": "Meyoz natijasida bitta diploid hujayradan to'rtta gaploid jinsiy hujayra chiqadi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Ikkita ketma-ket bo'linish (Meyoz I va II) natijasida bitta diploid hujayradan 4 ta gaploid (n) gameta hosil bo'lishi»?",
+      "options": [
+        "Endomitoz",
+        "Amitoz",
+        "Mitoz",
+        "Meyoz"
+      ],
+      "answer": 3,
+      "explain": "Meyoz natijasida bitta diploid hujayradan to'rtta gaploid jinsiy hujayra chiqadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Meyoz natijasida bitta diploid hujayradan to'rtta gaploid jinsiy hujayra chiqadi.",
+      "answer": true,
+      "explain": "Meyoz natijasida bitta diploid hujayradan to'rtta gaploid jinsiy hujayra chiqadi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Meyoz bo'linishidan so'ng qiz hujayralarda xromosomalar soni 2n diploid holicha qoladi.",
+      "answer": false,
+      "explain": "Noto'g'ri: meyoz reduksion bo'linish bo'lib, xromosoma soni 2n dan n (gaploid) ga kamayadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Ikkita ketma-ket bo'linish (Meyoz I va II) natijasida bitta diploid hujayradan 4 ta gaploid (n) gameta hosil bo'lishi — bu ____.",
+      "answer": "Meyoz",
+      "explain": "Meyoz natijasida bitta diploid hujayradan to'rtta gaploid jinsiy hujayra chiqadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Kon'yugatsiya (Profaza I)» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Meyozning birinchi profazasida gomologik xromosomalarning uzunasiga yaqinlashib, bivalent juftlar hosil qilishi",
+        "Yadro qobig'ining telofazada tiklanishi",
+        "Spermatozoid va tuxum hujayraning qo'shilishi",
+        "Xromatidalarning anafazada qutblarga tortilishi"
+      ],
+      "answer": 0,
+      "explain": "Gomologik xromosomalarning profaza I da yaqinlashib juftlashishi kon'yugatsiya deyiladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Meyozning birinchi profazasida gomologik xromosomalarning uzunasiga yaqinlashib, bivalent juftlar hosil qilishi»?",
+      "options": [
+        "Interkinez",
+        "Kon'yugatsiya",
+        "Amitoz",
+        "Sitokinez"
+      ],
+      "answer": 1,
+      "explain": "Gomologik xromosomalarning profaza I da yaqinlashib juftlashishi kon'yugatsiya deyiladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "Gomologik xromosomalarning profaza I da yaqinlashib juftlashishi kon'yugatsiya deyiladi.",
+      "answer": true,
+      "explain": "Gomologik xromosomalarning profaza I da yaqinlashib juftlashishi kon'yugatsiya deyiladi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Kon'yugatsiya mitozning barcha metafaza bosqichlarida muntazam kechadigan jarayondir.",
+      "answer": false,
+      "explain": "Noto'g'ri: kon'yugatsiya faqat meyozning birinchi profazasiga xosdir.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Meyozning birinchi profazasida gomologik xromosomalarning uzunasiga yaqinlashib, bivalent juftlar hosil qilishi — bu ____.",
+      "answer": "Kon'yugatsiya",
+      "explain": "Gomologik xromosomalarning profaza I da yaqinlashib juftlashishi kon'yugatsiya deyiladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Krossingover (qism almashinuvi)» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Sitoplazmaning ikkiga bo'linishi",
+        "Interfaza S davridagi DNK sintezi",
+        "Kon'yugatsiya paytida gomologik xromosomalarning o'xshash qismlari (genlari) bilan o'zaro almashinishi",
+        "Xromosomalarning yo'qolib ketish mutatsiyasi"
+      ],
+      "answer": 2,
+      "explain": "Krossingover meyoz profaza I da kechib, kombinativ o'zgaruvchanlikni ta'minlaydi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Kon'yugatsiya paytida gomologik xromosomalarning o'xshash qismlari (genlari) bilan o'zaro almashinishi»?",
+      "options": [
+        "Sitokinez",
+        "Replikatsiya",
+        "Interkinez",
+        "Krossingover"
+      ],
+      "answer": 3,
+      "explain": "Krossingover meyoz profaza I da kechib, kombinativ o'zgaruvchanlikni ta'minlaydi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "Krossingover meyoz profaza I da kechib, kombinativ o'zgaruvchanlikni ta'minlaydi.",
+      "answer": true,
+      "explain": "Krossingover meyoz profaza I da kechib, kombinativ o'zgaruvchanlikni ta'minlaydi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Krossingover jarayoni natijasida xromosomalar soni ikki barobar kamayib qoladi.",
+      "answer": false,
+      "explain": "Noto'g'ri: krossingover genlarning qayta kombinatsiyasini beradi, xromosoma sonini esa Anafaza I kamaytiradi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Kon'yugatsiya paytida gomologik xromosomalarning o'xshash qismlari (genlari) bilan o'zaro almashinishi — bu ____.",
+      "answer": "Krossingover",
+      "explain": "Krossingover meyoz profaza I da kechib, kombinativ o'zgaruvchanlikni ta'minlaydi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Anafaza I va Anafaza II farqi» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Anafaza I da qutblarga butun ikki xromatidli gomologik xromosomalar, Anafaza II da esa yakka xromatidlar ajraladi",
+        "Anafaza I da yakka xromatidlar, Anafaza II da bivalentlar ajraladi",
+        "Ikkala anafazada ham bir xil jarayon takrorlanadi",
+        "Anafaza I da DNK ikki hissa ko'payadi"
+      ],
+      "answer": 0,
+      "explain": "Meyoz anafaza I da qutblarga butun gomologik xromosomalar tarqaladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Anafaza I da qutblarga butun ikki xromatidli gomologik xromosomalar, Anafaza II da esa yakka xromatidlar ajraladi»?",
+      "options": [
+        "Interkinez",
+        "Telofaza I",
+        "Anafaza I",
+        "Profaza II"
+      ],
+      "answer": 2,
+      "explain": "Meyoz anafaza I da qutblarga butun gomologik xromosomalar tarqaladi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Meyoz anafaza I da qutblarga butun gomologik xromosomalar tarqaladi.",
+      "answer": true,
+      "explain": "Meyoz anafaza I da qutblarga butun gomologik xromosomalar tarqaladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Meyoz anafaza I da xromosomalarning sentromeralari yorilib alohida xromatidalarga ajraladi.",
+      "answer": false,
+      "explain": "Noto'g'ri: sentromeralar meyoz II (Anafaza II) da ajraladi, Anafaza I da esa butun gomologlar qutblarga ketadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Anafaza I da qutblarga butun ikki xromatidli gomologik xromosomalar, Anafaza II da esa yakka xromatidlar ajraladi — bu ____.",
+      "answer": "Anafaza I",
+      "explain": "Meyoz anafaza I da qutblarga butun gomologik xromosomalar tarqaladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Interkinez» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Krossingover sodir bo'ladigan bosqich",
+        "DNK ikki marta ko'payadigan uzoq tayyorgarlik davri",
+        "Gametalarning qo'shilish bosqichi",
+        "Meyoz I va Meyoz II orasidagi juda qisqa tanaffus davri bo'lib, unda DNK ikkilanishi (replikatsiya) sodir bo'lmaydi"
+      ],
+      "answer": 3,
+      "explain": "Meyoz I va II orasidagi interkinez davrida DNK sintezi ro'y bermaydi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Meyoz I va Meyoz II orasidagi juda qisqa tanaffus davri bo'lib, unda DNK ikkilanishi (replikatsiya) sodir bo'lmaydi»?",
+      "options": [
+        "Krossingover",
+        "Interkinez",
+        "Sitokinez",
+        "Interfaza"
+      ],
+      "answer": 1,
+      "explain": "Meyoz I va II orasidagi interkinez davrida DNK sintezi ro'y bermaydi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Meyoz I va II orasidagi interkinez davrida DNK sintezi ro'y bermaydi.",
+      "answer": true,
+      "explain": "Meyoz I va II orasidagi interkinez davrida DNK sintezi ro'y bermaydi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Meyoz I va Meyoz II orasidagi tanaffusda DNK yana bir bor ikki hissa ortadi.",
+      "answer": false,
+      "explain": "Noto'g'ri: interkinezda DNK replikatsiyasi bo'lmagani uchun II bo'linishda xromosoma soni gaploid (n) bo'lib qoladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Meyoz I va Meyoz II orasidagi juda qisqa tanaffus davri bo'lib, unda DNK ikkilanishi (replikatsiya) sodir bo'lmaydi — bu ____.",
+      "answer": "Interkinez",
+      "explain": "Meyoz I va II orasidagi interkinez davrida DNK sintezi ro'y bermaydi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Mitozning biologik ahamiyati» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Bakteriyalarda spora hosil qilish",
+        "O'sish, to'qima tiklanishi (regeneratsiya) hamda qiz hujayralarga irsiy axborotning aynan teng taqsimlanishini ta'minlash",
+        "Avlodlarda xromosomalar sonini cheksiz ko'paytirib yuborish",
+        "Krossingover orqali faqat jinsiy hujayra yaratish"
+      ],
+      "answer": 1,
+      "explain": "Mitoz barcha qiz hujayralarda bir xil diploid xromosoma to'plamini saqlaydi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «O'sish, to'qima tiklanishi (regeneratsiya) hamda qiz hujayralarga irsiy axborotning aynan teng taqsimlanishini ta'minlash»?",
+      "options": [
+        "Teng taqsimlanish",
+        "Reduksiya",
+        "Krossingover",
+        "Partenogenez"
+      ],
+      "answer": 0,
+      "explain": "Mitoz barcha qiz hujayralarda bir xil diploid xromosoma to'plamini saqlaydi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Mitoz barcha qiz hujayralarda bir xil diploid xromosoma to'plamini saqlaydi.",
+      "answer": true,
+      "explain": "Mitoz barcha qiz hujayralarda bir xil diploid xromosoma to'plamini saqlaydi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Mitoz organizmda faqat jinsiy gametalar sonini ko'paytirish uchun xizmat qiladi.",
+      "answer": false,
+      "explain": "Noto'g'ri: jinsiy hujayralar meyoz bilan, somatik o'sish va regeneratsiya esa mitoz bilan ta'minlanadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: O'sish, to'qima tiklanishi (regeneratsiya) hamda qiz hujayralarga irsiy axborotning aynan teng taqsimlanishini ta'minlash — bu ____.",
+      "answer": "Teng taqsimlanish",
+      "explain": "Mitoz barcha qiz hujayralarda bir xil diploid xromosoma to'plamini saqlaydi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Xromatidlar va sentromera» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Anafaza oxirida qo'shilib ketadigan yadro qobiqlari",
+        "Sitoplazmadagi yog' kiritmalari",
+        "Interfazaning S davrida ikkilangan har bir xromosoma sentromera (birlamchi belbog') orqali tutashgan ikkita qiz xromatiddan iborat",
+        "Yadrocha ichidagi ribosoma bo'laklari"
+      ],
+      "answer": 2,
+      "explain": "Ikkilangan xromosomaning ikki qiz xromatidi o'zaro sentromera qismida birlashgan bo'ladi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Interfazaning S davrida ikkilangan har bir xromosoma sentromera (birlamchi belbog') orqali tutashgan ikkita qiz xromatiddan iborat»?",
+      "options": [
+        "Xalaza",
+        "Krista",
+        "Tilakoid",
+        "Sentromera"
+      ],
+      "answer": 3,
+      "explain": "Ikkilangan xromosomaning ikki qiz xromatidi o'zaro sentromera qismida birlashgan bo'ladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Ikkilangan xromosomaning ikki qiz xromatidi o'zaro sentromera qismida birlashgan bo'ladi.",
+      "answer": true,
+      "explain": "Ikkilangan xromosomaning ikki qiz xromatidi o'zaro sentromera qismida birlashgan bo'ladi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Xromatidlar ikkilangandan so'ng sentromera ularni bir-biridan ajratib yo'q qiladi.",
+      "answer": false,
+      "explain": "Noto'g'ri: xromatidlar metafazagacha sentromera bilan tutashib turadi va anafazada qutblarga ajraladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Interfazaning S davrida ikkilangan har bir xromosoma sentromera (birlamchi belbog') orqali tutashgan ikkita qiz xromatiddan iborat — bu ____.",
+      "answer": "Sentromera",
+      "explain": "Ikkilangan xromosomaning ikki qiz xromatidi o'zaro sentromera qismida birlashgan bo'ladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Bo'linish duki (axromatin iplari)» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Hujayra devoridagi teshikchalar",
+        "DNK ning ribozali zanjiri",
+        "O'simlik vakuolasidagi kristallar",
+        "Profaza va metafazada sentriollardan hosil bo'lib, xromosoma sentromeralariga birikadigan oqsil mikronaychalari"
+      ],
+      "answer": 3,
+      "explain": "Bo'linish duki iplari xromosomalarning sentromerasiga birikib qutblarga tortadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Profaza va metafazada sentriollardan hosil bo'lib, xromosoma sentromeralariga birikadigan oqsil mikronaychalari»?",
+      "options": [
+        "Kapsid",
+        "Plazmoliz",
+        "Bo'linish duki",
+        "Kariotip"
+      ],
+      "answer": 2,
+      "explain": "Bo'linish duki iplari xromosomalarning sentromerasiga birikib qutblarga tortadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "Bo'linish duki iplari xromosomalarning sentromerasiga birikib qutblarga tortadi.",
+      "answer": true,
+      "explain": "Bo'linish duki iplari xromosomalarning sentromerasiga birikib qutblarga tortadi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Bo'linish duki iplari faqat interfazaning G1 davrida hosil bo'lib telofazada saqlanadi.",
+      "answer": false,
+      "explain": "Noto'g'ri: bo'linish duki profazada shakllanadi va telofazada parchalanib yo'qoladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Profaza va metafazada sentriollardan hosil bo'lib, xromosoma sentromeralariga birikadigan oqsil mikronaychalari — bu ____.",
+      "answer": "Bo'linish duki",
+      "explain": "Bo'linish duki iplari xromosomalarning sentromerasiga birikib qutblarga tortadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Sitokinez (o'simlik va hayvon farqi)» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Hayvon hujayrasi o'rtada sellyuloza devori quradi",
+        "Hayvon hujayrasi o'rtasidan tortilib (botib) ikkiga ajraladi; qattiq devorli o'simlik hujayrasi esa markazda hujayra plastinkasi quradi",
+        "Ikkisida ham sitokinez bo'lmasdan yirik ko'p yadroli hujayra qoladi",
+        "O'simlik hujayrasi membrana botishi bilan bo'linadi"
+      ],
+      "answer": 1,
+      "explain": "Telofaza oxirida hayvon va o'simlik hujayralarida sitoplazmaning bo'linishi sitokinez deyiladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Hayvon hujayrasi o'rtasidan tortilib (botib) ikkiga ajraladi; qattiq devorli o'simlik hujayrasi esa markazda hujayra plastinkasi quradi»?",
+      "options": [
+        "Sitokinez",
+        "Interkinez",
+        "Kon'yugatsiya",
+        "Kariokinez"
+      ],
+      "answer": 0,
+      "explain": "Telofaza oxirida hayvon va o'simlik hujayralarida sitoplazmaning bo'linishi sitokinez deyiladi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Telofaza oxirida hayvon va o'simlik hujayralarida sitoplazmaning bo'linishi sitokinez deyiladi.",
+      "answer": true,
+      "explain": "Telofaza oxirida hayvon va o'simlik hujayralarida sitoplazmaning bo'linishi sitokinez deyiladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "O'simlik hujayrasida sitokinez ham xuddi hayvonlardek plazmatik membrananing o'rtadan qisilib botishi bilan kechadi.",
+      "answer": false,
+      "explain": "Noto'g'ri: o'simlik hujayrasida sellyuloza devori qattiq bo'lgani uchun markazdan chetga to'siq (plastinka) quriladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Hayvon hujayrasi o'rtasidan tortilib (botib) ikkiga ajraladi; qattiq devorli o'simlik hujayrasi esa markazda hujayra plastinkasi quradi — bu ____.",
+      "answer": "Sitokinez",
+      "explain": "Telofaza oxirida hayvon va o'simlik hujayralarida sitoplazmaning bo'linishi sitokinez deyiladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Tetradalar (bivalentlar)» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Meyozning profaza I bosqichida kon'yugatsiyalashgan ikki gomologik xromosomaning 4 ta xromatidli juftligi",
+        "Mitoz anafazasidagi yakka xromatidlar",
+        "Interfazadagi 4 ta yadrocha",
+        "DNK dagi 4 xil azot asosi"
+      ],
+      "answer": 0,
+      "explain": "Profaza I da gomologik xromosomalar juftlashib bivalent (tetrada) hosil qiladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Meyozning profaza I bosqichida kon'yugatsiyalashgan ikki gomologik xromosomaning 4 ta xromatidli juftligi»?",
+      "options": [
+        "Polisoma",
+        "Blastomer",
+        "Kariotip",
+        "Bivalent"
+      ],
+      "answer": 3,
+      "explain": "Profaza I da gomologik xromosomalar juftlashib bivalent (tetrada) hosil qiladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "Profaza I da gomologik xromosomalar juftlashib bivalent (tetrada) hosil qiladi.",
+      "answer": true,
+      "explain": "Profaza I da gomologik xromosomalar juftlashib bivalent (tetrada) hosil qiladi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Bivalentlar (tetradalar) mitoz bo'linishning metafaza bosqichida shakllanadi.",
+      "answer": false,
+      "explain": "Noto'g'ri: gomologik xromosomalar kon'yugatsiyasi va bivalentlar faqat meyozning Profaza I bosqichiga xos.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Meyozning profaza I bosqichida kon'yugatsiyalashgan ikki gomologik xromosomaning 4 ta xromatidli juftligi — bu ____.",
+      "answer": "Bivalent",
+      "explain": "Profaza I da gomologik xromosomalar juftlashib bivalent (tetrada) hosil qiladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Meyoz I va Meyoz II bosqichlari» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Har ikki bo'linish oldidan DNK ikki marta ko'payadi",
+        "Meyoz I da xromatidlar, Meyoz II da gomologlar ajraladi",
+        "Meyoz I — xromosomalar soni ikki barobar kamayadigan reduksion bo'linish (2n→n); Meyoz II — mitozga o'xshash ekvatsion bo'linish",
+        "Meyoz II da xromosomalar soni yana 2n ga qaytadi"
+      ],
+      "answer": 2,
+      "explain": "Meyozning birinchi bo'linishi reduksion bo'lib, xromosomalar sonini ikki hissa kamaytiradi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Meyoz I — xromosomalar soni ikki barobar kamayadigan reduksion bo'linish (2n→n); Meyoz II — mitozga o'xshash ekvatsion bo'linish»?",
+      "options": [
+        "Somatik",
+        "Reduksion",
+        "Amitoz",
+        "Vegetativ"
+      ],
+      "answer": 1,
+      "explain": "Meyozning birinchi bo'linishi reduksion bo'lib, xromosomalar sonini ikki hissa kamaytiradi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "Meyozning birinchi bo'linishi reduksion bo'lib, xromosomalar sonini ikki hissa kamaytiradi.",
+      "answer": true,
+      "explain": "Meyozning birinchi bo'linishi reduksion bo'lib, xromosomalar sonini ikki hissa kamaytiradi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Meyoz I va Meyoz II orasidagi interkinezda DNK yana ikki barobar replikatsiyalanadi.",
+      "answer": false,
+      "explain": "Noto'g'ri: interkinez juda qisqa bo'lib, unda DNK replikatsiyasi sodir bo'lmaydi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Meyoz I — xromosomalar soni ikki barobar kamayadigan reduksion bo'linish (2n→n); Meyoz II — mitozga o'xshash ekvatsion bo'linish — bu ____.",
+      "answer": "Reduksion",
+      "explain": "Meyozning birinchi bo'linishi reduksion bo'lib, xromosomalar sonini ikki hissa kamaytiradi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Meyozning genetik ahamiyati» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Turli turlarda xromosomalar sonining (2n) avloddan avlodga doimiy saqlanishini ta'minlash hamda krossingover orqali kombinativ o'zgaruvchanlik yaratish",
+        "Aynan bir xil somatik klon hujayralar ko'paytirish",
+        "Xromosomalar sonini har avlodda ikki barobar oshirish",
+        "Organizm to'qimalarini regeneratsiya qilish"
+      ],
+      "answer": 0,
+      "explain": "Meyoz jinsiy ko'payishda xromosoma soni doimiyligini va genetik xilma-xillikni saqlaydi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Turli turlarda xromosomalar sonining (2n) avloddan avlodga doimiy saqlanishini ta'minlash hamda krossingover orqali kombinativ o'zgaruvchanlik yaratish»?",
+      "options": [
+        "Poliploidiya",
+        "Klonlash",
+        "Regeneratsiya",
+        "Doimiylik va xilma-xillik"
+      ],
+      "answer": 3,
+      "explain": "Meyoz jinsiy ko'payishda xromosoma soni doimiyligini va genetik xilma-xillikni saqlaydi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Meyoz jinsiy ko'payishda xromosoma soni doimiyligini va genetik xilma-xillikni saqlaydi.",
+      "answer": true,
+      "explain": "Meyoz jinsiy ko'payishda xromosoma soni doimiyligini va genetik xilma-xillikni saqlaydi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Meyoz bo'linish ko'p hujayrali organizmning o'sishi va yara bitishini ta'minlovchi asosiy bo'linishdir.",
+      "answer": false,
+      "explain": "Noto'g'ri: o'sish va regeneratsiya mitoz orqali, jinsiy hujayralar hosil bo'lishi esa meyoz orqali kechadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Turli turlarda xromosomalar sonining (2n) avloddan avlodga doimiy saqlanishini ta'minlash hamda krossingover orqali kombinativ o'zgaruvchanlik yaratish — bu ____.",
+      "answer": "Doimiylik va xilma-xillik",
+      "explain": "Meyoz jinsiy ko'payishda xromosoma soni doimiyligini va genetik xilma-xillikni saqlaydi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Interfaza (G1, S, G2)» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Mitoz natijasida bitta diploid hujayradan xromosoma soni o'zgarmagan ikkita hujayra chiqadi.",
+        "DNK ikki hissa ortishi (replikatsiya) mitozning metafaza bosqichida sodir bo'ladi.",
+        "Interfaza G1 (presintetik), S (sintetik) va G2 (postsintetik) davrlardan iborat.",
+        "Mitoz profazasida xromosomalar spirallashadi va yadro qobig'i erib ketadi."
+      ],
+      "answer": 1,
+      "explain": "Noto'g'ri: DNK ikkilanishi bo'linishdan oldingi tayyorgarlik davri — interfazaning S davrida kechadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Interfaza (G1, S, G2)» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "S (sintetik) davrda xromosomalar o'lchami kichrayib, DNK miqdori ikki barobar kamayadi.",
+        "Mitoz bo'linishi natijasida qiz hujayralarda xromosomalar soni ikki barobar kamayadi.",
+        "Interfazaning S davrida hujayra yadrosidagi DNK molekulalari ikki hissa ortadi.",
+        "DNK ikki hissa ortishi (replikatsiya) mitozning metafaza bosqichida sodir bo'ladi."
+      ],
+      "answer": 2,
+      "explain": "Interfazaning S davrida hujayra yadrosidagi DNK molekulalari ikki hissa ortadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«G1 va G2 davrlar» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "S (sintetik) davrda xromosomalar o'lchami kichrayib, DNK miqdori ikki barobar kamayadi.",
+        "Metafazada xromosomalar ekvator tekisligida tartibli joylashib kariotip o'rganiladi.",
+        "Mitoz profazasida xromosomalar spirallashadi va yadro qobig'i erib ketadi.",
+        "Mitoz natijasida bitta diploid hujayradan xromosoma soni o'zgarmagan ikkita hujayra chiqadi."
+      ],
+      "answer": 0,
+      "explain": "Noto'g'ri: S davrda DNK miqdori ikki barobar ortadi (2c → 4c).",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«G1 va G2 davrlar» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Profaza bosqichida yangi yadro qobig'i va yadrocha qaytadan hosil bo'ladi.",
+        "Interfaza G1 (presintetik), S (sintetik) va G2 (postsintetik) davrlardan iborat.",
+        "Mitoz bo'linishi natijasida qiz hujayralarda xromosomalar soni ikki barobar kamayadi.",
+        "S (sintetik) davrda xromosomalar o'lchami kichrayib, DNK miqdori ikki barobar kamayadi."
+      ],
+      "answer": 1,
+      "explain": "Interfaza G1 (presintetik), S (sintetik) va G2 (postsintetik) davrlardan iborat.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Mitoz bo'linishi» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Mitoz profazasida xromosomalar spirallashadi va yadro qobig'i erib ketadi.",
+        "Metafazada xromosomalar ekvator tekisligida tartibli joylashib kariotip o'rganiladi.",
+        "Mitoz bo'linishi natijasida qiz hujayralarda xromosomalar soni ikki barobar kamayadi.",
+        "Anafazada qiz xromatidalar hujayraning qarama-qarshi qutblariga tortiladi."
+      ],
+      "answer": 2,
+      "explain": "Noto'g'ri: xromosomalar soni ikki barobar kamayadigan bo'linish meyoz, saqlanib qoladigani esa mitozdir.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Mitoz bo'linishi» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Metafazada xromosomalar butunlay yoyilib mikroskopda ko'rinmay qoladi.",
+        "Profaza bosqichida yangi yadro qobig'i va yadrocha qaytadan hosil bo'ladi.",
+        "Mitoz bo'linishi natijasida qiz hujayralarda xromosomalar soni ikki barobar kamayadi.",
+        "Mitoz natijasida bitta diploid hujayradan xromosoma soni o'zgarmagan ikkita hujayra chiqadi."
+      ],
+      "answer": 3,
+      "explain": "Mitoz natijasida bitta diploid hujayradan xromosoma soni o'zgarmagan ikkita hujayra chiqadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Darslik jumlasini to'ldiring: ____ natijasida bitta diploid hujayradan xromosoma soni o'zgarmagan ikkita hujayra chiqadi.",
+      "answer": "Mitoz",
+      "explain": "Mitoz natijasida bitta diploid hujayradan xromosoma soni o'zgarmagan ikkita hujayra chiqadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Mitozning profaza bosqichi» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Profaza bosqichida yangi yadro qobig'i va yadrocha qaytadan hosil bo'ladi.",
+        "Metafazada xromosomalar ekvator tekisligida tartibli joylashib kariotip o'rganiladi.",
+        "Telofazada yadro tiklanadi va sitokinez orqali ikkita qiz hujayra ajraladi.",
+        "Anafazada qiz xromatidalar hujayraning qarama-qarshi qutblariga tortiladi."
+      ],
+      "answer": 0,
+      "explain": "Noto'g'ri: yadro qobig'i va yadrocha profazada eriydi, telofazada esa qayta tiklanadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Mitozning profaza bosqichi» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Metafazada xromosomalar butunlay yoyilib mikroskopda ko'rinmay qoladi.",
+        "Mitoz anafazasida gomologik xromosomalar juftlashib kon'yugatsiyaga kirishadi.",
+        "Mitoz profazasida xromosomalar spirallashadi va yadro qobig'i erib ketadi.",
+        "Profaza bosqichida yangi yadro qobig'i va yadrocha qaytadan hosil bo'ladi."
+      ],
+      "answer": 2,
+      "explain": "Mitoz profazasida xromosomalar spirallashadi va yadro qobig'i erib ketadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Mitozning metafaza bosqichi» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Telofazada yadro tiklanadi va sitokinez orqali ikkita qiz hujayra ajraladi.",
+        "Anafazada qiz xromatidalar hujayraning qarama-qarshi qutblariga tortiladi.",
+        "Meyoz natijasida bitta diploid hujayradan to'rtta gaploid jinsiy hujayra chiqadi.",
+        "Metafazada xromosomalar butunlay yoyilib mikroskopda ko'rinmay qoladi."
+      ],
+      "answer": 3,
+      "explain": "Noto'g'ri: metafazada xromosomalar eng zich va aniq ko'rinadigan holatda ekvatorda teriladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Mitozning metafaza bosqichi» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Mitoz anafazasida gomologik xromosomalar juftlashib kon'yugatsiyaga kirishadi.",
+        "Metafazada xromosomalar ekvator tekisligida tartibli joylashib kariotip o'rganiladi.",
+        "O'simlik va hayvon hujayralarida sitokinez bir xil — membrana tashqaridan botib kirishi bilan kechadi.",
+        "Metafazada xromosomalar butunlay yoyilib mikroskopda ko'rinmay qoladi."
+      ],
+      "answer": 1,
+      "explain": "Metafazada xromosomalar ekvator tekisligida tartibli joylashib kariotip o'rganiladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Mitozning anafaza bosqichi» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Gomologik xromosomalarning profaza I da yaqinlashib juftlashishi kon'yugatsiya deyiladi.",
+        "Telofazada yadro tiklanadi va sitokinez orqali ikkita qiz hujayra ajraladi.",
+        "Meyoz natijasida bitta diploid hujayradan to'rtta gaploid jinsiy hujayra chiqadi.",
+        "Mitoz anafazasida gomologik xromosomalar juftlashib kon'yugatsiyaga kirishadi."
+      ],
+      "answer": 3,
+      "explain": "Noto'g'ri: kon'yugatsiya meyozning profaza I bosqichida kechadi; mitoz anafazasida qiz xromatidlar ajraladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Mitozning anafaza bosqichi» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Mitoz anafazasida gomologik xromosomalar juftlashib kon'yugatsiyaga kirishadi.",
+        "Anafazada qiz xromatidalar hujayraning qarama-qarshi qutblariga tortiladi.",
+        "O'simlik va hayvon hujayralarida sitokinez bir xil — membrana tashqaridan botib kirishi bilan kechadi.",
+        "Meyoz bo'linishidan so'ng qiz hujayralarda xromosomalar soni 2n diploid holicha qoladi."
+      ],
+      "answer": 1,
+      "explain": "Anafazada qiz xromatidalar hujayraning qarama-qarshi qutblariga tortiladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Telofaza va sitokinez» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "O'simlik va hayvon hujayralarida sitokinez bir xil — membrana tashqaridan botib kirishi bilan kechadi.",
+        "Krossingover meyoz profaza I da kechib, kombinativ o'zgaruvchanlikni ta'minlaydi.",
+        "Gomologik xromosomalarning profaza I da yaqinlashib juftlashishi kon'yugatsiya deyiladi.",
+        "Meyoz natijasida bitta diploid hujayradan to'rtta gaploid jinsiy hujayra chiqadi."
+      ],
+      "answer": 0,
+      "explain": "Noto'g'ri: hayvonda membrana o'rtadan qisiladi, qattiq qobiqli o'simlikda esa o'rtadan to'siq (plastinka) hosil bo'ladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Telofaza va sitokinez» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "O'simlik va hayvon hujayralarida sitokinez bir xil — membrana tashqaridan botib kirishi bilan kechadi.",
+        "Meyoz bo'linishidan so'ng qiz hujayralarda xromosomalar soni 2n diploid holicha qoladi.",
+        "Telofazada yadro tiklanadi va sitokinez orqali ikkita qiz hujayra ajraladi.",
+        "Kon'yugatsiya mitozning barcha metafaza bosqichlarida muntazam kechadigan jarayondir."
+      ],
+      "answer": 2,
+      "explain": "Telofazada yadro tiklanadi va sitokinez orqali ikkita qiz hujayra ajraladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Darslik jumlasini to'ldiring: Telofazada yadro tiklanadi va ____ orqali ikkita qiz hujayra ajraladi.",
+      "answer": "Sitokinez",
+      "explain": "Telofazada yadro tiklanadi va sitokinez orqali ikkita qiz hujayra ajraladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Meyoz (reduksion bo'linish)» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Krossingover meyoz profaza I da kechib, kombinativ o'zgaruvchanlikni ta'minlaydi.",
+        "Gomologik xromosomalarning profaza I da yaqinlashib juftlashishi kon'yugatsiya deyiladi.",
+        "Meyoz anafaza I da qutblarga butun gomologik xromosomalar tarqaladi.",
+        "Meyoz bo'linishidan so'ng qiz hujayralarda xromosomalar soni 2n diploid holicha qoladi."
+      ],
+      "answer": 3,
+      "explain": "Noto'g'ri: meyoz reduksion bo'linish bo'lib, xromosoma soni 2n dan n (gaploid) ga kamayadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Meyoz (reduksion bo'linish)» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Meyoz bo'linishidan so'ng qiz hujayralarda xromosomalar soni 2n diploid holicha qoladi.",
+        "Krossingover jarayoni natijasida xromosomalar soni ikki barobar kamayib qoladi.",
+        "Meyoz natijasida bitta diploid hujayradan to'rtta gaploid jinsiy hujayra chiqadi.",
+        "Kon'yugatsiya mitozning barcha metafaza bosqichlarida muntazam kechadigan jarayondir."
+      ],
+      "answer": 2,
+      "explain": "Meyoz natijasida bitta diploid hujayradan to'rtta gaploid jinsiy hujayra chiqadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Darslik jumlasini to'ldiring: ____ natijasida bitta diploid hujayradan to'rtta gaploid jinsiy hujayra chiqadi.",
+      "answer": "Meyoz",
+      "explain": "Meyoz natijasida bitta diploid hujayradan to'rtta gaploid jinsiy hujayra chiqadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Kon'yugatsiya (Profaza I)» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Krossingover meyoz profaza I da kechib, kombinativ o'zgaruvchanlikni ta'minlaydi.",
+        "Kon'yugatsiya mitozning barcha metafaza bosqichlarida muntazam kechadigan jarayondir.",
+        "Meyoz anafaza I da qutblarga butun gomologik xromosomalar tarqaladi.",
+        "Meyoz I va II orasidagi interkinez davrida DNK sintezi ro'y bermaydi."
+      ],
+      "answer": 1,
+      "explain": "Noto'g'ri: kon'yugatsiya faqat meyozning birinchi profazasiga xosdir.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Kon'yugatsiya (Profaza I)» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Gomologik xromosomalarning profaza I da yaqinlashib juftlashishi kon'yugatsiya deyiladi.",
+        "Meyoz anafaza I da xromosomalarning sentromeralari yorilib alohida xromatidalarga ajraladi.",
+        "Krossingover jarayoni natijasida xromosomalar soni ikki barobar kamayib qoladi.",
+        "Kon'yugatsiya mitozning barcha metafaza bosqichlarida muntazam kechadigan jarayondir."
+      ],
+      "answer": 0,
+      "explain": "Gomologik xromosomalarning profaza I da yaqinlashib juftlashishi kon'yugatsiya deyiladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Darslik jumlasini to'ldiring: Gomologik xromosomalarning profaza I da yaqinlashib juftlashishi ____ deyiladi.",
+      "answer": "Kon'yugatsiya",
+      "explain": "Gomologik xromosomalarning profaza I da yaqinlashib juftlashishi kon'yugatsiya deyiladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Krossingover (qism almashinuvi)» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Meyoz anafaza I da qutblarga butun gomologik xromosomalar tarqaladi.",
+        "Meyoz I va II orasidagi interkinez davrida DNK sintezi ro'y bermaydi.",
+        "Mitoz barcha qiz hujayralarda bir xil diploid xromosoma to'plamini saqlaydi.",
+        "Krossingover jarayoni natijasida xromosomalar soni ikki barobar kamayib qoladi."
+      ],
+      "answer": 3,
+      "explain": "Noto'g'ri: krossingover genlarning qayta kombinatsiyasini beradi, xromosoma sonini esa Anafaza I kamaytiradi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Krossingover (qism almashinuvi)» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Krossingover jarayoni natijasida xromosomalar soni ikki barobar kamayib qoladi.",
+        "Krossingover meyoz profaza I da kechib, kombinativ o'zgaruvchanlikni ta'minlaydi.",
+        "Meyoz anafaza I da xromosomalarning sentromeralari yorilib alohida xromatidalarga ajraladi.",
+        "Meyoz I va Meyoz II orasidagi tanaffusda DNK yana bir bor ikki hissa ortadi."
+      ],
+      "answer": 1,
+      "explain": "Krossingover meyoz profaza I da kechib, kombinativ o'zgaruvchanlikni ta'minlaydi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Darslik jumlasini to'ldiring: ____ meyoz profaza I da kechib, kombinativ o'zgaruvchanlikni ta'minlaydi.",
+      "answer": "Krossingover",
+      "explain": "Krossingover meyoz profaza I da kechib, kombinativ o'zgaruvchanlikni ta'minlaydi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Anafaza I va Anafaza II farqi» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Ikkilangan xromosomaning ikki qiz xromatidi o'zaro sentromera qismida birlashgan bo'ladi.",
+        "Mitoz barcha qiz hujayralarda bir xil diploid xromosoma to'plamini saqlaydi.",
+        "Meyoz anafaza I da xromosomalarning sentromeralari yorilib alohida xromatidalarga ajraladi.",
+        "Meyoz I va II orasidagi interkinez davrida DNK sintezi ro'y bermaydi."
+      ],
+      "answer": 2,
+      "explain": "Noto'g'ri: sentromeralar meyoz II (Anafaza II) da ajraladi, Anafaza I da esa butun gomologlar qutblarga ketadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Anafaza I va Anafaza II farqi» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Meyoz anafaza I da qutblarga butun gomologik xromosomalar tarqaladi.",
+        "Mitoz organizmda faqat jinsiy gametalar sonini ko'paytirish uchun xizmat qiladi.",
+        "Meyoz I va Meyoz II orasidagi tanaffusda DNK yana bir bor ikki hissa ortadi.",
+        "Meyoz anafaza I da xromosomalarning sentromeralari yorilib alohida xromatidalarga ajraladi."
+      ],
+      "answer": 0,
+      "explain": "Meyoz anafaza I da qutblarga butun gomologik xromosomalar tarqaladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Darslik jumlasini to'ldiring: Meyoz ____ da qutblarga butun gomologik xromosomalar tarqaladi.",
+      "answer": "Anafaza I",
+      "explain": "Meyoz anafaza I da qutblarga butun gomologik xromosomalar tarqaladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Interkinez» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Meyoz I va Meyoz II orasidagi tanaffusda DNK yana bir bor ikki hissa ortadi.",
+        "Mitoz barcha qiz hujayralarda bir xil diploid xromosoma to'plamini saqlaydi.",
+        "Bo'linish duki iplari xromosomalarning sentromerasiga birikib qutblarga tortadi.",
+        "Ikkilangan xromosomaning ikki qiz xromatidi o'zaro sentromera qismida birlashgan bo'ladi."
+      ],
+      "answer": 0,
+      "explain": "Noto'g'ri: interkinezda DNK replikatsiyasi bo'lmagani uchun II bo'linishda xromosoma soni gaploid (n) bo'lib qoladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Interkinez» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Xromatidlar ikkilangandan so'ng sentromera ularni bir-biridan ajratib yo'q qiladi.",
+        "Meyoz I va Meyoz II orasidagi tanaffusda DNK yana bir bor ikki hissa ortadi.",
+        "Mitoz organizmda faqat jinsiy gametalar sonini ko'paytirish uchun xizmat qiladi.",
+        "Meyoz I va II orasidagi interkinez davrida DNK sintezi ro'y bermaydi."
+      ],
+      "answer": 3,
+      "explain": "Meyoz I va II orasidagi interkinez davrida DNK sintezi ro'y bermaydi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Darslik jumlasini to'ldiring: Meyoz I va II orasidagi ____ davrida DNK sintezi ro'y bermaydi.",
+      "answer": "Interkinez",
+      "explain": "Meyoz I va II orasidagi interkinez davrida DNK sintezi ro'y bermaydi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Mitozning biologik ahamiyati» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Telofaza oxirida hayvon va o'simlik hujayralarida sitoplazmaning bo'linishi sitokinez deyiladi.",
+        "Mitoz organizmda faqat jinsiy gametalar sonini ko'paytirish uchun xizmat qiladi.",
+        "Bo'linish duki iplari xromosomalarning sentromerasiga birikib qutblarga tortadi.",
+        "Ikkilangan xromosomaning ikki qiz xromatidi o'zaro sentromera qismida birlashgan bo'ladi."
+      ],
+      "answer": 1,
+      "explain": "Noto'g'ri: jinsiy hujayralar meyoz bilan, somatik o'sish va regeneratsiya esa mitoz bilan ta'minlanadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Mitozning biologik ahamiyati» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Bo'linish duki iplari faqat interfazaning G1 davrida hosil bo'lib telofazada saqlanadi.",
+        "Mitoz organizmda faqat jinsiy gametalar sonini ko'paytirish uchun xizmat qiladi.",
+        "Mitoz barcha qiz hujayralarda bir xil diploid xromosoma to'plamini saqlaydi.",
+        "Xromatidlar ikkilangandan so'ng sentromera ularni bir-biridan ajratib yo'q qiladi."
+      ],
+      "answer": 2,
+      "explain": "Mitoz barcha qiz hujayralarda bir xil diploid xromosoma to'plamini saqlaydi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Xromatidlar va sentromera» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Profaza I da gomologik xromosomalar juftlashib bivalent (tetrada) hosil qiladi.",
+        "Xromatidlar ikkilangandan so'ng sentromera ularni bir-biridan ajratib yo'q qiladi.",
+        "Telofaza oxirida hayvon va o'simlik hujayralarida sitoplazmaning bo'linishi sitokinez deyiladi.",
+        "Bo'linish duki iplari xromosomalarning sentromerasiga birikib qutblarga tortadi."
+      ],
+      "answer": 1,
+      "explain": "Noto'g'ri: xromatidlar metafazagacha sentromera bilan tutashib turadi va anafazada qutblarga ajraladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Xromatidlar va sentromera» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Bo'linish duki iplari faqat interfazaning G1 davrida hosil bo'lib telofazada saqlanadi.",
+        "Xromatidlar ikkilangandan so'ng sentromera ularni bir-biridan ajratib yo'q qiladi.",
+        "O'simlik hujayrasida sitokinez ham xuddi hayvonlardek plazmatik membrananing o'rtadan qisilib botishi bilan kechadi.",
+        "Ikkilangan xromosomaning ikki qiz xromatidi o'zaro sentromera qismida birlashgan bo'ladi."
+      ],
+      "answer": 3,
+      "explain": "Ikkilangan xromosomaning ikki qiz xromatidi o'zaro sentromera qismida birlashgan bo'ladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Darslik jumlasini to'ldiring: Ikkilangan xromosomaning ikki qiz xromatidi o'zaro ____ qismida birlashgan bo'ladi.",
+      "answer": "Sentromera",
+      "explain": "Ikkilangan xromosomaning ikki qiz xromatidi o'zaro sentromera qismida birlashgan bo'ladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Bo'linish duki (axromatin iplari)» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Bo'linish duki iplari faqat interfazaning G1 davrida hosil bo'lib telofazada saqlanadi.",
+        "Profaza I da gomologik xromosomalar juftlashib bivalent (tetrada) hosil qiladi.",
+        "Meyozning birinchi bo'linishi reduksion bo'lib, xromosomalar sonini ikki hissa kamaytiradi.",
+        "Telofaza oxirida hayvon va o'simlik hujayralarida sitoplazmaning bo'linishi sitokinez deyiladi."
+      ],
+      "answer": 0,
+      "explain": "Noto'g'ri: bo'linish duki profazada shakllanadi va telofazada parchalanib yo'qoladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Bo'linish duki (axromatin iplari)» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Bo'linish duki iplari faqat interfazaning G1 davrida hosil bo'lib telofazada saqlanadi.",
+        "O'simlik hujayrasida sitokinez ham xuddi hayvonlardek plazmatik membrananing o'rtadan qisilib botishi bilan kechadi.",
+        "Bo'linish duki iplari xromosomalarning sentromerasiga birikib qutblarga tortadi.",
+        "Bivalentlar (tetradalar) mitoz bo'linishning metafaza bosqichida shakllanadi."
+      ],
+      "answer": 2,
+      "explain": "Bo'linish duki iplari xromosomalarning sentromerasiga birikib qutblarga tortadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Darslik jumlasini to'ldiring: ____ iplari xromosomalarning sentromerasiga birikib qutblarga tortadi.",
+      "answer": "Bo'linish duki",
+      "explain": "Bo'linish duki iplari xromosomalarning sentromerasiga birikib qutblarga tortadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Sitokinez (o'simlik va hayvon farqi)» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Meyozning birinchi bo'linishi reduksion bo'lib, xromosomalar sonini ikki hissa kamaytiradi.",
+        "O'simlik hujayrasida sitokinez ham xuddi hayvonlardek plazmatik membrananing o'rtadan qisilib botishi bilan kechadi.",
+        "Meyoz jinsiy ko'payishda xromosoma soni doimiyligini va genetik xilma-xillikni saqlaydi.",
+        "Profaza I da gomologik xromosomalar juftlashib bivalent (tetrada) hosil qiladi."
+      ],
+      "answer": 1,
+      "explain": "Noto'g'ri: o'simlik hujayrasida sellyuloza devori qattiq bo'lgani uchun markazdan chetga to'siq (plastinka) quriladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Sitokinez (o'simlik va hayvon farqi)» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Meyoz I va Meyoz II orasidagi interkinezda DNK yana ikki barobar replikatsiyalanadi.",
+        "O'simlik hujayrasida sitokinez ham xuddi hayvonlardek plazmatik membrananing o'rtadan qisilib botishi bilan kechadi.",
+        "Telofaza oxirida hayvon va o'simlik hujayralarida sitoplazmaning bo'linishi sitokinez deyiladi.",
+        "Bivalentlar (tetradalar) mitoz bo'linishning metafaza bosqichida shakllanadi."
+      ],
+      "answer": 2,
+      "explain": "Telofaza oxirida hayvon va o'simlik hujayralarida sitoplazmaning bo'linishi sitokinez deyiladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Darslik jumlasini to'ldiring: Telofaza oxirida hayvon va o'simlik hujayralarida sitoplazmaning bo'linishi ____ deyiladi.",
+      "answer": "Sitokinez",
+      "explain": "Telofaza oxirida hayvon va o'simlik hujayralarida sitoplazmaning bo'linishi sitokinez deyiladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Tetradalar (bivalentlar)» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Interfazaning S davrida hujayra yadrosidagi DNK molekulalari ikki hissa ortadi.",
+        "Meyozning birinchi bo'linishi reduksion bo'lib, xromosomalar sonini ikki hissa kamaytiradi.",
+        "Meyoz jinsiy ko'payishda xromosoma soni doimiyligini va genetik xilma-xillikni saqlaydi.",
+        "Bivalentlar (tetradalar) mitoz bo'linishning metafaza bosqichida shakllanadi."
+      ],
+      "answer": 3,
+      "explain": "Noto'g'ri: gomologik xromosomalar kon'yugatsiyasi va bivalentlar faqat meyozning Profaza I bosqichiga xos.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Tetradalar (bivalentlar)» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Profaza I da gomologik xromosomalar juftlashib bivalent (tetrada) hosil qiladi.",
+        "Bivalentlar (tetradalar) mitoz bo'linishning metafaza bosqichida shakllanadi.",
+        "Meyoz I va Meyoz II orasidagi interkinezda DNK yana ikki barobar replikatsiyalanadi.",
+        "Meyoz bo'linish ko'p hujayrali organizmning o'sishi va yara bitishini ta'minlovchi asosiy bo'linishdir."
+      ],
+      "answer": 0,
+      "explain": "Profaza I da gomologik xromosomalar juftlashib bivalent (tetrada) hosil qiladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Darslik jumlasini to'ldiring: Profaza I da gomologik xromosomalar juftlashib ____ (tetrada) hosil qiladi.",
+      "answer": "Bivalent",
+      "explain": "Profaza I da gomologik xromosomalar juftlashib bivalent (tetrada) hosil qiladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Meyoz I va Meyoz II bosqichlari» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Interfaza G1 (presintetik), S (sintetik) va G2 (postsintetik) davrlardan iborat.",
+        "Meyoz jinsiy ko'payishda xromosoma soni doimiyligini va genetik xilma-xillikni saqlaydi.",
+        "Interfazaning S davrida hujayra yadrosidagi DNK molekulalari ikki hissa ortadi.",
+        "Meyoz I va Meyoz II orasidagi interkinezda DNK yana ikki barobar replikatsiyalanadi."
+      ],
+      "answer": 3,
+      "explain": "Noto'g'ri: interkinez juda qisqa bo'lib, unda DNK replikatsiyasi sodir bo'lmaydi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Meyoz I va Meyoz II bosqichlari» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Meyozning birinchi bo'linishi reduksion bo'lib, xromosomalar sonini ikki hissa kamaytiradi.",
+        "Meyoz bo'linish ko'p hujayrali organizmning o'sishi va yara bitishini ta'minlovchi asosiy bo'linishdir.",
+        "Meyoz I va Meyoz II orasidagi interkinezda DNK yana ikki barobar replikatsiyalanadi.",
+        "DNK ikki hissa ortishi (replikatsiya) mitozning metafaza bosqichida sodir bo'ladi."
+      ],
+      "answer": 0,
+      "explain": "Meyozning birinchi bo'linishi reduksion bo'lib, xromosomalar sonini ikki hissa kamaytiradi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Darslik jumlasini to'ldiring: Meyozning birinchi bo'linishi ____ bo'lib, xromosomalar sonini ikki hissa kamaytiradi.",
+      "answer": "Reduksion",
+      "explain": "Meyozning birinchi bo'linishi reduksion bo'lib, xromosomalar sonini ikki hissa kamaytiradi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Meyozning genetik ahamiyati» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Interfaza G1 (presintetik), S (sintetik) va G2 (postsintetik) davrlardan iborat.",
+        "Meyoz bo'linish ko'p hujayrali organizmning o'sishi va yara bitishini ta'minlovchi asosiy bo'linishdir.",
+        "Mitoz natijasida bitta diploid hujayradan xromosoma soni o'zgarmagan ikkita hujayra chiqadi.",
+        "Interfazaning S davrida hujayra yadrosidagi DNK molekulalari ikki hissa ortadi."
+      ],
+      "answer": 1,
+      "explain": "Noto'g'ri: o'sish va regeneratsiya mitoz orqali, jinsiy hujayralar hosil bo'lishi esa meyoz orqali kechadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Meyozning genetik ahamiyati» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "DNK ikki hissa ortishi (replikatsiya) mitozning metafaza bosqichida sodir bo'ladi.",
+        "S (sintetik) davrda xromosomalar o'lchami kichrayib, DNK miqdori ikki barobar kamayadi.",
+        "Meyoz jinsiy ko'payishda xromosoma soni doimiyligini va genetik xilma-xillikni saqlaydi.",
+        "Meyoz bo'linish ko'p hujayrali organizmning o'sishi va yara bitishini ta'minlovchi asosiy bo'linishdir."
+      ],
+      "answer": 2,
+      "explain": "Meyoz jinsiy ko'payishda xromosoma soni doimiyligini va genetik xilma-xillikni saqlaydi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Darslik ma'lumotiga ko'ra, Mitoz davomiyligining o'rtacha vaqti nechaga teng?",
+      "options": [
+        "1–2 soniya",
+        "24 soat",
+        "30 daqiqa – 3 soat",
+        "5–10 kun"
+      ],
+      "answer": 2,
+      "explain": "Hujayraning mitoz bo'linishi o'rtacha 30 daqiqadan 3 soatgacha davom etadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Mitoz davomiyligi uchun o'rtacha vaqti — ____.",
+      "answer": [
+        "30 daqiqa – 3 soat",
+        "30 daqiqa-3 soat",
+        "30 min - 3 soat"
+      ],
+      "explain": "Hujayraning mitoz bo'linishi o'rtacha 30 daqiqadan 3 soatgacha davom etadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "Hujayraning mitoz bo'linishi o'rtacha 30 daqiqadan 3 soatgacha davom etadi.",
+      "answer": true,
+      "explain": "Hujayraning mitoz bo'linishi o'rtacha 30 daqiqadan 3 soatgacha davom etadi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Mitoz bo'linishining barcha bosqichlari atigi 10 soniyada tugaydi.",
+      "answer": false,
+      "explain": "Noto'g'ri: mitoz 30 daqiqadan 3 soatgacha davom etadi, interfaza esa undan ancha uzoqroq.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Mitoz davomiyligi» ko'rsatkichiga oid NOTO'G'RI raqamli ma'lumotni aniqlang:",
+      "options": [
+        "Mitoz bo'linishining barcha bosqichlari atigi 10 soniyada tugaydi.",
+        "Interfazaning S davrida hujayra yadrosidagi DNK molekulalari ikki hissa ortadi.",
+        "Mitoz natijasida bitta diploid hujayradan xromosoma soni o'zgarmagan ikkita hujayra chiqadi.",
+        "Interfaza G1 (presintetik), S (sintetik) va G2 (postsintetik) davrlardan iborat."
+      ],
+      "answer": 0,
+      "explain": "Noto'g'ri: mitoz 30 daqiqadan 3 soatgacha davom etadi, interfaza esa undan ancha uzoqroq.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslik ma'lumotiga ko'ra, Meyoz natijasining hosil bo'ladigan hujayralar soni nechaga teng?",
+      "options": [
+        "1 ta tetraploid hujayra",
+        "2 ta diploid hujayra",
+        "8 ta diploid hujayra",
+        "4 ta gaploid (n) hujayra"
+      ],
+      "answer": 3,
+      "explain": "Bitta diploid hujayra meyoz bilan bo'linganda 4 ta gaploid hujayra hosil bo'ladi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill",
+      "q": "Meyoz natijasi uchun hosil bo'ladigan hujayralar soni — ____.",
+      "answer": [
+        "4 ta gaploid (n) hujayra",
+        "4 ta",
+        "4"
+      ],
+      "explain": "Bitta diploid hujayra meyoz bilan bo'linganda 4 ta gaploid hujayra hosil bo'ladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Bitta diploid hujayra meyoz bilan bo'linganda 4 ta gaploid hujayra hosil bo'ladi.",
+      "answer": true,
+      "explain": "Bitta diploid hujayra meyoz bilan bo'linganda 4 ta gaploid hujayra hosil bo'ladi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Bitta hujayradan meyoz natijasida 2 ta diploid hujayra hosil bo'ladi.",
+      "answer": false,
+      "explain": "Noto'g'ri: 2 ta diploid hujayra mitozda, 4 ta gaploid hujayra esa meyozda hosil bo'ladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Meyoz natijasi» ko'rsatkichiga oid NOTO'G'RI raqamli ma'lumotni aniqlang:",
+      "options": [
+        "Mitoz natijasida bitta diploid hujayradan xromosoma soni o'zgarmagan ikkita hujayra chiqadi.",
+        "Bitta hujayradan meyoz natijasida 2 ta diploid hujayra hosil bo'ladi.",
+        "Interfaza G1 (presintetik), S (sintetik) va G2 (postsintetik) davrlardan iborat.",
+        "Mitoz profazasida xromosomalar spirallashadi va yadro qobig'i erib ketadi."
+      ],
+      "answer": 1,
+      "explain": "Noto'g'ri: 2 ta diploid hujayra mitozda, 4 ta gaploid hujayra esa meyozda hosil bo'ladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Mitoz va Meyoz o'rtasidagi umumiy belgi qaysi?",
+      "options": [
+        "Prokariotlarda kechishi",
+        "Xromosoma sonini ikki barobar kamaytirishi",
+        "Kon'yugatsiya bilan borishi",
+        "Eukariot hujayralarda bo'linish urchug'i orqali ketadigan murakkab bo'linish ekanligi"
+      ],
+      "answer": 3,
+      "explain": "Mitoz va Meyoz uchun umumiy belgi: eukariot hujayralarda bo'linish urchug'i orqali ketadigan murakkab bo'linish ekanligi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagilardan qaysi belgi Meyozdan farqli ravishda aynan Mitozga xos?",
+      "options": [
+        "Bitta bo'linishda 2 ta diploid (2n) somatik qiz hujayra hosil qilishi",
+        "DNK ikkilanishini sitokinezda bajarishi",
+        "Ikki bo'linishda kon'yugatsiya va krossingover bilan 4 ta gaploid (n) gameta berishi",
+        "Ribosomada kechishi"
+      ],
+      "answer": 0,
+      "explain": "Mitozga xos xususiyat: bitta bo'linishda 2 ta diploid (2n) somatik qiz hujayra hosil qilishi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagilardan qaysi xususiyat Mitozdan farqli ravishda Meyozga xos?",
+      "options": [
+        "Bitta bo'linishda 2 ta diploid (2n) somatik qiz hujayra hosil qilishi",
+        "Ribosomada kechishi",
+        "Ikki bo'linishda kon'yugatsiya va krossingover bilan 4 ta gaploid (n) gameta berishi",
+        "DNK ikkilanishini sitokinezda bajarishi"
+      ],
+      "answer": 2,
+      "explain": "Meyozga xos xususiyat: ikki bo'linishda kon'yugatsiya va krossingover bilan 4 ta gaploid (n) gameta berishi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Mitoz» va «Meyoz» juftligiga TEGISHLI BO'LMAGAN fikr qaysi?",
+      "options": [
+        "Eukariot hujayralarda bo'linish urchug'i orqali ketadigan murakkab bo'linish ekanligi",
+        "Kon'yugatsiya bilan borishi",
+        "Meyoz: ikki bo'linishda kon'yugatsiya va krossingover bilan 4 ta gaploid (n) gameta berishi",
+        "Mitoz: bitta bo'linishda 2 ta diploid (2n) somatik qiz hujayra hosil qilishi"
+      ],
+      "answer": 1,
+      "explain": "Noto'g'ri fikr: «Kon'yugatsiya bilan borishi» ularning hech biriga mos emas.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "Mitoz uchun xos xususiyat: bitta bo'linishda 2 ta diploid (2n) somatik qiz hujayra hosil qilishi.",
+      "answer": true,
+      "explain": "Mitoz — bitta bo'linishda 2 ta diploid (2n) somatik qiz hujayra hosil qilishi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Meyoz uchun xos xususiyat: ikki bo'linishda kon'yugatsiya va krossingover bilan 4 ta gaploid (n) gameta berishi.",
+      "answer": true,
+      "explain": "Meyoz — ikki bo'linishda kon'yugatsiya va krossingover bilan 4 ta gaploid (n) gameta berishi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Meyoz uchun xos belgi aynan «bitta bo'linishda 2 ta diploid (2n) somatik qiz hujayra hosil qilishi» hisoblanadi.",
+      "answer": false,
+      "explain": "Noto'g'ri: bu xususiyat Mitozga xos, Meyozga esa «ikki bo'linishda kon'yugatsiya va krossingover bilan 4 ta gaploid (n) gameta berishi» xos.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Profaza I (meyoz) va Telofaza (mitoz) o'rtasidagi umumiy belgi qaysi?",
+      "options": [
+        "Interkinezga o'tish",
+        "Ekvatorda terilish",
+        "Hujayra bo'linishining yadro qayta tuzilishi bilan bog'liq muhim bosqichligi",
+        "Anafazada qutbga ketish"
+      ],
+      "answer": 2,
+      "explain": "Profaza I (meyoz) va Telofaza (mitoz) uchun umumiy belgi: hujayra bo'linishining yadro qayta tuzilishi bilan bog'liq muhim bosqichligi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagilardan qaysi belgi Telofaza (mitoz)dan farqli ravishda aynan Profaza I (meyoz)ga xos?",
+      "options": [
+        "Yadro qobig'i erib, gomologlar kon'yugatsiya va krossingoverga kirishishi",
+        "Membrana qattiqlashishi",
+        "Xromosomalar yoyilib, yadro qobig'i va yadrocha qayta shakllanishi",
+        "S davrni boshqarish"
+      ],
+      "answer": 0,
+      "explain": "Profaza I (meyoz)ga xos xususiyat: yadro qobig'i erib, gomologlar kon'yugatsiya va krossingoverga kirishishi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagilardan qaysi xususiyat Profaza I (meyoz)dan farqli ravishda Telofaza (mitoz)ga xos?",
+      "options": [
+        "S davrni boshqarish",
+        "Membrana qattiqlashishi",
+        "Yadro qobig'i erib, gomologlar kon'yugatsiya va krossingoverga kirishishi",
+        "Xromosomalar yoyilib, yadro qobig'i va yadrocha qayta shakllanishi"
+      ],
+      "answer": 3,
+      "explain": "Telofaza (mitoz)ga xos xususiyat: xromosomalar yoyilib, yadro qobig'i va yadrocha qayta shakllanishi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Profaza I (meyoz)» va «Telofaza (mitoz)» juftligiga TEGISHLI BO'LMAGAN fikr qaysi?",
+      "options": [
+        "Profaza I (meyoz): yadro qobig'i erib, gomologlar kon'yugatsiya va krossingoverga kirishishi",
+        "Ekvatorda terilish",
+        "Telofaza (mitoz): xromosomalar yoyilib, yadro qobig'i va yadrocha qayta shakllanishi",
+        "Hujayra bo'linishining yadro qayta tuzilishi bilan bog'liq muhim bosqichligi"
+      ],
+      "answer": 1,
+      "explain": "Noto'g'ri fikr: «Ekvatorda terilish» ularning hech biriga mos emas.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "Profaza I (meyoz) uchun xos xususiyat: yadro qobig'i erib, gomologlar kon'yugatsiya va krossingoverga kirishishi.",
+      "answer": true,
+      "explain": "Profaza I (meyoz) — yadro qobig'i erib, gomologlar kon'yugatsiya va krossingoverga kirishishi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Telofaza (mitoz) uchun xos xususiyat: xromosomalar yoyilib, yadro qobig'i va yadrocha qayta shakllanishi.",
+      "answer": true,
+      "explain": "Telofaza (mitoz) — xromosomalar yoyilib, yadro qobig'i va yadrocha qayta shakllanishi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Telofaza (mitoz) uchun xos belgi aynan «yadro qobig'i erib, gomologlar kon'yugatsiya va krossingoverga kirishishi» hisoblanadi.",
+      "answer": false,
+      "explain": "Noto'g'ri: bu xususiyat Profaza I (meyoz)ga xos, Telofaza (mitoz)ga esa «xromosomalar yoyilib, yadro qobig'i va yadrocha qayta shakllanishi» xos.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikdagi masalaga ko'ra, somatik hujayralarida 2n = 34 ta xromosoma bo'lgan o'simlikning mitoz anafazasida qutblarga jami nechta xromosoma (xromatid) ajraladi va meyozdan keyingi gametada nechta bo'ladi?",
+      "options": [
+        "Mitoz anafazasida jami 68 ta (har qutbga 34 tadan), gametada esa 17 ta",
+        "Mitoz anafazasida 34 ta, gametada 34 ta",
+        "Mitoz anafazasida 68 ta, gametada 34 ta",
+        "Mitoz anafazasida 17 ta, gametada 68 ta"
+      ],
+      "answer": 0,
+      "explain": "2n=34 bo'lsa, S davrda DNK 2x bo'ladi (2n=34, 4c=68 xromatid); anafazada 68 ta xromosoma qutblarga ajraladi; meyozda esa n=17 ta gameta chiqadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Agar hayvonning diploid to'plami 2n = 20 bo'lsa, meyoz I ning metafaza I bosqichida nechta xromosoma va nechta DNK molekulasi (xromatid) bo'ladi?",
+      "options": [
+        "40 ta xromosoma va 40 ta xromatid",
+        "10 ta xromosoma va 20 ta xromatid",
+        "20 ta xromosoma va 40 ta xromatid (DNK)",
+        "20 ta xromosoma va 20 ta xromatid"
+      ],
+      "answer": 2,
+      "explain": "Interfaza S davrida DNK ikkilangani uchun metafaza I da 20 ta ikki xromatidli xromosoma (40 ta DNK) bo'ladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Agar bug'doy somatik hujayrasida 42 ta xromosoma bo'lsa, uning mitoz metafazasida va meyoz II oxirida hosil bo'lgan hujayralarda xromosoma soni qancha?",
+      "options": [
+        "Metafazada 84 ta, meyoz II oxirida 21 ta",
+        "Har ikkisida 42 ta",
+        "Metafazada 21 ta, meyoz II oxirida 42 ta",
+        "Metafazada 42 ta, meyoz II oxirida 21 ta"
+      ],
+      "answer": 3,
+      "explain": "Mitoz metafazasida diploid 42 ta xromosoma, meyoz natijasida esa gaploid 21 ta xromosoma bo'ladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Hujayraning qaysi bosqichi mitoz davrida kariotipni mikroskopda suratga olib xromosomalarni sanash uchun eng qulay hisoblanadi?",
+      "options": [
+        "Telofaza oxiri",
+        "Metafaza (xromosomalar eng zich va bir tekis ekvatorda joylashgani uchun)",
+        "Anafaza boshi",
+        "Interfaza G1"
+      ],
+      "answer": 1,
+      "explain": "Metafazada xromosomalar maksimal spirallashgan va ekvator tekisligida alohida ko'rinib turadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Nima sababdan jinsiy ko'payishda meyoz bo'linishi bo'lishi turlar uchun hayotiy zarurat hisoblanadi?",
+      "options": [
+        "Xromosomalar sonini har avlodda ikki barobar oshiradi",
+        "Bakteriyalarda spora hosil qiladi",
+        "Faqat mitoxondriyalar sonini ko'paytiradi",
+        "Avloddan avlodga xromosomalar sonining cheksiz ortib ketishining oldini olib, tur doimiyligini saqlaydi"
+      ],
+      "answer": 3,
+      "explain": "Meyoz xromosoma sonini n gacha kamaytiradi, urug'lanishda esa n + n = 2n yana tiklanadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «Interfaza» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "DNK ikki hissa ortadigan davr",
+        "G1, S, G2 tayyorgarlik davrlari",
+        "Xromosomalar ekvatorda teriladi",
+        "Xromosomalar spirallashadi, yadro eriydi"
+      ],
+      "answer": 1,
+      "explain": "Interfaza — g1, S, G2 tayyorgarlik davrlari.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«G1, S, G2 tayyorgarlik davrlari» izohi qaysi atama yoki ko'rsatkichga tegishli?",
+      "options": [
+        "Metafaza",
+        "Profaza",
+        "Interfaza",
+        "S davri"
+      ],
+      "answer": 2,
+      "explain": "Interfaza — g1, S, G2 tayyorgarlik davrlari.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Interfaza» — g1, S, G2 tayyorgarlik davrlari.",
+      "answer": true,
+      "explain": "Interfaza — g1, S, G2 tayyorgarlik davrlari.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «S davri» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "DNK ikki hissa ortadigan davr",
+        "Xromosomalar ekvatorda teriladi",
+        "Xromosomalar spirallashadi, yadro eriydi",
+        "G1, S, G2 tayyorgarlik davrlari"
+      ],
+      "answer": 0,
+      "explain": "S davri — dNK ikki hissa ortadigan davr.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«DNK ikki hissa ortadigan davr» izohi qaysi atama yoki ko'rsatkichga tegishli?",
+      "options": [
+        "S davri",
+        "Interfaza",
+        "Profaza",
+        "Metafaza"
+      ],
+      "answer": 0,
+      "explain": "S davri — dNK ikki hissa ortadigan davr.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «S davri» — dNK ikki hissa ortadigan davr.",
+      "answer": true,
+      "explain": "S davri — dNK ikki hissa ortadigan davr.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «Profaza» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "DNK ikki hissa ortadigan davr",
+        "Xromosomalar spirallashadi, yadro eriydi",
+        "G1, S, G2 tayyorgarlik davrlari",
+        "Xromosomalar ekvatorda teriladi"
+      ],
+      "answer": 1,
+      "explain": "Profaza — xromosomalar spirallashadi, yadro eriydi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«Xromosomalar spirallashadi, yadro eriydi» izohi qaysi atama yoki ko'rsatkichga tegishli?",
+      "options": [
+        "Interfaza",
+        "Metafaza",
+        "S davri",
+        "Profaza"
+      ],
+      "answer": 3,
+      "explain": "Profaza — xromosomalar spirallashadi, yadro eriydi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Profaza» — xromosomalar spirallashadi, yadro eriydi.",
+      "answer": true,
+      "explain": "Profaza — xromosomalar spirallashadi, yadro eriydi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «Metafaza» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "DNK ikki hissa ortadigan davr",
+        "Xromosomalar spirallashadi, yadro eriydi",
+        "Xromosomalar ekvatorda teriladi",
+        "G1, S, G2 tayyorgarlik davrlari"
+      ],
+      "answer": 2,
+      "explain": "Metafaza — xromosomalar ekvatorda teriladi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«Xromosomalar ekvatorda teriladi» izohi qaysi atama yoki ko'rsatkichga tegishli?",
+      "options": [
+        "S davri",
+        "Profaza",
+        "Interfaza",
+        "Metafaza"
+      ],
+      "answer": 3,
+      "explain": "Metafaza — xromosomalar ekvatorda teriladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Metafaza» — xromosomalar ekvatorda teriladi.",
+      "answer": true,
+      "explain": "Metafaza — xromosomalar ekvatorda teriladi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «Anafaza» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "DNK ikki hissa ortadigan davr",
+        "Xromatidlar qutblarga tortiladi",
+        "G1, S, G2 tayyorgarlik davrlari",
+        "Xromosomalar spirallashadi, yadro eriydi"
+      ],
+      "answer": 1,
+      "explain": "Anafaza — xromatidlar qutblarga tortiladi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«Xromatidlar qutblarga tortiladi» izohi qaysi atama yoki ko'rsatkichga tegishli?",
+      "options": [
+        "Profaza",
+        "Interfaza",
+        "Anafaza",
+        "S davri"
+      ],
+      "answer": 2,
+      "explain": "Anafaza — xromatidlar qutblarga tortiladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Anafaza» — xromatidlar qutblarga tortiladi.",
+      "answer": true,
+      "explain": "Anafaza — xromatidlar qutblarga tortiladi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «Telofaza» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "Yadro tiklanib bo'linish tugaydi",
+        "Xromosomalar spirallashadi, yadro eriydi",
+        "DNK ikki hissa ortadigan davr",
+        "G1, S, G2 tayyorgarlik davrlari"
+      ],
+      "answer": 0,
+      "explain": "Telofaza — yadro tiklanib bo'linish tugaydi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«Yadro tiklanib bo'linish tugaydi» izohi qaysi atama yoki ko'rsatkichga tegishli?",
+      "options": [
+        "S davri",
+        "Interfaza",
+        "Profaza",
+        "Telofaza"
+      ],
+      "answer": 3,
+      "explain": "Telofaza — yadro tiklanib bo'linish tugaydi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Telofaza» — yadro tiklanib bo'linish tugaydi.",
+      "answer": true,
+      "explain": "Telofaza — yadro tiklanib bo'linish tugaydi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «Sitokinez» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "Xromosomalar spirallashadi, yadro eriydi",
+        "Sitoplazmaning ikkiga bo'linishi",
+        "G1, S, G2 tayyorgarlik davrlari",
+        "DNK ikki hissa ortadigan davr"
+      ],
+      "answer": 1,
+      "explain": "Sitokinez — sitoplazmaning ikkiga bo'linishi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«Sitoplazmaning ikkiga bo'linishi» izohi qaysi atama yoki ko'rsatkichga tegishli?",
+      "options": [
+        "Profaza",
+        "Interfaza",
+        "Sitokinez",
+        "S davri"
+      ],
+      "answer": 2,
+      "explain": "Sitokinez — sitoplazmaning ikkiga bo'linishi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Sitokinez» — sitoplazmaning ikkiga bo'linishi.",
+      "answer": true,
+      "explain": "Sitokinez — sitoplazmaning ikkiga bo'linishi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «Kon'yugatsiya» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "Gomologlarning juftlashishi",
+        "G1, S, G2 tayyorgarlik davrlari",
+        "Xromosomalar spirallashadi, yadro eriydi",
+        "DNK ikki hissa ortadigan davr"
+      ],
+      "answer": 0,
+      "explain": "Kon'yugatsiya — gomologlarning juftlashishi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«Gomologlarning juftlashishi» izohi qaysi atama yoki ko'rsatkichga tegishli?",
+      "options": [
+        "Kon'yugatsiya",
+        "S davri",
+        "Profaza",
+        "Interfaza"
+      ],
+      "answer": 0,
+      "explain": "Kon'yugatsiya — gomologlarning juftlashishi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Kon'yugatsiya» — gomologlarning juftlashishi.",
+      "answer": true,
+      "explain": "Kon'yugatsiya — gomologlarning juftlashishi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «Krossingover» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "DNK ikki hissa ortadigan davr",
+        "Gomologik xromosomalar gen almashishi",
+        "G1, S, G2 tayyorgarlik davrlari",
+        "Xromosomalar spirallashadi, yadro eriydi"
+      ],
+      "answer": 1,
+      "explain": "Krossingover — gomologik xromosomalar gen almashishi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«Gomologik xromosomalar gen almashishi» izohi qaysi atama yoki ko'rsatkichga tegishli?",
+      "options": [
+        "Interfaza",
+        "Profaza",
+        "S davri",
+        "Krossingover"
+      ],
+      "answer": 3,
+      "explain": "Krossingover — gomologik xromosomalar gen almashishi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Krossingover» — gomologik xromosomalar gen almashishi.",
+      "answer": true,
+      "explain": "Krossingover — gomologik xromosomalar gen almashishi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «Interkinez» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "G1, S, G2 tayyorgarlik davrlari",
+        "DNK ikki hissa ortadigan davr",
+        "DNK ikkilanmaydigan meyoz tanaffusi",
+        "Xromosomalar spirallashadi, yadro eriydi"
+      ],
+      "answer": 2,
+      "explain": "Interkinez — dNK ikkilanmaydigan meyoz tanaffusi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«DNK ikkilanmaydigan meyoz tanaffusi» izohi qaysi atama yoki ko'rsatkichga tegishli?",
+      "options": [
+        "Profaza",
+        "Interkinez",
+        "Interfaza",
+        "S davri"
+      ],
+      "answer": 1,
+      "explain": "Interkinez — dNK ikkilanmaydigan meyoz tanaffusi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Interkinez» — dNK ikkilanmaydigan meyoz tanaffusi.",
+      "answer": true,
+      "explain": "Interkinez — dNK ikkilanmaydigan meyoz tanaffusi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «Sentromera» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "Xromosomalar spirallashadi, yadro eriydi",
+        "G1, S, G2 tayyorgarlik davrlari",
+        "DNK ikki hissa ortadigan davr",
+        "Xromatidlarni tutib turuvchi belbog'"
+      ],
+      "answer": 3,
+      "explain": "Sentromera — xromatidlarni tutib turuvchi belbog'.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«Xromatidlarni tutib turuvchi belbog'» izohi qaysi atama yoki ko'rsatkichga tegishli?",
+      "options": [
+        "Sentromera",
+        "S davri",
+        "Interfaza",
+        "Profaza"
+      ],
+      "answer": 0,
+      "explain": "Sentromera — xromatidlarni tutib turuvchi belbog'.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Sentromera» — xromatidlarni tutib turuvchi belbog'.",
+      "answer": true,
+      "explain": "Sentromera — xromatidlarni tutib turuvchi belbog'.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «Bo'linish duki» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "G1, S, G2 tayyorgarlik davrlari",
+        "Xromosomalar spirallashadi, yadro eriydi",
+        "Xromosomalarni tortuvchi iplar",
+        "DNK ikki hissa ortadigan davr"
+      ],
+      "answer": 2,
+      "explain": "Bo'linish duki — xromosomalarni tortuvchi iplar.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«Xromosomalarni tortuvchi iplar» izohi qaysi atama yoki ko'rsatkichga tegishli?",
+      "options": [
+        "Interfaza",
+        "Bo'linish duki",
+        "S davri",
+        "Profaza"
+      ],
+      "answer": 1,
+      "explain": "Bo'linish duki — xromosomalarni tortuvchi iplar.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Bo'linish duki» — xromosomalarni tortuvchi iplar.",
+      "answer": true,
+      "explain": "Bo'linish duki — xromosomalarni tortuvchi iplar.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «Bivalent» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "4 xromatidli gomologik juft",
+        "Xromosomalar spirallashadi, yadro eriydi",
+        "DNK ikki hissa ortadigan davr",
+        "G1, S, G2 tayyorgarlik davrlari"
+      ],
+      "answer": 0,
+      "explain": "Bivalent — 4 xromatidli gomologik juft.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«4 xromatidli gomologik juft» izohi qaysi atama yoki ko'rsatkichga tegishli?",
+      "options": [
+        "S davri",
+        "Interfaza",
+        "Profaza",
+        "Bivalent"
+      ],
+      "answer": 3,
+      "explain": "Bivalent — 4 xromatidli gomologik juft.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Bivalent» — 4 xromatidli gomologik juft.",
+      "answer": true,
+      "explain": "Bivalent — 4 xromatidli gomologik juft.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «G1 va G2 davrlar», «Mitoz bo'linishi» yoki «Mitozning profaza bosqichi»ga emas, balki «Interfaza (G1, S, G2)»ga tegishli?",
+      "options": [
+        "Xromosomalar spirallashib yo'g'onlashadi, yadrocha va yadro qobig'i eriydi, sentriolalar qutblarga tarqaladi",
+        "G1 (presintetik) da hujayra o'sib organoidlar ko'payadi; G2 (postsintetik) da oqsil va ATF to'planib bo'linishga tayyorlanadi",
+        "Hujayraning ikki bo'linishi orasidagi tayyorgarlik davri bo'lib, S (sintetik) davrida DNK ikki hissa ortadi",
+        "Somatik hujayralarda 30 daqiqa – 3 soat davom etib, ona hujayradan aynan bir xil 2n xromosomali ikkita qiz hujayra beradigan bo'linish"
+      ],
+      "answer": 2,
+      "explain": "Interfazaning S davrida hujayra yadrosidagi DNK molekulalari ikki hissa ortadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Hujayraning hayot sikli, interfaza, mitoz va meyoz bo'linishi» mavzusida qaysi tushuncha «hujayraning ikki bo'linishi orasidagi tayyorgarlik davri bo'lib, S (sintetik) davrida DNK ikki hissa ortadi» mazmunini ifodalaydi?",
+      "options": [
+        "G1 va G2 davrlar",
+        "Mitoz bo'linishi",
+        "Interfaza (G1, S, G2)",
+        "Mitozning profaza bosqichi"
+      ],
+      "answer": 2,
+      "explain": "Interfazaning S davrida hujayra yadrosidagi DNK molekulalari ikki hissa ortadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Mitoz bo'linishi», «Mitozning profaza bosqichi» yoki «Mitozning metafaza bosqichi»ga emas, balki «G1 va G2 davrlar»ga tegishli?",
+      "options": [
+        "G1 (presintetik) da hujayra o'sib organoidlar ko'payadi; G2 (postsintetik) da oqsil va ATF to'planib bo'linishga tayyorlanadi",
+        "Xromosomalar maksimal spirallashib hujayra ekvator tekisligiga teriladi va ularga bo'linish urchug'i iplari birikadi",
+        "Somatik hujayralarda 30 daqiqa – 3 soat davom etib, ona hujayradan aynan bir xil 2n xromosomali ikkita qiz hujayra beradigan bo'linish",
+        "Xromosomalar spirallashib yo'g'onlashadi, yadrocha va yadro qobig'i eriydi, sentriolalar qutblarga tarqaladi"
+      ],
+      "answer": 0,
+      "explain": "Interfaza G1 (presintetik), S (sintetik) va G2 (postsintetik) davrlardan iborat.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Hujayraning hayot sikli, interfaza, mitoz va meyoz bo'linishi» mavzusida qaysi tushuncha «g1 (presintetik) da hujayra o'sib organoidlar ko'payadi; G2 (postsintetik) da oqsil va ATF to'planib bo'linishga tayyorlanadi» mazmunini ifodalaydi?",
+      "options": [
+        "Mitoz bo'linishi",
+        "G1 va G2 davrlar",
+        "Mitozning metafaza bosqichi",
+        "Mitozning profaza bosqichi"
+      ],
+      "answer": 1,
+      "explain": "Interfaza G1 (presintetik), S (sintetik) va G2 (postsintetik) davrlardan iborat.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Mitozning profaza bosqichi», «Mitozning metafaza bosqichi» yoki «Mitozning anafaza bosqichi»ga emas, balki «Mitoz bo'linishi»ga tegishli?",
+      "options": [
+        "Xromosomalar spirallashib yo'g'onlashadi, yadrocha va yadro qobig'i eriydi, sentriolalar qutblarga tarqaladi",
+        "Sentromeralar ajralib, qiz xromatidalarning bo'linish urchug'i yordamida qarama-qarshi qutblarga tortilish bosqichi",
+        "Xromosomalar maksimal spirallashib hujayra ekvator tekisligiga teriladi va ularga bo'linish urchug'i iplari birikadi",
+        "Somatik hujayralarda 30 daqiqa – 3 soat davom etib, ona hujayradan aynan bir xil 2n xromosomali ikkita qiz hujayra beradigan bo'linish"
+      ],
+      "answer": 3,
+      "explain": "Mitoz natijasida bitta diploid hujayradan xromosoma soni o'zgarmagan ikkita hujayra chiqadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Hujayraning hayot sikli, interfaza, mitoz va meyoz bo'linishi» mavzusida qaysi tushuncha «somatik hujayralarda 30 daqiqa – 3 soat davom etib, ona hujayradan aynan bir xil 2n xromosomali ikkita qiz hujayra beradigan bo'linish» mazmunini ifodalaydi?",
+      "options": [
+        "Mitozning metafaza bosqichi",
+        "Mitozning profaza bosqichi",
+        "Mitoz bo'linishi",
+        "Mitozning anafaza bosqichi"
+      ],
+      "answer": 2,
+      "explain": "Mitoz natijasida bitta diploid hujayradan xromosoma soni o'zgarmagan ikkita hujayra chiqadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Mitozning metafaza bosqichi», «Mitozning anafaza bosqichi» yoki «Telofaza va sitokinez»ga emas, balki «Mitozning profaza bosqichi»ga tegishli?",
+      "options": [
+        "Xromosomalar spirallashib yo'g'onlashadi, yadrocha va yadro qobig'i eriydi, sentriolalar qutblarga tarqaladi",
+        "Qutblarga borgan xromosomalar despirallashadi, yadro qobig'i tiklanadi va sitokinezda sitoplazma ikkiga bo'linadi",
+        "Xromosomalar maksimal spirallashib hujayra ekvator tekisligiga teriladi va ularga bo'linish urchug'i iplari birikadi",
+        "Sentromeralar ajralib, qiz xromatidalarning bo'linish urchug'i yordamida qarama-qarshi qutblarga tortilish bosqichi"
+      ],
+      "answer": 0,
+      "explain": "Mitoz profazasida xromosomalar spirallashadi va yadro qobig'i erib ketadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Hujayraning hayot sikli, interfaza, mitoz va meyoz bo'linishi» mavzusida qaysi tushuncha «xromosomalar spirallashib yo'g'onlashadi, yadrocha va yadro qobig'i eriydi, sentriolalar qutblarga tarqaladi» mazmunini ifodalaydi?",
+      "options": [
+        "Mitozning metafaza bosqichi",
+        "Mitozning anafaza bosqichi",
+        "Telofaza va sitokinez",
+        "Mitozning profaza bosqichi"
+      ],
+      "answer": 3,
+      "explain": "Mitoz profazasida xromosomalar spirallashadi va yadro qobig'i erib ketadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Mitozning anafaza bosqichi», «Telofaza va sitokinez» yoki «Meyoz (reduksion bo'linish)»ga emas, balki «Mitozning metafaza bosqichi»ga tegishli?",
+      "options": [
+        "Ikkita ketma-ket bo'linish (Meyoz I va II) natijasida bitta diploid hujayradan 4 ta gaploid (n) gameta hosil bo'lishi",
+        "Xromosomalar maksimal spirallashib hujayra ekvator tekisligiga teriladi va ularga bo'linish urchug'i iplari birikadi",
+        "Qutblarga borgan xromosomalar despirallashadi, yadro qobig'i tiklanadi va sitokinezda sitoplazma ikkiga bo'linadi",
+        "Sentromeralar ajralib, qiz xromatidalarning bo'linish urchug'i yordamida qarama-qarshi qutblarga tortilish bosqichi"
+      ],
+      "answer": 1,
+      "explain": "Metafazada xromosomalar ekvator tekisligida tartibli joylashib kariotip o'rganiladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Hujayraning hayot sikli, interfaza, mitoz va meyoz bo'linishi» mavzusida qaysi tushuncha «xromosomalar maksimal spirallashib hujayra ekvator tekisligiga teriladi va ularga bo'linish urchug'i iplari birikadi» mazmunini ifodalaydi?",
+      "options": [
+        "Meyoz (reduksion bo'linish)",
+        "Mitozning metafaza bosqichi",
+        "Mitozning anafaza bosqichi",
+        "Telofaza va sitokinez"
+      ],
+      "answer": 1,
+      "explain": "Metafazada xromosomalar ekvator tekisligida tartibli joylashib kariotip o'rganiladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Telofaza va sitokinez», «Meyoz (reduksion bo'linish)» yoki «Kon'yugatsiya (Profaza I)»ga emas, balki «Mitozning anafaza bosqichi»ga tegishli?",
+      "options": [
+        "Meyozning birinchi profazasida gomologik xromosomalarning uzunasiga yaqinlashib, bivalent juftlar hosil qilishi",
+        "Qutblarga borgan xromosomalar despirallashadi, yadro qobig'i tiklanadi va sitokinezda sitoplazma ikkiga bo'linadi",
+        "Sentromeralar ajralib, qiz xromatidalarning bo'linish urchug'i yordamida qarama-qarshi qutblarga tortilish bosqichi",
+        "Ikkita ketma-ket bo'linish (Meyoz I va II) natijasida bitta diploid hujayradan 4 ta gaploid (n) gameta hosil bo'lishi"
+      ],
+      "answer": 2,
+      "explain": "Anafazada qiz xromatidalar hujayraning qarama-qarshi qutblariga tortiladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Hujayraning hayot sikli, interfaza, mitoz va meyoz bo'linishi» mavzusida qaysi tushuncha «sentromeralar ajralib, qiz xromatidalarning bo'linish urchug'i yordamida qarama-qarshi qutblarga tortilish bosqichi» mazmunini ifodalaydi?",
+      "options": [
+        "Mitozning anafaza bosqichi",
+        "Meyoz (reduksion bo'linish)",
+        "Telofaza va sitokinez",
+        "Kon'yugatsiya (Profaza I)"
+      ],
+      "answer": 0,
+      "explain": "Anafazada qiz xromatidalar hujayraning qarama-qarshi qutblariga tortiladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Meyoz (reduksion bo'linish)», «Kon'yugatsiya (Profaza I)» yoki «Krossingover (qism almashinuvi)»ga emas, balki «Telofaza va sitokinez»ga tegishli?",
+      "options": [
+        "Meyozning birinchi profazasida gomologik xromosomalarning uzunasiga yaqinlashib, bivalent juftlar hosil qilishi",
+        "Kon'yugatsiya paytida gomologik xromosomalarning o'xshash qismlari (genlari) bilan o'zaro almashinishi",
+        "Ikkita ketma-ket bo'linish (Meyoz I va II) natijasida bitta diploid hujayradan 4 ta gaploid (n) gameta hosil bo'lishi",
+        "Qutblarga borgan xromosomalar despirallashadi, yadro qobig'i tiklanadi va sitokinezda sitoplazma ikkiga bo'linadi"
+      ],
+      "answer": 3,
+      "explain": "Telofazada yadro tiklanadi va sitokinez orqali ikkita qiz hujayra ajraladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Hujayraning hayot sikli, interfaza, mitoz va meyoz bo'linishi» mavzusida qaysi tushuncha «qutblarga borgan xromosomalar despirallashadi, yadro qobig'i tiklanadi va sitokinezda sitoplazma ikkiga bo'linadi» mazmunini ifodalaydi?",
+      "options": [
+        "Kon'yugatsiya (Profaza I)",
+        "Telofaza va sitokinez",
+        "Krossingover (qism almashinuvi)",
+        "Meyoz (reduksion bo'linish)"
+      ],
+      "answer": 1,
+      "explain": "Telofazada yadro tiklanadi va sitokinez orqali ikkita qiz hujayra ajraladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Kon'yugatsiya (Profaza I)», «Krossingover (qism almashinuvi)» yoki «Anafaza I va Anafaza II farqi»ga emas, balki «Meyoz (reduksion bo'linish)»ga tegishli?",
+      "options": [
+        "Meyozning birinchi profazasida gomologik xromosomalarning uzunasiga yaqinlashib, bivalent juftlar hosil qilishi",
+        "Anafaza I da qutblarga butun ikki xromatidli gomologik xromosomalar, Anafaza II da esa yakka xromatidlar ajraladi",
+        "Kon'yugatsiya paytida gomologik xromosomalarning o'xshash qismlari (genlari) bilan o'zaro almashinishi",
+        "Ikkita ketma-ket bo'linish (Meyoz I va II) natijasida bitta diploid hujayradan 4 ta gaploid (n) gameta hosil bo'lishi"
+      ],
+      "answer": 3,
+      "explain": "Meyoz natijasida bitta diploid hujayradan to'rtta gaploid jinsiy hujayra chiqadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Hujayraning hayot sikli, interfaza, mitoz va meyoz bo'linishi» mavzusida qaysi tushuncha «ikkita ketma-ket bo'linish (Meyoz I va II) natijasida bitta diploid hujayradan 4 ta gaploid (n) gameta hosil bo'lishi» mazmunini ifodalaydi?",
+      "options": [
+        "Krossingover (qism almashinuvi)",
+        "Kon'yugatsiya (Profaza I)",
+        "Meyoz (reduksion bo'linish)",
+        "Anafaza I va Anafaza II farqi"
+      ],
+      "answer": 2,
+      "explain": "Meyoz natijasida bitta diploid hujayradan to'rtta gaploid jinsiy hujayra chiqadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Krossingover (qism almashinuvi)», «Anafaza I va Anafaza II farqi» yoki «Interkinez»ga emas, balki «Kon'yugatsiya (Profaza I)»ga tegishli?",
+      "options": [
+        "Meyozning birinchi profazasida gomologik xromosomalarning uzunasiga yaqinlashib, bivalent juftlar hosil qilishi",
+        "Anafaza I da qutblarga butun ikki xromatidli gomologik xromosomalar, Anafaza II da esa yakka xromatidlar ajraladi",
+        "Meyoz I va Meyoz II orasidagi juda qisqa tanaffus davri bo'lib, unda DNK ikkilanishi (replikatsiya) sodir bo'lmaydi",
+        "Kon'yugatsiya paytida gomologik xromosomalarning o'xshash qismlari (genlari) bilan o'zaro almashinishi"
+      ],
+      "answer": 0,
+      "explain": "Gomologik xromosomalarning profaza I da yaqinlashib juftlashishi kon'yugatsiya deyiladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Hujayraning hayot sikli, interfaza, mitoz va meyoz bo'linishi» mavzusida qaysi tushuncha «meyozning birinchi profazasida gomologik xromosomalarning uzunasiga yaqinlashib, bivalent juftlar hosil qilishi» mazmunini ifodalaydi?",
+      "options": [
+        "Kon'yugatsiya (Profaza I)",
+        "Anafaza I va Anafaza II farqi",
+        "Krossingover (qism almashinuvi)",
+        "Interkinez"
+      ],
+      "answer": 0,
+      "explain": "Gomologik xromosomalarning profaza I da yaqinlashib juftlashishi kon'yugatsiya deyiladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Anafaza I va Anafaza II farqi», «Interkinez» yoki «Mitozning biologik ahamiyati»ga emas, balki «Krossingover (qism almashinuvi)»ga tegishli?",
+      "options": [
+        "Meyoz I va Meyoz II orasidagi juda qisqa tanaffus davri bo'lib, unda DNK ikkilanishi (replikatsiya) sodir bo'lmaydi",
+        "Anafaza I da qutblarga butun ikki xromatidli gomologik xromosomalar, Anafaza II da esa yakka xromatidlar ajraladi",
+        "Kon'yugatsiya paytida gomologik xromosomalarning o'xshash qismlari (genlari) bilan o'zaro almashinishi",
+        "O'sish, to'qima tiklanishi (regeneratsiya) hamda qiz hujayralarga irsiy axborotning aynan teng taqsimlanishini ta'minlash"
+      ],
+      "answer": 2,
+      "explain": "Krossingover meyoz profaza I da kechib, kombinativ o'zgaruvchanlikni ta'minlaydi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Hujayraning hayot sikli, interfaza, mitoz va meyoz bo'linishi» mavzusida qaysi tushuncha «kon'yugatsiya paytida gomologik xromosomalarning o'xshash qismlari (genlari) bilan o'zaro almashinishi» mazmunini ifodalaydi?",
+      "options": [
+        "Mitozning biologik ahamiyati",
+        "Krossingover (qism almashinuvi)",
+        "Interkinez",
+        "Anafaza I va Anafaza II farqi"
+      ],
+      "answer": 1,
+      "explain": "Krossingover meyoz profaza I da kechib, kombinativ o'zgaruvchanlikni ta'minlaydi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Interkinez», «Mitozning biologik ahamiyati» yoki «Xromatidlar va sentromera»ga emas, balki «Anafaza I va Anafaza II farqi»ga tegishli?",
+      "options": [
+        "O'sish, to'qima tiklanishi (regeneratsiya) hamda qiz hujayralarga irsiy axborotning aynan teng taqsimlanishini ta'minlash",
+        "Meyoz I va Meyoz II orasidagi juda qisqa tanaffus davri bo'lib, unda DNK ikkilanishi (replikatsiya) sodir bo'lmaydi",
+        "Interfazaning S davrida ikkilangan har bir xromosoma sentromera (birlamchi belbog') orqali tutashgan ikkita qiz xromatiddan iborat",
+        "Anafaza I da qutblarga butun ikki xromatidli gomologik xromosomalar, Anafaza II da esa yakka xromatidlar ajraladi"
+      ],
+      "answer": 3,
+      "explain": "Meyoz anafaza I da qutblarga butun gomologik xromosomalar tarqaladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Hujayraning hayot sikli, interfaza, mitoz va meyoz bo'linishi» mavzusida qaysi tushuncha «anafaza I da qutblarga butun ikki xromatidli gomologik xromosomalar, Anafaza II da esa yakka xromatidlar ajraladi» mazmunini ifodalaydi?",
+      "options": [
+        "Xromatidlar va sentromera",
+        "Anafaza I va Anafaza II farqi",
+        "Interkinez",
+        "Mitozning biologik ahamiyati"
+      ],
+      "answer": 1,
+      "explain": "Meyoz anafaza I da qutblarga butun gomologik xromosomalar tarqaladi.",
+      "difficulty": "medium"
+    }
+  ],
+  "cards": [
+    [
+      "Interfaza",
+      "Hujayraning ikki bo'linishi orasidagi tayyorgarlik davri bo'lib, S"
+    ],
+    [
+      "G2 davr",
+      "G1 (presintetik) da hujayra o'sib organoidlar ko'payadi; G2"
+    ],
+    [
+      "Mitoz",
+      "Somatik hujayralarda 30 daqiqa – 3 soat davom etib"
+    ],
+    [
+      "Profaza",
+      "Xromosomalar spirallashib yo'g'onlashadi"
+    ],
+    [
+      "Metafaza",
+      "Xromosomalar maksimal spirallashib hujayra ekvator tekisligiga"
+    ],
+    [
+      "Anafaza",
+      "Sentromeralar ajralib"
+    ],
+    [
+      "Sitokinez",
+      "Qutblarga borgan xromosomalar despirallashadi"
+    ],
+    [
+      "Meyoz",
+      "Ikkita ketma-ket bo'linish"
+    ],
+    [
+      "Kon'yugatsiya",
+      "Meyozning birinchi profazasida gomologik xromosomalarning uzunasiga"
+    ],
+    [
+      "Krossingover",
+      "Kon'yugatsiya paytida gomologik xromosomalarning o'xshash qismlari"
+    ],
+    [
+      "Anafaza I",
+      "Meyoz anafaza I da qutblarga butun gomologik xromosomalar tarqaladi."
+    ],
+    [
+      "Interkinez",
+      "Meyoz I va II orasidagi interkinez davrida DNK sintezi ro'y bermaydi."
+    ],
+    [
+      "Teng taqsimlanish",
+      "O'sish, to'qima tiklanishi"
+    ],
+    [
+      "Sentromera",
+      "Interfazaning S davrida ikkilangan har bir xromosoma sentromera"
+    ],
+    [
+      "Bo'linish duki",
+      "Profaza va metafazada sentriollardan hosil bo'lib"
+    ],
+    [
+      "Bivalent",
+      "Meyozning profaza I bosqichida kon'yugatsiyalashgan ikki gomologik"
+    ],
+    [
+      "Reduksion",
+      "Meyoz I — xromosomalar soni ikki barobar kamayadigan reduksion"
+    ],
+    [
+      "Doimiylik va xilma-xillik",
+      "Turli turlarda xromosomalar sonining"
+    ],
+    [
+      "Mitoz davomiyligi",
+      "30 daqiqa – 3 soat"
+    ],
+    [
+      "Meyoz natijasi",
+      "4 ta gaploid (n) hujayra"
+    ],
+    [
+      "S davri",
+      "DNK ikki hissa ortadigan davr"
+    ],
+    [
+      "Telofaza",
+      "Yadro tiklanib bo'linish tugaydi"
+    ]
+  ]
+}

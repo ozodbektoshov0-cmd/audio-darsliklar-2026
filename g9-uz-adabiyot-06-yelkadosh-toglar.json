@@ -1,0 +1,1081 @@
+{
+  "id": "g9-uz-adabiyot-06-yelkadosh-toglar",
+  "subjectId": "g9-uz-adabiyot",
+  "grade": "9",
+  "lang": "uz",
+  "title": "6. «Yelkadosh tog'lar»: Qardosh xalqlar adabiyoti",
+  "source": "Adabiyot 9-sinf (2025), 2-bo'lim, 103–113-betlar",
+  "questions": [
+    {
+      "type": "choice",
+      "q": "«Yelkadosh tog'lar» ruknidagi «Besh ganj» essesi va «Egiz el» she'rining muallifi kim?",
+      "options": [
+        "Usmon Azim",
+        "Nodir Jonuzoq",
+        "Xurshid Davron",
+        "Shavkat Rahmon"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "choice",
+      "q": "Nodir Jonuzoq «Besh ganj» asarida qaysi qardosh xalqlarning mushtarak adabiy-ma'naviy ildizlari haqida so'z yuritadi?",
+      "options": [
+        "Faqat o'zbek va rus xalqlari",
+        "Yevropa va Osiyo xalqlari",
+        "O'zbek, qozoq, qirg'iz, turkman, tojik va qoraqalpoq xalqlari",
+        "Arab va fors xalqlari"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "choice",
+      "q": "«Besh ganj»da qaysi umumturkiy va qardosh xalq dostonlari tilga olinadi?",
+      "options": [
+        "«Iliada», «Odisseya», «Beovulf»",
+        "«Nibelunglar qo'shig'i»",
+        "«Roland haqida qo'shiq»",
+        "«Alpomish», «Manas», «Go'ro'g'li», «Dembermes»"
+      ],
+      "answer": 3
+    },
+    {
+      "type": "choice",
+      "q": "«Dembermes» dostoni qaysi qardosh xalq og'zaki ijodiga mansub?",
+      "options": [
+        "Qoraqalpoq",
+        "Tojik",
+        "Qirg'iz",
+        "Turkman"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "choice",
+      "q": "Nodir Jonuzoq «Besh ganj» va «Egiz el»da qaysi buyuk mutafakkirlarni mushtarak ma'naviy xazina sifatida eslaydi?",
+      "options": [
+        "Servantes, Balzak, Gyugo",
+        "Navoiy, Yassaviy, Jomiy, Maxtumquli, Abay, Berdaq, Ajiniyoz",
+        "Homer, Sofokl, Vergiliy",
+        "Shekspir, Gyote, Bayron"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "choice",
+      "q": "Nodir Jonuzoqning «Egiz el» she'rida qardosh xalqlar nimaga qiyoslanadi?",
+      "options": [
+        "Yovvoyi toshlarga",
+        "Bir-biridan uzoq orollarga",
+        "Bir ildizdan o'sgan, yelkadosh va egizak ellarga",
+        "O'zgaruvchan bulutlarga"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "choice",
+      "q": "Boydulla Sarno'g'ayev qaysi qardosh xalqning mashhur shoiri?",
+      "options": [
+        "Qoraqalpoq xalqining",
+        "Qozoq xalqining",
+        "Turkman xalqining",
+        "Qirg'iz xalqining"
+      ],
+      "answer": 3
+    },
+    {
+      "type": "choice",
+      "q": "Boydulla Sarno'g'ayev qaysi yillarda yashagan?",
+      "options": [
+        "1932–2004-yillarda",
+        "1941–2000-yillarda",
+        "1733–1783-yillarda",
+        "1948–2020-yillarda"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "choice",
+      "q": "«Shumkar» va «Oq qalpoq» she'riy to'plamlari muallifi kim?",
+      "options": [
+        "O'ljas Sulaymon",
+        "Boydulla Sarno'g'ayev",
+        "Loyiq Sherali",
+        "Kengesboy Karimov"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "choice",
+      "q": "Boydulla Sarno'g'ayevning darslikka kiritilgan «Salom» she'rini o'zbek tiliga kim tarjima qilgan?",
+      "options": [
+        "Odil Ikrom",
+        "Rustam Musurmon",
+        "Tursunboy Adashboyev",
+        "Shavkat Rahmon"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "choice",
+      "q": "«Salom» she'rida qaysi shahar «Qadim Sharqning darvozasi» sifatida ulug'lanadi?",
+      "options": [
+        "Ashxobod",
+        "Bishkek",
+        "Buxoro",
+        "Toshkent"
+      ],
+      "answer": 3
+    },
+    {
+      "type": "choice",
+      "q": "Boydulla Sarno'g'ayevning «Salom» she'rida qaysi geografik joylar tilga olinadi?",
+      "options": [
+        "Norin, Sirdaryo, Mirzacho'l, O'sh, Arqit, Talas, Arslonbob",
+        "Ili, Irtish, Balkash",
+        "Amudaryo, Zarafshon, Boysun",
+        "Murgo'b, Kopetdog'"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "choice",
+      "q": "«Salom» she'rida Norin va Sirdaryo timsollari nimani ifodalaydi?",
+      "options": [
+        "Chegara chizig'ini",
+        "O'zbek va qirg'iz xalqlarini bir-biriga bog'lab turuvchi mushtarak hayot tomirini",
+        "Kemachilik tarixini",
+        "Faqat tog'lardagi qor erishini"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "choice",
+      "q": "O'ljas Sulaymon qaysi qardosh xalqning taniqli shoiri va adibidir?",
+      "options": [
+        "Tojik",
+        "Qirg'iz",
+        "Qozoq",
+        "Turkman"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "choice",
+      "q": "O'ljas Sulaymon qaysi yilda tug'ilgan?",
+      "options": [
+        "1932-yilda",
+        "1941-yilda",
+        "1948-yilda",
+        "1936-yilda"
+      ],
+      "answer": 3
+    },
+    {
+      "type": "choice",
+      "q": "«Aylanayin» va «Az i Ya» asarlarining muallifi kim?",
+      "options": [
+        "O'ljas Sulaymon",
+        "Maxtumquli",
+        "Boydulla Sarno'g'ayev",
+        "Loyiq Sherali"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "choice",
+      "q": "O'ljas Sulaymonning darslikdagi «Qiz quvdi» she'rini o'zbek tiliga kim tarjima qilgan?",
+      "options": [
+        "Tursunboy Adashboyev",
+        "Shavkat Rahmon",
+        "Jumaniyoz Sharipov",
+        "Odil Ikrom"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "choice",
+      "q": "«Qiz quvdi» she'ri qozoq xalqining qaysi milliy odati asosiga qurilgan?",
+      "options": [
+        "Kelin salom marosimi",
+        "To'yda qo'shiq aytish odati",
+        "Otda qiz quvish — mardlik, muhabbat va chaqqonlik musobaqasi",
+        "Ovchilik odati"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "choice",
+      "q": "«Qiz quvdi» she'rida yigit qizga yetib olsa nima bo'ladi va yetolmasa nima bo'ladi?",
+      "options": [
+        "Ikkalasi ham poygadan chiqadi",
+        "Qiz qishloqqa qaytadi",
+        "Yigit otini sovg'a qiladi",
+        "Yetib olsa suyadi, yetolmasa qiz uni qamchi bilan savalaydi"
+      ],
+      "answer": 3
+    },
+    {
+      "type": "choice",
+      "q": "Maxtumquli Firog'iy qaysi xalq adabiyotining buyuk klassigi hisoblanadi?",
+      "options": [
+        "Turkman adabiyotining",
+        "Qoraqalpoq adabiyotining",
+        "Tojik adabiyotining",
+        "Qozoq adabiyotining"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "choice",
+      "q": "Maxtumquli Firog'iy qaysi yillarda yashab ijod qilgan?",
+      "options": [
+        "1827–1890-yillarda",
+        "1733–1783-yillarda",
+        "1845–1904-yillarda",
+        "1780–1830-yillarda"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "choice",
+      "q": "Maxtumqulining otasi va ustozi bo'lgan mashhur turkman shoiri kim edi?",
+      "options": [
+        "Ajiniyoz",
+        "Abay",
+        "Davlatmamad Ozodiy",
+        "Berdaq"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "choice",
+      "q": "Maxtumquli Xiva va Buxorodagi qaysi madrasalarda tahsil olgan?",
+      "options": [
+        "Toshkentdagi Baroqxon madrasasida",
+        "Qo'qondagi Norbo'tabiy madrasasida",
+        "Samarqanddagi Ulug'bek va Sher-Dor madrasalarida",
+        "Xivadagi Sherg'ozi va Buxorodagi Ko'kaldosh madrasalarida"
+      ],
+      "answer": 3
+    },
+    {
+      "type": "choice",
+      "q": "Maxtumqulining darslikka kiritilgan «Ko'ring» she'rini o'zbek tiliga kim tarjima qilgan?",
+      "options": [
+        "Jumaniyoz Sharipov",
+        "Shavkat Rahmon",
+        "Rustam Musurmon",
+        "Tursunboy Adashboyev"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "choice",
+      "q": "Maxtumqulining «Ko'ring» she'rini qo'shiq qilib kuylagan mashhur san'atkorlar kimlar?",
+      "options": [
+        "Botir Zokirov va Nasiba Abdullayeva",
+        "Komiljon Otaniyozov va Ruxsora Otajonova",
+        "Sherali Jo'rayev va Ozodbek Nazarbekov",
+        "Mulla To'ychi Toshmuhammedov"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "choice",
+      "q": "Maxtumqulining «Ko'ring» she'rida qanday g'oyalar ilgari suriladi?",
+      "options": [
+        "Urush va bosqinchilikni maqtash",
+        "Tabiat hodisalarini tasvirlash",
+        "Inson qadri, vafo, dunyoning o'tkinchiligi, yaxshilik va odobga chaqiriq",
+        "Savdo qoidalarini bayon etish"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "choice",
+      "q": "Loyiq Sherali qaysi xalqning atoqli shoiridir?",
+      "options": [
+        "Qirg'iz xalqining",
+        "Qozoq xalqining",
+        "Turkman xalqining",
+        "Tojik xalqining"
+      ],
+      "answer": 3
+    },
+    {
+      "type": "choice",
+      "q": "Loyiq Sherali qaysi yillarda yashagan?",
+      "options": [
+        "1941–2000-yillarda",
+        "1926–2009-yillarda",
+        "1932–2004-yillarda",
+        "1948–2018-yillarda"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "choice",
+      "q": "Loyiq Sheralining darslikdagi qaysi she'rlari keltirilgan?",
+      "options": [
+        "«Salom» va «Oq qalpoq»",
+        "«Ey tilsiz daraxt» va «Ertani o'ylab»",
+        "«Qiz quvdi» va «Aylanayin»",
+        "«Yoshlik so'qmog'i» va «Og'abiy»"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "choice",
+      "q": "Loyiq Sherali she'rlarini o'zbek tiliga kim tarjima qilgan?",
+      "options": [
+        "Jumaniyoz Sharipov",
+        "Rustam Musurmon",
+        "Odil Ikrom",
+        "Shavkat Rahmon"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "choice",
+      "q": "«Ey tilsiz daraxt» she'rida shoir daraxtga murojaat qilib nimani so'raydi?",
+      "options": [
+        "Bog'bonning ismini aytishni",
+        "Daraxtdan ko'proq meva berishni",
+        "Qishda gullashni",
+        "Tarix, o'tgan avlodlar siri, jimjit sabr va hayot ma'nosi haqida"
+      ],
+      "answer": 3
+    },
+    {
+      "type": "choice",
+      "q": "«Ertani o'ylab» she'rida Loyiq Sherali insonni nimaga undaydi?",
+      "options": [
+        "Bugungi har bir kunni kelajak va ertangi kun mas'uliyati bilan yashashga",
+        "Hech narsani o'ylamay dam olishga",
+        "Faqat o'tmish bilan yashashga",
+        "Shahar qurilishiga"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "choice",
+      "q": "Kengesboy Karimov qaysi qardosh xalq shoiri va adibidir?",
+      "options": [
+        "Qozoq",
+        "Qoraqalpoq",
+        "Turkman",
+        "Qirg'iz"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "choice",
+      "q": "Kengesboy Karimov qaysi yilda tug'ilgan?",
+      "options": [
+        "1955-yilda",
+        "1936-yilda",
+        "1948-yilda",
+        "1941-yilda"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "choice",
+      "q": "Kengesboy Karimovning mashhur asarlaridan biri qaysi?",
+      "options": [
+        "«Besh ganj»",
+        "«Shumkar»",
+        "«Az i Ya»",
+        "«Og'abiy»"
+      ],
+      "answer": 3
+    },
+    {
+      "type": "choice",
+      "q": "Kengesboy Karimovning «Yoshlik so'qmog'i» she'rini o'zbekchaga kim o'girgan?",
+      "options": [
+        "Rustam Musurmon",
+        "Shavkat Rahmon",
+        "Tursunboy Adashboyev",
+        "Odil Ikrom"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "choice",
+      "q": "«Yoshlik so'qmog'i» she'rida shoir nimani qo'msaydi va eslaydi?",
+      "options": [
+        "Urush yillarini",
+        "Beg'ubor bolalik, yoshlik izlari va ona yurt so'qmoqlarini",
+        "Shahar hayotini",
+        "Qadimgi qo'lyozmalarni"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "choice",
+      "q": "«Egiz el» she'rida «tog'lar» obrazi qanday ma'no kasb etadi?",
+      "options": [
+        "Tog' konlari",
+        "Yo'lni to'sib turgan to'siq",
+        "Bir-biriga suyangan yelkadosh qardosh xalqlar mustahkamligi va hamjihatligi",
+        "Sovuq iqlim"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "choice",
+      "q": "Maxtumqulining «Ko'ring» she'rida radif vazifasini qaysi so'z bajaradi?",
+      "options": [
+        "«Salom»",
+        "«Bilan»",
+        "«Daraxt»",
+        "«Ko'ring» (yoki «ko'ring» so'zining takrori)"
+      ],
+      "answer": 3
+    },
+    {
+      "type": "choice",
+      "q": "«Manas» qaysi xalqning buyuk xalq eposi hisoblanadi?",
+      "options": [
+        "Qirg'iz xalqining",
+        "Turkman xalqining",
+        "Qozoq xalqining",
+        "Tojik xalqining"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "choice",
+      "q": "Berdaq va Ajiniyoz qaysi xalq adabiyotining mumtoz siymolari hisoblanadi?",
+      "options": [
+        "Tojik adabiyotining",
+        "Qoraqalpoq adabiyotining",
+        "Qirg'iz adabiyotining",
+        "Turkman adabiyotining"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "choice",
+      "q": "Abay Qo'nonboyev qaysi qardosh xalqning buyuk shoiri va ma'rifatparvari?",
+      "options": [
+        "Turkman xalqining",
+        "Qoraqalpoq xalqining",
+        "Qozoq xalqining",
+        "Qirg'iz xalqining"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "choice",
+      "q": "Abdurahmon Jomiy va Alisher Navoiy do'stligi qaysi xalqlar adabiy hamkorligining yorqin timsolidir?",
+      "options": [
+        "Qoraqalpoq va ozarbayjon xalqlarining",
+        "Rus va turkman xalqlarining",
+        "Qozoq va qirg'iz xalqlarining",
+        "Tojik (fors) va o'zbek xalqlarining"
+      ],
+      "answer": 3
+    },
+    {
+      "type": "choice",
+      "q": "Ahmad Yassaviy nomi «Besh ganj»da nima sababdan alohida e'tirof etiladi?",
+      "options": [
+        "Turkiy xalqlarning umumiy ma'naviy piri va hikmatlar ustozi sifatida",
+        "Qirg'iz eposi kuylovchisi sifatida",
+        "Tarjimon sifatida",
+        "Toshkent shahrining me'mori sifatida"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "choice",
+      "q": "Boydulla Sarno'g'ayevning «Salom» she'rida tilga olingan «Arslonbob» qayerda joylashgan mashhur maskan?",
+      "options": [
+        "Olmaotadagi muz saroyi",
+        "Qirg'izistondagi qadimiy yong'oqzor o'rmon va ziyoratgoh",
+        "Xivadagi qal'a",
+        "Buxorodagi madrasa"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "choice",
+      "q": "«Salom» she'ridagi «O'sh» va «Talas» nomlari shoirning qaysi his-tuyg'ularini ifodalaydi?",
+      "options": [
+        "Qishloq bozorlarini",
+        "Chet el sayohatlarini",
+        "O'zbek va qirg'iz zamini tutashgan muqaddas qardoshlik makonlariga mehrni",
+        "Harbiy xaritalarni"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "choice",
+      "q": "O'ljas Sulaymonning «Az i Ya» asari qanday yo'nalishda yozilgan mashhur kitob?",
+      "options": [
+        "Bolalar uchun ertaklar to'plami",
+        "Detektiv roman",
+        "Pyesalar to'plami",
+        "Turkiy va slavyan xalqlarining qadimiy madaniy-tarixiy aloqalari haqidagi ilmiy-badiiy esse"
+      ],
+      "answer": 3
+    },
+    {
+      "type": "choice",
+      "q": "Maxtumquli Xivadagi qaysi madrasada o'qib, bilimini kamolga yetkazgan?",
+      "options": [
+        "Sherg'ozi madrasasida",
+        "Muhammad Aminxon madrasasida",
+        "Alloqulixon madrasasida",
+        "Islomxo'ja madrasasida"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "choice",
+      "q": "Maxtumquli Buxoroda tahsil olgan madrasa qaysi?",
+      "options": [
+        "Mir Arab madrasasi",
+        "Ko'kaldosh madrasasi",
+        "Ulug'bek madrasasi",
+        "Abdulazizxon madrasasi"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "choice",
+      "q": "Komiljon Otaniyozov Maxtumqulining «Ko'ring» g'azalini qanday shaklda ijro etgan?",
+      "options": [
+        "Spektakl monologi tarzida",
+        "Raqs kuyi sifatida",
+        "Xalqona maqom va xorazmcha qo'shiq ohangida",
+        "Simfonik orkestr bilan"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "choice",
+      "q": "«Besh ganj» sarlavhasining ma'nosi nimaga ishora qiladi?",
+      "options": [
+        "Besh qavatli binoga",
+        "Besh ming tanga oltinga",
+        "Besh kunlik safarga",
+        "Markaziy Osiyodagi qardosh xalqlarning besh (yoki birlashgan) bebaho adabiy-ma'naviy xazinasiga"
+      ],
+      "answer": 3
+    },
+    {
+      "type": "choice",
+      "q": "Shavkat Rahmon qaysi qozoq shoirining «Qiz quvdi» she'rini mahorat bilan tarjima qilgan?",
+      "options": [
+        "O'ljas Sulaymon",
+        "Jambil Jabayev",
+        "Abay Qo'nonboyev",
+        "Muxtor Shaxanov"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "choice",
+      "q": "«Salom» she'rini qirg'iz tilidan tarjima qilgan Tursunboy Adashboyev kim edi?",
+      "options": [
+        "Tojik olimi",
+        "O'zbek va qirg'iz adabiy aloqalariga katta hissa qo'shgan taniqli shoir va tarjimon",
+        "Qoraqalpoq rassomi",
+        "Turkman bastakori"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "choice",
+      "q": "«Go'ro'g'li» dostoni «Besh ganj»da nimaning ramzi sifatida keltiriladi?",
+      "options": [
+        "Zamonaviy dramaturgiyaning",
+        "Faqat tojik nasrining",
+        "Qardosh xalqlarda mushtarak kuylanadigan qahramonlik eposlarining",
+        "Yevropa ritsarlik romanining"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "choice",
+      "q": "«Yelkadosh tog'lar» bo'limida qardosh xalqlar adabiyotini o'rganishdan asosiy maqsad nima?",
+      "options": [
+        "Chet tillari grammatikasini o'rganish",
+        "Faqat geografik nomlarni yodlash",
+        "Tarixiy sanalarni solishtirish",
+        "Qo'shni va qardosh xalqlarning tarixiy do'stligi, ma'naviy yaqinligini his qilish"
+      ],
+      "answer": 3
+    },
+    {
+      "type": "choice",
+      "q": "Kengesboy Karimovning mashhur romani «Og'abiy» qaysi davr va xalq hayotini yoritadi?",
+      "options": [
+        "Qoraqalpoq xalqi tarixi va ma'naviy hayotini",
+        "Qozoq dashtlaridagi ko'chmanchilarni",
+        "Tojik tog'laridagi qishloqlarni",
+        "Turkman gilamdo'zlarini"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "choice",
+      "q": "Loyiq Sheralining «Ey tilsiz daraxt» she'ridagi «tilsiz» sifati daraxtning qaysi xususiyatini badiiylashtiradi?",
+      "options": [
+        "Daraxtning meva bermasligini",
+        "Jim turib ham insonlar taqdiri va zamonlar o'tishiga guvoh bo'lishini",
+        "Daraxtning qurib qolganini",
+        "Shoxlarining yo'qligini"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "choice",
+      "q": "«Qiz quvdi» she'rida ot chopish manzarasi orqali qaysi qadriyat tarannum etiladi?",
+      "options": [
+        "Ot bozoridagi savdo",
+        "Jangovar hujum",
+        "Xalq o'yinlaridagi jo'shqin ruh, erksevarlik, muhabbat va mardlik",
+        "Kuzgi hosil yig'imi"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "choice",
+      "q": "«Mirzacho'l» nomi qaysi shoirning «Salom» she'rida tilga olinadi?",
+      "options": [
+        "Maxtumquli",
+        "Loyiq Sherali",
+        "O'ljas Sulaymon",
+        "Boydulla Sarno'g'ayev"
+      ],
+      "answer": 3
+    },
+    {
+      "type": "choice",
+      "q": "Nodir Jonuzoq «Egiz el» she'rida xalqlarning tili va taqdiri haqida qanday fikr bildiradi?",
+      "options": [
+        "Bir-biriga egiz, og'a-ini va dardi ham, quvonchi ham mushtarak ekanini",
+        "Butunlay begona ekanini",
+        "Faqat savdoda bog'liqligini",
+        "Bir xil iqlimda yashamasligini"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "choice",
+      "q": "Maxtumquli Firog'iyning «Firog'iy» taxallusi nimani anglatadi?",
+      "options": [
+        "Tog'lik cho'pon ma'nosini",
+        "Ayriliq, sog'inch va hijron chekuvchi ma'nosini",
+        "Bahodir jangchi ma'nosini",
+        "Donishmand tabib ma'nosini"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "choice",
+      "q": "«Oq qalpoq» to'plami qaysi xalqning milliy bosh kiyimi nomi bilan atalgan?",
+      "options": [
+        "Turkman xalqining",
+        "Qozoq xalqining",
+        "Qirg'iz xalqining (Boydulla Sarno'g'ayev to'plami)",
+        "Tojik xalqining"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "choice",
+      "q": "Odil Ikrom o'zbek o'quvchilariga qaysi tojik shoirining she'rlarini tarjima qilib yetkazgan?",
+      "options": [
+        "Mirzo Tursunzoda",
+        "Firdavsiy",
+        "Rudakiy",
+        "Loyiq Sherali"
+      ],
+      "answer": 3
+    },
+    {
+      "type": "choice",
+      "q": "Rustam Musurmon qaysi xalq shoirining «Yoshlik so'qmog'i» she'rini o'zbek tiliga tarjima qilgan?",
+      "options": [
+        "Qoraqalpoq shoiri Kengesboy Karimovning",
+        "Qozoq shoiri O'ljas Sulaymonning",
+        "Turkman shoiri Maxtumqulining",
+        "Qirg'iz shoiri Boydulla Sarno'g'ayevning"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "truefalse",
+      "q": "Nodir Jonuzoq «Besh ganj» va «Egiz el» asarlari muallifidir.",
+      "answer": true
+    },
+    {
+      "type": "truefalse",
+      "q": "«Dembermes» dostoni turkman xalq og'zaki ijodiga mansub.",
+      "answer": false,
+      "explain": "«Dembermes» qoraqalpoq xalqining mashhur dostonidir."
+    },
+    {
+      "type": "truefalse",
+      "q": "Boydulla Sarno'g'ayev 1932–2004-yillarda yashagan qirg'iz shoiridir.",
+      "answer": true
+    },
+    {
+      "type": "truefalse",
+      "q": "«Salom» she'rini Boydulla Sarno'g'ayevdan o'zbekchaga Shavkat Rahmon tarjima qilgan.",
+      "answer": false,
+      "explain": "«Salom» she'rini Tursunboy Adashboyev tarjima qilgan; Shavkat Rahmon esa O'ljas Sulaymonning «Qiz quvdi» she'rini tarjima qilgan."
+    },
+    {
+      "type": "truefalse",
+      "q": "«Salom» she'rida Toshkent «Qadim Sharqning darvozasi» deb ta'riflanadi.",
+      "answer": true
+    },
+    {
+      "type": "truefalse",
+      "q": "O'ljas Sulaymon 1936-yilda tug'ilgan qozoq shoiri bo'lib, «Aylanayin» va «Az i Ya» asarlarini yozgan.",
+      "answer": true
+    },
+    {
+      "type": "truefalse",
+      "q": "Maxtumquli Firog'iy 1733–1783-yillarda yashagan.",
+      "answer": true
+    },
+    {
+      "type": "truefalse",
+      "q": "Maxtumquli Xivadagi Sherg'ozi va Buxorodagi Ko'kaldosh madrasalarida o'qigan.",
+      "answer": true
+    },
+    {
+      "type": "truefalse",
+      "q": "Maxtumqulining «Ko'ring» she'rini Komiljon Otaniyozov va Ruxsora Otajonova qo'shiq qilib kuylaganlar.",
+      "answer": true
+    },
+    {
+      "type": "truefalse",
+      "q": "«Ko'ring» she'rini o'zbek tiliga Jumaniyoz Sharipov tarjima qilgan.",
+      "answer": true
+    },
+    {
+      "type": "truefalse",
+      "q": "Loyiq Sherali 1941–2000-yillarda yashagan tojik shoiridir.",
+      "answer": true
+    },
+    {
+      "type": "truefalse",
+      "q": "«Ey tilsiz daraxt» va «Ertani o'ylab» she'rlarini Loyiq Sheralidan Odil Ikrom tarjima qilgan.",
+      "answer": true
+    },
+    {
+      "type": "truefalse",
+      "q": "Kengesboy Karimov 1948-yilda tug'ilgan qoraqalpoq yozuvchi va shoiridir.",
+      "answer": true
+    },
+    {
+      "type": "truefalse",
+      "q": "«Yoshlik so'qmog'i» she'rini Rustam Musurmon o'zbek tiliga tarjima qilgan.",
+      "answer": true
+    },
+    {
+      "type": "truefalse",
+      "q": "«Og'abiy» romani Boydulla Sarno'g'ayevning asaridir.",
+      "answer": false,
+      "explain": "«Og'abiy» romani Kengesboy Karimov qalamiga mansub; «Shumkar» va «Oq qalpoq» Boydulla Sarno'g'ayev to'plamlaridir."
+    },
+    {
+      "type": "truefalse",
+      "q": "«Besh ganj»da o'zbek, qozoq, qirg'iz, turkman, tojik va qoraqalpoq xalqlarining adabiy merosi yodga olinadi.",
+      "answer": true
+    },
+    {
+      "type": "truefalse",
+      "q": "«Salom» she'rida Norin, Sirdaryo, Mirzacho'l, O'sh, Arqit, Talas va Arslonbob kabi joy nomlari uchraydi.",
+      "answer": true
+    },
+    {
+      "type": "truefalse",
+      "q": "Berdaq va Ajiniyoz qoraqalpoq adabiyotining mashhur namoyandalaridir.",
+      "answer": true
+    },
+    {
+      "type": "truefalse",
+      "q": "O'ljas Sulaymonning «Qiz quvdi» she'ri qirg'iz xalq odatiga bag'ishlangan.",
+      "answer": false,
+      "explain": "U qozoq xalqining mashhur «Qiz quvdi» milliy o'yini asosida yozilgan."
+    },
+    {
+      "type": "truefalse",
+      "q": "Maxtumqulining otasi Davlatmamad Ozodiy ham shoir bo'lgan.",
+      "answer": true
+    },
+    {
+      "type": "truefalse",
+      "q": "Abay Qo'nonboyev qozoq adabiyotining buyuk vakilidir.",
+      "answer": true
+    },
+    {
+      "type": "truefalse",
+      "q": "«Egiz el» she'ri Loyiq Sherali qalamiga mansub.",
+      "answer": false,
+      "explain": "«Egiz el» she'rini Nodir Jonuzoq yozgan."
+    },
+    {
+      "type": "fill",
+      "q": "«Besh ganj» va «Egiz el» asarlarining muallifi — ___ Jonuzoq.",
+      "answer": [
+        "Nodir"
+      ]
+    },
+    {
+      "type": "fill",
+      "q": "Qirg'iz shoiri Boydulla ___ «Shumkar», «Oq qalpoq» to'plamlari va «Salom» she'ri muallifidir.",
+      "answer": [
+        "Sarno'g'ayev",
+        "Sarnogayev"
+      ]
+    },
+    {
+      "type": "fill",
+      "q": "«Salom» she'rida ___ shahri «Qadim Sharqning darvozasi» deb ta'riflanadi.",
+      "answer": [
+        "Toshkent"
+      ]
+    },
+    {
+      "type": "fill",
+      "q": "«Salom» she'rini o'zbek tiliga tarjima qilgan shoir — ___ Adashboyev.",
+      "answer": [
+        "Tursunboy"
+      ]
+    },
+    {
+      "type": "fill",
+      "q": "Qozoq shoiri O'ljas Sulaymonning «___» va «Az i Ya» kabi asarlari mashhur.",
+      "answer": [
+        "Aylanayin"
+      ]
+    },
+    {
+      "type": "fill",
+      "q": "O'ljas Sulaymonning «Qiz quvdi» she'rini ___ Rahmon o'zbekchaga o'girgan.",
+      "answer": [
+        "Shavkat"
+      ]
+    },
+    {
+      "type": "fill",
+      "q": "Turkman shoiri Maxtumquli Firog'iy ___–1783-yillarda yashagan.",
+      "answer": [
+        "1733"
+      ]
+    },
+    {
+      "type": "fill",
+      "q": "Maxtumquli Xivadagi ___ va Buxorodagi Ko'kaldosh madrasalarida o'qigan.",
+      "answer": [
+        "Sherg'ozi",
+        "Shergozi"
+      ]
+    },
+    {
+      "type": "fill",
+      "q": "Maxtumquli Buxoroda ___ madrasasida tahsil olgan.",
+      "answer": [
+        "Ko'kaldosh",
+        "Kokaldosh"
+      ]
+    },
+    {
+      "type": "fill",
+      "q": "Maxtumqulining «Ko'ring» she'rini o'zbek tiliga ___ Sharipov tarjima qilgan.",
+      "answer": [
+        "Jumaniyoz"
+      ]
+    },
+    {
+      "type": "fill",
+      "q": "Maxtumqulining «Ko'ring» qo'shig'ini Komiljon Otaniyozov va ___ Otajonova kuylaganlar.",
+      "answer": [
+        "Ruxsora"
+      ]
+    },
+    {
+      "type": "fill",
+      "q": "Tojik shoiri Loyiq ___ «Ey tilsiz daraxt» va «Ertani o'ylab» she'rlarini yozgan.",
+      "answer": [
+        "Sherali"
+      ]
+    },
+    {
+      "type": "fill",
+      "q": "Loyiq Sherali she'rlarini o'zbek tiliga Odil ___ tarjima qilgan.",
+      "answer": [
+        "Ikrom"
+      ]
+    },
+    {
+      "type": "fill",
+      "q": "Qoraqalpoq shoiri va yozuvchisi ___ Karimov «Og'abiy» asari muallifidir.",
+      "answer": [
+        "Kengesboy"
+      ]
+    },
+    {
+      "type": "fill",
+      "q": "Kengesboy Karimovning «Yoshlik so'qmog'i» she'rini ___ Musurmon tarjima qilgan.",
+      "answer": [
+        "Rustam"
+      ]
+    },
+    {
+      "type": "fill",
+      "q": "Qoraqalpoq xalqining darslikda tilga olingan mashhur dostoni — «___».",
+      "answer": [
+        "Dembermes"
+      ]
+    },
+    {
+      "type": "fill",
+      "q": "Maxtumquli Firog'iyning otasining ismi — ___.",
+      "answer": [
+        "Davlatmamad",
+        "Davlatmamad Ozodiy"
+      ]
+    },
+    {
+      "type": "fill",
+      "q": "Qirg'iz xalqining buyuk qahramonlik eposi — «___».",
+      "answer": [
+        "Manas"
+      ]
+    },
+    {
+      "type": "fill",
+      "q": "Boydulla Sarno'g'ayevning «Salom» she'rida Norin, Sirdaryo, Mirzacho'l, O'sh, Talas va ___ tilga olinadi.",
+      "answer": [
+        "Arslonbob",
+        "Arqit"
+      ]
+    }
+  ],
+  "cards": [
+    [
+      "Nodir Jonuzoq",
+      "«Besh ganj» va «Egiz el» muallifi"
+    ],
+    [
+      "«Dembermes»",
+      "Qoraqalpoq xalq dostoni"
+    ],
+    [
+      "«Manas»",
+      "Qirg'iz xalq eposi"
+    ],
+    [
+      "Berdaq va Ajiniyoz",
+      "Qoraqalpoq adabiyoti klassiklari"
+    ],
+    [
+      "Abay Qo'nonboyev",
+      "Qozoq adabiyotining buyuk shoiri"
+    ],
+    [
+      "Boydulla Sarno'g'ayev",
+      "Qirg'iz shoiri (1932–2004), «Shumkar», «Oq qalpoq»"
+    ],
+    [
+      "«Salom» (B. Sarno'g'ayev)",
+      "Tursunboy Adashboyev tarjima qilgan she'r"
+    ],
+    [
+      "«Qadim Sharqning darvozasi»",
+      "«Salom» she'ridagi Toshkent ta'rifi"
+    ],
+    [
+      "O'ljas Sulaymon",
+      "Qozoq shoiri (1936), «Aylanayin», «Az i Ya»"
+    ],
+    [
+      "«Qiz quvdi»",
+      "O'ljas Sulaymon she'ri (tarjimon: Shavkat Rahmon)"
+    ],
+    [
+      "Maxtumquli Firog'iy",
+      "Turkman mumtoz shoiri (1733–1783)"
+    ],
+    [
+      "Davlatmamad o'g'li",
+      "Maxtumqulining otasi nomi bilan atalishi"
+    ],
+    [
+      "Sherg'ozi va Ko'kaldosh",
+      "Maxtumquli o'qigan Xiva va Buxoro madrasalari"
+    ],
+    [
+      "«Ko'ring» (Maxtumquli)",
+      "Jumaniyoz Sharipov tarjima qilgan g'azal"
+    ],
+    [
+      "K. Otaniyozov, R. Otajonova",
+      "«Ko'ring» g'azalini kuylagan san'atkorlar"
+    ],
+    [
+      "Loyiq Sherali (1941–2000)",
+      "Tojikistonlik mashhur shoir"
+    ],
+    [
+      "«Ey tilsiz daraxt», «Ertani o'ylab»",
+      "Loyiq Sherali she'rlari (tarjimon: Odil Ikrom)"
+    ],
+    [
+      "Kengesboy Karimov (1948)",
+      "Qoraqalpoq shoir va yozuvchisi"
+    ],
+    [
+      "«Og'abiy»",
+      "Kengesboy Karimovning asari"
+    ],
+    [
+      "«Yoshlik so'qmog'i»",
+      "K. Karimov she'ri (tarjimon: Rustam Musurmon)"
+    ],
+    [
+      "Norin, Sirdaryo, Arslonbob",
+      "«Salom» she'rida tilga olingan manzillar"
+    ],
+    [
+      "Navoiy va Jomiy",
+      "O'zbek-tojik adabiy do'stligi timsollari"
+    ],
+    [
+      "Ahmad Yassaviy",
+      "Turkiy xalqlarning mushtarak ma'naviy ustozi"
+    ],
+    [
+      "«Go'ro'g'li»",
+      "Qardosh xalqlarda umumiy kuylanadigan doston"
+    ],
+    [
+      "«Yelkadosh tog'lar»",
+      "Qardosh xalqlar hamjihatligi ramzi"
+    ],
+    [
+      "Tursunboy Adashboyev",
+      "«Salom» she'ri tarjimoni"
+    ],
+    [
+      "Shavkat Rahmon",
+      "«Qiz quvdi» she'ri tarjimoni"
+    ],
+    [
+      "Odil Ikrom",
+      "Loyiq Sherali she'rlari tarjimoni"
+    ]
+  ]
+}

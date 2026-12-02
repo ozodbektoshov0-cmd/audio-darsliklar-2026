@@ -1,0 +1,2759 @@
+{
+  "id": "g9-uz-biologiya-03-zamburuglar-lishayniklar-hayvonot-olami",
+  "subjectId": "g9-uz-biologiya",
+  "grade": "9",
+  "lang": "uz",
+  "subjectName": "Biologiya",
+  "topicTitle": "5–8-§. O'simliklar, zamburug'lar, lishayniklar, hayvonot olami va 1-laboratoriya",
+  "title": "5–8-§. O'simliklar, zamburug'lar, lishayniklar, hayvonot olami va 1-laboratoriya",
+  "source": "Biologiya 9-sinf (2019), II bob, 5–8-§, 19–28-betlar",
+  "questions": [
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Tuban o'simliklar» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Mitselliy va gifalardan tashkil topgan xitin po'stli geterotroflar",
+        "Tanasi organ va to'qimalarga ajralmagan qattana (tallom)dan iborat suvo'tlar",
+        "Hujayrasiz tuzilishga ega parazit zarrachalar",
+        "Poya, barg va ildizga ega yuksak sporali o'simliklar"
+      ],
+      "answer": 1,
+      "explain": "Tuban o'simliklarning tanasi organlarga ajralmagan tallomdan iborat.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Tanasi organ va to'qimalarga ajralmagan qattana (tallom)dan iborat suvo'tlar»?",
+      "options": [
+        "Tallom",
+        "Sista",
+        "Kapsid",
+        "Mitselliy"
+      ],
+      "answer": 0,
+      "explain": "Tuban o'simliklarning tanasi organlarga ajralmagan tallomdan iborat.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Tuban o'simliklarning tanasi organlarga ajralmagan tallomdan iborat.",
+      "answer": true,
+      "explain": "Tuban o'simliklarning tanasi organlarga ajralmagan tallomdan iborat.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Tuban o'simliklarning tanasi ildiz, poya va bargga to'liq bo'lingan.",
+      "answer": false,
+      "explain": "Noto'g'ri: ildiz, poya va bargga yuksak o'simliklar bo'linadi, tuban o'simliklar tanasi tallomdir.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Tanasi organ va to'qimalarga ajralmagan qattana (tallom)dan iborat suvo'tlar — bu ____.",
+      "answer": [
+        "Tallom",
+        "Qattana"
+      ],
+      "explain": "Tuban o'simliklarning tanasi organlarga ajralmagan tallomdan iborat.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Yuksak o'simliklar» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Organ va to'qimalari yo'q bir hujayrali ko'k-yashil suvo'tlar",
+        "Xitin qobiqli geterotrof organizmlar",
+        "Tanasi to'qimalar va organlar (ildiz, poya, barg)ga ajralgan poyabargli o'simliklar",
+        "Zamburug' va suvo't simbiozidan hosil bo'lgan qattana"
+      ],
+      "answer": 2,
+      "explain": "Yuksak o'simliklarning tanasi to'qima va organlarga ajralgan.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Tanasi to'qimalar va organlar (ildiz, poya, barg)ga ajralgan poyabargli o'simliklar»?",
+      "options": [
+        "Geterotrof",
+        "Tallomli",
+        "Prokariot",
+        "Poyabargli"
+      ],
+      "answer": 3,
+      "explain": "Yuksak o'simliklarning tanasi to'qima va organlarga ajralgan.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Yuksak o'simliklarning tanasi to'qima va organlarga ajralgan.",
+      "answer": true,
+      "explain": "Yuksak o'simliklarning tanasi to'qima va organlarga ajralgan.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Yuksak o'simliklarda o'tkazuvchi to'qima va ildiz tizimi bo'lmaydi.",
+      "answer": false,
+      "explain": "Noto'g'ri: yuksak o'simliklar organ va to'qimalarga ixtisoslashgan.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Tanasi to'qimalar va organlar (ildiz, poya, barg)ga ajralgan poyabargli o'simliklar — bu ____.",
+      "answer": "Poyabargli",
+      "explain": "Yuksak o'simliklarning tanasi to'qima va organlarga ajralgan.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Zamburug' hujayra po'sti» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Ko'k-yashil suvo'tlarga xos pektin po'sti",
+        "Hayvon hujayralarining yupqa glikokaliksi",
+        "O'simliklardan farqli ravishda tarkibida mustahkam xitin moddasi bo'lgan qobiq",
+        "Bakteriyalarga xos murein qobig'i"
+      ],
+      "answer": 2,
+      "explain": "Zamburug'larning hujayra qobig'i tarkibida xitin moddasi bo'ladi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «O'simliklardan farqli ravishda tarkibida mustahkam xitin moddasi bo'lgan qobiq»?",
+      "options": [
+        "Xitin",
+        "Sellyuloza",
+        "Pektin",
+        "Murein"
+      ],
+      "answer": 0,
+      "explain": "Zamburug'larning hujayra qobig'i tarkibida xitin moddasi bo'ladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Zamburug'larning hujayra qobig'i tarkibida xitin moddasi bo'ladi.",
+      "answer": true,
+      "explain": "Zamburug'larning hujayra qobig'i tarkibida xitin moddasi bo'ladi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Zamburug'larning hujayra qobig'i o'simliklardagidek sof sellyulozadan tuzilgan.",
+      "answer": false,
+      "explain": "Noto'g'ri: zamburug' hujayra po'sti tarkibida hayvonlarga o'xshash xitin bo'ladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: O'simliklardan farqli ravishda tarkibida mustahkam xitin moddasi bo'lgan qobiq — bu ____.",
+      "answer": "Xitin",
+      "explain": "Zamburug'larning hujayra qobig'i tarkibida xitin moddasi bo'ladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Mitselliy va gifalar» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Hayvonlarning harakatlanish xivchinlari",
+        "Zamburug' tanasini tashkil etuvchi ingichka shoxlangan iplar (gifalar) va ularning chirmashgan to'ri",
+        "Yuksak o'simliklarning ildiz tukchalari va o'tkazuvchi naylari",
+        "Lishayniklarning bargsimon tashqi qoplami"
+      ],
+      "answer": 1,
+      "explain": "Zamburug' tanasi — mitselliy ingichka shoxlangan gifalardan tashkil topgan.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Zamburug' tanasini tashkil etuvchi ingichka shoxlangan iplar (gifalar) va ularning chirmashgan to'ri»?",
+      "options": [
+        "Tallom",
+        "Sista",
+        "Kapsid",
+        "Mitselliy"
+      ],
+      "answer": 3,
+      "explain": "Zamburug' tanasi — mitselliy ingichka shoxlangan gifalardan tashkil topgan.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Zamburug' tanasi — mitselliy ingichka shoxlangan gifalardan tashkil topgan.",
+      "answer": true,
+      "explain": "Zamburug' tanasi — mitselliy ingichka shoxlangan gifalardan tashkil topgan.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Mitselliy ko'k-yashil suvo'tlarning gazli vakuolasini tashkil qiladi.",
+      "answer": false,
+      "explain": "Noto'g'ri: mitselliy zamburug' tanasini tashkil etuvchi gifalar tizimidir.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Zamburug' tanasini tashkil etuvchi ingichka shoxlangan iplar (gifalar) va ularning chirmashgan to'ri — bu ____.",
+      "answer": "Mitselliy",
+      "explain": "Zamburug' tanasi — mitselliy ingichka shoxlangan gifalardan tashkil topgan.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Achitqi zamburug'i» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "G'o'za o'tkazuvchi naylarini berkitib vilt kasalligi keltirib chiqaruvchi zamburug'",
+        "Zirk barglarida rivojlanib bug'doyni zararlaydigan parazit",
+        "Shoxlangan ko'p hujayrali oq po'panak zamburug'i",
+        "Kurtaklanish yo'li bilan ko'payib, shakarni spirt va karbonat angidridga parchalovchi bir hujayrali zamburug'"
+      ],
+      "answer": 3,
+      "explain": "Achitqi zamburug'i kurtaklanib ko'payadi va shakarni spirtga parchalaydi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Kurtaklanish yo'li bilan ko'payib, shakarni spirt va karbonat angidridga parchalovchi bir hujayrali zamburug'»?",
+      "options": [
+        "Achitqi",
+        "Penitsill",
+        "Qo'ziqorin",
+        "Vertisill"
+      ],
+      "answer": 0,
+      "explain": "Achitqi zamburug'i kurtaklanib ko'payadi va shakarni spirtga parchalaydi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Achitqi zamburug'i kurtaklanib ko'payadi va shakarni spirtga parchalaydi.",
+      "answer": true,
+      "explain": "Achitqi zamburug'i kurtaklanib ko'payadi va shakarni spirtga parchalaydi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Achitqi zamburug'i faqat mitselliy iplari va qalpoqcha hosil qilib ko'payadi.",
+      "answer": false,
+      "explain": "Noto'g'ri: achitqi bir hujayrali zamburug' bo'lib, asosan kurtaklanib ko'payadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Kurtaklanish yo'li bilan ko'payib, shakarni spirt va karbonat angidridga parchalovchi bir hujayrali zamburug' — bu ____.",
+      "answer": "Achitqi",
+      "explain": "Achitqi zamburug'i kurtaklanib ko'payadi va shakarni spirtga parchalaydi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Penitsill va oq po'panak» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Lishayniklarning bargsimon vakillari",
+        "Har ikkisi ham faqat daraxt ildizlari bilan mikoriza hosil qiluvchi qo'ziqorinlar",
+        "Penitsill zamburug'i antibiotik olishda qo'llanilsa, oq po'panak (mukor) oziq-ovqatda mog'or hosil qiladi",
+        "G'o'za va mevali daraxtlarning asosiy parazitlari"
+      ],
+      "answer": 2,
+      "explain": "Penitsill zamburug'idan tibbiyotda muhim antibiotik modda olinadi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Penitsill zamburug'i antibiotik olishda qo'llanilsa, oq po'panak (mukor) oziq-ovqatda mog'or hosil qiladi»?",
+      "options": [
+        "Vertisill",
+        "Penitsill",
+        "Usneya",
+        "Kladoniya"
+      ],
+      "answer": 1,
+      "explain": "Penitsill zamburug'idan tibbiyotda muhim antibiotik modda olinadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Penitsill zamburug'idan tibbiyotda muhim antibiotik modda olinadi.",
+      "answer": true,
+      "explain": "Penitsill zamburug'idan tibbiyotda muhim antibiotik modda olinadi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Oq po'panak zamburug'idan non yopishda achitqi sifatida foydalaniladi.",
+      "answer": false,
+      "explain": "Noto'g'ri: non yopishda achitqi ishlatiladi, penitsilldan esa antibiotik olinadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Penitsill zamburug'i antibiotik olishda qo'llanilsa, oq po'panak (mukor) oziq-ovqatda mog'or hosil qiladi — bu ____.",
+      "answer": "Penitsill",
+      "explain": "Penitsill zamburug'idan tibbiyotda muhim antibiotik modda olinadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Zang zamburug'i» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Suv o'tlariga mineral tuz yetkazuvchi lishaynik komponenti",
+        "G'o'zada so'lish kasalligini chaqiruvchi zamburug'",
+        "Oraliq xo'jayini zirk o'simligi, asosiy xo'jayini esa bug'doy hisoblanadigan xavfli parazit",
+        "Qayin va eman ildizlari bilan foydali simbioz tuzuvchi qo'ziqorin"
+      ],
+      "answer": 2,
+      "explain": "Zang zamburug'ining oraliq xo'jayini zirk, asosiy xo'jayini bug'doydir.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Oraliq xo'jayini zirk o'simligi, asosiy xo'jayini esa bug'doy hisoblanadigan xavfli parazit»?",
+      "options": [
+        "Achitqi",
+        "Zang zamburug'i",
+        "Vertisill",
+        "Mukor"
+      ],
+      "answer": 1,
+      "explain": "Zang zamburug'ining oraliq xo'jayini zirk, asosiy xo'jayini bug'doydir.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "Zang zamburug'ining oraliq xo'jayini zirk, asosiy xo'jayini bug'doydir.",
+      "answer": true,
+      "explain": "Zang zamburug'ining oraliq xo'jayini zirk, asosiy xo'jayini bug'doydir.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Zang zamburug'i zirk o'simligisiz bug'doyda umuman rivojlana olmaydi va oraliq xo'jayini g'o'zadir.",
+      "answer": false,
+      "explain": "Noto'g'ri: zang zamburug'ining oraliq xo'jayini zirk, asosiy xo'jayini esa bug'doy hisoblanadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Oraliq xo'jayini zirk o'simligi, asosiy xo'jayini esa bug'doy hisoblanadigan xavfli parazit — bu ____.",
+      "answer": "Zang zamburug'i",
+      "explain": "Zang zamburug'ining oraliq xo'jayini zirk, asosiy xo'jayini bug'doydir.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Vertisill zamburug'i» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "G'o'zaning o'tkazuvchi to'qimalarini zararlab, vilt (so'lish) kasalligini keltirib chiqaruvchi zamburug'",
+        "Inson terisida parazitlik qiluvchi qo'ziqorin",
+        "Bug'doy boshoqlarida qora kuya hosil qiluvchi parazit",
+        "Oziq sanoatida pishloq yetishtirishda qo'llaniladigan zamburug'"
+      ],
+      "answer": 0,
+      "explain": "Vertisill zamburug'i g'o'zaning o'tkazuvchi to'qimasida vilt kasalligini chaqiradi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «G'o'zaning o'tkazuvchi to'qimalarini zararlab, vilt (so'lish) kasalligini keltirib chiqaruvchi zamburug'»?",
+      "options": [
+        "Penitsill",
+        "Kladoniya",
+        "Mukor",
+        "Vertisill"
+      ],
+      "answer": 3,
+      "explain": "Vertisill zamburug'i g'o'zaning o'tkazuvchi to'qimasida vilt kasalligini chaqiradi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "Vertisill zamburug'i g'o'zaning o'tkazuvchi to'qimasida vilt kasalligini chaqiradi.",
+      "answer": true,
+      "explain": "Vertisill zamburug'i g'o'zaning o'tkazuvchi to'qimasida vilt kasalligini chaqiradi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Vertisill zamburug'i g'o'za ildizida azot to'plovchi foydali simbioz hosil qiladi.",
+      "answer": false,
+      "explain": "Noto'g'ri: vertisill g'o'za o'tkazuvchi to'qimasini zararlab vilt kasalligini qo'zg'atadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: G'o'zaning o'tkazuvchi to'qimalarini zararlab, vilt (so'lish) kasalligini keltirib chiqaruvchi zamburug' — bu ____.",
+      "answer": "Vertisill",
+      "explain": "Vertisill zamburug'i g'o'zaning o'tkazuvchi to'qimasida vilt kasalligini chaqiradi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Mikoriza» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Hayvonlarning yorug'lik tomon harakatlanishi",
+        "Zamburug' gifalarining yuksak o'simlik ildizlari bilan o'zaro foydali hamkorligi (ektotrof va endotrof)",
+        "Lishayniklarning tosh ustiga yopishib o'sadigan po'stloq shakli",
+        "Zamburug'larning spora bilan jinssiz ko'payish bosqichi"
+      ],
+      "answer": 1,
+      "explain": "Zamburug' va daraxt ildizining o'zaro foydali hamkorligi mikoriza deyiladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Zamburug' gifalarining yuksak o'simlik ildizlari bilan o'zaro foydali hamkorligi (ektotrof va endotrof)»?",
+      "options": [
+        "Sista",
+        "Tallom",
+        "Biofiltr",
+        "Mikoriza"
+      ],
+      "answer": 3,
+      "explain": "Zamburug' va daraxt ildizining o'zaro foydali hamkorligi mikoriza deyiladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "Zamburug' va daraxt ildizining o'zaro foydali hamkorligi mikoriza deyiladi.",
+      "answer": true,
+      "explain": "Zamburug' va daraxt ildizining o'zaro foydali hamkorligi mikoriza deyiladi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Mikoriza faqat g'o'za poyasida uchraydigan parazit kasallikdir.",
+      "answer": false,
+      "explain": "Noto'g'ri: mikoriza zamburug' va o'simlik ildizi o'rtasidagi foydali simbiozdir.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Zamburug' gifalarining yuksak o'simlik ildizlari bilan o'zaro foydali hamkorligi (ektotrof va endotrof) — bu ____.",
+      "answer": "Mikoriza",
+      "explain": "Zamburug' va daraxt ildizining o'zaro foydali hamkorligi mikoriza deyiladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Ektotrof va endotrof mikoriza» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Ektotrofda gifalar qayin va eman ildizini tashqaridan o'rasa, endotrofda ko'p yillik o'tlar ildizi ichiga kiradi",
+        "Endotrof faqat daraxtlar po'stlog'i ustida o'sadi",
+        "Ektotrof faqat suvo'tlarda, endotrof esa viruslarda kuzatiladi",
+        "Ikkala turda ham zamburug' o'simlikni butunlay quritib yuboradi"
+      ],
+      "answer": 0,
+      "explain": "Qayin va emanda ektotrof, ko'p yillik o'tlarda endotrof mikoriza uchraydi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Ektotrofda gifalar qayin va eman ildizini tashqaridan o'rasa, endotrofda ko'p yillik o'tlar ildizi ichiga kiradi»?",
+      "options": [
+        "Biofiltr",
+        "Taksis",
+        "Ektotrof",
+        "Partenogenez"
+      ],
+      "answer": 2,
+      "explain": "Qayin va emanda ektotrof, ko'p yillik o'tlarda endotrof mikoriza uchraydi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Qayin va emanda ektotrof, ko'p yillik o'tlarda endotrof mikoriza uchraydi.",
+      "answer": true,
+      "explain": "Qayin va emanda ektotrof, ko'p yillik o'tlarda endotrof mikoriza uchraydi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Ektotrof mikorizada zamburug' gifalari ildiz hujayralarining markaziy yadrosiga kiradi.",
+      "answer": false,
+      "explain": "Noto'g'ri: ektotrofda gifalar ildizni sirtdan o'raydi, hujayra ichiga esa endotrof mikorizada kiradi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Ektotrofda gifalar qayin va eman ildizini tashqaridan o'rasa, endotrofda ko'p yillik o'tlar ildizi ichiga kiradi — bu ____.",
+      "answer": "Ektotrof",
+      "explain": "Qayin va emanda ektotrof, ko'p yillik o'tlarda endotrof mikoriza uchraydi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Lishayniklar» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Zamburug' gifalari va bir hujayrali suvo't (yoki sianobakteriya) simbiozidan tashkil topgan 26 000 ga yaqin turlar",
+        "100 000 dan ortiq turga ega sof parazit zamburug'lar",
+        "Xlorofilli bor yuksak sporali o'simliklar",
+        "Faqat dengiz tubida yashaydigan qisqichbaqasimon hayvonlar"
+      ],
+      "answer": 0,
+      "explain": "Lishayniklar zamburug' va suvo'tning o'zaro foydali simbiozidan tashkil topgan.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Zamburug' gifalari va bir hujayrali suvo't (yoki sianobakteriya) simbiozidan tashkil topgan 26 000 ga yaqin turlar»?",
+      "options": [
+        "Zamburug'lar",
+        "Suvo'tlar",
+        "Moxlar",
+        "Lishayniklar"
+      ],
+      "answer": 3,
+      "explain": "Lishayniklar zamburug' va suvo'tning o'zaro foydali simbiozidan tashkil topgan.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Lishayniklar zamburug' va suvo'tning o'zaro foydali simbiozidan tashkil topgan.",
+      "answer": true,
+      "explain": "Lishayniklar zamburug' va suvo'tning o'zaro foydali simbiozidan tashkil topgan.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Lishayniklar tarkibida faqat zamburug' va bakteriofag birgalikda yashaydi.",
+      "answer": false,
+      "explain": "Noto'g'ri: lishaynik tanasi zamburug' gifalari hamda suvo't yoki sianobakteriya simbiozidir.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Zamburug' gifalari va bir hujayrali suvo't (yoki sianobakteriya) simbiozidan tashkil topgan 26 000 ga yaqin turlar — bu ____.",
+      "answer": "Lishayniklar",
+      "explain": "Lishayniklar zamburug' va suvo'tning o'zaro foydali simbiozidan tashkil topgan.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Yopishqoq (qobiqli) lishayniklar» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Qarag'ay shoxlaridan osilib turadigan butasimon usneya lishaynigi",
+        "Suvda suzib yuruvchi xrokokk suvo'ti",
+        "Tosh, daraxt po'stlog'i va tuproqqa mahkam yopishib o'sadigan batsidiya kabi lishayniklar",
+        "Bargsimon plastinka hosil qiladigan parmeliya turi"
+      ],
+      "answer": 2,
+      "explain": "Batsidiya tosh va daraxt po'stlog'iga yopishib o'sadigan lishaynikdir.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Tosh, daraxt po'stlog'i va tuproqqa mahkam yopishib o'sadigan batsidiya kabi lishayniklar»?",
+      "options": [
+        "Parmeliya",
+        "Batsidiya",
+        "Usneya",
+        "Kladoniya"
+      ],
+      "answer": 1,
+      "explain": "Batsidiya tosh va daraxt po'stlog'iga yopishib o'sadigan lishaynikdir.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Batsidiya tosh va daraxt po'stlog'iga yopishib o'sadigan lishaynikdir.",
+      "answer": true,
+      "explain": "Batsidiya tosh va daraxt po'stlog'iga yopishib o'sadigan lishaynikdir.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Batsidiya uzun soqol kabi daraxt shoxlaridan osilib turadigan butasimon lishaynikdir.",
+      "answer": false,
+      "explain": "Noto'g'ri: soqol kabi osiladigani soqolli usneya, batsidiya esa yopishqoq lishaynikdir.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Tosh, daraxt po'stlog'i va tuproqqa mahkam yopishib o'sadigan batsidiya kabi lishayniklar — bu ____.",
+      "answer": "Batsidiya",
+      "explain": "Batsidiya tosh va daraxt po'stlog'iga yopishib o'sadigan lishaynikdir.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Bargsimon va butasimon lishayniklar» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Parmeliya sharsimon bakteriya, kladoniya esa zamburug'dir",
+        "Usneya qoramollar ichagida yashovchi sodda hayvondir",
+        "Everniya va xantoriya g'o'za navlari hisoblanadi",
+        "Parmeliya bargsimon, kladoniya, soqolli usneya, everniya va xantoriya esa butasimon lishayniklarga kiradi"
+      ],
+      "answer": 3,
+      "explain": "Parmeliya bargsimon, kladoniya va usneya esa butasimon lishayniklardir.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Parmeliya bargsimon, kladoniya, soqolli usneya, everniya va xantoriya esa butasimon lishayniklarga kiradi»?",
+      "options": [
+        "Batsidiya",
+        "Penitsill",
+        "Parmeliya",
+        "Ossillatoriya"
+      ],
+      "answer": 2,
+      "explain": "Parmeliya bargsimon, kladoniya va usneya esa butasimon lishayniklardir.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "Parmeliya bargsimon, kladoniya va usneya esa butasimon lishayniklardir.",
+      "answer": true,
+      "explain": "Parmeliya bargsimon, kladoniya va usneya esa butasimon lishayniklardir.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Kladoniya va soqolli usneya bargsimon lishayniklar guruhiga kiradi.",
+      "answer": false,
+      "explain": "Noto'g'ri: kladoniya, usneya, everniya va xantoriya butasimon, parmeliya esa bargsimon lishaynikdir.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Parmeliya bargsimon, kladoniya, soqolli usneya, everniya va xantoriya esa butasimon lishayniklarga kiradi — bu ____.",
+      "answer": "Parmeliya",
+      "explain": "Parmeliya bargsimon, kladoniya va usneya esa butasimon lishayniklardir.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Lishayniklar — bioindikator» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Tuproq tarkibidagi tuzlarni butunlay yo'q qiluvchi organizm",
+        "Havo tarkibidagi oltingugurt gazi va zaharli moddalarga nihoyatda sezgir bo'lgani uchun havo tozaligi ko'rsatkichi",
+        "Barcha viruslarni havodan yutib zararsizlantiruvchi o'simlik",
+        "Sanoat shaharlarida havodagi tutun ichida eng tez ko'payuvchi tur"
+      ],
+      "answer": 1,
+      "explain": "Lishayniklar havo tozaligini ko'rsatuvchi tabiiy bioindikator hisoblanadi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Havo tarkibidagi oltingugurt gazi va zaharli moddalarga nihoyatda sezgir bo'lgani uchun havo tozaligi ko'rsatkichi»?",
+      "options": [
+        "Bioindikator",
+        "Taksis",
+        "Partenogenez",
+        "Biofiltr"
+      ],
+      "answer": 0,
+      "explain": "Lishayniklar havo tozaligini ko'rsatuvchi tabiiy bioindikator hisoblanadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Lishayniklar havo tozaligini ko'rsatuvchi tabiiy bioindikator hisoblanadi.",
+      "answer": true,
+      "explain": "Lishayniklar havo tozaligini ko'rsatuvchi tabiiy bioindikator hisoblanadi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Lishayniklar ifloslangan sanoat shaharlari havosida toza o'rmondan yaxshiroq o'sadi.",
+      "answer": false,
+      "explain": "Noto'g'ri: lishayniklar havo ifloslanishiga o'ta sezgir bo'lib, toza havo bioindikatoridir.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Havo tarkibidagi oltingugurt gazi va zaharli moddalarga nihoyatda sezgir bo'lgani uchun havo tozaligi ko'rsatkichi — bu ____.",
+      "answer": "Bioindikator",
+      "explain": "Lishayniklar havo tozaligini ko'rsatuvchi tabiiy bioindikator hisoblanadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Lixenin va lishaynik vitaminlari» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Lishaynikda hech qanday organik modda hosil bo'lmaydi",
+        "Lishaynik tarkibida faqat glikogen va insulin uchraydi",
+        "Lishaynikda zaxira lixenin uglevodi, xitin, saxaroza, amilaza hamda C, B6 va B12 vitaminlari to'planadi",
+        "Lishaynikda faqat murein va D vitamini bo'ladi"
+      ],
+      "answer": 2,
+      "explain": "Lishayniklarda lixenin uglevodi hamda C, B6, B12 vitaminlari bo'ladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Lishaynikda zaxira lixenin uglevodi, xitin, saxaroza, amilaza hamda C, B6 va B12 vitaminlari to'planadi»?",
+      "options": [
+        "Lixenin",
+        "Murein",
+        "Fikotsian",
+        "Glikokaliks"
+      ],
+      "answer": 0,
+      "explain": "Lishayniklarda lixenin uglevodi hamda C, B6, B12 vitaminlari bo'ladi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Lishayniklarda lixenin uglevodi hamda C, B6, B12 vitaminlari bo'ladi.",
+      "answer": true,
+      "explain": "Lishayniklarda lixenin uglevodi hamda C, B6, B12 vitaminlari bo'ladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Lishayniklarda zaxira modda sifatida faqat hayvon yog'lari to'planadi.",
+      "answer": false,
+      "explain": "Noto'g'ri: lishayniklarda o'ziga xos lixenin uglevodi, saxaroza va vitaminlar uchraydi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Lishaynikda zaxira lixenin uglevodi, xitin, saxaroza, amilaza hamda C, B6 va B12 vitaminlari to'planadi — bu ____.",
+      "answer": "Lixenin",
+      "explain": "Lishayniklarda lixenin uglevodi hamda C, B6, B12 vitaminlari bo'ladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Sista hosil qilish» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Bakteriyalarning kurtaklanib ko'payishi",
+        "Suv o'tlarining fotosintez jarayoni",
+        "Umurtqali hayvonlarning qishki migratsiyasi",
+        "Bir hujayrali hayvonlarning noqulay sharoitda himoya qobig'i o'rab tinim holatiga o'tishi"
+      ],
+      "answer": 3,
+      "explain": "Bir hujayrali hayvonlar noqulay sharoitdan saqlanish uchun sista hosil qiladi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Bir hujayrali hayvonlarning noqulay sharoitda himoya qobig'i o'rab tinim holatiga o'tishi»?",
+      "options": [
+        "Tallom",
+        "Sista",
+        "Spora",
+        "Kapsid"
+      ],
+      "answer": 1,
+      "explain": "Bir hujayrali hayvonlar noqulay sharoitdan saqlanish uchun sista hosil qiladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Bir hujayrali hayvonlar noqulay sharoitdan saqlanish uchun sista hosil qiladi.",
+      "answer": true,
+      "explain": "Bir hujayrali hayvonlar noqulay sharoitdan saqlanish uchun sista hosil qiladi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Sista ko'p hujayrali umurtqali hayvonlarning ko'payish organidir.",
+      "answer": false,
+      "explain": "Noto'g'ri: sista bir hujayrali sodda hayvonlarning noqulay sharoitdagi himoya shaklidir.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Bir hujayrali hayvonlarning noqulay sharoitda himoya qobig'i o'rab tinim holatiga o'tishi — bu ____.",
+      "answer": "Sista",
+      "explain": "Bir hujayrali hayvonlar noqulay sharoitdan saqlanish uchun sista hosil qiladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Taksis» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Zamburug' sporalarining shamolda tarqalishi",
+        "Suvo'tlarning gormogoniylarga bo'linishi",
+        "Bir hujayrali organizmlarning yorug'lik, harorat yoki kimyoviy ta'sirga javoban yo'nalgan harakati",
+        "Ko'p hujayrali hayvonlarning reflekslarsiz harakatsiz qolishi"
+      ],
+      "answer": 2,
+      "explain": "Bir hujayralilarning tashqi ta'sirga javoban yo'nalgan harakati taksis deyiladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Bir hujayrali organizmlarning yorug'lik, harorat yoki kimyoviy ta'sirga javoban yo'nalgan harakati»?",
+      "options": [
+        "Sista",
+        "Taksis",
+        "Refleks",
+        "Biofiltr"
+      ],
+      "answer": 1,
+      "explain": "Bir hujayralilarning tashqi ta'sirga javoban yo'nalgan harakati taksis deyiladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "Bir hujayralilarning tashqi ta'sirga javoban yo'nalgan harakati taksis deyiladi.",
+      "answer": true,
+      "explain": "Bir hujayralilarning tashqi ta'sirga javoban yo'nalgan harakati taksis deyiladi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Taksis faqat sutemizuvchilarda bosh miya ishtirokida kechadigan murakkab harakatdir.",
+      "answer": false,
+      "explain": "Noto'g'ri: taksis bir hujayralilarning yorug'lik yoki kimyoviy omilga javoban yo'nalgan harakatidir.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Bir hujayrali organizmlarning yorug'lik, harorat yoki kimyoviy ta'sirga javoban yo'nalgan harakati — bu ____.",
+      "answer": "Taksis",
+      "explain": "Bir hujayralilarning tashqi ta'sirga javoban yo'nalgan harakati taksis deyiladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Biofiltrlar» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Suvni oziq qoldiqlari va mayda zarralardan tozalab beruvchi mollyuskalar kabi filtrator hayvonlar",
+        "Havodagi gazlarni ko'rsatuvchi lishayniklar",
+        "Yirtqich sutemizuvchilarning ov usuli",
+        "Tuproq azotini to'plovchi dukkaklilar"
+      ],
+      "answer": 0,
+      "explain": "Suv havzalarini tozalashda mollyuskalar tabiiy biofiltr vazifasini bajaradi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Suvni oziq qoldiqlari va mayda zarralardan tozalab beruvchi mollyuskalar kabi filtrator hayvonlar»?",
+      "options": [
+        "Mikoriza",
+        "Bioindikator",
+        "Taksis",
+        "Biofiltr"
+      ],
+      "answer": 3,
+      "explain": "Suv havzalarini tozalashda mollyuskalar tabiiy biofiltr vazifasini bajaradi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "Suv havzalarini tozalashda mollyuskalar tabiiy biofiltr vazifasini bajaradi.",
+      "answer": true,
+      "explain": "Suv havzalarini tozalashda mollyuskalar tabiiy biofiltr vazifasini bajaradi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Biofiltrlar suvni zaharli moddalar bilan ataylab ifloslantiruvchi organizmlardir.",
+      "answer": false,
+      "explain": "Noto'g'ri: mollyuskalar kabi biofiltrlar suvni begona zarrachalardan tozalaydi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Suvni oziq qoldiqlari va mayda zarralardan tozalab beruvchi mollyuskalar kabi filtrator hayvonlar — bu ____.",
+      "answer": "Biofiltr",
+      "explain": "Suv havzalarini tozalashda mollyuskalar tabiiy biofiltr vazifasini bajaradi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Pichan tayoqchasi (1-laboratoriya)» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "100 °C da bir zumda halok bo'ladigan virus turi",
+        "Faqat daraxt po'stlog'ida o'sadigan lishaynik",
+        "Tuzli ko'llarda yashaydigan qisqichbaqa",
+        "Pichan qaynatmasini 15 daqiqa qaynatib 20–25 °C da saqlab metilen ko'ki bilan kuzatiladigan bakteriya"
+      ],
+      "answer": 3,
+      "explain": "Pichan tayoqchasini laboratoriya ishida metilen ko'ki yordamida bo'yab ko'riladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Pichan qaynatmasini 15 daqiqa qaynatib 20–25 °C da saqlab metilen ko'ki bilan kuzatiladigan bakteriya»?",
+      "options": [
+        "Glitserin",
+        "Spirt",
+        "Metilen ko'ki",
+        "Yod eritmasi"
+      ],
+      "answer": 2,
+      "explain": "Pichan tayoqchasini laboratoriya ishida metilen ko'ki yordamida bo'yab ko'riladi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Pichan tayoqchasini laboratoriya ishida metilen ko'ki yordamida bo'yab ko'riladi.",
+      "answer": true,
+      "explain": "Pichan tayoqchasini laboratoriya ishida metilen ko'ki yordamida bo'yab ko'riladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "15 daqiqa qaynatilganda pichan tayoqchasining sporalari ham butunlay nobud bo'ladi.",
+      "answer": false,
+      "explain": "Noto'g'ri: qaynatilganda boshqa bakteriyalar o'ladi, pichan tayoqchasi sporalari esa tirik qoladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Pichan qaynatmasini 15 daqiqa qaynatib 20–25 °C da saqlab metilen ko'ki bilan kuzatiladigan bakteriya — bu ____.",
+      "answer": "Metilen ko'ki",
+      "explain": "Pichan tayoqchasini laboratoriya ishida metilen ko'ki yordamida bo'yab ko'riladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Manna lishaynigi» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "G'o'zada uchraydigan vertisill",
+        "Sahro va cho'llarda shamol uchirib yuradigan, qadimda oziq sifatida ma'lum bo'lgan yeyishli lishaynik",
+        "Bug'doyda uchraydigan zang zamburug'i",
+        "Okean tubidagi ko'k-yashil suvo't"
+      ],
+      "answer": 1,
+      "explain": "Manna lishaynigi cho'l hududlarida uchraydi va qadimdan ma'lum.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Sahro va cho'llarda shamol uchirib yuradigan, qadimda oziq sifatida ma'lum bo'lgan yeyishli lishaynik»?",
+      "options": [
+        "Manna",
+        "Kladoniya",
+        "Parmeliya",
+        "Batsidiya"
+      ],
+      "answer": 0,
+      "explain": "Manna lishaynigi cho'l hududlarida uchraydi va qadimdan ma'lum.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Manna lishaynigi cho'l hududlarida uchraydi va qadimdan ma'lum.",
+      "answer": true,
+      "explain": "Manna lishaynigi cho'l hududlarida uchraydi va qadimdan ma'lum.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Manna lishaynigi faqat tropik dengiz tubida o'suvchi zaharli suvo'tdir.",
+      "answer": false,
+      "explain": "Noto'g'ri: manna cho'l va dashtlarda shamolda ko'chib yuradigan lishaynikdir.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Sahro va cho'llarda shamol uchirib yuradigan, qadimda oziq sifatida ma'lum bo'lgan yeyishli lishaynik — bu ____.",
+      "answer": "Manna",
+      "explain": "Manna lishaynigi cho'l hududlarida uchraydi va qadimdan ma'lum.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Qo'ziqorin mikroelementlari» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Qo'ziqorinlarda mineral elementlar umuman to'planmaydi",
+        "Qo'ziqorinlar fotosintez orqali yod va simob ishlab chiqaradi",
+        "Qo'ziqorin qobig'i sof kalsiy karbonatdan iborat",
+        "10–12 sm o'lchamgacha o'sadigan qo'ziqorin mevali tanasida temir, kalsiy va rux kabi elementlar ko'p bo'ladi"
+      ],
+      "answer": 3,
+      "explain": "Qo'ziqorin tarkibida temir, kalsiy va rux elementlari ko'p uchraydi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «10–12 sm o'lchamgacha o'sadigan qo'ziqorin mevali tanasida temir, kalsiy va rux kabi elementlar ko'p bo'ladi»?",
+      "options": [
+        "Qo'ziqorin",
+        "Xrokokk",
+        "Achitqi",
+        "Lishaynik"
+      ],
+      "answer": 0,
+      "explain": "Qo'ziqorin tarkibida temir, kalsiy va rux elementlari ko'p uchraydi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "Qo'ziqorin tarkibida temir, kalsiy va rux elementlari ko'p uchraydi.",
+      "answer": true,
+      "explain": "Qo'ziqorin tarkibida temir, kalsiy va rux elementlari ko'p uchraydi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Qo'ziqorinlar avtotrof bo'lib, quyosh nuri yordamida o'ziga ozuqa sintezlaydi.",
+      "answer": false,
+      "explain": "Noto'g'ri: qo'ziqorinlar geterotrof zamburug'lar bo'lib, tayyor organik modda bilan oziqlanadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: 10–12 sm o'lchamgacha o'sadigan qo'ziqorin mevali tanasida temir, kalsiy va rux kabi elementlar ko'p bo'ladi — bu ____.",
+      "answer": "Qo'ziqorin",
+      "explain": "Qo'ziqorin tarkibida temir, kalsiy va rux elementlari ko'p uchraydi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Partenogenez hayvonlarda» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Faqat zamburug'larda kuzatiladigan kurtaklanish",
+        "Urug'lanmagan tuxum hujayradan yangi organizmning rivojlanishi (masalan, shiralar va dafniyalarda)",
+        "Bakteriyalarning spora hosil qilish usuli",
+        "Mollyuskalarning suv tozalash jarayoni"
+      ],
+      "answer": 1,
+      "explain": "Ayrim hayvonlarda urug'lanmagan tuxumdan organizm rivojlanishi partenogenez deyiladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Urug'lanmagan tuxum hujayradan yangi organizmning rivojlanishi (masalan, shiralar va dafniyalarda)»?",
+      "options": [
+        "Shizogoniya",
+        "Taksis",
+        "Partenogenez",
+        "Kurtaklanish"
+      ],
+      "answer": 2,
+      "explain": "Ayrim hayvonlarda urug'lanmagan tuxumdan organizm rivojlanishi partenogenez deyiladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "Ayrim hayvonlarda urug'lanmagan tuxumdan organizm rivojlanishi partenogenez deyiladi.",
+      "answer": true,
+      "explain": "Ayrim hayvonlarda urug'lanmagan tuxumdan organizm rivojlanishi partenogenez deyiladi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Partenogenez faqat ikki jinsli yirik sutemizuvchilarda uchraydigan jarayondir.",
+      "answer": false,
+      "explain": "Noto'g'ri: partenogenez shiralar, dafniyalar va asalarilar kabi ayrim organizmlarda uchraydi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Urug'lanmagan tuxum hujayradan yangi organizmning rivojlanishi (masalan, shiralar va dafniyalarda) — bu ____.",
+      "answer": "Partenogenez",
+      "explain": "Ayrim hayvonlarda urug'lanmagan tuxumdan organizm rivojlanishi partenogenez deyiladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Umurtqasiz va xordali hayvonlar» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Yopishqoq, bargsimon va butasimon shakllar",
+        "Tallomli tuban va poyabargli yuksak guruhlar",
+        "Hayvonot olamining asosiy ikki katta guruhi — ichki tayanch o'qi bo'lmagan umurtqasizlar va xordalilar",
+        "DNK saqlovchi va RNK saqlovchi shakllar"
+      ],
+      "answer": 2,
+      "explain": "Hayvonot olami umurtqasiz va xordali hayvonlarga bo'linadi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Hayvonot olamining asosiy ikki katta guruhi — ichki tayanch o'qi bo'lmagan umurtqasizlar va xordalilar»?",
+      "options": [
+        "Xordalilar",
+        "Lishayniklar",
+        "Zamburug'lar",
+        "Prokariotlar"
+      ],
+      "answer": 0,
+      "explain": "Hayvonot olami umurtqasiz va xordali hayvonlarga bo'linadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Hayvonot olami umurtqasiz va xordali hayvonlarga bo'linadi.",
+      "answer": true,
+      "explain": "Hayvonot olami umurtqasiz va xordali hayvonlarga bo'linadi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Barcha hayvonlar hujayrasida xitin yoki sellyuloza qattiq qobig'i mavjud.",
+      "answer": false,
+      "explain": "Noto'g'ri: hayvon hujayralarida qattiq sellyuloza yoki xitinli devor bo'lmaydi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Hayvonot olamining asosiy ikki katta guruhi — ichki tayanch o'qi bo'lmagan umurtqasizlar va xordalilar — bu ____.",
+      "answer": "Xordalilar",
+      "explain": "Hayvonot olami umurtqasiz va xordali hayvonlarga bo'linadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Geterotrof zamburug'lar» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Faqat azot gazini o'zlashtirib yashashi",
+        "Xloroplastda fotosintez orqali uglevod sintezlashi",
+        "Xemosintez orqali anorganik moddalarni oksidlab oziqlanishi",
+        "Xlorofilli bo'lmagani uchun tayyor organik moddalar bilan saprofit yoki parazit holda oziqlanishi"
+      ],
+      "answer": 3,
+      "explain": "Zamburug'lar xlorofillsiz bo'lgani uchun geterotrof usulda oziqlanadi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Xlorofilli bo'lmagani uchun tayyor organik moddalar bilan saprofit yoki parazit holda oziqlanishi»?",
+      "options": [
+        "Fototrof",
+        "Geterotrof",
+        "Xemotrof",
+        "Avtotrof"
+      ],
+      "answer": 1,
+      "explain": "Zamburug'lar xlorofillsiz bo'lgani uchun geterotrof usulda oziqlanadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Zamburug'lar xlorofillsiz bo'lgani uchun geterotrof usulda oziqlanadi.",
+      "answer": true,
+      "explain": "Zamburug'lar xlorofillsiz bo'lgani uchun geterotrof usulda oziqlanadi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Zamburug'lar yashil barglar kabi xlorofill yordamida fotosintez qiladi.",
+      "answer": false,
+      "explain": "Noto'g'ri: zamburug'larda xlorofill yo'q, ular geterotrof organizmlardir.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Xlorofilli bo'lmagani uchun tayyor organik moddalar bilan saprofit yoki parazit holda oziqlanishi — bu ____.",
+      "answer": "Geterotrof",
+      "explain": "Zamburug'lar xlorofillsiz bo'lgani uchun geterotrof usulda oziqlanadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Tuban o'simliklar» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Yuksak o'simliklarning tanasi to'qima va organlarga ajralgan.",
+        "Zamburug' tanasi — mitselliy ingichka shoxlangan gifalardan tashkil topgan.",
+        "Zamburug'larning hujayra qobig'i tarkibida xitin moddasi bo'ladi.",
+        "Tuban o'simliklarning tanasi ildiz, poya va bargga to'liq bo'lingan."
+      ],
+      "answer": 3,
+      "explain": "Noto'g'ri: ildiz, poya va bargga yuksak o'simliklar bo'linadi, tuban o'simliklar tanasi tallomdir.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Tuban o'simliklar» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Zamburug'larning hujayra qobig'i o'simliklardagidek sof sellyulozadan tuzilgan.",
+        "Tuban o'simliklarning tanasi ildiz, poya va bargga to'liq bo'lingan.",
+        "Tuban o'simliklarning tanasi organlarga ajralmagan tallomdan iborat.",
+        "Yuksak o'simliklarda o'tkazuvchi to'qima va ildiz tizimi bo'lmaydi."
+      ],
+      "answer": 2,
+      "explain": "Tuban o'simliklarning tanasi organlarga ajralmagan tallomdan iborat.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Yuksak o'simliklar» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Yuksak o'simliklarda o'tkazuvchi to'qima va ildiz tizimi bo'lmaydi.",
+        "Zamburug' tanasi — mitselliy ingichka shoxlangan gifalardan tashkil topgan.",
+        "Achitqi zamburug'i kurtaklanib ko'payadi va shakarni spirtga parchalaydi.",
+        "Zamburug'larning hujayra qobig'i tarkibida xitin moddasi bo'ladi."
+      ],
+      "answer": 0,
+      "explain": "Noto'g'ri: yuksak o'simliklar organ va to'qimalarga ixtisoslashgan.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Yuksak o'simliklar» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Mitselliy ko'k-yashil suvo'tlarning gazli vakuolasini tashkil qiladi.",
+        "Yuksak o'simliklarning tanasi to'qima va organlarga ajralgan.",
+        "Zamburug'larning hujayra qobig'i o'simliklardagidek sof sellyulozadan tuzilgan.",
+        "Yuksak o'simliklarda o'tkazuvchi to'qima va ildiz tizimi bo'lmaydi."
+      ],
+      "answer": 1,
+      "explain": "Yuksak o'simliklarning tanasi to'qima va organlarga ajralgan.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Zamburug' hujayra po'sti» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Zamburug' tanasi — mitselliy ingichka shoxlangan gifalardan tashkil topgan.",
+        "Penitsill zamburug'idan tibbiyotda muhim antibiotik modda olinadi.",
+        "Zamburug'larning hujayra qobig'i o'simliklardagidek sof sellyulozadan tuzilgan.",
+        "Achitqi zamburug'i kurtaklanib ko'payadi va shakarni spirtga parchalaydi."
+      ],
+      "answer": 2,
+      "explain": "Noto'g'ri: zamburug' hujayra po'sti tarkibida hayvonlarga o'xshash xitin bo'ladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Zamburug' hujayra po'sti» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Zamburug'larning hujayra qobig'i tarkibida xitin moddasi bo'ladi.",
+        "Achitqi zamburug'i faqat mitselliy iplari va qalpoqcha hosil qilib ko'payadi.",
+        "Mitselliy ko'k-yashil suvo'tlarning gazli vakuolasini tashkil qiladi.",
+        "Zamburug'larning hujayra qobig'i o'simliklardagidek sof sellyulozadan tuzilgan."
+      ],
+      "answer": 0,
+      "explain": "Zamburug'larning hujayra qobig'i tarkibida xitin moddasi bo'ladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Darslik jumlasini to'ldiring: Zamburug'larning hujayra qobig'i tarkibida ____ moddasi bo'ladi.",
+      "answer": "Xitin",
+      "explain": "Zamburug'larning hujayra qobig'i tarkibida xitin moddasi bo'ladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Mitselliy va gifalar» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Achitqi zamburug'i kurtaklanib ko'payadi va shakarni spirtga parchalaydi.",
+        "Zang zamburug'ining oraliq xo'jayini zirk, asosiy xo'jayini bug'doydir.",
+        "Penitsill zamburug'idan tibbiyotda muhim antibiotik modda olinadi.",
+        "Mitselliy ko'k-yashil suvo'tlarning gazli vakuolasini tashkil qiladi."
+      ],
+      "answer": 3,
+      "explain": "Noto'g'ri: mitselliy zamburug' tanasini tashkil etuvchi gifalar tizimidir.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Mitselliy va gifalar» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Achitqi zamburug'i faqat mitselliy iplari va qalpoqcha hosil qilib ko'payadi.",
+        "Zamburug' tanasi — mitselliy ingichka shoxlangan gifalardan tashkil topgan.",
+        "Oq po'panak zamburug'idan non yopishda achitqi sifatida foydalaniladi.",
+        "Mitselliy ko'k-yashil suvo'tlarning gazli vakuolasini tashkil qiladi."
+      ],
+      "answer": 1,
+      "explain": "Zamburug' tanasi — mitselliy ingichka shoxlangan gifalardan tashkil topgan.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Darslik jumlasini to'ldiring: Zamburug' tanasi — ____ ingichka shoxlangan gifalardan tashkil topgan.",
+      "answer": "Mitselliy",
+      "explain": "Zamburug' tanasi — mitselliy ingichka shoxlangan gifalardan tashkil topgan.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Achitqi zamburug'i» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Achitqi zamburug'i faqat mitselliy iplari va qalpoqcha hosil qilib ko'payadi.",
+        "Vertisill zamburug'i g'o'zaning o'tkazuvchi to'qimasida vilt kasalligini chaqiradi.",
+        "Zang zamburug'ining oraliq xo'jayini zirk, asosiy xo'jayini bug'doydir.",
+        "Penitsill zamburug'idan tibbiyotda muhim antibiotik modda olinadi."
+      ],
+      "answer": 0,
+      "explain": "Noto'g'ri: achitqi bir hujayrali zamburug' bo'lib, asosan kurtaklanib ko'payadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Achitqi zamburug'i» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Oq po'panak zamburug'idan non yopishda achitqi sifatida foydalaniladi.",
+        "Zang zamburug'i zirk o'simligisiz bug'doyda umuman rivojlana olmaydi va oraliq xo'jayini g'o'zadir.",
+        "Achitqi zamburug'i kurtaklanib ko'payadi va shakarni spirtga parchalaydi.",
+        "Achitqi zamburug'i faqat mitselliy iplari va qalpoqcha hosil qilib ko'payadi."
+      ],
+      "answer": 2,
+      "explain": "Achitqi zamburug'i kurtaklanib ko'payadi va shakarni spirtga parchalaydi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Darslik jumlasini to'ldiring: ____ zamburug'i kurtaklanib ko'payadi va shakarni spirtga parchalaydi.",
+      "answer": "Achitqi",
+      "explain": "Achitqi zamburug'i kurtaklanib ko'payadi va shakarni spirtga parchalaydi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Penitsill va oq po'panak» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Zang zamburug'ining oraliq xo'jayini zirk, asosiy xo'jayini bug'doydir.",
+        "Oq po'panak zamburug'idan non yopishda achitqi sifatida foydalaniladi.",
+        "Zamburug' va daraxt ildizining o'zaro foydali hamkorligi mikoriza deyiladi.",
+        "Vertisill zamburug'i g'o'zaning o'tkazuvchi to'qimasida vilt kasalligini chaqiradi."
+      ],
+      "answer": 1,
+      "explain": "Noto'g'ri: non yopishda achitqi ishlatiladi, penitsilldan esa antibiotik olinadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Penitsill va oq po'panak» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Zang zamburug'i zirk o'simligisiz bug'doyda umuman rivojlana olmaydi va oraliq xo'jayini g'o'zadir.",
+        "Vertisill zamburug'i g'o'za ildizida azot to'plovchi foydali simbioz hosil qiladi.",
+        "Oq po'panak zamburug'idan non yopishda achitqi sifatida foydalaniladi.",
+        "Penitsill zamburug'idan tibbiyotda muhim antibiotik modda olinadi."
+      ],
+      "answer": 3,
+      "explain": "Penitsill zamburug'idan tibbiyotda muhim antibiotik modda olinadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Darslik jumlasini to'ldiring: ____ zamburug'idan tibbiyotda muhim antibiotik modda olinadi.",
+      "answer": "Penitsill",
+      "explain": "Penitsill zamburug'idan tibbiyotda muhim antibiotik modda olinadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Zang zamburug'i» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Zamburug' va daraxt ildizining o'zaro foydali hamkorligi mikoriza deyiladi.",
+        "Qayin va emanda ektotrof, ko'p yillik o'tlarda endotrof mikoriza uchraydi.",
+        "Zang zamburug'i zirk o'simligisiz bug'doyda umuman rivojlana olmaydi va oraliq xo'jayini g'o'zadir.",
+        "Vertisill zamburug'i g'o'zaning o'tkazuvchi to'qimasida vilt kasalligini chaqiradi."
+      ],
+      "answer": 2,
+      "explain": "Noto'g'ri: zang zamburug'ining oraliq xo'jayini zirk, asosiy xo'jayini esa bug'doy hisoblanadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Zang zamburug'i» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Vertisill zamburug'i g'o'za ildizida azot to'plovchi foydali simbioz hosil qiladi.",
+        "Zang zamburug'i zirk o'simligisiz bug'doyda umuman rivojlana olmaydi va oraliq xo'jayini g'o'zadir.",
+        "Mikoriza faqat g'o'za poyasida uchraydigan parazit kasallikdir.",
+        "Zang zamburug'ining oraliq xo'jayini zirk, asosiy xo'jayini bug'doydir."
+      ],
+      "answer": 3,
+      "explain": "Zang zamburug'ining oraliq xo'jayini zirk, asosiy xo'jayini bug'doydir.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Vertisill zamburug'i» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Qayin va emanda ektotrof, ko'p yillik o'tlarda endotrof mikoriza uchraydi.",
+        "Vertisill zamburug'i g'o'za ildizida azot to'plovchi foydali simbioz hosil qiladi.",
+        "Zamburug' va daraxt ildizining o'zaro foydali hamkorligi mikoriza deyiladi.",
+        "Lishayniklar zamburug' va suvo'tning o'zaro foydali simbiozidan tashkil topgan."
+      ],
+      "answer": 1,
+      "explain": "Noto'g'ri: vertisill g'o'za o'tkazuvchi to'qimasini zararlab vilt kasalligini qo'zg'atadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Vertisill zamburug'i» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Vertisill zamburug'i g'o'zaning o'tkazuvchi to'qimasida vilt kasalligini chaqiradi.",
+        "Vertisill zamburug'i g'o'za ildizida azot to'plovchi foydali simbioz hosil qiladi.",
+        "Mikoriza faqat g'o'za poyasida uchraydigan parazit kasallikdir.",
+        "Ektotrof mikorizada zamburug' gifalari ildiz hujayralarining markaziy yadrosiga kiradi."
+      ],
+      "answer": 0,
+      "explain": "Vertisill zamburug'i g'o'zaning o'tkazuvchi to'qimasida vilt kasalligini chaqiradi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Darslik jumlasini to'ldiring: ____ zamburug'i g'o'zaning o'tkazuvchi to'qimasida vilt kasalligini chaqiradi.",
+      "answer": "Vertisill",
+      "explain": "Vertisill zamburug'i g'o'zaning o'tkazuvchi to'qimasida vilt kasalligini chaqiradi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Mikoriza» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Qayin va emanda ektotrof, ko'p yillik o'tlarda endotrof mikoriza uchraydi.",
+        "Mikoriza faqat g'o'za poyasida uchraydigan parazit kasallikdir.",
+        "Lishayniklar zamburug' va suvo'tning o'zaro foydali simbiozidan tashkil topgan.",
+        "Batsidiya tosh va daraxt po'stlog'iga yopishib o'sadigan lishaynikdir."
+      ],
+      "answer": 1,
+      "explain": "Noto'g'ri: mikoriza zamburug' va o'simlik ildizi o'rtasidagi foydali simbiozdir.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Mikoriza» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Zamburug' va daraxt ildizining o'zaro foydali hamkorligi mikoriza deyiladi.",
+        "Mikoriza faqat g'o'za poyasida uchraydigan parazit kasallikdir.",
+        "Ektotrof mikorizada zamburug' gifalari ildiz hujayralarining markaziy yadrosiga kiradi.",
+        "Lishayniklar tarkibida faqat zamburug' va bakteriofag birgalikda yashaydi."
+      ],
+      "answer": 0,
+      "explain": "Zamburug' va daraxt ildizining o'zaro foydali hamkorligi mikoriza deyiladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Darslik jumlasini to'ldiring: Zamburug' va daraxt ildizining o'zaro foydali hamkorligi ____ deyiladi.",
+      "answer": "Mikoriza",
+      "explain": "Zamburug' va daraxt ildizining o'zaro foydali hamkorligi mikoriza deyiladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Ektotrof va endotrof mikoriza» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Parmeliya bargsimon, kladoniya va usneya esa butasimon lishayniklardir.",
+        "Batsidiya tosh va daraxt po'stlog'iga yopishib o'sadigan lishaynikdir.",
+        "Ektotrof mikorizada zamburug' gifalari ildiz hujayralarining markaziy yadrosiga kiradi.",
+        "Lishayniklar zamburug' va suvo'tning o'zaro foydali simbiozidan tashkil topgan."
+      ],
+      "answer": 2,
+      "explain": "Noto'g'ri: ektotrofda gifalar ildizni sirtdan o'raydi, hujayra ichiga esa endotrof mikorizada kiradi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Ektotrof va endotrof mikoriza» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Batsidiya uzun soqol kabi daraxt shoxlaridan osilib turadigan butasimon lishaynikdir.",
+        "Ektotrof mikorizada zamburug' gifalari ildiz hujayralarining markaziy yadrosiga kiradi.",
+        "Lishayniklar tarkibida faqat zamburug' va bakteriofag birgalikda yashaydi.",
+        "Qayin va emanda ektotrof, ko'p yillik o'tlarda endotrof mikoriza uchraydi."
+      ],
+      "answer": 3,
+      "explain": "Qayin va emanda ektotrof, ko'p yillik o'tlarda endotrof mikoriza uchraydi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Darslik jumlasini to'ldiring: Qayin va emanda ____, ko'p yillik o'tlarda endotrof mikoriza uchraydi.",
+      "answer": "Ektotrof",
+      "explain": "Qayin va emanda ektotrof, ko'p yillik o'tlarda endotrof mikoriza uchraydi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Lishayniklar» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Batsidiya tosh va daraxt po'stlog'iga yopishib o'sadigan lishaynikdir.",
+        "Parmeliya bargsimon, kladoniya va usneya esa butasimon lishayniklardir.",
+        "Lishayniklar havo tozaligini ko'rsatuvchi tabiiy bioindikator hisoblanadi.",
+        "Lishayniklar tarkibida faqat zamburug' va bakteriofag birgalikda yashaydi."
+      ],
+      "answer": 3,
+      "explain": "Noto'g'ri: lishaynik tanasi zamburug' gifalari hamda suvo't yoki sianobakteriya simbiozidir.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Lishayniklar» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Batsidiya uzun soqol kabi daraxt shoxlaridan osilib turadigan butasimon lishaynikdir.",
+        "Lishayniklar tarkibida faqat zamburug' va bakteriofag birgalikda yashaydi.",
+        "Lishayniklar zamburug' va suvo'tning o'zaro foydali simbiozidan tashkil topgan.",
+        "Kladoniya va soqolli usneya bargsimon lishayniklar guruhiga kiradi."
+      ],
+      "answer": 2,
+      "explain": "Lishayniklar zamburug' va suvo'tning o'zaro foydali simbiozidan tashkil topgan.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Darslik jumlasini to'ldiring: ____ zamburug' va suvo'tning o'zaro foydali simbiozidan tashkil topgan.",
+      "answer": "Lishayniklar",
+      "explain": "Lishayniklar zamburug' va suvo'tning o'zaro foydali simbiozidan tashkil topgan.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Yopishqoq (qobiqli) lishayniklar» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Batsidiya uzun soqol kabi daraxt shoxlaridan osilib turadigan butasimon lishaynikdir.",
+        "Lishayniklar havo tozaligini ko'rsatuvchi tabiiy bioindikator hisoblanadi.",
+        "Parmeliya bargsimon, kladoniya va usneya esa butasimon lishayniklardir.",
+        "Lishayniklarda lixenin uglevodi hamda C, B6, B12 vitaminlari bo'ladi."
+      ],
+      "answer": 0,
+      "explain": "Noto'g'ri: soqol kabi osiladigani soqolli usneya, batsidiya esa yopishqoq lishaynikdir.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Yopishqoq (qobiqli) lishayniklar» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Lishayniklar ifloslangan sanoat shaharlari havosida toza o'rmondan yaxshiroq o'sadi.",
+        "Batsidiya tosh va daraxt po'stlog'iga yopishib o'sadigan lishaynikdir.",
+        "Batsidiya uzun soqol kabi daraxt shoxlaridan osilib turadigan butasimon lishaynikdir.",
+        "Kladoniya va soqolli usneya bargsimon lishayniklar guruhiga kiradi."
+      ],
+      "answer": 1,
+      "explain": "Batsidiya tosh va daraxt po'stlog'iga yopishib o'sadigan lishaynikdir.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Darslik jumlasini to'ldiring: ____ tosh va daraxt po'stlog'iga yopishib o'sadigan lishaynikdir.",
+      "answer": "Batsidiya",
+      "explain": "Batsidiya tosh va daraxt po'stlog'iga yopishib o'sadigan lishaynikdir.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Bargsimon va butasimon lishayniklar» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Kladoniya va soqolli usneya bargsimon lishayniklar guruhiga kiradi.",
+        "Lishayniklarda lixenin uglevodi hamda C, B6, B12 vitaminlari bo'ladi.",
+        "Lishayniklar havo tozaligini ko'rsatuvchi tabiiy bioindikator hisoblanadi.",
+        "Bir hujayrali hayvonlar noqulay sharoitdan saqlanish uchun sista hosil qiladi."
+      ],
+      "answer": 0,
+      "explain": "Noto'g'ri: kladoniya, usneya, everniya va xantoriya butasimon, parmeliya esa bargsimon lishaynikdir.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Bargsimon va butasimon lishayniklar» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Kladoniya va soqolli usneya bargsimon lishayniklar guruhiga kiradi.",
+        "Lishayniklarda zaxira modda sifatida faqat hayvon yog'lari to'planadi.",
+        "Parmeliya bargsimon, kladoniya va usneya esa butasimon lishayniklardir.",
+        "Lishayniklar ifloslangan sanoat shaharlari havosida toza o'rmondan yaxshiroq o'sadi."
+      ],
+      "answer": 2,
+      "explain": "Parmeliya bargsimon, kladoniya va usneya esa butasimon lishayniklardir.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Darslik jumlasini to'ldiring: ____ bargsimon, kladoniya va usneya esa butasimon lishayniklardir.",
+      "answer": "Parmeliya",
+      "explain": "Parmeliya bargsimon, kladoniya va usneya esa butasimon lishayniklardir.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Lishayniklar — bioindikator» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Bir hujayrali hayvonlar noqulay sharoitdan saqlanish uchun sista hosil qiladi.",
+        "Bir hujayralilarning tashqi ta'sirga javoban yo'nalgan harakati taksis deyiladi.",
+        "Lishayniklarda lixenin uglevodi hamda C, B6, B12 vitaminlari bo'ladi.",
+        "Lishayniklar ifloslangan sanoat shaharlari havosida toza o'rmondan yaxshiroq o'sadi."
+      ],
+      "answer": 3,
+      "explain": "Noto'g'ri: lishayniklar havo ifloslanishiga o'ta sezgir bo'lib, toza havo bioindikatoridir.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Lishayniklar — bioindikator» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Lishayniklar ifloslangan sanoat shaharlari havosida toza o'rmondan yaxshiroq o'sadi.",
+        "Lishayniklar havo tozaligini ko'rsatuvchi tabiiy bioindikator hisoblanadi.",
+        "Sista ko'p hujayrali umurtqali hayvonlarning ko'payish organidir.",
+        "Lishayniklarda zaxira modda sifatida faqat hayvon yog'lari to'planadi."
+      ],
+      "answer": 1,
+      "explain": "Lishayniklar havo tozaligini ko'rsatuvchi tabiiy bioindikator hisoblanadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Darslik jumlasini to'ldiring: Lishayniklar havo tozaligini ko'rsatuvchi tabiiy ____ hisoblanadi.",
+      "answer": "Bioindikator",
+      "explain": "Lishayniklar havo tozaligini ko'rsatuvchi tabiiy bioindikator hisoblanadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Lixenin va lishaynik vitaminlari» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Bir hujayralilarning tashqi ta'sirga javoban yo'nalgan harakati taksis deyiladi.",
+        "Bir hujayrali hayvonlar noqulay sharoitdan saqlanish uchun sista hosil qiladi.",
+        "Suv havzalarini tozalashda mollyuskalar tabiiy biofiltr vazifasini bajaradi.",
+        "Lishayniklarda zaxira modda sifatida faqat hayvon yog'lari to'planadi."
+      ],
+      "answer": 3,
+      "explain": "Noto'g'ri: lishayniklarda o'ziga xos lixenin uglevodi, saxaroza va vitaminlar uchraydi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Lixenin va lishaynik vitaminlari» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Taksis faqat sutemizuvchilarda bosh miya ishtirokida kechadigan murakkab harakatdir.",
+        "Lishayniklarda lixenin uglevodi hamda C, B6, B12 vitaminlari bo'ladi.",
+        "Sista ko'p hujayrali umurtqali hayvonlarning ko'payish organidir.",
+        "Lishayniklarda zaxira modda sifatida faqat hayvon yog'lari to'planadi."
+      ],
+      "answer": 1,
+      "explain": "Lishayniklarda lixenin uglevodi hamda C, B6, B12 vitaminlari bo'ladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Darslik jumlasini to'ldiring: Lishayniklarda ____ uglevodi hamda C, B6, B12 vitaminlari bo'ladi.",
+      "answer": "Lixenin",
+      "explain": "Lishayniklarda lixenin uglevodi hamda C, B6, B12 vitaminlari bo'ladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Sista hosil qilish» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Suv havzalarini tozalashda mollyuskalar tabiiy biofiltr vazifasini bajaradi.",
+        "Bir hujayralilarning tashqi ta'sirga javoban yo'nalgan harakati taksis deyiladi.",
+        "Sista ko'p hujayrali umurtqali hayvonlarning ko'payish organidir.",
+        "Pichan tayoqchasini laboratoriya ishida metilen ko'ki yordamida bo'yab ko'riladi."
+      ],
+      "answer": 2,
+      "explain": "Noto'g'ri: sista bir hujayrali sodda hayvonlarning noqulay sharoitdagi himoya shaklidir.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Sista hosil qilish» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Bir hujayrali hayvonlar noqulay sharoitdan saqlanish uchun sista hosil qiladi.",
+        "Biofiltrlar suvni zaharli moddalar bilan ataylab ifloslantiruvchi organizmlardir.",
+        "Sista ko'p hujayrali umurtqali hayvonlarning ko'payish organidir.",
+        "Taksis faqat sutemizuvchilarda bosh miya ishtirokida kechadigan murakkab harakatdir."
+      ],
+      "answer": 0,
+      "explain": "Bir hujayrali hayvonlar noqulay sharoitdan saqlanish uchun sista hosil qiladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Darslik jumlasini to'ldiring: Bir hujayrali hayvonlar noqulay sharoitdan saqlanish uchun ____ hosil qiladi.",
+      "answer": "Sista",
+      "explain": "Bir hujayrali hayvonlar noqulay sharoitdan saqlanish uchun sista hosil qiladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Taksis» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Suv havzalarini tozalashda mollyuskalar tabiiy biofiltr vazifasini bajaradi.",
+        "Taksis faqat sutemizuvchilarda bosh miya ishtirokida kechadigan murakkab harakatdir.",
+        "Pichan tayoqchasini laboratoriya ishida metilen ko'ki yordamida bo'yab ko'riladi.",
+        "Manna lishaynigi cho'l hududlarida uchraydi va qadimdan ma'lum."
+      ],
+      "answer": 1,
+      "explain": "Noto'g'ri: taksis bir hujayralilarning yorug'lik yoki kimyoviy omilga javoban yo'nalgan harakatidir.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Taksis» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Biofiltrlar suvni zaharli moddalar bilan ataylab ifloslantiruvchi organizmlardir.",
+        "15 daqiqa qaynatilganda pichan tayoqchasining sporalari ham butunlay nobud bo'ladi.",
+        "Taksis faqat sutemizuvchilarda bosh miya ishtirokida kechadigan murakkab harakatdir.",
+        "Bir hujayralilarning tashqi ta'sirga javoban yo'nalgan harakati taksis deyiladi."
+      ],
+      "answer": 3,
+      "explain": "Bir hujayralilarning tashqi ta'sirga javoban yo'nalgan harakati taksis deyiladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Darslik jumlasini to'ldiring: Bir hujayralilarning tashqi ta'sirga javoban yo'nalgan harakati ____ deyiladi.",
+      "answer": "Taksis",
+      "explain": "Bir hujayralilarning tashqi ta'sirga javoban yo'nalgan harakati taksis deyiladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Biofiltrlar» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Qo'ziqorin tarkibida temir, kalsiy va rux elementlari ko'p uchraydi.",
+        "Manna lishaynigi cho'l hududlarida uchraydi va qadimdan ma'lum.",
+        "Biofiltrlar suvni zaharli moddalar bilan ataylab ifloslantiruvchi organizmlardir.",
+        "Pichan tayoqchasini laboratoriya ishida metilen ko'ki yordamida bo'yab ko'riladi."
+      ],
+      "answer": 2,
+      "explain": "Noto'g'ri: mollyuskalar kabi biofiltrlar suvni begona zarrachalardan tozalaydi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Biofiltrlar» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Suv havzalarini tozalashda mollyuskalar tabiiy biofiltr vazifasini bajaradi.",
+        "Biofiltrlar suvni zaharli moddalar bilan ataylab ifloslantiruvchi organizmlardir.",
+        "Manna lishaynigi faqat tropik dengiz tubida o'suvchi zaharli suvo'tdir.",
+        "15 daqiqa qaynatilganda pichan tayoqchasining sporalari ham butunlay nobud bo'ladi."
+      ],
+      "answer": 0,
+      "explain": "Suv havzalarini tozalashda mollyuskalar tabiiy biofiltr vazifasini bajaradi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Darslik jumlasini to'ldiring: Suv havzalarini tozalashda mollyuskalar tabiiy ____ vazifasini bajaradi.",
+      "answer": "Biofiltr",
+      "explain": "Suv havzalarini tozalashda mollyuskalar tabiiy biofiltr vazifasini bajaradi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Pichan tayoqchasi (1-laboratoriya)» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Manna lishaynigi cho'l hududlarida uchraydi va qadimdan ma'lum.",
+        "15 daqiqa qaynatilganda pichan tayoqchasining sporalari ham butunlay nobud bo'ladi.",
+        "Ayrim hayvonlarda urug'lanmagan tuxumdan organizm rivojlanishi partenogenez deyiladi.",
+        "Qo'ziqorin tarkibida temir, kalsiy va rux elementlari ko'p uchraydi."
+      ],
+      "answer": 1,
+      "explain": "Noto'g'ri: qaynatilganda boshqa bakteriyalar o'ladi, pichan tayoqchasi sporalari esa tirik qoladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Pichan tayoqchasi (1-laboratoriya)» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "15 daqiqa qaynatilganda pichan tayoqchasining sporalari ham butunlay nobud bo'ladi.",
+        "Qo'ziqorinlar avtotrof bo'lib, quyosh nuri yordamida o'ziga ozuqa sintezlaydi.",
+        "Pichan tayoqchasini laboratoriya ishida metilen ko'ki yordamida bo'yab ko'riladi.",
+        "Manna lishaynigi faqat tropik dengiz tubida o'suvchi zaharli suvo'tdir."
+      ],
+      "answer": 2,
+      "explain": "Pichan tayoqchasini laboratoriya ishida metilen ko'ki yordamida bo'yab ko'riladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Darslik jumlasini to'ldiring: Pichan tayoqchasini laboratoriya ishida ____ yordamida bo'yab ko'riladi.",
+      "answer": "Metilen ko'ki",
+      "explain": "Pichan tayoqchasini laboratoriya ishida metilen ko'ki yordamida bo'yab ko'riladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Manna lishaynigi» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Ayrim hayvonlarda urug'lanmagan tuxumdan organizm rivojlanishi partenogenez deyiladi.",
+        "Hayvonot olami umurtqasiz va xordali hayvonlarga bo'linadi.",
+        "Qo'ziqorin tarkibida temir, kalsiy va rux elementlari ko'p uchraydi.",
+        "Manna lishaynigi faqat tropik dengiz tubida o'suvchi zaharli suvo'tdir."
+      ],
+      "answer": 3,
+      "explain": "Noto'g'ri: manna cho'l va dashtlarda shamolda ko'chib yuradigan lishaynikdir.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Manna lishaynigi» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Manna lishaynigi cho'l hududlarida uchraydi va qadimdan ma'lum.",
+        "Qo'ziqorinlar avtotrof bo'lib, quyosh nuri yordamida o'ziga ozuqa sintezlaydi.",
+        "Partenogenez faqat ikki jinsli yirik sutemizuvchilarda uchraydigan jarayondir.",
+        "Manna lishaynigi faqat tropik dengiz tubida o'suvchi zaharli suvo'tdir."
+      ],
+      "answer": 0,
+      "explain": "Manna lishaynigi cho'l hududlarida uchraydi va qadimdan ma'lum.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Darslik jumlasini to'ldiring: ____ lishaynigi cho'l hududlarida uchraydi va qadimdan ma'lum.",
+      "answer": "Manna",
+      "explain": "Manna lishaynigi cho'l hududlarida uchraydi va qadimdan ma'lum.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Qo'ziqorin mikroelementlari» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Qo'ziqorinlar avtotrof bo'lib, quyosh nuri yordamida o'ziga ozuqa sintezlaydi.",
+        "Zamburug'lar xlorofillsiz bo'lgani uchun geterotrof usulda oziqlanadi.",
+        "Hayvonot olami umurtqasiz va xordali hayvonlarga bo'linadi.",
+        "Ayrim hayvonlarda urug'lanmagan tuxumdan organizm rivojlanishi partenogenez deyiladi."
+      ],
+      "answer": 0,
+      "explain": "Noto'g'ri: qo'ziqorinlar geterotrof zamburug'lar bo'lib, tayyor organik modda bilan oziqlanadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Qo'ziqorin mikroelementlari» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Barcha hayvonlar hujayrasida xitin yoki sellyuloza qattiq qobig'i mavjud.",
+        "Qo'ziqorinlar avtotrof bo'lib, quyosh nuri yordamida o'ziga ozuqa sintezlaydi.",
+        "Qo'ziqorin tarkibida temir, kalsiy va rux elementlari ko'p uchraydi.",
+        "Partenogenez faqat ikki jinsli yirik sutemizuvchilarda uchraydigan jarayondir."
+      ],
+      "answer": 2,
+      "explain": "Qo'ziqorin tarkibida temir, kalsiy va rux elementlari ko'p uchraydi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Darslik jumlasini to'ldiring: ____ tarkibida temir, kalsiy va rux elementlari ko'p uchraydi.",
+      "answer": "Qo'ziqorin",
+      "explain": "Qo'ziqorin tarkibida temir, kalsiy va rux elementlari ko'p uchraydi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Partenogenez hayvonlarda» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Tuban o'simliklarning tanasi organlarga ajralmagan tallomdan iborat.",
+        "Hayvonot olami umurtqasiz va xordali hayvonlarga bo'linadi.",
+        "Zamburug'lar xlorofillsiz bo'lgani uchun geterotrof usulda oziqlanadi.",
+        "Partenogenez faqat ikki jinsli yirik sutemizuvchilarda uchraydigan jarayondir."
+      ],
+      "answer": 3,
+      "explain": "Noto'g'ri: partenogenez shiralar, dafniyalar va asalarilar kabi ayrim organizmlarda uchraydi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Partenogenez hayvonlarda» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Partenogenez faqat ikki jinsli yirik sutemizuvchilarda uchraydigan jarayondir.",
+        "Ayrim hayvonlarda urug'lanmagan tuxumdan organizm rivojlanishi partenogenez deyiladi.",
+        "Zamburug'lar yashil barglar kabi xlorofill yordamida fotosintez qiladi.",
+        "Barcha hayvonlar hujayrasida xitin yoki sellyuloza qattiq qobig'i mavjud."
+      ],
+      "answer": 1,
+      "explain": "Ayrim hayvonlarda urug'lanmagan tuxumdan organizm rivojlanishi partenogenez deyiladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Darslik jumlasini to'ldiring: Ayrim hayvonlarda urug'lanmagan tuxumdan organizm rivojlanishi ____ deyiladi.",
+      "answer": "Partenogenez",
+      "explain": "Ayrim hayvonlarda urug'lanmagan tuxumdan organizm rivojlanishi partenogenez deyiladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Umurtqasiz va xordali hayvonlar» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Tuban o'simliklarning tanasi organlarga ajralmagan tallomdan iborat.",
+        "Zamburug'lar xlorofillsiz bo'lgani uchun geterotrof usulda oziqlanadi.",
+        "Barcha hayvonlar hujayrasida xitin yoki sellyuloza qattiq qobig'i mavjud.",
+        "Yuksak o'simliklarning tanasi to'qima va organlarga ajralgan."
+      ],
+      "answer": 2,
+      "explain": "Noto'g'ri: hayvon hujayralarida qattiq sellyuloza yoki xitinli devor bo'lmaydi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Umurtqasiz va xordali hayvonlar» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Zamburug'lar yashil barglar kabi xlorofill yordamida fotosintez qiladi.",
+        "Tuban o'simliklarning tanasi ildiz, poya va bargga to'liq bo'lingan.",
+        "Barcha hayvonlar hujayrasida xitin yoki sellyuloza qattiq qobig'i mavjud.",
+        "Hayvonot olami umurtqasiz va xordali hayvonlarga bo'linadi."
+      ],
+      "answer": 3,
+      "explain": "Hayvonot olami umurtqasiz va xordali hayvonlarga bo'linadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Geterotrof zamburug'lar» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Yuksak o'simliklarning tanasi to'qima va organlarga ajralgan.",
+        "Zamburug'lar yashil barglar kabi xlorofill yordamida fotosintez qiladi.",
+        "Tuban o'simliklarning tanasi organlarga ajralmagan tallomdan iborat.",
+        "Zamburug'larning hujayra qobig'i tarkibida xitin moddasi bo'ladi."
+      ],
+      "answer": 1,
+      "explain": "Noto'g'ri: zamburug'larda xlorofill yo'q, ular geterotrof organizmlardir.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Geterotrof zamburug'lar» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Zamburug'lar xlorofillsiz bo'lgani uchun geterotrof usulda oziqlanadi.",
+        "Zamburug'lar yashil barglar kabi xlorofill yordamida fotosintez qiladi.",
+        "Tuban o'simliklarning tanasi ildiz, poya va bargga to'liq bo'lingan.",
+        "Yuksak o'simliklarda o'tkazuvchi to'qima va ildiz tizimi bo'lmaydi."
+      ],
+      "answer": 0,
+      "explain": "Zamburug'lar xlorofillsiz bo'lgani uchun geterotrof usulda oziqlanadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Darslik jumlasini to'ldiring: Zamburug'lar xlorofillsiz bo'lgani uchun ____ usulda oziqlanadi.",
+      "answer": "Geterotrof",
+      "explain": "Zamburug'lar xlorofillsiz bo'lgani uchun geterotrof usulda oziqlanadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Darslik ma'lumotiga ko'ra, Zamburug'lar olamining ma'lum turlari soni nechaga teng?",
+      "options": [
+        "5 000",
+        "100 000 ga yaqin",
+        "26 000",
+        "1 000 000"
+      ],
+      "answer": 1,
+      "explain": "Zamburug'larning yer yuzida 100 000 ga yaqin turi ma'lum.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill",
+      "q": "Zamburug'lar olami uchun ma'lum turlari soni — ____.",
+      "answer": [
+        "100 000 ga yaqin",
+        "100000",
+        "100 000",
+        "100 ming"
+      ],
+      "explain": "Zamburug'larning yer yuzida 100 000 ga yaqin turi ma'lum.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Zamburug'larning yer yuzida 100 000 ga yaqin turi ma'lum.",
+      "answer": true,
+      "explain": "Zamburug'larning yer yuzida 100 000 ga yaqin turi ma'lum.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Tabiatda zamburug'larning atigi 2 000 ta turi aniqlangan.",
+      "answer": false,
+      "explain": "Noto'g'ri: darslikda zamburug'larning 100 000 ga yaqin turi mavjudligi ko'rsatilgan.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Zamburug'lar olami» ko'rsatkichiga oid NOTO'G'RI raqamli ma'lumotni aniqlang:",
+      "options": [
+        "Tabiatda zamburug'larning atigi 2 000 ta turi aniqlangan.",
+        "Tuban o'simliklarning tanasi organlarga ajralmagan tallomdan iborat.",
+        "Zamburug'larning hujayra qobig'i tarkibida xitin moddasi bo'ladi.",
+        "Yuksak o'simliklarning tanasi to'qima va organlarga ajralgan."
+      ],
+      "answer": 0,
+      "explain": "Noto'g'ri: darslikda zamburug'larning 100 000 ga yaqin turi mavjudligi ko'rsatilgan.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslik ma'lumotiga ko'ra, Lishayniklarning ma'lum turlari soni nechaga teng?",
+      "options": [
+        "500",
+        "3 000",
+        "26 000 ga yaqin",
+        "100 000"
+      ],
+      "answer": 2,
+      "explain": "Lishayniklarning dunyoda 26 000 ga yaqin turi mavjud.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Lishayniklar uchun ma'lum turlari soni — ____.",
+      "answer": [
+        "26 000 ga yaqin",
+        "26000",
+        "26 000",
+        "26 ming"
+      ],
+      "explain": "Lishayniklarning dunyoda 26 000 ga yaqin turi mavjud.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "Lishayniklarning dunyoda 26 000 ga yaqin turi mavjud.",
+      "answer": true,
+      "explain": "Lishayniklarning dunyoda 26 000 ga yaqin turi mavjud.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Lishayniklarning yer yuzida atigi 200 ga yaqin turi uchraydi.",
+      "answer": false,
+      "explain": "Noto'g'ri: lishayniklarning 26 000 ga yaqin turi ma'lum.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Lishayniklar» ko'rsatkichiga oid NOTO'G'RI raqamli ma'lumotni aniqlang:",
+      "options": [
+        "Zamburug' tanasi — mitselliy ingichka shoxlangan gifalardan tashkil topgan.",
+        "Zamburug'larning hujayra qobig'i tarkibida xitin moddasi bo'ladi.",
+        "Yuksak o'simliklarning tanasi to'qima va organlarga ajralgan.",
+        "Lishayniklarning yer yuzida atigi 200 ga yaqin turi uchraydi."
+      ],
+      "answer": 3,
+      "explain": "Noto'g'ri: lishayniklarning 26 000 ga yaqin turi ma'lum.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslik ma'lumotiga ko'ra, Qo'ziqorin mevali tanasining o'lchami nechaga teng?",
+      "options": [
+        "1–2 m",
+        "1–2 mm",
+        "10–12 sm",
+        "50–70 sm"
+      ],
+      "answer": 2,
+      "explain": "Qalpoqchali qo'ziqorinlarning mevali tanasi 10–12 sm ga yetadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Qo'ziqorin mevali tanasi uchun o'lchami — ____.",
+      "answer": [
+        "10–12 sm",
+        "10-12 sm",
+        "10–12"
+      ],
+      "explain": "Qalpoqchali qo'ziqorinlarning mevali tanasi 10–12 sm ga yetadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "Qalpoqchali qo'ziqorinlarning mevali tanasi 10–12 sm ga yetadi.",
+      "answer": true,
+      "explain": "Qalpoqchali qo'ziqorinlarning mevali tanasi 10–12 sm ga yetadi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Qo'ziqorinlar faqat mikroskop ostida ko'rinadigan 10 mkm li organizmlardir.",
+      "answer": false,
+      "explain": "Noto'g'ri: achitqi mikroskopik, qalpoqchali qo'ziqorinlar esa 10–12 sm bo'ladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Qo'ziqorin mevali tanasi» ko'rsatkichiga oid NOTO'G'RI raqamli ma'lumotni aniqlang:",
+      "options": [
+        "Achitqi zamburug'i kurtaklanib ko'payadi va shakarni spirtga parchalaydi.",
+        "Qo'ziqorinlar faqat mikroskop ostida ko'rinadigan 10 mkm li organizmlardir.",
+        "Zamburug' tanasi — mitselliy ingichka shoxlangan gifalardan tashkil topgan.",
+        "Zamburug'larning hujayra qobig'i tarkibida xitin moddasi bo'ladi."
+      ],
+      "answer": 1,
+      "explain": "Noto'g'ri: achitqi mikroskopik, qalpoqchali qo'ziqorinlar esa 10–12 sm bo'ladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslik ma'lumotiga ko'ra, 1-laboratoriya (pichan tayoqchasi)ning optimal saqlash harorati nechaga teng?",
+      "options": [
+        "0–4 °C",
+        "95–100 °C",
+        "60–70 °C",
+        "20–25 °C"
+      ],
+      "answer": 3,
+      "explain": "Pichan qaynatmasini 20–25 °C haroratda bir necha kun saqlanadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "1-laboratoriya (pichan tayoqchasi) uchun optimal saqlash harorati — ____.",
+      "answer": [
+        "20–25 °C",
+        "20-25",
+        "20–25°C"
+      ],
+      "explain": "Pichan qaynatmasini 20–25 °C haroratda bir necha kun saqlanadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "Pichan qaynatmasini 20–25 °C haroratda bir necha kun saqlanadi.",
+      "answer": true,
+      "explain": "Pichan qaynatmasini 20–25 °C haroratda bir necha kun saqlanadi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Pichan tayoqchasini o'stirish uchun qaynatmani -10 °C muzlatkichda saqlash lozim.",
+      "answer": false,
+      "explain": "Noto'g'ri: laboratoriya ishida qaynatma iliq joyda (20–25 °C) saqlanadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«1-laboratoriya (pichan tayoqchasi)» ko'rsatkichiga oid NOTO'G'RI raqamli ma'lumotni aniqlang:",
+      "options": [
+        "Pichan tayoqchasini o'stirish uchun qaynatmani -10 °C muzlatkichda saqlash lozim.",
+        "Penitsill zamburug'idan tibbiyotda muhim antibiotik modda olinadi.",
+        "Zamburug' tanasi — mitselliy ingichka shoxlangan gifalardan tashkil topgan.",
+        "Achitqi zamburug'i kurtaklanib ko'payadi va shakarni spirtga parchalaydi."
+      ],
+      "answer": 0,
+      "explain": "Noto'g'ri: laboratoriya ishida qaynatma iliq joyda (20–25 °C) saqlanadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Zamburug'lar va O'simliklar o'rtasidagi umumiy belgi qaysi?",
+      "options": [
+        "Hujayra qobig'iga ega bo'lishi va bir joyda o'sib rivojlanishi",
+        "Faqat hayvonlar kabi harakatlanishi",
+        "Barchasida xloroplast bo'lishi",
+        "Yadro membranasisiz bo'lishi"
+      ],
+      "answer": 0,
+      "explain": "Zamburug'lar va O'simliklar uchun umumiy belgi: hujayra qobig'iga ega bo'lishi va bir joyda o'sib rivojlanishi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagilardan qaysi belgi O'simliklardan farqli ravishda aynan Zamburug'larga xos?",
+      "options": [
+        "Mureindan iborat devorga ega bo'lishi",
+        "Avtotrof fotosintezi, sellyuloza qobig'i va kraxmal zaxirasi",
+        "Geterotrof oziqlanishi, xitin qobig'i va glikogen zaxirasi",
+        "Kapsid qobig'iga ega bo'lishi"
+      ],
+      "answer": 2,
+      "explain": "Zamburug'larga xos xususiyat: geterotrof oziqlanishi, xitin qobig'i va glikogen zaxirasi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagilardan qaysi xususiyat Zamburug'lardan farqli ravishda O'simliklarga xos?",
+      "options": [
+        "Kapsid qobig'iga ega bo'lishi",
+        "Avtotrof fotosintezi, sellyuloza qobig'i va kraxmal zaxirasi",
+        "Mureindan iborat devorga ega bo'lishi",
+        "Geterotrof oziqlanishi, xitin qobig'i va glikogen zaxirasi"
+      ],
+      "answer": 1,
+      "explain": "O'simliklarga xos xususiyat: avtotrof fotosintezi, sellyuloza qobig'i va kraxmal zaxirasi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Zamburug'lar» va «O'simliklar» juftligiga TEGISHLI BO'LMAGAN fikr qaysi?",
+      "options": [
+        "Zamburug'lar: geterotrof oziqlanishi, xitin qobig'i va glikogen zaxirasi",
+        "Hujayra qobig'iga ega bo'lishi va bir joyda o'sib rivojlanishi",
+        "O'simliklar: avtotrof fotosintezi, sellyuloza qobig'i va kraxmal zaxirasi",
+        "Barchasida xloroplast bo'lishi"
+      ],
+      "answer": 3,
+      "explain": "Noto'g'ri fikr: «Barchasida xloroplast bo'lishi» ularning hech biriga mos emas.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "Zamburug'lar uchun xos xususiyat: geterotrof oziqlanishi, xitin qobig'i va glikogen zaxirasi.",
+      "answer": true,
+      "explain": "Zamburug'lar — geterotrof oziqlanishi, xitin qobig'i va glikogen zaxirasi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "O'simliklar uchun xos xususiyat: avtotrof fotosintezi, sellyuloza qobig'i va kraxmal zaxirasi.",
+      "answer": true,
+      "explain": "O'simliklar — avtotrof fotosintezi, sellyuloza qobig'i va kraxmal zaxirasi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "O'simliklar uchun xos belgi aynan «geterotrof oziqlanishi, xitin qobig'i va glikogen zaxirasi» hisoblanadi.",
+      "answer": false,
+      "explain": "Noto'g'ri: bu xususiyat Zamburug'larga xos, O'simliklarga esa «avtotrof fotosintezi, sellyuloza qobig'i va kraxmal zaxirasi» xos.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Lishaynikdagi zamburug' va Lishaynikdagi suvo't o'rtasidagi umumiy belgi qaysi?",
+      "options": [
+        "Har ikkalasining ildiz bilan oziqlanishi",
+        "Ikkisining ham virus ekanligi",
+        "Har ikkalasining fotosintez qilishi",
+        "Lishaynik tanasida yagona simbiotik organizm sifatida yashashi"
+      ],
+      "answer": 3,
+      "explain": "Lishaynikdagi zamburug' va Lishaynikdagi suvo't uchun umumiy belgi: lishaynik tanasida yagona simbiotik organizm sifatida yashashi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagilardan qaysi belgi Lishaynikdagi suvo'tdan farqli ravishda aynan Lishaynikdagi zamburug'ga xos?",
+      "options": [
+        "Havodagi kislorodni butunlay yo'qotishi",
+        "Suv va mineral tuzlarni shimib, suvo'tni himoyalashi",
+        "Tuxum hujayra hosil qilishi",
+        "Fotosintez orqali organik moddalar sintezlashi"
+      ],
+      "answer": 1,
+      "explain": "Lishaynikdagi zamburug'ga xos xususiyat: suv va mineral tuzlarni shimib, suvo'tni himoyalashi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagilardan qaysi xususiyat Lishaynikdagi zamburug'dan farqli ravishda Lishaynikdagi suvo'tga xos?",
+      "options": [
+        "Fotosintez orqali organik moddalar sintezlashi",
+        "Suv va mineral tuzlarni shimib, suvo'tni himoyalashi",
+        "Havodagi kislorodni butunlay yo'qotishi",
+        "Tuxum hujayra hosil qilishi"
+      ],
+      "answer": 0,
+      "explain": "Lishaynikdagi suvo'tga xos xususiyat: fotosintez orqali organik moddalar sintezlashi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Lishaynikdagi zamburug'» va «Lishaynikdagi suvo't» juftligiga TEGISHLI BO'LMAGAN fikr qaysi?",
+      "options": [
+        "Lishaynik tanasida yagona simbiotik organizm sifatida yashashi",
+        "Lishaynikdagi suvo't: fotosintez orqali organik moddalar sintezlashi",
+        "Har ikkalasining fotosintez qilishi",
+        "Lishaynikdagi zamburug': suv va mineral tuzlarni shimib, suvo'tni himoyalashi"
+      ],
+      "answer": 2,
+      "explain": "Noto'g'ri fikr: «Har ikkalasining fotosintez qilishi» ularning hech biriga mos emas.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "Lishaynikdagi zamburug' uchun xos xususiyat: suv va mineral tuzlarni shimib, suvo'tni himoyalashi.",
+      "answer": true,
+      "explain": "Lishaynikdagi zamburug' — suv va mineral tuzlarni shimib, suvo'tni himoyalashi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Lishaynikdagi suvo't uchun xos xususiyat: fotosintez orqali organik moddalar sintezlashi.",
+      "answer": true,
+      "explain": "Lishaynikdagi suvo't — fotosintez orqali organik moddalar sintezlashi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Lishaynikdagi suvo't uchun xos belgi aynan «suv va mineral tuzlarni shimib, suvo'tni himoyalashi» hisoblanadi.",
+      "answer": false,
+      "explain": "Noto'g'ri: bu xususiyat Lishaynikdagi zamburug'ga xos, Lishaynikdagi suvo'tga esa «fotosintez orqali organik moddalar sintezlashi» xos.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "1-laboratoriya ishida pichan qaynatmasi nima sababdan 15 daqiqa qaynatib olinadi?",
+      "options": [
+        "Suv tarkibidagi barcha sporalarni butunlay yo'q qilish uchun",
+        "Begona bakteriyalar nobud bo'lib, pichan tayoqchasi sporalari tirik qolishi uchun",
+        "Pichan tarkibini toza sellyulozaga aylantirish uchun",
+        "Bakteriyalarni viruslarga aylantirish uchun"
+      ],
+      "answer": 1,
+      "explain": "15 daqiqa qaynatilganda vegetativ bakteriyalar o'ladi, chidamli pichan tayoqchasi sporalari saqlanib qoladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Shimol bug'ulari uchun qimmatli ozuqa hisoblanadigan, butasimon shakldagi lishaynik qaysi?",
+      "options": [
+        "Kladoniya",
+        "Batsidiya",
+        "Mukor",
+        "Penitsill"
+      ],
+      "answer": 0,
+      "explain": "Butasimon kladoniya lishaynigi shimoliy hududlarda bug'ular uchun muhim ozuqa hisoblanadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi qaysi belgi zamburug'larni ham o'simliklarga, ham hayvonlarga o'xshash alohida olamga ajratadi?",
+      "options": [
+        "Hujayrasiz tuzilishi va faqat suvda yashashi",
+        "Murein qobig'i va yadrosiz tuzilishi",
+        "Fotosintez qilishi va qattiq suyak skeletga ega bo'lishi",
+        "Cheksiz o'sishi o'simlikka, xitin va geterotrofligi hayvonga o'xshashligi"
+      ],
+      "answer": 3,
+      "explain": "Zamburug'lar bir joyda o'sishi bilan o'simliklarga, geterotrofligi va xitin moddasi bilan hayvonlarga o'xshaydi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Lishayniklar tarkibida uchraydigan va zaxira oziq vazifasini bajaradigan o'ziga xos modda qaysi?",
+      "options": [
+        "Fikotsian",
+        "Peptid",
+        "Lixenin",
+        "Murein"
+      ],
+      "answer": 2,
+      "explain": "Lishayniklarda zaxira uglevod — lixenin hamda saxaroza, amilaza va vitaminlar uchraydi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «Tallom» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "Ildizni sirtdan o'raydigan mikoriza",
+        "Tuban o'simlikning organlarsiz tanasi",
+        "Zamburug' tanasidagi ingichka ip",
+        "Zamburug' va o'simlik ildizi simbiozi"
+      ],
+      "answer": 1,
+      "explain": "Tallom — tuban o'simlikning organlarsiz tanasi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«Tuban o'simlikning organlarsiz tanasi» izohi qaysi atama yoki ko'rsatkichga tegishli?",
+      "options": [
+        "Ektotrof",
+        "Gifa",
+        "Tallom",
+        "Mikoriza"
+      ],
+      "answer": 2,
+      "explain": "Tallom — tuban o'simlikning organlarsiz tanasi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Tallom» — tuban o'simlikning organlarsiz tanasi.",
+      "answer": true,
+      "explain": "Tallom — tuban o'simlikning organlarsiz tanasi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «Gifa» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "Tuban o'simlikning organlarsiz tanasi",
+        "Zamburug' va o'simlik ildizi simbiozi",
+        "Ildizni sirtdan o'raydigan mikoriza",
+        "Zamburug' tanasidagi ingichka ip"
+      ],
+      "answer": 3,
+      "explain": "Gifa — zamburug' tanasidagi ingichka ip.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«Zamburug' tanasidagi ingichka ip» izohi qaysi atama yoki ko'rsatkichga tegishli?",
+      "options": [
+        "Gifa",
+        "Mikoriza",
+        "Ektotrof",
+        "Tallom"
+      ],
+      "answer": 0,
+      "explain": "Gifa — zamburug' tanasidagi ingichka ip.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Gifa» — zamburug' tanasidagi ingichka ip.",
+      "answer": true,
+      "explain": "Gifa — zamburug' tanasidagi ingichka ip.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «Mikoriza» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "Ildizni sirtdan o'raydigan mikoriza",
+        "Zamburug' va o'simlik ildizi simbiozi",
+        "Tuban o'simlikning organlarsiz tanasi",
+        "Zamburug' tanasidagi ingichka ip"
+      ],
+      "answer": 1,
+      "explain": "Mikoriza — zamburug' va o'simlik ildizi simbiozi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«Zamburug' va o'simlik ildizi simbiozi» izohi qaysi atama yoki ko'rsatkichga tegishli?",
+      "options": [
+        "Ektotrof",
+        "Gifa",
+        "Tallom",
+        "Mikoriza"
+      ],
+      "answer": 3,
+      "explain": "Mikoriza — zamburug' va o'simlik ildizi simbiozi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Mikoriza» — zamburug' va o'simlik ildizi simbiozi.",
+      "answer": true,
+      "explain": "Mikoriza — zamburug' va o'simlik ildizi simbiozi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «Ektotrof» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "Zamburug' va o'simlik ildizi simbiozi",
+        "Zamburug' tanasidagi ingichka ip",
+        "Ildizni sirtdan o'raydigan mikoriza",
+        "Tuban o'simlikning organlarsiz tanasi"
+      ],
+      "answer": 2,
+      "explain": "Ektotrof — ildizni sirtdan o'raydigan mikoriza.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«Ildizni sirtdan o'raydigan mikoriza» izohi qaysi atama yoki ko'rsatkichga tegishli?",
+      "options": [
+        "Ektotrof",
+        "Mikoriza",
+        "Tallom",
+        "Gifa"
+      ],
+      "answer": 0,
+      "explain": "Ektotrof — ildizni sirtdan o'raydigan mikoriza.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Ektotrof» — ildizni sirtdan o'raydigan mikoriza.",
+      "answer": true,
+      "explain": "Ektotrof — ildizni sirtdan o'raydigan mikoriza.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «Endotrof» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "Tuban o'simlikning organlarsiz tanasi",
+        "Ildiz hujayrasiga kiruvchi mikoriza",
+        "Zamburug' va o'simlik ildizi simbiozi",
+        "Zamburug' tanasidagi ingichka ip"
+      ],
+      "answer": 1,
+      "explain": "Endotrof — ildiz hujayrasiga kiruvchi mikoriza.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«Ildiz hujayrasiga kiruvchi mikoriza» izohi qaysi atama yoki ko'rsatkichga tegishli?",
+      "options": [
+        "Mikoriza",
+        "Tallom",
+        "Gifa",
+        "Endotrof"
+      ],
+      "answer": 3,
+      "explain": "Endotrof — ildiz hujayrasiga kiruvchi mikoriza.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Endotrof» — ildiz hujayrasiga kiruvchi mikoriza.",
+      "answer": true,
+      "explain": "Endotrof — ildiz hujayrasiga kiruvchi mikoriza.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «Bioindikator» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "Toza havo ko'rsatkichi (lishaynik)",
+        "Zamburug' va o'simlik ildizi simbiozi",
+        "Zamburug' tanasidagi ingichka ip",
+        "Tuban o'simlikning organlarsiz tanasi"
+      ],
+      "answer": 0,
+      "explain": "Bioindikator — toza havo ko'rsatkichi (lishaynik).",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«Toza havo ko'rsatkichi (lishaynik)» izohi qaysi atama yoki ko'rsatkichga tegishli?",
+      "options": [
+        "Tallom",
+        "Mikoriza",
+        "Bioindikator",
+        "Gifa"
+      ],
+      "answer": 2,
+      "explain": "Bioindikator — toza havo ko'rsatkichi (lishaynik).",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Bioindikator» — toza havo ko'rsatkichi (lishaynik).",
+      "answer": true,
+      "explain": "Bioindikator — toza havo ko'rsatkichi (lishaynik).",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «Lixenin» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "Zamburug' tanasidagi ingichka ip",
+        "Lishaynikdagi zaxira uglevod",
+        "Zamburug' va o'simlik ildizi simbiozi",
+        "Tuban o'simlikning organlarsiz tanasi"
+      ],
+      "answer": 1,
+      "explain": "Lixenin — lishaynikdagi zaxira uglevod.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«Lishaynikdagi zaxira uglevod» izohi qaysi atama yoki ko'rsatkichga tegishli?",
+      "options": [
+        "Tallom",
+        "Mikoriza",
+        "Lixenin",
+        "Gifa"
+      ],
+      "answer": 2,
+      "explain": "Lixenin — lishaynikdagi zaxira uglevod.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Lixenin» — lishaynikdagi zaxira uglevod.",
+      "answer": true,
+      "explain": "Lixenin — lishaynikdagi zaxira uglevod.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «Sista» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "Soddalarning noqulay sharoit qobig'i",
+        "Zamburug' tanasidagi ingichka ip",
+        "Zamburug' va o'simlik ildizi simbiozi",
+        "Tuban o'simlikning organlarsiz tanasi"
+      ],
+      "answer": 0,
+      "explain": "Sista — soddalarning noqulay sharoit qobig'i.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«Soddalarning noqulay sharoit qobig'i» izohi qaysi atama yoki ko'rsatkichga tegishli?",
+      "options": [
+        "Mikoriza",
+        "Tallom",
+        "Gifa",
+        "Sista"
+      ],
+      "answer": 3,
+      "explain": "Sista — soddalarning noqulay sharoit qobig'i.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Sista» — soddalarning noqulay sharoit qobig'i.",
+      "answer": true,
+      "explain": "Sista — soddalarning noqulay sharoit qobig'i.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «Taksis» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "Zamburug' tanasidagi ingichka ip",
+        "Yo'nalgan harakat reaksiyasi",
+        "Zamburug' va o'simlik ildizi simbiozi",
+        "Tuban o'simlikning organlarsiz tanasi"
+      ],
+      "answer": 1,
+      "explain": "Taksis — yo'nalgan harakat reaksiyasi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«Yo'nalgan harakat reaksiyasi» izohi qaysi atama yoki ko'rsatkichga tegishli?",
+      "options": [
+        "Taksis",
+        "Mikoriza",
+        "Gifa",
+        "Tallom"
+      ],
+      "answer": 0,
+      "explain": "Taksis — yo'nalgan harakat reaksiyasi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Taksis» — yo'nalgan harakat reaksiyasi.",
+      "answer": true,
+      "explain": "Taksis — yo'nalgan harakat reaksiyasi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «Biofiltr» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "Zamburug' va o'simlik ildizi simbiozi",
+        "Zamburug' tanasidagi ingichka ip",
+        "Suvni tozalovchi mollyuskalar",
+        "Tuban o'simlikning organlarsiz tanasi"
+      ],
+      "answer": 2,
+      "explain": "Biofiltr — suvni tozalovchi mollyuskalar.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«Suvni tozalovchi mollyuskalar» izohi qaysi atama yoki ko'rsatkichga tegishli?",
+      "options": [
+        "Gifa",
+        "Tallom",
+        "Mikoriza",
+        "Biofiltr"
+      ],
+      "answer": 3,
+      "explain": "Biofiltr — suvni tozalovchi mollyuskalar.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Biofiltr» — suvni tozalovchi mollyuskalar.",
+      "answer": true,
+      "explain": "Biofiltr — suvni tozalovchi mollyuskalar.",
+      "difficulty": "easy"
+    }
+  ],
+  "cards": [
+    [
+      "Tallom",
+      "Tuban o'simliklarning tanasi organlarga ajralmagan tallomdan iborat."
+    ],
+    [
+      "Poyabargli",
+      "Yuksak o'simliklarning tanasi to'qima va organlarga ajralgan."
+    ],
+    [
+      "Xitin",
+      "Zamburug'larning hujayra qobig'i tarkibida xitin moddasi bo'ladi."
+    ],
+    [
+      "Mitselliy",
+      "Zamburug' tanasini tashkil etuvchi ingichka shoxlangan iplar"
+    ],
+    [
+      "Achitqi",
+      "Kurtaklanish yo'li bilan ko'payib"
+    ],
+    [
+      "Penitsill",
+      "Penitsill zamburug'idan tibbiyotda muhim antibiotik modda olinadi."
+    ],
+    [
+      "Zang zamburug'i",
+      "Oraliq xo'jayini zirk o'simligi"
+    ],
+    [
+      "Vertisill",
+      "G'o'zaning o'tkazuvchi to'qimalarini zararlab, vilt"
+    ],
+    [
+      "Mikoriza",
+      "Zamburug' gifalarining yuksak o'simlik ildizlari bilan o'zaro foydali"
+    ],
+    [
+      "Ektotrof",
+      "Ektotrofda gifalar qayin va eman ildizini tashqaridan o'rasa"
+    ],
+    [
+      "Lishayniklar",
+      "Zamburug' gifalari va bir hujayrali suvo't"
+    ],
+    [
+      "Batsidiya",
+      "Batsidiya tosh va daraxt po'stlog'iga yopishib o'sadigan lishaynikdir."
+    ],
+    [
+      "Parmeliya",
+      "Parmeliya bargsimon"
+    ],
+    [
+      "Bioindikator",
+      "Havo tarkibidagi oltingugurt gazi va zaharli moddalarga nihoyatda"
+    ],
+    [
+      "Lixenin",
+      "Lishayniklarda lixenin uglevodi hamda C, B6, B12 vitaminlari bo'ladi."
+    ],
+    [
+      "Sista",
+      "Bir hujayrali hayvonlarning noqulay sharoitda himoya qobig'i o'rab"
+    ],
+    [
+      "Taksis",
+      "Bir hujayrali organizmlarning yorug'lik"
+    ],
+    [
+      "Biofiltr",
+      "Suvni oziq qoldiqlari va mayda zarralardan tozalab beruvchi"
+    ],
+    [
+      "Metilen ko'ki",
+      "Pichan qaynatmasini 15 daqiqa qaynatib 20–25 °C da saqlab metilen"
+    ],
+    [
+      "Manna",
+      "Manna lishaynigi cho'l hududlarida uchraydi va qadimdan ma'lum."
+    ],
+    [
+      "Qo'ziqorin",
+      "Qo'ziqorin tarkibida temir, kalsiy va rux elementlari ko'p uchraydi."
+    ],
+    [
+      "Partenogenez",
+      "Urug'lanmagan tuxum hujayradan yangi organizmning rivojlanishi"
+    ],
+    [
+      "Xordalilar",
+      "Hayvonot olami umurtqasiz va xordali hayvonlarga bo'linadi."
+    ],
+    [
+      "Geterotrof",
+      "Zamburug'lar xlorofillsiz bo'lgani uchun geterotrof usulda oziqlanadi."
+    ],
+    [
+      "Zamburug'lar olami",
+      "100 000 ga yaqin"
+    ],
+    [
+      "Qo'ziqorin mevali tanasi",
+      "10–12 sm"
+    ],
+    [
+      "1-laboratoriya (pichan tayoqchasi)",
+      "20–25 °C"
+    ],
+    [
+      "Gifa",
+      "Zamburug' tanasidagi ingichka ip"
+    ],
+    [
+      "Endotrof",
+      "Ildiz hujayrasiga kiruvchi mikoriza"
+    ]
+  ]
+}

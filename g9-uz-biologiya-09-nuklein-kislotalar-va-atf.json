@@ -1,0 +1,2480 @@
+{
+  "id": "g9-uz-biologiya-09-nuklein-kislotalar-va-atf",
+  "subjectId": "g9-uz-biologiya",
+  "grade": "9",
+  "lang": "uz",
+  "subjectName": "Biologiya",
+  "topicTitle": "28–29-§. Nuklein kislotalar (DNK, RNK), ATF va amilaza fermenti (4-laboratoriya)",
+  "title": "28–29-§. Nuklein kislotalar (DNK, RNK), ATF va amilaza fermenti (4-laboratoriya)",
+  "source": "Biologiya 9-sinf (2019), IV bob, 28–29-§, 72–76-betlar",
+  "questions": [
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Nuklein kislotalar kashfiyoti» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "1865-yilda G. Mendel kashf etgan irsiy omil",
+        "1831-yilda R. Braun kashf etgan yadrocha",
+        "1953-yilda F. Misher kashf etgan qo'sh spiral",
+        "1869-yilda shveysariyalik olim F. Misher tomonidan leykotsit hujayralari yadrosidan kashf etilgan modda («nuklein»)"
+      ],
+      "answer": 3,
+      "explain": "Nuklein kislotalarni 1869-yilda shveysariyalik olim F. Misher kashf etgan.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «1869-yilda shveysariyalik olim F. Misher tomonidan leykotsit hujayralari yadrosidan kashf etilgan modda («nuklein»)»?",
+      "options": [
+        "R. Braun",
+        "F. Misher",
+        "J. Uotson",
+        "F. Krik"
+      ],
+      "answer": 1,
+      "explain": "Nuklein kislotalarni 1869-yilda shveysariyalik olim F. Misher kashf etgan.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Nuklein kislotalarni 1869-yilda shveysariyalik olim F. Misher kashf etgan.",
+      "answer": true,
+      "explain": "Nuklein kislotalarni 1869-yilda shveysariyalik olim F. Misher kashf etgan.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Nuklein kislotalarni 1869-yilda Jeyms Uotson bakteriyalardan topgan.",
+      "answer": false,
+      "explain": "Noto'g'ri: 1869-yilda F. Misher kashf etgan, Uotson va Krik esa 1953-yilda DNK modelini yaratgan.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: 1869-yilda shveysariyalik olim F. Misher tomonidan leykotsit hujayralari yadrosidan kashf etilgan modda («nuklein») — bu ____.",
+      "answer": "F. Misher",
+      "explain": "Nuklein kislotalarni 1869-yilda shveysariyalik olim F. Misher kashf etgan.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Nukleotid tuzilishi» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Faqat olti uglerodli glukozadan tuzilgan halqa",
+        "Amino guruh va karboksil guruhdan tuzilgan monomer",
+        "Nuklein kislotalarning monomeri bo'lib, azot asosi, besh uglerodli qand (pentoza) va fosfat kislota qoldig'idan tuzilgan",
+        "Glitserin va uchta yog' kislotasidan tuzilgan efir"
+      ],
+      "answer": 2,
+      "explain": "Nukleotid azot asosi, pentoza va fosfat kislota qoldig'idan tashkil topgan.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Nuklein kislotalarning monomeri bo'lib, azot asosi, besh uglerodli qand (pentoza) va fosfat kislota qoldig'idan tuzilgan»?",
+      "options": [
+        "Nukleotid",
+        "Fosfolipid",
+        "Monosaxarid",
+        "Aminokislota"
+      ],
+      "answer": 0,
+      "explain": "Nukleotid azot asosi, pentoza va fosfat kislota qoldig'idan tashkil topgan.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Nukleotid azot asosi, pentoza va fosfat kislota qoldig'idan tashkil topgan.",
+      "answer": true,
+      "explain": "Nukleotid azot asosi, pentoza va fosfat kislota qoldig'idan tashkil topgan.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Nukleotid tarkibiga faqat ikkita qism — glukoza va aminokislota kiradi.",
+      "answer": false,
+      "explain": "Noto'g'ri: har bir nukleotid 3 qismdan (azot asosi, pentoza va fosfat kislota) iborat.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Nuklein kislotalarning monomeri bo'lib, azot asosi, besh uglerodli qand (pentoza) va fosfat kislota qoldig'idan tuzilgan — bu ____.",
+      "answer": "Nukleotid",
+      "explain": "Nukleotid azot asosi, pentoza va fosfat kislota qoldig'idan tashkil topgan.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «DNK azot asoslari» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "DNK tarkibidagi to'rtta azot asosi: Adenin (A), Timin (T), Guanin (G) va Sitozin (S)",
+        "Faqat ikki xil asos — Adenin va Timin",
+        "Adenin (A), Uratsil (U), Guanin (G) va Sitozin (S)",
+        "Aminokislotalar va steroid asoslari"
+      ],
+      "answer": 0,
+      "explain": "DNK tarkibida adenin, timin, guanin va sitozin azot asoslari uchraydi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «DNK tarkibidagi to'rtta azot asosi: Adenin (A), Timin (T), Guanin (G) va Sitozin (S)»?",
+      "options": [
+        "Riboza",
+        "Glitserin",
+        "Uratsil",
+        "Timin"
+      ],
+      "answer": 3,
+      "explain": "DNK tarkibida adenin, timin, guanin va sitozin azot asoslari uchraydi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "DNK tarkibida adenin, timin, guanin va sitozin azot asoslari uchraydi.",
+      "answer": true,
+      "explain": "DNK tarkibida adenin, timin, guanin va sitozin azot asoslari uchraydi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "DNK molekulasida timin o'rniga uratsil azot asosi uchraydi.",
+      "answer": false,
+      "explain": "Noto'g'ri: uratsil RNK da, timin esa DNK tarkibida bo'ladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: DNK tarkibidagi to'rtta azot asosi: Adenin (A), Timin (T), Guanin (G) va Sitozin (S) — bu ____.",
+      "answer": "Timin",
+      "explain": "DNK tarkibida adenin, timin, guanin va sitozin azot asoslari uchraydi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Komplementarlik prinsipi» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Har ikki zanjirning bir xil nukleotidlardan iborat bo'lishi",
+        "DNK zanjirida A qarshisida doimo T (2 ta vodorod bog'i bilan), G qarshisida esa S (3 ta vodorod bog'i bilan) joylashishi",
+        "Adenin qarshisida Guanin, Timin qarshisida Sitozin joylashishi",
+        "Barcha asoslar o'zaro kuchli peptid bog'lar bilan bog'lanishi"
+      ],
+      "answer": 1,
+      "explain": "DNK da A=T ikkita, G≡S esa uchta vodorod bog'i bilan bog'lanadi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «DNK zanjirida A qarshisida doimo T (2 ta vodorod bog'i bilan), G qarshisida esa S (3 ta vodorod bog'i bilan) joylashishi»?",
+      "options": [
+        "Gidroliz",
+        "Plazmoliz",
+        "Komplementarlik",
+        "Denaturatsiya"
+      ],
+      "answer": 2,
+      "explain": "DNK da A=T ikkita, G≡S esa uchta vodorod bog'i bilan bog'lanadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "DNK da A=T ikkita, G≡S esa uchta vodorod bog'i bilan bog'lanadi.",
+      "answer": true,
+      "explain": "DNK da A=T ikkita, G≡S esa uchta vodorod bog'i bilan bog'lanadi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "DNK zanjirlarida Adenin bilan Sitozin o'zaro uchta vodorod bog'i hosil qiladi.",
+      "answer": false,
+      "explain": "Noto'g'ri: Adenin faqat Timin bilan (2 H-bog'), Guanin esa Sitozin bilan (3 H-bog') bog'lanadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: DNK zanjirida A qarshisida doimo T (2 ta vodorod bog'i bilan), G qarshisida esa S (3 ta vodorod bog'i bilan) joylashishi — bu ____.",
+      "answer": "Komplementarlik",
+      "explain": "DNK da A=T ikkita, G≡S esa uchta vodorod bog'i bilan bog'lanadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «J. Uotson va F. Krik (1953)» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "1953-yilda DNK molekulasining qo'sh spiral fazoviy tuzilish modelini yaratgan olimlar",
+        "1839-yilda hujayra nazariyasini e'lon qilgan olimlar",
+        "1869-yilda yadrodan nuklein moddasini birinchi ajratgan olimlar",
+        "1917-yilda bakteriofagni kashf etgan olimlar"
+      ],
+      "answer": 0,
+      "explain": "1953-yilda J. Uotson va F. Krik DNK qo'sh spiral modelini yaratdi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «1953-yilda DNK molekulasining qo'sh spiral fazoviy tuzilish modelini yaratgan olimlar»?",
+      "options": [
+        "Boyl va Mariott",
+        "Uotson va Krik",
+        "Myuller va Gekkel",
+        "Shleyden va Shvann"
+      ],
+      "answer": 1,
+      "explain": "1953-yilda J. Uotson va F. Krik DNK qo'sh spiral modelini yaratdi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "1953-yilda J. Uotson va F. Krik DNK qo'sh spiral modelini yaratdi.",
+      "answer": true,
+      "explain": "1953-yilda J. Uotson va F. Krik DNK qo'sh spiral modelini yaratdi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "DNK qo'sh spiral modeli 1869-yilda F. Misher tomonidan yaratilgan.",
+      "answer": false,
+      "explain": "Noto'g'ri: F. Misher 1869-yilda nuklein kislotani kashf qilgan, spiral modelni esa 1953-yilda Uotson va Krik yaratgan.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: 1953-yilda DNK molekulasining qo'sh spiral fazoviy tuzilish modelini yaratgan olimlar — bu ____.",
+      "answer": "Uotson va Krik",
+      "explain": "1953-yilda J. Uotson va F. Krik DNK qo'sh spiral modelini yaratdi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «DNK o'lchamlari va massasi» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Eni 15–35 nm, orasi 0,2 mkm",
+        "Eni 0,35 nm, orasi 2 nm va massasi 120",
+        "Qo'sh spiral eni 2 nm, ikki qo'shni nukleotid orasi 0,34 nm va bitta nukleotidning o'rtacha massasi 345 ga teng",
+        "Nukleotid massasi 40 kJ ga teng"
+      ],
+      "answer": 2,
+      "explain": "DNK da ikki qo'shni nukleotid orasidagi masofa 0,34 nm, massasi 345 ga teng.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Qo'sh spiral eni 2 nm, ikki qo'shni nukleotid orasi 0,34 nm va bitta nukleotidning o'rtacha massasi 345 ga teng»?",
+      "options": [
+        "2 nm",
+        "0,35 nm",
+        "120 nm",
+        "0,34 nm"
+      ],
+      "answer": 3,
+      "explain": "DNK da ikki qo'shni nukleotid orasidagi masofa 0,34 nm, massasi 345 ga teng.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "DNK da ikki qo'shni nukleotid orasidagi masofa 0,34 nm, massasi 345 ga teng.",
+      "answer": true,
+      "explain": "DNK da ikki qo'shni nukleotid orasidagi masofa 0,34 nm, massasi 345 ga teng.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "DNK qo'sh spiralida qo'shni nukleotidlar orasidagi masofa 2 nanometrni tashkil etadi.",
+      "answer": false,
+      "explain": "Noto'g'ri: 2 nm bu DNK spiralining eni (diametri), qo'shni nukleotidlar orasidagi masofa esa 0,34 nm.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Qo'sh spiral eni 2 nm, ikki qo'shni nukleotid orasi 0,34 nm va bitta nukleotidning o'rtacha massasi 345 ga teng — bu ____.",
+      "answer": [
+        "0,34 nm",
+        "0.34 nm"
+      ],
+      "explain": "DNK da ikki qo'shni nukleotid orasidagi masofa 0,34 nm, massasi 345 ga teng.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «RNK tuzilishi» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Tarkibida uchta fosfat bog'i bo'lgan kichik nukleotid",
+        "Faqat mitoxondriyada uchraydigan zaxira polisaxarid",
+        "Bir zanjirli polinukleotid bo'lib, pentozasi riboza va timin o'rniga uratsil (U) azot asosini saqlaydi",
+        "Ikki zanjirli va timin hamda dezoksiriboza saqlovchi molekula"
+      ],
+      "answer": 2,
+      "explain": "RNK bir zanjirli bo'lib, tarkibida riboza va uratsil azot asosi bor.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Bir zanjirli polinukleotid bo'lib, pentozasi riboza va timin o'rniga uratsil (U) azot asosini saqlaydi»?",
+      "options": [
+        "Timin",
+        "Dezoksiriboza",
+        "Glitserin",
+        "Uratsil"
+      ],
+      "answer": 3,
+      "explain": "RNK bir zanjirli bo'lib, tarkibida riboza va uratsil azot asosi bor.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "RNK bir zanjirli bo'lib, tarkibida riboza va uratsil azot asosi bor.",
+      "answer": true,
+      "explain": "RNK bir zanjirli bo'lib, tarkibida riboza va uratsil azot asosi bor.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "RNK molekulasi DNK kabi doim qo'sh spiral shaklida va timinli bo'ladi.",
+      "answer": false,
+      "explain": "Noto'g'ri: RNK bir zanjirli bo'lib, unda timin o'rniga uratsil va dezoksiriboza o'rniga riboza bo'ladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Bir zanjirli polinukleotid bo'lib, pentozasi riboza va timin o'rniga uratsil (U) azot asosini saqlaydi — bu ____.",
+      "answer": "Uratsil",
+      "explain": "RNK bir zanjirli bo'lib, tarkibida riboza va uratsil azot asosi bor.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Informatsion RNK (i-RNK)» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Hujayra RNKsining ~5% ini tashkil etib, yadrodagi DNKdan oqsil tuzilishi haqidagi axborotni ribosomaga yetkazadi",
+        "Aminokislotalarni ribosomaga tashib keluvchi kichik molekula",
+        "Yadro membranasini quruvchi oqsil",
+        "Ribosoma tarkibining 80–85% ini tashkil qiluvchi RNK"
+      ],
+      "answer": 0,
+      "explain": "i-RNK DNKdan olingan irsiy axborotni oqsil sintezi joyi — ribosomaga yetkazadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Hujayra RNKsining ~5% ini tashkil etib, yadrodagi DNKdan oqsil tuzilishi haqidagi axborotni ribosomaga yetkazadi»?",
+      "options": [
+        "ATF",
+        "i-RNK",
+        "t-RNK",
+        "r-RNK"
+      ],
+      "answer": 1,
+      "explain": "i-RNK DNKdan olingan irsiy axborotni oqsil sintezi joyi — ribosomaga yetkazadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "i-RNK DNKdan olingan irsiy axborotni oqsil sintezi joyi — ribosomaga yetkazadi.",
+      "answer": true,
+      "explain": "i-RNK DNKdan olingan irsiy axborotni oqsil sintezi joyi — ribosomaga yetkazadi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "i-RNK hujayradagi umumiy RNK miqdorining 80–85 foizini tashkil etadi.",
+      "answer": false,
+      "explain": "Noto'g'ri: 80–85% ini r-RNK, ~15% ini t-RNK va ~5% ini i-RNK tashkil etadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Hujayra RNKsining ~5% ini tashkil etib, yadrodagi DNKdan oqsil tuzilishi haqidagi axborotni ribosomaga yetkazadi — bu ____.",
+      "answer": "i-RNK",
+      "explain": "i-RNK DNKdan olingan irsiy axborotni oqsil sintezi joyi — ribosomaga yetkazadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Transport RNK (t-RNK)» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Ribosoma tanachasining asosiy tayanch strukturasi",
+        "Hujayraning universal kimyoviy akkumulyatori",
+        "Irsiy kodni yadrodan ko'chirib olib chiquvchi uzun zanjir",
+        "Barcha RNKning ~15% ini tashkil etib, o'ziga xos aminokislotalarni ribosomaga tashib beradigan karam bargi shaklidagi RNK"
+      ],
+      "answer": 3,
+      "explain": "t-RNK aminokislotalarni ribosoma — oqsil sintezi joyiga tashib keladi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Barcha RNKning ~15% ini tashkil etib, o'ziga xos aminokislotalarni ribosomaga tashib beradigan karam bargi shaklidagi RNK»?",
+      "options": [
+        "DNK",
+        "t-RNK",
+        "i-RNK",
+        "r-RNK"
+      ],
+      "answer": 1,
+      "explain": "t-RNK aminokislotalarni ribosoma — oqsil sintezi joyiga tashib keladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "t-RNK aminokislotalarni ribosoma — oqsil sintezi joyiga tashib keladi.",
+      "answer": true,
+      "explain": "t-RNK aminokislotalarni ribosoma — oqsil sintezi joyiga tashib keladi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "t-RNK yadro ichida aminokislotalarni parchalash bilan shug'ullanadi.",
+      "answer": false,
+      "explain": "Noto'g'ri: t-RNK sitoplazmadagi aminokislotalarni oqsil sintezi joyi — ribosomaga tashiydi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Barcha RNKning ~15% ini tashkil etib, o'ziga xos aminokislotalarni ribosomaga tashib beradigan karam bargi shaklidagi RNK — bu ____.",
+      "answer": "t-RNK",
+      "explain": "t-RNK aminokislotalarni ribosoma — oqsil sintezi joyiga tashib keladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Ribosoma RNK (r-RNK)» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Yadrochada sintezlanib, hujayra RNKsining 80–85% ini tashkil etuvchi va ribosoma tarkibiga kiruvchi RNK",
+        "DNK tarkibidagi komplementar zanjir",
+        "Gormonlarning steroid qismi",
+        "Plazmatik membranadan K+ ionini o'tkazuvchi kanal"
+      ],
+      "answer": 0,
+      "explain": "r-RNK yadrochada sintezlanib, ribosoma tuzilishi va faoliyatida qatnashadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Yadrochada sintezlanib, hujayra RNKsining 80–85% ini tashkil etuvchi va ribosoma tarkibiga kiruvchi RNK»?",
+      "options": [
+        "i-RNK",
+        "ADF",
+        "r-RNK",
+        "t-RNK"
+      ],
+      "answer": 2,
+      "explain": "r-RNK yadrochada sintezlanib, ribosoma tuzilishi va faoliyatida qatnashadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "r-RNK yadrochada sintezlanib, ribosoma tuzilishi va faoliyatida qatnashadi.",
+      "answer": true,
+      "explain": "r-RNK yadrochada sintezlanib, ribosoma tuzilishi va faoliyatida qatnashadi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "r-RNK faqat aminokislotalarni ribosomaga tashuvchi eng mayda RNK turidir.",
+      "answer": false,
+      "explain": "Noto'g'ri: aminokislota tashuvchi t-RNK (~15%), ribosoma tarkibiga kiruvchisi esa r-RNK (80–85%) dir.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Yadrochada sintezlanib, hujayra RNKsining 80–85% ini tashkil etuvchi va ribosoma tarkibiga kiruvchi RNK — bu ____.",
+      "answer": "r-RNK",
+      "explain": "r-RNK yadrochada sintezlanib, ribosoma tuzilishi va faoliyatida qatnashadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «ATF tuzilishi» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Timin, dezoksiriboza va bitta fosfat qoldig'idan iborat monomer",
+        "Adenin, riboza va uchta fosfat kislota qoldig'idan tuzilgan hujayraning universal energiya manbai",
+        "Ko'plab glukoza qoldig'idan tuzilgan polisaxarid",
+        "Glitserin va uchta yog' kislotasidan iborat lipid"
+      ],
+      "answer": 1,
+      "explain": "ATF tarkibida adenin, riboza va uchta fosfat kislota qoldig'i mavjud.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Adenin, riboza va uchta fosfat kislota qoldig'idan tuzilgan hujayraning universal energiya manbai»?",
+      "options": [
+        "r-RNK",
+        "DNK",
+        "ATF",
+        "ADF"
+      ],
+      "answer": 2,
+      "explain": "ATF tarkibida adenin, riboza va uchta fosfat kislota qoldig'i mavjud.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "ATF tarkibida adenin, riboza va uchta fosfat kislota qoldig'i mavjud.",
+      "answer": true,
+      "explain": "ATF tarkibida adenin, riboza va uchta fosfat kislota qoldig'i mavjud.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "ATF molekulasida riboza o'rnida dezoksiriboza va beshta fosfat qoldig'i bo'ladi.",
+      "answer": false,
+      "explain": "Noto'g'ri: ATF adenin, riboza va 3 ta fosfat qoldig'idan tuzilgan.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Adenin, riboza va uchta fosfat kislota qoldig'idan tuzilgan hujayraning universal energiya manbai — bu ____.",
+      "answer": "ATF",
+      "explain": "ATF tarkibida adenin, riboza va uchta fosfat kislota qoldig'i mavjud.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Makroergik bog'lar (40 kJ)» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "ATF tarkibidagi ikkita fosfat bog'ining har biri uzilganda 40 kJ gacha energiya ajratadigan yuqori energiyali bog'",
+        "Aminokislotalar orasidagi peptid bog'",
+        "Suv molekulalari orasidagi tortishish bog'i",
+        "Oddiy nukleotidlarda atigi 1 kJ beruvchi vodorod bog'"
+      ],
+      "answer": 0,
+      "explain": "ATF dagi bitta makroergik bog' uzilganda 40 kJ energiya ajralib chiqadi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «ATF tarkibidagi ikkita fosfat bog'ining har biri uzilganda 40 kJ gacha energiya ajratadigan yuqori energiyali bog'»?",
+      "options": [
+        "38,9 kJ",
+        "17,6 kJ",
+        "200 kJ",
+        "40 kJ"
+      ],
+      "answer": 3,
+      "explain": "ATF dagi bitta makroergik bog' uzilganda 40 kJ energiya ajralib chiqadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "ATF dagi bitta makroergik bog' uzilganda 40 kJ energiya ajralib chiqadi.",
+      "answer": true,
+      "explain": "ATF dagi bitta makroergik bog' uzilganda 40 kJ energiya ajralib chiqadi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "ATF molekulasida to'rtta makroergik bog' bo'lib, har biri 17,6 kJ energiya beradi.",
+      "answer": false,
+      "explain": "Noto'g'ri: ATF da ikkita makroergik bog' (~) bor va har biri uzilganda 40 kJ energiya ajraladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: ATF tarkibidagi ikkita fosfat bog'ining har biri uzilganda 40 kJ gacha energiya ajratadigan yuqori energiyali bog' — bu ____.",
+      "answer": [
+        "40 kJ",
+        "40"
+      ],
+      "explain": "ATF dagi bitta makroergik bog' uzilganda 40 kJ energiya ajralib chiqadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «ADF va AMF» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "DNK ning ribozaga aylanishi",
+        "ATF dan bitta fosfat ajralganda ADF (adenozindifosfat), ikkinchisi ajralganda AMF (adenozinmonofosfat) hosil bo'lishi",
+        "Oqsilning aminokislotalarga gidrolizi",
+        "ATF ga yana uchta fosfat qo'shilishi"
+      ],
+      "answer": 1,
+      "explain": "ATF dan bitta fosfat kislota qoldig'i ajralganda ADF va 40 kJ energiya hosil bo'ladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «ATF dan bitta fosfat ajralganda ADF (adenozindifosfat), ikkinchisi ajralganda AMF (adenozinmonofosfat) hosil bo'lishi»?",
+      "options": [
+        "t-RNK",
+        "i-RNK",
+        "ADF",
+        "DNK"
+      ],
+      "answer": 2,
+      "explain": "ATF dan bitta fosfat kislota qoldig'i ajralganda ADF va 40 kJ energiya hosil bo'ladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "ATF dan bitta fosfat kislota qoldig'i ajralganda ADF va 40 kJ energiya hosil bo'ladi.",
+      "answer": true,
+      "explain": "ATF dan bitta fosfat kislota qoldig'i ajralganda ADF va 40 kJ energiya hosil bo'ladi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "ATF dan uchta fosfat qoldig'i ajralganda ham hech qanday energiya ajralmaydi.",
+      "answer": false,
+      "explain": "Noto'g'ri: ATF → ADF + H3PO4 + 40 kJ, ADF → AMF + H3PO4 + 40 kJ energiya beradi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: ATF dan bitta fosfat ajralganda ADF (adenozindifosfat), ikkinchisi ajralganda AMF (adenozinmonofosfat) hosil bo'lishi — bu ____.",
+      "answer": "ADF",
+      "explain": "ATF dan bitta fosfat kislota qoldig'i ajralganda ADF va 40 kJ energiya hosil bo'ladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Amilaza fermenti (4-laboratoriya)» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Kraxmal yod bilan qizil rang berib oqsil hosil qilishi",
+        "Amilazaning yog'larni glitseringa parchalashi",
+        "Amilaza qaynatilganda faolligi ikki barobar oshishi",
+        "So'lakdagi amilaza fermentining 0,5% li kraxmalni parchalashi natijasida 1% li yod eritmasi ko'k rang bermasligi"
+      ],
+      "answer": 3,
+      "explain": "So'lak amilazasi kraxmalni parchalaganligi uchun probirkada yod rangi ko'karmaydi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «So'lakdagi amilaza fermentining 0,5% li kraxmalni parchalashi natijasida 1% li yod eritmasi ko'k rang bermasligi»?",
+      "options": [
+        "Amilaza",
+        "Rodopsin",
+        "Pepsin",
+        "Lipaza"
+      ],
+      "answer": 0,
+      "explain": "So'lak amilazasi kraxmalni parchalaganligi uchun probirkada yod rangi ko'karmaydi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "So'lak amilazasi kraxmalni parchalaganligi uchun probirkada yod rangi ko'karmaydi.",
+      "answer": true,
+      "explain": "So'lak amilazasi kraxmalni parchalaganligi uchun probirkada yod rangi ko'karmaydi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "4-laboratoriyada qaynatilgan so'lak amilazasi kraxmalni sovuq so'lakdan tezroq parchalaydi.",
+      "answer": false,
+      "explain": "Noto'g'ri: qaynatilganda amilaza oqsili denaturatsiyalanib, kraxmalni parchalay olmaydi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: So'lakdagi amilaza fermentining 0,5% li kraxmalni parchalashi natijasida 1% li yod eritmasi ko'k rang bermasligi — bu ____.",
+      "answer": "Amilaza",
+      "explain": "So'lak amilazasi kraxmalni parchalaganligi uchun probirkada yod rangi ko'karmaydi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «DNKning asosiy funksiyasi» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Membrananing sirtqi glikokaliksini qurish",
+        "Qon tomirlarida kislorod tashish",
+        "Organizmning irsiy axborotini saqlash va avloddan avlodga hamda ona hujayradan qiz hujayraga uzatish",
+        "Hujayrada bevosita glukozani oksidlab issiqlik chiqarish"
+      ],
+      "answer": 2,
+      "explain": "DNK tirik organizmlarning irsiy axborotini saqlash va uzatish vazifasini bajaradi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Organizmning irsiy axborotini saqlash va avloddan avlodga hamda ona hujayradan qiz hujayraga uzatish»?",
+      "options": [
+        "Turgor",
+        "Kislorod tashish",
+        "Issiqlik saqlash",
+        "Irsiy axborot"
+      ],
+      "answer": 3,
+      "explain": "DNK tirik organizmlarning irsiy axborotini saqlash va uzatish vazifasini bajaradi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "DNK tirik organizmlarning irsiy axborotini saqlash va uzatish vazifasini bajaradi.",
+      "answer": true,
+      "explain": "DNK tirik organizmlarning irsiy axborotini saqlash va uzatish vazifasini bajaradi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "DNK ning asosiy funksiyasi muskul hujayralarida qisqarishni ta'minlashdir.",
+      "answer": false,
+      "explain": "Noto'g'ri: muskul qisqarishini aktin-miozin oqsillari, irsiy axborotni esa DNK ta'minlaydi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Organizmning irsiy axborotini saqlash va avloddan avlodga hamda ona hujayradan qiz hujayraga uzatish — bu ____.",
+      "answer": "Irsiy axborot",
+      "explain": "DNK tirik organizmlarning irsiy axborotini saqlash va uzatish vazifasini bajaradi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Dezoksiriboza (C5H10O4)» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "DNK nukleotidlari tarkibiga kiruvchi besh uglerodli qand (pentoza); RNK da esa riboza (C5H10O5) bo'ladi",
+        "ATF dan energiya ajralganda hosil bo'ladigan kislota",
+        "RNK tarkibida uchraydigan olti uglerodli geksoza",
+        "Oqsillarning tarkibidagi aminokislota qoldig'i"
+      ],
+      "answer": 0,
+      "explain": "DNK nukleotididagi pentoza dezoksiriboza, RNK da esa riboza qandidir.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «DNK nukleotidlari tarkibiga kiruvchi besh uglerodli qand (pentoza); RNK da esa riboza (C5H10O5) bo'ladi»?",
+      "options": [
+        "Riboza",
+        "Dezoksiriboza",
+        "Glukoza",
+        "Fruktoza"
+      ],
+      "answer": 1,
+      "explain": "DNK nukleotididagi pentoza dezoksiriboza, RNK da esa riboza qandidir.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "DNK nukleotididagi pentoza dezoksiriboza, RNK da esa riboza qandidir.",
+      "answer": true,
+      "explain": "DNK nukleotididagi pentoza dezoksiriboza, RNK da esa riboza qandidir.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "DNK tarkibidagi besh uglerodli qand riboza deb ataladi.",
+      "answer": false,
+      "explain": "Noto'g'ri: riboza RNK va ATF ga, dezoksiriboza esa DNK ga xos pentozadir.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: DNK nukleotidlari tarkibiga kiruvchi besh uglerodli qand (pentoza); RNK da esa riboza (C5H10O5) bo'ladi — bu ____.",
+      "answer": "Dezoksiriboza",
+      "explain": "DNK nukleotididagi pentoza dezoksiriboza, RNK da esa riboza qandidir.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Vodorod bog'lari (DNK zanjirlari orasida)» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "ATF dagi 40 kJ beruvchi makroergik bog'lar",
+        "Bitta zanjirda qo'shni nukleotidlarni tutuvchi peptid bog'lar",
+        "DNK ning ikki polinukleotid zanjirini A=T orasida 2 ta, G≡S orasida 3 ta kuchsiz bog' orqali tutib turuvchi bog'lar",
+        "Disulfid ko'priklari"
+      ],
+      "answer": 2,
+      "explain": "DNK qo'sh zanjirining qarama-qarshi azot asoslari o'zaro vodorod bog'lari bilan birikadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «DNK ning ikki polinukleotid zanjirini A=T orasida 2 ta, G≡S orasida 3 ta kuchsiz bog' orqali tutib turuvchi bog'lar»?",
+      "options": [
+        "Vodorod bog'",
+        "Peptid bog'",
+        "Makroergik bog'",
+        "Disulfid bog'"
+      ],
+      "answer": 0,
+      "explain": "DNK qo'sh zanjirining qarama-qarshi azot asoslari o'zaro vodorod bog'lari bilan birikadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "DNK qo'sh zanjirining qarama-qarshi azot asoslari o'zaro vodorod bog'lari bilan birikadi.",
+      "answer": true,
+      "explain": "DNK qo'sh zanjirining qarama-qarshi azot asoslari o'zaro vodorod bog'lari bilan birikadi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "DNK qo'sh spiralidagi A va T nukleotidlari o'zaro uchta vodorod bog'i bilan tutashadi.",
+      "answer": false,
+      "explain": "Noto'g'ri: A bilan T orasida 2 ta, G bilan S orasida esa 3 ta vodorod bog'i bo'ladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: DNK ning ikki polinukleotid zanjirini A=T orasida 2 ta, G≡S orasida 3 ta kuchsiz bog' orqali tutib turuvchi bog'lar — bu ____.",
+      "answer": "Vodorod bog'",
+      "explain": "DNK qo'sh zanjirining qarama-qarshi azot asoslari o'zaro vodorod bog'lari bilan birikadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Shargaff qoidasi» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Adenin va Guanin sonining hamisha o'zaro tengligi (A=G)",
+        "DNK ning hamma organizmda bir xil nukleotidli ekanligi",
+        "Uratsil sonining Timin soniga tengligi",
+        "Har qanday DNK qo'sh spiralida A=T va G=S, ya'ni purin asoslar yig'indisi pirimidinlar yig'indisiga teng (A+G = T+S)"
+      ],
+      "answer": 3,
+      "explain": "DNK qo'sh spiralida adenin timinlarga, guanin esa sitozinlarga son jihatdan teng bo'ladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Har qanday DNK qo'sh spiralida A=T va G=S, ya'ni purin asoslar yig'indisi pirimidinlar yig'indisiga teng (A+G = T+S)»?",
+      "options": [
+        "A+T = G+S",
+        "A+G = T+S",
+        "T=U",
+        "A=G"
+      ],
+      "answer": 1,
+      "explain": "DNK qo'sh spiralida adenin timinlarga, guanin esa sitozinlarga son jihatdan teng bo'ladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "DNK qo'sh spiralida adenin timinlarga, guanin esa sitozinlarga son jihatdan teng bo'ladi.",
+      "answer": true,
+      "explain": "DNK qo'sh spiralida adenin timinlarga, guanin esa sitozinlarga son jihatdan teng bo'ladi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Har qanday DNK da adenin miqdori doimo sitozin miqdoriga teng bo'ladi.",
+      "answer": false,
+      "explain": "Noto'g'ri: Shargaff qoidasiga ko'ra A=T va G=S bo'ladi; A bilan S teng bo'lishi shart emas.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Har qanday DNK qo'sh spiralida A=T va G=S, ya'ni purin asoslar yig'indisi pirimidinlar yig'indisiga teng (A+G = T+S) — bu ____.",
+      "answer": "A+G = T+S",
+      "explain": "DNK qo'sh spiralida adenin timinlarga, guanin esa sitozinlarga son jihatdan teng bo'ladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «DNK spiralining bir o'rami (3,4 nm)» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Bir o'ram 2 ta nukleotiddan tuzilib uzunligi 0,34 nm bo'lishi",
+        "O'ram uzunligi 120 nm bo'lishi",
+        "Bir o'ram 100 ta nukleotiddan iborat bo'lishi",
+        "DNK qo'sh spiralining bitta to'liq o'rami 10 juft nukleotiddan iborat bo'lib, uzunligi 3,4 nanometrga teng"
+      ],
+      "answer": 3,
+      "explain": "DNK spiralining bitta o'ramida 10 juft nukleotid joylashib, 3,4 nm uzunlikka ega.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «DNK qo'sh spiralining bitta to'liq o'rami 10 juft nukleotiddan iborat bo'lib, uzunligi 3,4 nanometrga teng»?",
+      "options": [
+        "2 nm",
+        "3,4 nm",
+        "0,34 nm",
+        "34 nm"
+      ],
+      "answer": 1,
+      "explain": "DNK spiralining bitta o'ramida 10 juft nukleotid joylashib, 3,4 nm uzunlikka ega.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "DNK spiralining bitta o'ramida 10 juft nukleotid joylashib, 3,4 nm uzunlikka ega.",
+      "answer": true,
+      "explain": "DNK spiralining bitta o'ramida 10 juft nukleotid joylashib, 3,4 nm uzunlikka ega.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "DNK qo'sh spiralining bitta o'ramiga atigi 4 juft nukleotid sig'adi.",
+      "answer": false,
+      "explain": "Noto'g'ri: DNK ning bir o'rami 10 juft nukleotid (10 × 0,34 nm = 3,4 nm) dan iborat.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: DNK qo'sh spiralining bitta to'liq o'rami 10 juft nukleotiddan iborat bo'lib, uzunligi 3,4 nanometrga teng — bu ____.",
+      "answer": [
+        "3,4 nm",
+        "3.4 nm"
+      ],
+      "explain": "DNK spiralining bitta o'ramida 10 juft nukleotid joylashib, 3,4 nm uzunlikka ega.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Nuklein kislotalar kashfiyoti» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Nuklein kislotalarni 1869-yilda Jeyms Uotson bakteriyalardan topgan.",
+        "Nukleotid azot asosi, pentoza va fosfat kislota qoldig'idan tashkil topgan.",
+        "DNK da A=T ikkita, G≡S esa uchta vodorod bog'i bilan bog'lanadi.",
+        "DNK tarkibida adenin, timin, guanin va sitozin azot asoslari uchraydi."
+      ],
+      "answer": 0,
+      "explain": "Noto'g'ri: 1869-yilda F. Misher kashf etgan, Uotson va Krik esa 1953-yilda DNK modelini yaratgan.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Nuklein kislotalar kashfiyoti» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Nukleotid tarkibiga faqat ikkita qism — glukoza va aminokislota kiradi.",
+        "Nuklein kislotalarni 1869-yilda Jeyms Uotson bakteriyalardan topgan.",
+        "Nuklein kislotalarni 1869-yilda shveysariyalik olim F. Misher kashf etgan.",
+        "DNK molekulasida timin o'rniga uratsil azot asosi uchraydi."
+      ],
+      "answer": 2,
+      "explain": "Nuklein kislotalarni 1869-yilda shveysariyalik olim F. Misher kashf etgan.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Darslik jumlasini to'ldiring: Nuklein kislotalarni 1869-yilda shveysariyalik olim ____ kashf etgan.",
+      "answer": "F. Misher",
+      "explain": "Nuklein kislotalarni 1869-yilda shveysariyalik olim F. Misher kashf etgan.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Nukleotid tuzilishi» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "1953-yilda J. Uotson va F. Krik DNK qo'sh spiral modelini yaratdi.",
+        "DNK tarkibida adenin, timin, guanin va sitozin azot asoslari uchraydi.",
+        "Nukleotid tarkibiga faqat ikkita qism — glukoza va aminokislota kiradi.",
+        "DNK da A=T ikkita, G≡S esa uchta vodorod bog'i bilan bog'lanadi."
+      ],
+      "answer": 2,
+      "explain": "Noto'g'ri: har bir nukleotid 3 qismdan (azot asosi, pentoza va fosfat kislota) iborat.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Nukleotid tuzilishi» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Nukleotid tarkibiga faqat ikkita qism — glukoza va aminokislota kiradi.",
+        "Nukleotid azot asosi, pentoza va fosfat kislota qoldig'idan tashkil topgan.",
+        "DNK molekulasida timin o'rniga uratsil azot asosi uchraydi.",
+        "DNK zanjirlarida Adenin bilan Sitozin o'zaro uchta vodorod bog'i hosil qiladi."
+      ],
+      "answer": 1,
+      "explain": "Nukleotid azot asosi, pentoza va fosfat kislota qoldig'idan tashkil topgan.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Darslik jumlasini to'ldiring: ____ azot asosi, pentoza va fosfat kislota qoldig'idan tashkil topgan.",
+      "answer": "Nukleotid",
+      "explain": "Nukleotid azot asosi, pentoza va fosfat kislota qoldig'idan tashkil topgan.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«DNK azot asoslari» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "DNK molekulasida timin o'rniga uratsil azot asosi uchraydi.",
+        "DNK da ikki qo'shni nukleotid orasidagi masofa 0,34 nm, massasi 345 ga teng.",
+        "1953-yilda J. Uotson va F. Krik DNK qo'sh spiral modelini yaratdi.",
+        "DNK da A=T ikkita, G≡S esa uchta vodorod bog'i bilan bog'lanadi."
+      ],
+      "answer": 0,
+      "explain": "Noto'g'ri: uratsil RNK da, timin esa DNK tarkibida bo'ladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«DNK azot asoslari» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "DNK molekulasida timin o'rniga uratsil azot asosi uchraydi.",
+        "DNK qo'sh spiral modeli 1869-yilda F. Misher tomonidan yaratilgan.",
+        "DNK zanjirlarida Adenin bilan Sitozin o'zaro uchta vodorod bog'i hosil qiladi.",
+        "DNK tarkibida adenin, timin, guanin va sitozin azot asoslari uchraydi."
+      ],
+      "answer": 3,
+      "explain": "DNK tarkibida adenin, timin, guanin va sitozin azot asoslari uchraydi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Darslik jumlasini to'ldiring: DNK tarkibida adenin, ____, guanin va sitozin azot asoslari uchraydi.",
+      "answer": "Timin",
+      "explain": "DNK tarkibida adenin, timin, guanin va sitozin azot asoslari uchraydi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Komplementarlik prinsipi» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "DNK zanjirlarida Adenin bilan Sitozin o'zaro uchta vodorod bog'i hosil qiladi.",
+        "1953-yilda J. Uotson va F. Krik DNK qo'sh spiral modelini yaratdi.",
+        "DNK da ikki qo'shni nukleotid orasidagi masofa 0,34 nm, massasi 345 ga teng.",
+        "RNK bir zanjirli bo'lib, tarkibida riboza va uratsil azot asosi bor."
+      ],
+      "answer": 0,
+      "explain": "Noto'g'ri: Adenin faqat Timin bilan (2 H-bog'), Guanin esa Sitozin bilan (3 H-bog') bog'lanadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Komplementarlik prinsipi» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "DNK qo'sh spiral modeli 1869-yilda F. Misher tomonidan yaratilgan.",
+        "DNK qo'sh spiralida qo'shni nukleotidlar orasidagi masofa 2 nanometrni tashkil etadi.",
+        "DNK zanjirlarida Adenin bilan Sitozin o'zaro uchta vodorod bog'i hosil qiladi.",
+        "DNK da A=T ikkita, G≡S esa uchta vodorod bog'i bilan bog'lanadi."
+      ],
+      "answer": 3,
+      "explain": "DNK da A=T ikkita, G≡S esa uchta vodorod bog'i bilan bog'lanadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«J. Uotson va F. Krik (1953)» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "i-RNK DNKdan olingan irsiy axborotni oqsil sintezi joyi — ribosomaga yetkazadi.",
+        "DNK da ikki qo'shni nukleotid orasidagi masofa 0,34 nm, massasi 345 ga teng.",
+        "DNK qo'sh spiral modeli 1869-yilda F. Misher tomonidan yaratilgan.",
+        "RNK bir zanjirli bo'lib, tarkibida riboza va uratsil azot asosi bor."
+      ],
+      "answer": 2,
+      "explain": "Noto'g'ri: F. Misher 1869-yilda nuklein kislotani kashf qilgan, spiral modelni esa 1953-yilda Uotson va Krik yaratgan.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«J. Uotson va F. Krik (1953)» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "DNK qo'sh spiralida qo'shni nukleotidlar orasidagi masofa 2 nanometrni tashkil etadi.",
+        "1953-yilda J. Uotson va F. Krik DNK qo'sh spiral modelini yaratdi.",
+        "RNK molekulasi DNK kabi doim qo'sh spiral shaklida va timinli bo'ladi.",
+        "DNK qo'sh spiral modeli 1869-yilda F. Misher tomonidan yaratilgan."
+      ],
+      "answer": 1,
+      "explain": "1953-yilda J. Uotson va F. Krik DNK qo'sh spiral modelini yaratdi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«DNK o'lchamlari va massasi» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "t-RNK aminokislotalarni ribosoma — oqsil sintezi joyiga tashib keladi.",
+        "DNK qo'sh spiralida qo'shni nukleotidlar orasidagi masofa 2 nanometrni tashkil etadi.",
+        "RNK bir zanjirli bo'lib, tarkibida riboza va uratsil azot asosi bor.",
+        "i-RNK DNKdan olingan irsiy axborotni oqsil sintezi joyi — ribosomaga yetkazadi."
+      ],
+      "answer": 1,
+      "explain": "Noto'g'ri: 2 nm bu DNK spiralining eni (diametri), qo'shni nukleotidlar orasidagi masofa esa 0,34 nm.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«DNK o'lchamlari va massasi» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "DNK qo'sh spiralida qo'shni nukleotidlar orasidagi masofa 2 nanometrni tashkil etadi.",
+        "i-RNK hujayradagi umumiy RNK miqdorining 80–85 foizini tashkil etadi.",
+        "DNK da ikki qo'shni nukleotid orasidagi masofa 0,34 nm, massasi 345 ga teng.",
+        "RNK molekulasi DNK kabi doim qo'sh spiral shaklida va timinli bo'ladi."
+      ],
+      "answer": 2,
+      "explain": "DNK da ikki qo'shni nukleotid orasidagi masofa 0,34 nm, massasi 345 ga teng.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Darslik jumlasini to'ldiring: DNK da ikki qo'shni nukleotid orasidagi masofa ____, massasi 345 ga teng.",
+      "answer": [
+        "0,34 nm",
+        "0.34 nm"
+      ],
+      "explain": "DNK da ikki qo'shni nukleotid orasidagi masofa 0,34 nm, massasi 345 ga teng.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«RNK tuzilishi» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "r-RNK yadrochada sintezlanib, ribosoma tuzilishi va faoliyatida qatnashadi.",
+        "t-RNK aminokislotalarni ribosoma — oqsil sintezi joyiga tashib keladi.",
+        "i-RNK DNKdan olingan irsiy axborotni oqsil sintezi joyi — ribosomaga yetkazadi.",
+        "RNK molekulasi DNK kabi doim qo'sh spiral shaklida va timinli bo'ladi."
+      ],
+      "answer": 3,
+      "explain": "Noto'g'ri: RNK bir zanjirli bo'lib, unda timin o'rniga uratsil va dezoksiriboza o'rniga riboza bo'ladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«RNK tuzilishi» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "RNK bir zanjirli bo'lib, tarkibida riboza va uratsil azot asosi bor.",
+        "i-RNK hujayradagi umumiy RNK miqdorining 80–85 foizini tashkil etadi.",
+        "t-RNK yadro ichida aminokislotalarni parchalash bilan shug'ullanadi.",
+        "RNK molekulasi DNK kabi doim qo'sh spiral shaklida va timinli bo'ladi."
+      ],
+      "answer": 0,
+      "explain": "RNK bir zanjirli bo'lib, tarkibida riboza va uratsil azot asosi bor.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Darslik jumlasini to'ldiring: RNK bir zanjirli bo'lib, tarkibida riboza va ____ azot asosi bor.",
+      "answer": "Uratsil",
+      "explain": "RNK bir zanjirli bo'lib, tarkibida riboza va uratsil azot asosi bor.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Informatsion RNK (i-RNK)» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "r-RNK yadrochada sintezlanib, ribosoma tuzilishi va faoliyatida qatnashadi.",
+        "ATF tarkibida adenin, riboza va uchta fosfat kislota qoldig'i mavjud.",
+        "t-RNK aminokislotalarni ribosoma — oqsil sintezi joyiga tashib keladi.",
+        "i-RNK hujayradagi umumiy RNK miqdorining 80–85 foizini tashkil etadi."
+      ],
+      "answer": 3,
+      "explain": "Noto'g'ri: 80–85% ini r-RNK, ~15% ini t-RNK va ~5% ini i-RNK tashkil etadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Informatsion RNK (i-RNK)» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "t-RNK yadro ichida aminokislotalarni parchalash bilan shug'ullanadi.",
+        "i-RNK DNKdan olingan irsiy axborotni oqsil sintezi joyi — ribosomaga yetkazadi.",
+        "i-RNK hujayradagi umumiy RNK miqdorining 80–85 foizini tashkil etadi.",
+        "r-RNK faqat aminokislotalarni ribosomaga tashuvchi eng mayda RNK turidir."
+      ],
+      "answer": 1,
+      "explain": "i-RNK DNKdan olingan irsiy axborotni oqsil sintezi joyi — ribosomaga yetkazadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Darslik jumlasini to'ldiring: ____ DNKdan olingan irsiy axborotni oqsil sintezi joyi — ribosomaga yetkazadi.",
+      "answer": "i-RNK",
+      "explain": "i-RNK DNKdan olingan irsiy axborotni oqsil sintezi joyi — ribosomaga yetkazadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Transport RNK (t-RNK)» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "ATF tarkibida adenin, riboza va uchta fosfat kislota qoldig'i mavjud.",
+        "ATF dagi bitta makroergik bog' uzilganda 40 kJ energiya ajralib chiqadi.",
+        "t-RNK yadro ichida aminokislotalarni parchalash bilan shug'ullanadi.",
+        "r-RNK yadrochada sintezlanib, ribosoma tuzilishi va faoliyatida qatnashadi."
+      ],
+      "answer": 2,
+      "explain": "Noto'g'ri: t-RNK sitoplazmadagi aminokislotalarni oqsil sintezi joyi — ribosomaga tashiydi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Transport RNK (t-RNK)» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "t-RNK aminokislotalarni ribosoma — oqsil sintezi joyiga tashib keladi.",
+        "ATF molekulasida riboza o'rnida dezoksiriboza va beshta fosfat qoldig'i bo'ladi.",
+        "t-RNK yadro ichida aminokislotalarni parchalash bilan shug'ullanadi.",
+        "r-RNK faqat aminokislotalarni ribosomaga tashuvchi eng mayda RNK turidir."
+      ],
+      "answer": 0,
+      "explain": "t-RNK aminokislotalarni ribosoma — oqsil sintezi joyiga tashib keladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Darslik jumlasini to'ldiring: ____ aminokislotalarni ribosoma — oqsil sintezi joyiga tashib keladi.",
+      "answer": "t-RNK",
+      "explain": "t-RNK aminokislotalarni ribosoma — oqsil sintezi joyiga tashib keladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Ribosoma RNK (r-RNK)» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "r-RNK faqat aminokislotalarni ribosomaga tashuvchi eng mayda RNK turidir.",
+        "ATF dagi bitta makroergik bog' uzilganda 40 kJ energiya ajralib chiqadi.",
+        "ATF tarkibida adenin, riboza va uchta fosfat kislota qoldig'i mavjud.",
+        "ATF dan bitta fosfat kislota qoldig'i ajralganda ADF va 40 kJ energiya hosil bo'ladi."
+      ],
+      "answer": 0,
+      "explain": "Noto'g'ri: aminokislota tashuvchi t-RNK (~15%), ribosoma tarkibiga kiruvchisi esa r-RNK (80–85%) dir.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Ribosoma RNK (r-RNK)» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "ATF molekulasida riboza o'rnida dezoksiriboza va beshta fosfat qoldig'i bo'ladi.",
+        "r-RNK faqat aminokislotalarni ribosomaga tashuvchi eng mayda RNK turidir.",
+        "ATF molekulasida to'rtta makroergik bog' bo'lib, har biri 17,6 kJ energiya beradi.",
+        "r-RNK yadrochada sintezlanib, ribosoma tuzilishi va faoliyatida qatnashadi."
+      ],
+      "answer": 3,
+      "explain": "r-RNK yadrochada sintezlanib, ribosoma tuzilishi va faoliyatida qatnashadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Darslik jumlasini to'ldiring: ____ yadrochada sintezlanib, ribosoma tuzilishi va faoliyatida qatnashadi.",
+      "answer": "r-RNK",
+      "explain": "r-RNK yadrochada sintezlanib, ribosoma tuzilishi va faoliyatida qatnashadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«ATF tuzilishi» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "ATF dan bitta fosfat kislota qoldig'i ajralganda ADF va 40 kJ energiya hosil bo'ladi.",
+        "ATF dagi bitta makroergik bog' uzilganda 40 kJ energiya ajralib chiqadi.",
+        "ATF molekulasida riboza o'rnida dezoksiriboza va beshta fosfat qoldig'i bo'ladi.",
+        "So'lak amilazasi kraxmalni parchalaganligi uchun probirkada yod rangi ko'karmaydi."
+      ],
+      "answer": 2,
+      "explain": "Noto'g'ri: ATF adenin, riboza va 3 ta fosfat qoldig'idan tuzilgan.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«ATF tuzilishi» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "ATF molekulasida to'rtta makroergik bog' bo'lib, har biri 17,6 kJ energiya beradi.",
+        "ATF tarkibida adenin, riboza va uchta fosfat kislota qoldig'i mavjud.",
+        "ATF molekulasida riboza o'rnida dezoksiriboza va beshta fosfat qoldig'i bo'ladi.",
+        "ATF dan uchta fosfat qoldig'i ajralganda ham hech qanday energiya ajralmaydi."
+      ],
+      "answer": 1,
+      "explain": "ATF tarkibida adenin, riboza va uchta fosfat kislota qoldig'i mavjud.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Makroergik bog'lar (40 kJ)» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "ATF molekulasida to'rtta makroergik bog' bo'lib, har biri 17,6 kJ energiya beradi.",
+        "ATF dan bitta fosfat kislota qoldig'i ajralganda ADF va 40 kJ energiya hosil bo'ladi.",
+        "So'lak amilazasi kraxmalni parchalaganligi uchun probirkada yod rangi ko'karmaydi.",
+        "DNK tirik organizmlarning irsiy axborotini saqlash va uzatish vazifasini bajaradi."
+      ],
+      "answer": 0,
+      "explain": "Noto'g'ri: ATF da ikkita makroergik bog' (~) bor va har biri uzilganda 40 kJ energiya ajraladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Makroergik bog'lar (40 kJ)» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "ATF dan uchta fosfat qoldig'i ajralganda ham hech qanday energiya ajralmaydi.",
+        "ATF dagi bitta makroergik bog' uzilganda 40 kJ energiya ajralib chiqadi.",
+        "ATF molekulasida to'rtta makroergik bog' bo'lib, har biri 17,6 kJ energiya beradi.",
+        "4-laboratoriyada qaynatilgan so'lak amilazasi kraxmalni sovuq so'lakdan tezroq parchalaydi."
+      ],
+      "answer": 1,
+      "explain": "ATF dagi bitta makroergik bog' uzilganda 40 kJ energiya ajralib chiqadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Darslik jumlasini to'ldiring: ATF dagi bitta makroergik bog' uzilganda ____ energiya ajralib chiqadi.",
+      "answer": [
+        "40 kJ",
+        "40"
+      ],
+      "explain": "ATF dagi bitta makroergik bog' uzilganda 40 kJ energiya ajralib chiqadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«ADF va AMF» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "So'lak amilazasi kraxmalni parchalaganligi uchun probirkada yod rangi ko'karmaydi.",
+        "DNK tirik organizmlarning irsiy axborotini saqlash va uzatish vazifasini bajaradi.",
+        "DNK nukleotididagi pentoza dezoksiriboza, RNK da esa riboza qandidir.",
+        "ATF dan uchta fosfat qoldig'i ajralganda ham hech qanday energiya ajralmaydi."
+      ],
+      "answer": 3,
+      "explain": "Noto'g'ri: ATF → ADF + H3PO4 + 40 kJ, ADF → AMF + H3PO4 + 40 kJ energiya beradi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«ADF va AMF» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "4-laboratoriyada qaynatilgan so'lak amilazasi kraxmalni sovuq so'lakdan tezroq parchalaydi.",
+        "DNK ning asosiy funksiyasi muskul hujayralarida qisqarishni ta'minlashdir.",
+        "ATF dan bitta fosfat kislota qoldig'i ajralganda ADF va 40 kJ energiya hosil bo'ladi.",
+        "ATF dan uchta fosfat qoldig'i ajralganda ham hech qanday energiya ajralmaydi."
+      ],
+      "answer": 2,
+      "explain": "ATF dan bitta fosfat kislota qoldig'i ajralganda ADF va 40 kJ energiya hosil bo'ladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Amilaza fermenti (4-laboratoriya)» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "DNK qo'sh zanjirining qarama-qarshi azot asoslari o'zaro vodorod bog'lari bilan birikadi.",
+        "DNK tirik organizmlarning irsiy axborotini saqlash va uzatish vazifasini bajaradi.",
+        "DNK nukleotididagi pentoza dezoksiriboza, RNK da esa riboza qandidir.",
+        "4-laboratoriyada qaynatilgan so'lak amilazasi kraxmalni sovuq so'lakdan tezroq parchalaydi."
+      ],
+      "answer": 3,
+      "explain": "Noto'g'ri: qaynatilganda amilaza oqsili denaturatsiyalanib, kraxmalni parchalay olmaydi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Amilaza fermenti (4-laboratoriya)» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "DNK ning asosiy funksiyasi muskul hujayralarida qisqarishni ta'minlashdir.",
+        "DNK tarkibidagi besh uglerodli qand riboza deb ataladi.",
+        "So'lak amilazasi kraxmalni parchalaganligi uchun probirkada yod rangi ko'karmaydi.",
+        "4-laboratoriyada qaynatilgan so'lak amilazasi kraxmalni sovuq so'lakdan tezroq parchalaydi."
+      ],
+      "answer": 2,
+      "explain": "So'lak amilazasi kraxmalni parchalaganligi uchun probirkada yod rangi ko'karmaydi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«DNKning asosiy funksiyasi» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "DNK ning asosiy funksiyasi muskul hujayralarida qisqarishni ta'minlashdir.",
+        "DNK nukleotididagi pentoza dezoksiriboza, RNK da esa riboza qandidir.",
+        "DNK qo'sh zanjirining qarama-qarshi azot asoslari o'zaro vodorod bog'lari bilan birikadi.",
+        "DNK qo'sh spiralida adenin timinlarga, guanin esa sitozinlarga son jihatdan teng bo'ladi."
+      ],
+      "answer": 0,
+      "explain": "Noto'g'ri: muskul qisqarishini aktin-miozin oqsillari, irsiy axborotni esa DNK ta'minlaydi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«DNKning asosiy funksiyasi» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "DNK tarkibidagi besh uglerodli qand riboza deb ataladi.",
+        "DNK tirik organizmlarning irsiy axborotini saqlash va uzatish vazifasini bajaradi.",
+        "DNK qo'sh spiralidagi A va T nukleotidlari o'zaro uchta vodorod bog'i bilan tutashadi.",
+        "DNK ning asosiy funksiyasi muskul hujayralarida qisqarishni ta'minlashdir."
+      ],
+      "answer": 1,
+      "explain": "DNK tirik organizmlarning irsiy axborotini saqlash va uzatish vazifasini bajaradi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Dezoksiriboza (C5H10O4)» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "DNK qo'sh zanjirining qarama-qarshi azot asoslari o'zaro vodorod bog'lari bilan birikadi.",
+        "DNK qo'sh spiralida adenin timinlarga, guanin esa sitozinlarga son jihatdan teng bo'ladi.",
+        "DNK spiralining bitta o'ramida 10 juft nukleotid joylashib, 3,4 nm uzunlikka ega.",
+        "DNK tarkibidagi besh uglerodli qand riboza deb ataladi."
+      ],
+      "answer": 3,
+      "explain": "Noto'g'ri: riboza RNK va ATF ga, dezoksiriboza esa DNK ga xos pentozadir.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Dezoksiriboza (C5H10O4)» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "DNK tarkibidagi besh uglerodli qand riboza deb ataladi.",
+        "DNK qo'sh spiralidagi A va T nukleotidlari o'zaro uchta vodorod bog'i bilan tutashadi.",
+        "DNK nukleotididagi pentoza dezoksiriboza, RNK da esa riboza qandidir.",
+        "Har qanday DNK da adenin miqdori doimo sitozin miqdoriga teng bo'ladi."
+      ],
+      "answer": 2,
+      "explain": "DNK nukleotididagi pentoza dezoksiriboza, RNK da esa riboza qandidir.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Darslik jumlasini to'ldiring: DNK nukleotididagi pentoza ____, RNK da esa riboza qandidir.",
+      "answer": "Dezoksiriboza",
+      "explain": "DNK nukleotididagi pentoza dezoksiriboza, RNK da esa riboza qandidir.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Vodorod bog'lari (DNK zanjirlari orasida)» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "DNK spiralining bitta o'ramida 10 juft nukleotid joylashib, 3,4 nm uzunlikka ega.",
+        "DNK qo'sh spiralidagi A va T nukleotidlari o'zaro uchta vodorod bog'i bilan tutashadi.",
+        "DNK qo'sh spiralida adenin timinlarga, guanin esa sitozinlarga son jihatdan teng bo'ladi.",
+        "Nuklein kislotalarni 1869-yilda shveysariyalik olim F. Misher kashf etgan."
+      ],
+      "answer": 1,
+      "explain": "Noto'g'ri: A bilan T orasida 2 ta, G bilan S orasida esa 3 ta vodorod bog'i bo'ladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Vodorod bog'lari (DNK zanjirlari orasida)» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "DNK qo'sh zanjirining qarama-qarshi azot asoslari o'zaro vodorod bog'lari bilan birikadi.",
+        "Har qanday DNK da adenin miqdori doimo sitozin miqdoriga teng bo'ladi.",
+        "DNK qo'sh spiralidagi A va T nukleotidlari o'zaro uchta vodorod bog'i bilan tutashadi.",
+        "DNK qo'sh spiralining bitta o'ramiga atigi 4 juft nukleotid sig'adi."
+      ],
+      "answer": 0,
+      "explain": "DNK qo'sh zanjirining qarama-qarshi azot asoslari o'zaro vodorod bog'lari bilan birikadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Shargaff qoidasi» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Har qanday DNK da adenin miqdori doimo sitozin miqdoriga teng bo'ladi.",
+        "Nuklein kislotalarni 1869-yilda shveysariyalik olim F. Misher kashf etgan.",
+        "DNK spiralining bitta o'ramida 10 juft nukleotid joylashib, 3,4 nm uzunlikka ega.",
+        "Nukleotid azot asosi, pentoza va fosfat kislota qoldig'idan tashkil topgan."
+      ],
+      "answer": 0,
+      "explain": "Noto'g'ri: Shargaff qoidasiga ko'ra A=T va G=S bo'ladi; A bilan S teng bo'lishi shart emas.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Shargaff qoidasi» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Har qanday DNK da adenin miqdori doimo sitozin miqdoriga teng bo'ladi.",
+        "DNK qo'sh spiralining bitta o'ramiga atigi 4 juft nukleotid sig'adi.",
+        "Nuklein kislotalarni 1869-yilda Jeyms Uotson bakteriyalardan topgan.",
+        "DNK qo'sh spiralida adenin timinlarga, guanin esa sitozinlarga son jihatdan teng bo'ladi."
+      ],
+      "answer": 3,
+      "explain": "DNK qo'sh spiralida adenin timinlarga, guanin esa sitozinlarga son jihatdan teng bo'ladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«DNK spiralining bir o'rami (3,4 nm)» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Nuklein kislotalarni 1869-yilda shveysariyalik olim F. Misher kashf etgan.",
+        "DNK tarkibida adenin, timin, guanin va sitozin azot asoslari uchraydi.",
+        "DNK qo'sh spiralining bitta o'ramiga atigi 4 juft nukleotid sig'adi.",
+        "Nukleotid azot asosi, pentoza va fosfat kislota qoldig'idan tashkil topgan."
+      ],
+      "answer": 2,
+      "explain": "Noto'g'ri: DNK ning bir o'rami 10 juft nukleotid (10 × 0,34 nm = 3,4 nm) dan iborat.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«DNK spiralining bir o'rami (3,4 nm)» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Nukleotid tarkibiga faqat ikkita qism — glukoza va aminokislota kiradi.",
+        "DNK spiralining bitta o'ramida 10 juft nukleotid joylashib, 3,4 nm uzunlikka ega.",
+        "DNK qo'sh spiralining bitta o'ramiga atigi 4 juft nukleotid sig'adi.",
+        "Nuklein kislotalarni 1869-yilda Jeyms Uotson bakteriyalardan topgan."
+      ],
+      "answer": 1,
+      "explain": "DNK spiralining bitta o'ramida 10 juft nukleotid joylashib, 3,4 nm uzunlikka ega.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Darslik jumlasini to'ldiring: DNK spiralining bitta o'ramida 10 juft nukleotid joylashib, ____ uzunlikka ega.",
+      "answer": [
+        "3,4 nm",
+        "3.4 nm"
+      ],
+      "explain": "DNK spiralining bitta o'ramida 10 juft nukleotid joylashib, 3,4 nm uzunlikka ega.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Biologiya tarixida «Leykotsit yadrosidan nuklein kislotalarni ilk bor ajratib olish» kimning nomi bilan bog'liq?",
+      "options": [
+        "F. Misher",
+        "F. Krik",
+        "R. Braun",
+        "J. Uotson"
+      ],
+      "answer": 0,
+      "explain": "F. Misher (1869-yil) — Leykotsit yadrosidan nuklein kislotalarni ilk bor ajratib olish.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "F. Misher (1869-yil) qaysi ilmiy yutug'i bilan mashhur?",
+      "options": [
+        "Irsiyat qonunlarini topish",
+        "Yadroni kashf etish",
+        "Leykotsit yadrosidan nuklein kislotalarni ilk bor ajratib olish",
+        "DNK qo'sh spiral modelini qurish"
+      ],
+      "answer": 2,
+      "explain": "F. Misher (1869-yil) leykotsit yadrosidan nuklein kislotalarni ilk bor ajratib olish bilan tanilgan.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "F. Misher tomonidan leykotsit yadrosidan nuklein kislotalarni ilk bor ajratib olish qachon amalga oshirilgan?",
+      "options": [
+        "1831-yil",
+        "1900-yil",
+        "1953-yil",
+        "1869-yil"
+      ],
+      "answer": 3,
+      "explain": "F. Misher 1869-yilda bu kashfiyotni qilgan.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "F. Misher ____ davrida leykotsit yadrosidan nuklein kislotalarni ilk bor ajratib olishni amalga oshirgan.",
+      "answer": [
+        "1869-yil",
+        "1869"
+      ],
+      "explain": "F. Misher (1869-yil) — Leykotsit yadrosidan nuklein kislotalarni ilk bor ajratib olish.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "F. Misher (1869-yil) leykotsit yadrosidan nuklein kislotalarni ilk bor ajratib olishni amalga oshirgan.",
+      "answer": true,
+      "explain": "F. Misher (1869-yil) — Leykotsit yadrosidan nuklein kislotalarni ilk bor ajratib olish.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslikka ko'ra, J. Uotson «Leykotsit yadrosidan nuklein kislotalarni ilk bor ajratib olish» muallifi hisoblanadi.",
+      "answer": false,
+      "explain": "Noto'g'ri: bu kashfiyot F. Misher (1869-yil) nomi bilan bog'liq.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Biologiya tarixida «DNK molekulasining qo'sh spiral fazoviy modelini yaratish» kimning nomi bilan bog'liq?",
+      "options": [
+        "M. Shleyden va T. Shvann",
+        "J. Uotson va F. Krik",
+        "F. Misher",
+        "G. Mendel"
+      ],
+      "answer": 1,
+      "explain": "J. Uotson va F. Krik (1953-yil) — DNK molekulasining qo'sh spiral fazoviy modelini yaratish.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "J. Uotson va F. Krik (1953-yil) qaysi ilmiy yutug'i bilan mashhur?",
+      "options": [
+        "Nuklein kislotani ilk bor kashf etish",
+        "Hujayra nazariyasini yaratish",
+        "Genetika atamasini kiritish",
+        "DNK molekulasining qo'sh spiral fazoviy modelini yaratish"
+      ],
+      "answer": 3,
+      "explain": "J. Uotson va F. Krik (1953-yil) dNK molekulasining qo'sh spiral fazoviy modelini yaratish bilan tanilgan.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "J. Uotson va F. Krik tomonidan dNK molekulasining qo'sh spiral fazoviy modelini yaratish qachon amalga oshirilgan?",
+      "options": [
+        "1917-yil",
+        "1839-yil",
+        "1953-yil",
+        "1869-yil"
+      ],
+      "answer": 2,
+      "explain": "J. Uotson va F. Krik 1953-yilda bu kashfiyotni qilgan.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "J. Uotson va F. Krik ____ davrida dNK molekulasining qo'sh spiral fazoviy modelini yaratishni amalga oshirgan.",
+      "answer": [
+        "1953-yil",
+        "1953"
+      ],
+      "explain": "J. Uotson va F. Krik (1953-yil) — DNK molekulasining qo'sh spiral fazoviy modelini yaratish.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "J. Uotson va F. Krik (1953-yil) dNK molekulasining qo'sh spiral fazoviy modelini yaratishni amalga oshirgan.",
+      "answer": true,
+      "explain": "J. Uotson va F. Krik (1953-yil) — DNK molekulasining qo'sh spiral fazoviy modelini yaratish.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslikka ko'ra, F. Misher «DNK molekulasining qo'sh spiral fazoviy modelini yaratish» muallifi hisoblanadi.",
+      "answer": false,
+      "explain": "Noto'g'ri: bu kashfiyot J. Uotson va F. Krik (1953-yil) nomi bilan bog'liq.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Darslik ma'lumotiga ko'ra, DNK qo'sh spirali eni va qadamining diametri va qo'shni nukleotid orasi nechaga teng?",
+      "options": [
+        "eni 15 nm, orasi 1 nm",
+        "eni 2 nm, orasi 0,34 nm",
+        "eni 0,35 nm, orasi 3,4 nm",
+        "eni 0,34 nm, orasi 2 nm"
+      ],
+      "answer": 1,
+      "explain": "DNK qo'sh spiralining eni 2 nm, qo'shni nukleotidlar orasi esa 0,34 nm.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "DNK qo'sh spirali eni va qadami uchun diametri va qo'shni nukleotid orasi — ____.",
+      "answer": [
+        "eni 2 nm, orasi 0,34 nm",
+        "2 nm va 0,34 nm"
+      ],
+      "explain": "DNK qo'sh spiralining eni 2 nm, qo'shni nukleotidlar orasi esa 0,34 nm.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "DNK qo'sh spiralining eni 2 nm, qo'shni nukleotidlar orasi esa 0,34 nm.",
+      "answer": true,
+      "explain": "DNK qo'sh spiralining eni 2 nm, qo'shni nukleotidlar orasi esa 0,34 nm.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "DNK spiralida ikki qo'shni nukleotid orasidagi masofa 3,4 nanometrga teng.",
+      "answer": false,
+      "explain": "Noto'g'ri: bitta qo'shni nukleotid orasi 0,34 nm (10 ta nukleotidli bir o'ram esa 3,4 nm).",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«DNK qo'sh spirali eni va qadami» ko'rsatkichiga oid NOTO'G'RI raqamli ma'lumotni aniqlang:",
+      "options": [
+        "DNK spiralida ikki qo'shni nukleotid orasidagi masofa 3,4 nanometrga teng.",
+        "Nukleotid azot asosi, pentoza va fosfat kislota qoldig'idan tashkil topgan.",
+        "Nuklein kislotalarni 1869-yilda shveysariyalik olim F. Misher kashf etgan.",
+        "DNK tarkibida adenin, timin, guanin va sitozin azot asoslari uchraydi."
+      ],
+      "answer": 0,
+      "explain": "Noto'g'ri: bitta qo'shni nukleotid orasi 0,34 nm (10 ta nukleotidli bir o'ram esa 3,4 nm).",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslik ma'lumotiga ko'ra, Bitta nukleotidning o'rtacha molekular massasi nechaga teng?",
+      "options": [
+        "138",
+        "180",
+        "120",
+        "345"
+      ],
+      "answer": 3,
+      "explain": "DNK zanjiridagi bitta nukleotidning o'rtacha molekular massasi 345 ga teng.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Bitta nukleotid uchun o'rtacha molekular massasi — ____.",
+      "answer": [
+        "345",
+        "345 ga teng"
+      ],
+      "explain": "DNK zanjiridagi bitta nukleotidning o'rtacha molekular massasi 345 ga teng.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "DNK zanjiridagi bitta nukleotidning o'rtacha molekular massasi 345 ga teng.",
+      "answer": true,
+      "explain": "DNK zanjiridagi bitta nukleotidning o'rtacha molekular massasi 345 ga teng.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Nukleotidning o'rtacha molekular massasi aminokislotanikidek 120 ga teng.",
+      "answer": false,
+      "explain": "Noto'g'ri: zanjirdagi aminokislota massasi 120, nukleotidning o'rtacha massasi esa 345 dir.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Bitta nukleotid» ko'rsatkichiga oid NOTO'G'RI raqamli ma'lumotni aniqlang:",
+      "options": [
+        "DNK da A=T ikkita, G≡S esa uchta vodorod bog'i bilan bog'lanadi.",
+        "Nukleotidning o'rtacha molekular massasi aminokislotanikidek 120 ga teng.",
+        "DNK tarkibida adenin, timin, guanin va sitozin azot asoslari uchraydi.",
+        "Nukleotid azot asosi, pentoza va fosfat kislota qoldig'idan tashkil topgan."
+      ],
+      "answer": 1,
+      "explain": "Noto'g'ri: zanjirdagi aminokislota massasi 120, nukleotidning o'rtacha massasi esa 345 dir.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "DNK va RNK o'rtasidagi umumiy belgi qaysi?",
+      "options": [
+        "Aminokislotalardan tuzilganligi",
+        "Ikkisida ham timin borligi",
+        "Nukleotidlardan tuzilgan nuklein kislota biopolimeri ekanligi",
+        "Ikkisining ham qo'sh spiral ekanligi"
+      ],
+      "answer": 2,
+      "explain": "DNK va RNK uchun umumiy belgi: nukleotidlardan tuzilgan nuklein kislota biopolimeri ekanligi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagilardan qaysi belgi RNKdan farqli ravishda aynan DNKga xos?",
+      "options": [
+        "Qo'sh zanjirli spiral, dezoksiriboza va timin (T) saqlashi",
+        "Hujayradan tashqarida ko'payishi",
+        "Kalsiy ionlarini saqlashi",
+        "Bir zanjirli bo'lib, riboza hamda timin o'rniga uratsil (U) saqlashi"
+      ],
+      "answer": 0,
+      "explain": "DNKga xos xususiyat: qo'sh zanjirli spiral, dezoksiriboza va timin (T) saqlashi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagilardan qaysi xususiyat DNKdan farqli ravishda RNKga xos?",
+      "options": [
+        "Qo'sh zanjirli spiral, dezoksiriboza va timin (T) saqlashi",
+        "Bir zanjirli bo'lib, riboza hamda timin o'rniga uratsil (U) saqlashi",
+        "Kalsiy ionlarini saqlashi",
+        "Hujayradan tashqarida ko'payishi"
+      ],
+      "answer": 1,
+      "explain": "RNKga xos xususiyat: bir zanjirli bo'lib, riboza hamda timin o'rniga uratsil (U) saqlashi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«DNK» va «RNK» juftligiga TEGISHLI BO'LMAGAN fikr qaysi?",
+      "options": [
+        "DNK: qo'sh zanjirli spiral, dezoksiriboza va timin (T) saqlashi",
+        "Nukleotidlardan tuzilgan nuklein kislota biopolimeri ekanligi",
+        "Ikkisida ham timin borligi",
+        "RNK: bir zanjirli bo'lib, riboza hamda timin o'rniga uratsil (U) saqlashi"
+      ],
+      "answer": 2,
+      "explain": "Noto'g'ri fikr: «Ikkisida ham timin borligi» ularning hech biriga mos emas.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "DNK uchun xos xususiyat: qo'sh zanjirli spiral, dezoksiriboza va timin (T) saqlashi.",
+      "answer": true,
+      "explain": "DNK — qo'sh zanjirli spiral, dezoksiriboza va timin (T) saqlashi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "RNK uchun xos xususiyat: bir zanjirli bo'lib, riboza hamda timin o'rniga uratsil (U) saqlashi.",
+      "answer": true,
+      "explain": "RNK — bir zanjirli bo'lib, riboza hamda timin o'rniga uratsil (U) saqlashi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "RNK uchun xos belgi aynan «qo'sh zanjirli spiral, dezoksiriboza va timin (T) saqlashi» hisoblanadi.",
+      "answer": false,
+      "explain": "Noto'g'ri: bu xususiyat DNKga xos, RNKga esa «bir zanjirli bo'lib, riboza hamda timin o'rniga uratsil (U) saqlashi» xos.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "i-RNK va t-RNK o'rtasidagi umumiy belgi qaysi?",
+      "options": [
+        "Oqsil biosintezida ishtirok etuvchi bir zanjirli RNK turi ekanligi",
+        "Energiya akkumulyatori bo'lishi",
+        "Timin azot asosiga egaligi",
+        "Ribosoma tarkibining 85% ini qurishi"
+      ],
+      "answer": 0,
+      "explain": "i-RNK va t-RNK uchun umumiy belgi: oqsil biosintezida ishtirok etuvchi bir zanjirli RNK turi ekanligi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagilardan qaysi belgi t-RNKdan farqli ravishda aynan i-RNKga xos?",
+      "options": [
+        "Xloroplastda fotosintez boshlashi",
+        "Kraxmalni parchalashi",
+        "Aminokislotalarni ribosomaga tashib keltirishi (~15%)",
+        "DNK dan irsiy axborotni ribosomaga ko'chirib keltirishi (~5%)"
+      ],
+      "answer": 3,
+      "explain": "i-RNKga xos xususiyat: dNK dan irsiy axborotni ribosomaga ko'chirib keltirishi (~5%).",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagilardan qaysi xususiyat i-RNKdan farqli ravishda t-RNKga xos?",
+      "options": [
+        "Xloroplastda fotosintez boshlashi",
+        "Aminokislotalarni ribosomaga tashib keltirishi (~15%)",
+        "DNK dan irsiy axborotni ribosomaga ko'chirib keltirishi (~5%)",
+        "Kraxmalni parchalashi"
+      ],
+      "answer": 1,
+      "explain": "t-RNKga xos xususiyat: aminokislotalarni ribosomaga tashib keltirishi (~15%).",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«i-RNK» va «t-RNK» juftligiga TEGISHLI BO'LMAGAN fikr qaysi?",
+      "options": [
+        "Oqsil biosintezida ishtirok etuvchi bir zanjirli RNK turi ekanligi",
+        "i-RNK: dNK dan irsiy axborotni ribosomaga ko'chirib keltirishi (~5%)",
+        "Ribosoma tarkibining 85% ini qurishi",
+        "t-RNK: aminokislotalarni ribosomaga tashib keltirishi (~15%)"
+      ],
+      "answer": 2,
+      "explain": "Noto'g'ri fikr: «Ribosoma tarkibining 85% ini qurishi» ularning hech biriga mos emas.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "i-RNK uchun xos xususiyat: dNK dan irsiy axborotni ribosomaga ko'chirib keltirishi (~5%).",
+      "answer": true,
+      "explain": "i-RNK — dNK dan irsiy axborotni ribosomaga ko'chirib keltirishi (~5%).",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "t-RNK uchun xos xususiyat: aminokislotalarni ribosomaga tashib keltirishi (~15%).",
+      "answer": true,
+      "explain": "t-RNK — aminokislotalarni ribosomaga tashib keltirishi (~15%).",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "t-RNK uchun xos belgi aynan «dNK dan irsiy axborotni ribosomaga ko'chirib keltirishi (~5%)» hisoblanadi.",
+      "answer": false,
+      "explain": "Noto'g'ri: bu xususiyat i-RNKga xos, t-RNKga esa «aminokislotalarni ribosomaga tashib keltirishi (~15%)» xos.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Agar DNK qo'sh zanjirida guanin (G) nukleotidlari barcha nukleotidlarning 22 foizini tashkil etsa, adenin (A) necha foiz bo'ladi?",
+      "options": [
+        "22%",
+        "44%",
+        "56%",
+        "28%"
+      ],
+      "answer": 3,
+      "explain": "Chargaff qoidasiga ko'ra G=S=22%, G+S=44%. Qolgan 100−44=56% A va T ga teng bo'linadi: A=T=28%.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "DNK molekulasining bir zanjiridagi nukleotidlar ketma-ketligi A–T–G–S–A–A bo'lsa, unga komplementar ikkinchi zanjir ketma-ketligi qanday bo'ladi?",
+      "options": [
+        "T–A–S–G–T–T",
+        "G–S–A–T–G–G",
+        "U–A–S–G–U–U",
+        "A–T–G–S–A–A"
+      ],
+      "answer": 0,
+      "explain": "DNK da A↔T va G↔S juftlashadi, shuning uchun T–A–S–G–T–T hosil bo'ladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "DNK ning bitta zanjirida 150 ta nukleotid joylashgan bo'lsa, shu DNK bo'lagining uzunligi (nm) va umumiy (ikkala zanjir) nukleotidlar soni qancha?",
+      "options": [
+        "Uzunligi 51 nm, jami 300 ta nukleotid",
+        "Uzunligi 300 nm, jami 300 ta nukleotid",
+        "Uzunligi 51 nm, jami 150 ta nukleotid",
+        "Uzunligi 102 nm, jami 150 ta nukleotid"
+      ],
+      "answer": 0,
+      "explain": "Uzunlik bitta zanjir bo'yicha hisoblanadi: 150 × 0,34 = 51 nm; ikki zanjirda jami 150 × 2 = 300 ta nukleotid.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Agar DNK bo'lagida jami 200 ta nukleotid bo'lib, unda adenin 40 ta bo'lsa, guanin nukleotidlari nechta bo'ladi?",
+      "options": [
+        "40 ta",
+        "60 ta",
+        "80 ta",
+        "120 ta"
+      ],
+      "answer": 1,
+      "explain": "A=T=40 (jami 80). Qolgan 200−80=120 ta G va S ga teng bo'linadi: G=S=60 ta.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Agar DNK qo'sh zanjirida timin (T) 18% ni tashkil etsa, sitozin (S) ulushi qancha?",
+      "options": [
+        "36%",
+        "64%",
+        "32%",
+        "18%"
+      ],
+      "answer": 2,
+      "explain": "T=A=18%, jami 36%. Qolgan 100−36=64% ni ikkiga bo'lsak S=G=32%.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "4-laboratoriya ishida 0,5% li kraxmal va 1% li yod eritmasi ustida amilaza fermentining qaysi sharoitdagi faolligi tekshiriladi?",
+      "options": [
+        "Faqat 200 °C pechda quritilganda",
+        "Amilazasiz sof yog' eritmasida",
+        "Faqat mikroskop ostida tuz sepilganda",
+        "37 °C iliq haroratda, 0 °C muzda va 100 °C qaynatilgan holatlarda"
+      ],
+      "answer": 3,
+      "explain": "Laboratoriyada ferment faolligining haroratga bog'liqligi (tana haroratida faol, qaynatilganda denaturatsiya, sovuqda sust) isbotlanadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "DNK zanjiridagi 500 ta nukleotiddan iborat bitta zanjirning o'rtacha molekular massasi qancha?",
+      "options": [
+        "172 500",
+        "345 000",
+        "60 000",
+        "17 250"
+      ],
+      "answer": 0,
+      "explain": "500 × 345 = 172 500 (chunki bitta nukleotid massasi 345).",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «F. Misher» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "1953-yilda DNK modelini yaratgan",
+        "Qo'shni nukleotidlar orasi",
+        "1869-yilda nukleinni kashf etgan",
+        "Azot asosi + pentoza + fosfat"
+      ],
+      "answer": 2,
+      "explain": "F. Misher — 1869-yilda nukleinni kashf etgan.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«1869-yilda nukleinni kashf etgan» izohi qaysi atama yoki ko'rsatkichga tegishli?",
+      "options": [
+        "0,34 nm",
+        "Uotson va Krik",
+        "Nukleotid",
+        "F. Misher"
+      ],
+      "answer": 3,
+      "explain": "F. Misher — 1869-yilda nukleinni kashf etgan.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «F. Misher» — 1869-yilda nukleinni kashf etgan.",
+      "answer": true,
+      "explain": "F. Misher — 1869-yilda nukleinni kashf etgan.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «Uotson va Krik» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "Qo'shni nukleotidlar orasi",
+        "1953-yilda DNK modelini yaratgan",
+        "1869-yilda nukleinni kashf etgan",
+        "Azot asosi + pentoza + fosfat"
+      ],
+      "answer": 1,
+      "explain": "Uotson va Krik — 1953-yilda DNK modelini yaratgan.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«1953-yilda DNK modelini yaratgan» izohi qaysi atama yoki ko'rsatkichga tegishli?",
+      "options": [
+        "F. Misher",
+        "Uotson va Krik",
+        "Nukleotid",
+        "0,34 nm"
+      ],
+      "answer": 1,
+      "explain": "Uotson va Krik — 1953-yilda DNK modelini yaratgan.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Uotson va Krik» — 1953-yilda DNK modelini yaratgan.",
+      "answer": true,
+      "explain": "Uotson va Krik — 1953-yilda DNK modelini yaratgan.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «Nukleotid» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "Azot asosi + pentoza + fosfat",
+        "1953-yilda DNK modelini yaratgan",
+        "Qo'shni nukleotidlar orasi",
+        "1869-yilda nukleinni kashf etgan"
+      ],
+      "answer": 0,
+      "explain": "Nukleotid — azot asosi + pentoza + fosfat.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«Azot asosi + pentoza + fosfat» izohi qaysi atama yoki ko'rsatkichga tegishli?",
+      "options": [
+        "F. Misher",
+        "Uotson va Krik",
+        "0,34 nm",
+        "Nukleotid"
+      ],
+      "answer": 3,
+      "explain": "Nukleotid — azot asosi + pentoza + fosfat.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Nukleotid» — azot asosi + pentoza + fosfat.",
+      "answer": true,
+      "explain": "Nukleotid — azot asosi + pentoza + fosfat.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «0,34 nm» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "1953-yilda DNK modelini yaratgan",
+        "Azot asosi + pentoza + fosfat",
+        "Qo'shni nukleotidlar orasi",
+        "1869-yilda nukleinni kashf etgan"
+      ],
+      "answer": 2,
+      "explain": "0,34 nm — qo'shni nukleotidlar orasi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«Qo'shni nukleotidlar orasi» izohi qaysi atama yoki ko'rsatkichga tegishli?",
+      "options": [
+        "Uotson va Krik",
+        "0,34 nm",
+        "F. Misher",
+        "Nukleotid"
+      ],
+      "answer": 1,
+      "explain": "0,34 nm — qo'shni nukleotidlar orasi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «0,34 nm» — qo'shni nukleotidlar orasi.",
+      "answer": true,
+      "explain": "0,34 nm — qo'shni nukleotidlar orasi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «345» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "Bitta nukleotid massasi",
+        "1869-yilda nukleinni kashf etgan",
+        "1953-yilda DNK modelini yaratgan",
+        "Azot asosi + pentoza + fosfat"
+      ],
+      "answer": 0,
+      "explain": "345 — bitta nukleotid massasi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«Bitta nukleotid massasi» izohi qaysi atama yoki ko'rsatkichga tegishli?",
+      "options": [
+        "F. Misher",
+        "Nukleotid",
+        "Uotson va Krik",
+        "345"
+      ],
+      "answer": 3,
+      "explain": "345 — bitta nukleotid massasi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «345» — bitta nukleotid massasi.",
+      "answer": true,
+      "explain": "345 — bitta nukleotid massasi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «Uratsil» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "1869-yilda nukleinni kashf etgan",
+        "Azot asosi + pentoza + fosfat",
+        "RNK ga xos azot asosi",
+        "1953-yilda DNK modelini yaratgan"
+      ],
+      "answer": 2,
+      "explain": "Uratsil — rNK ga xos azot asosi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«RNK ga xos azot asosi» izohi qaysi atama yoki ko'rsatkichga tegishli?",
+      "options": [
+        "Uotson va Krik",
+        "Nukleotid",
+        "F. Misher",
+        "Uratsil"
+      ],
+      "answer": 3,
+      "explain": "Uratsil — rNK ga xos azot asosi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Uratsil» — rNK ga xos azot asosi.",
+      "answer": true,
+      "explain": "Uratsil — rNK ga xos azot asosi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «Timin» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "Azot asosi + pentoza + fosfat",
+        "1953-yilda DNK modelini yaratgan",
+        "DNK ga xos azot asosi",
+        "1869-yilda nukleinni kashf etgan"
+      ],
+      "answer": 2,
+      "explain": "Timin — dNK ga xos azot asosi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«DNK ga xos azot asosi» izohi qaysi atama yoki ko'rsatkichga tegishli?",
+      "options": [
+        "Nukleotid",
+        "Timin",
+        "Uotson va Krik",
+        "F. Misher"
+      ],
+      "answer": 1,
+      "explain": "Timin — dNK ga xos azot asosi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Timin» — dNK ga xos azot asosi.",
+      "answer": true,
+      "explain": "Timin — dNK ga xos azot asosi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «40 kJ» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "Bitta makroergik bog' energiyasi",
+        "Azot asosi + pentoza + fosfat",
+        "1953-yilda DNK modelini yaratgan",
+        "1869-yilda nukleinni kashf etgan"
+      ],
+      "answer": 0,
+      "explain": "40 kJ — bitta makroergik bog' energiyasi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«Bitta makroergik bog' energiyasi» izohi qaysi atama yoki ko'rsatkichga tegishli?",
+      "options": [
+        "Uotson va Krik",
+        "F. Misher",
+        "40 kJ",
+        "Nukleotid"
+      ],
+      "answer": 2,
+      "explain": "40 kJ — bitta makroergik bog' energiyasi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «40 kJ» — bitta makroergik bog' energiyasi.",
+      "answer": true,
+      "explain": "40 kJ — bitta makroergik bog' energiyasi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «Amilaza» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "1869-yilda nukleinni kashf etgan",
+        "Kraxmalni parchalovchi so'lak fermenti",
+        "Azot asosi + pentoza + fosfat",
+        "1953-yilda DNK modelini yaratgan"
+      ],
+      "answer": 1,
+      "explain": "Amilaza — kraxmalni parchalovchi so'lak fermenti.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«Kraxmalni parchalovchi so'lak fermenti» izohi qaysi atama yoki ko'rsatkichga tegishli?",
+      "options": [
+        "Amilaza",
+        "F. Misher",
+        "Nukleotid",
+        "Uotson va Krik"
+      ],
+      "answer": 0,
+      "explain": "Amilaza — kraxmalni parchalovchi so'lak fermenti.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Amilaza» — kraxmalni parchalovchi so'lak fermenti.",
+      "answer": true,
+      "explain": "Amilaza — kraxmalni parchalovchi so'lak fermenti.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «t-RNK» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "1869-yilda nukleinni kashf etgan",
+        "Azot asosi + pentoza + fosfat",
+        "1953-yilda DNK modelini yaratgan",
+        "Aminokislota tashuvchi RNK"
+      ],
+      "answer": 3,
+      "explain": "t-RNK — aminokislota tashuvchi RNK.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«Aminokislota tashuvchi RNK» izohi qaysi atama yoki ko'rsatkichga tegishli?",
+      "options": [
+        "t-RNK",
+        "Uotson va Krik",
+        "Nukleotid",
+        "F. Misher"
+      ],
+      "answer": 0,
+      "explain": "t-RNK — aminokislota tashuvchi RNK.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «t-RNK» — aminokislota tashuvchi RNK.",
+      "answer": true,
+      "explain": "t-RNK — aminokislota tashuvchi RNK.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «Dezoksiriboza» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "1869-yilda nukleinni kashf etgan",
+        "DNK dagi 5 uglerodli qand",
+        "Azot asosi + pentoza + fosfat",
+        "1953-yilda DNK modelini yaratgan"
+      ],
+      "answer": 1,
+      "explain": "Dezoksiriboza — dNK dagi 5 uglerodli qand.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«DNK dagi 5 uglerodli qand» izohi qaysi atama yoki ko'rsatkichga tegishli?",
+      "options": [
+        "Uotson va Krik",
+        "Nukleotid",
+        "Dezoksiriboza",
+        "F. Misher"
+      ],
+      "answer": 2,
+      "explain": "Dezoksiriboza — dNK dagi 5 uglerodli qand.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Dezoksiriboza» — dNK dagi 5 uglerodli qand.",
+      "answer": true,
+      "explain": "Dezoksiriboza — dNK dagi 5 uglerodli qand.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «3,4 nm» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "1953-yilda DNK modelini yaratgan",
+        "Azot asosi + pentoza + fosfat",
+        "1869-yilda nukleinni kashf etgan",
+        "DNK spiralining bir o'rami"
+      ],
+      "answer": 3,
+      "explain": "3,4 nm — dNK spiralining bir o'rami.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«DNK spiralining bir o'rami» izohi qaysi atama yoki ko'rsatkichga tegishli?",
+      "options": [
+        "Nukleotid",
+        "F. Misher",
+        "3,4 nm",
+        "Uotson va Krik"
+      ],
+      "answer": 2,
+      "explain": "3,4 nm — dNK spiralining bir o'rami.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «3,4 nm» — dNK spiralining bir o'rami.",
+      "answer": true,
+      "explain": "3,4 nm — dNK spiralining bir o'rami.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «Vodorod bog'» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "A=T va G≡S ni biriktiradi",
+        "1869-yilda nukleinni kashf etgan",
+        "1953-yilda DNK modelini yaratgan",
+        "Azot asosi + pentoza + fosfat"
+      ],
+      "answer": 0,
+      "explain": "Vodorod bog' — a=T va G≡S ni biriktiradi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«A=T va G≡S ni biriktiradi» izohi qaysi atama yoki ko'rsatkichga tegishli?",
+      "options": [
+        "F. Misher",
+        "Vodorod bog'",
+        "Uotson va Krik",
+        "Nukleotid"
+      ],
+      "answer": 1,
+      "explain": "Vodorod bog' — a=T va G≡S ni biriktiradi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Vodorod bog'» — a=T va G≡S ni biriktiradi.",
+      "answer": true,
+      "explain": "Vodorod bog' — a=T va G≡S ni biriktiradi.",
+      "difficulty": "easy"
+    }
+  ],
+  "cards": [
+    [
+      "F. Misher",
+      "1869-yilda shveysariyalik olim F. Misher tomonidan leykotsit"
+    ],
+    [
+      "Nukleotid",
+      "Nuklein kislotalarning monomeri bo'lib"
+    ],
+    [
+      "Timin",
+      "DNK tarkibida adenin, timin, guanin va sitozin azot asoslari uchraydi."
+    ],
+    [
+      "Komplementarlik",
+      "DNK da A=T ikkita, G≡S esa uchta vodorod bog'i bilan bog'lanadi."
+    ],
+    [
+      "Uotson va Krik",
+      "1953-yilda J. Uotson va F. Krik DNK qo'sh spiral modelini yaratdi."
+    ],
+    [
+      "0,34 nm",
+      "Qo'sh spiral eni 2 nm"
+    ],
+    [
+      "Uratsil",
+      "RNK bir zanjirli bo'lib, tarkibida riboza va uratsil azot asosi bor."
+    ],
+    [
+      "i-RNK",
+      "Hujayra RNKsining ~5% ini tashkil etib"
+    ],
+    [
+      "t-RNK",
+      "t-RNK aminokislotalarni ribosoma — oqsil sintezi joyiga tashib keladi."
+    ],
+    [
+      "r-RNK",
+      "Yadrochada sintezlanib"
+    ],
+    [
+      "ATF",
+      "ATF tarkibida adenin, riboza va uchta fosfat kislota qoldig'i mavjud."
+    ],
+    [
+      "40 kJ",
+      "ATF tarkibidagi ikkita fosfat bog'ining har biri uzilganda 40 kJ gacha"
+    ],
+    [
+      "ADF",
+      "ATF dan bitta fosfat ajralganda ADF"
+    ],
+    [
+      "Amilaza",
+      "So'lakdagi amilaza fermentining 0"
+    ],
+    [
+      "Irsiy axborot",
+      "Organizmning irsiy axborotini saqlash va avloddan avlodga hamda ona"
+    ],
+    [
+      "Dezoksiriboza",
+      "DNK nukleotididagi pentoza dezoksiriboza, RNK da esa riboza qandidir."
+    ],
+    [
+      "Vodorod bog'",
+      "DNK ning ikki polinukleotid zanjirini A=T orasida 2 ta"
+    ],
+    [
+      "A+G = T+S",
+      "Har qanday DNK qo'sh spiralida A=T va G=S"
+    ],
+    [
+      "3,4 nm",
+      "DNK qo'sh spiralining bitta to'liq o'rami 10 juft nukleotiddan iborat"
+    ],
+    [
+      "J. Uotson va F. Krik",
+      "1953-yil: DNK molekulasining qo'sh spiral fazoviy modelini yaratish"
+    ],
+    [
+      "DNK qo'sh spirali eni va qadami",
+      "eni 2 nm, orasi 0,34 nm"
+    ],
+    [
+      "Bitta nukleotid",
+      "345"
+    ],
+    [
+      "345",
+      "Bitta nukleotid massasi"
+    ]
+  ]
+}

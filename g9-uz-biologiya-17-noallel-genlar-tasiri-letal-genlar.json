@@ -1,0 +1,2650 @@
+{
+  "id": "g9-uz-biologiya-17-noallel-genlar-tasiri-letal-genlar",
+  "subjectId": "g9-uz-biologiya",
+  "grade": "9",
+  "lang": "uz",
+  "subjectName": "Biologiya",
+  "topicTitle": "53–55-§. Noallel genlarning o'zaro ta'siri va letal genlar",
+  "title": "53–55-§. Noallel genlarning o'zaro ta'siri va letal genlar",
+  "source": "Biologiya 9-sinf (2019), VII bob, 53–55-§, 143–149-betlar",
+  "questions": [
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Noallel genlar» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Faqat Y xromosomada joylashgan genlar",
+        "Gomologik xromosomalarning bir xil lokusidagi muqobil allel genlar",
+        "Gomologik xromosomalarning turli lokuslarida yoki nohomologik xromosomalarda joylashgan genlar",
+        "Mitoxondriyalardagi r-RNK bo'laklari"
+      ],
+      "answer": 2,
+      "explain": "Xromosomalarning har xil joylarida joylashgan genlar noallel genlar deyiladi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Gomologik xromosomalarning turli lokuslarida yoki nohomologik xromosomalarda joylashgan genlar»?",
+      "options": [
+        "Kariotip",
+        "Noallel genlar",
+        "Antikodon",
+        "Allel genlar"
+      ],
+      "answer": 1,
+      "explain": "Xromosomalarning har xil joylarida joylashgan genlar noallel genlar deyiladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Xromosomalarning har xil joylarida joylashgan genlar noallel genlar deyiladi.",
+      "answer": true,
+      "explain": "Xromosomalarning har xil joylarida joylashgan genlar noallel genlar deyiladi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Noallel genlar gomologik xromosomalarning aynan bir xil lokusida joylashadi.",
+      "answer": false,
+      "explain": "Noto'g'ri: bir xil lokusda allel genlar, har xil lokus yoki turli xromosomalarda noallel genlar joylashadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Gomologik xromosomalarning turli lokuslarida yoki nohomologik xromosomalarda joylashgan genlar — bu ____.",
+      "answer": "Noallel genlar",
+      "explain": "Xromosomalarning har xil joylarida joylashgan genlar noallel genlar deyiladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Komplementarlik» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Ikki noallel dominant genning birgalikda ishtirok etgandagina yangi belgini yuzaga keltirishi (tovuq toji, xushbo'y no'xat)",
+        "Bitta genning bir nechta belgiga ta'siri",
+        "Bir genning boshqa gen ta'sirini bo'g'ib qo'yishi",
+        "Bir nechta noallel genning bitta belgini kuchaytirishi"
+      ],
+      "answer": 0,
+      "explain": "Komplementar ta'sirda ikki noallel gen birgalikda yangi belgi hosil qiladi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Ikki noallel dominant genning birgalikda ishtirok etgandagina yangi belgini yuzaga keltirishi (tovuq toji, xushbo'y no'xat)»?",
+      "options": [
+        "Pleyotropiya",
+        "Epistaz",
+        "Polimeriya",
+        "Komplementarlik"
+      ],
+      "answer": 3,
+      "explain": "Komplementar ta'sirda ikki noallel gen birgalikda yangi belgi hosil qiladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Komplementar ta'sirda ikki noallel gen birgalikda yangi belgi hosil qiladi.",
+      "answer": true,
+      "explain": "Komplementar ta'sirda ikki noallel gen birgalikda yangi belgi hosil qiladi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Komplementar ta'sirda ikki noallel gen bir-birining faoliyatini butunlay to'xtatadi.",
+      "answer": false,
+      "explain": "Noto'g'ri: bir genning boshqasini to'xtatishi epistaz, to'ldirib yangi belgi chiqarishi komplementarlikdir.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Ikki noallel dominant genning birgalikda ishtirok etgandagina yangi belgini yuzaga keltirishi (tovuq toji, xushbo'y no'xat) — bu ____.",
+      "answer": "Komplementarlik",
+      "explain": "Komplementar ta'sirda ikki noallel gen birgalikda yangi belgi hosil qiladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Tovuq toji shakllari (komplementar)» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Oq patlilik belgisi (I)",
+        "Tovuq tojida 13:3 nisbat chiqishi",
+        "Oddiy toj (aabb), no'xatsimon (aaB-), gulsimon (A-bb) va ikkala dominant qo'shilganda yong'oqsimon (A-B-) toj (9:3:3:1)",
+        "Yong'oqsimon toj faqat aabb da hosil bo'lishi"
+      ],
+      "answer": 2,
+      "explain": "No'xatsimon va gulsimon tojli tovuqlar F1 da yong'oqsimon (A-B-) toj beradi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Oddiy toj (aabb), no'xatsimon (aaB-), gulsimon (A-bb) va ikkala dominant qo'shilganda yong'oqsimon (A-B-) toj (9:3:3:1)»?",
+      "options": [
+        "Gulsimon",
+        "Oddiy",
+        "No'xatsimon",
+        "Yong'oqsimon"
+      ],
+      "answer": 3,
+      "explain": "No'xatsimon va gulsimon tojli tovuqlar F1 da yong'oqsimon (A-B-) toj beradi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "No'xatsimon va gulsimon tojli tovuqlar F1 da yong'oqsimon (A-B-) toj beradi.",
+      "answer": true,
+      "explain": "No'xatsimon va gulsimon tojli tovuqlar F1 da yong'oqsimon (A-B-) toj beradi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Tovuq toji irsiylanishida yong'oqsimon shakl retsessiv gomozigota (aabb) genotipida yuzaga keladi.",
+      "answer": false,
+      "explain": "Noto'g'ri: aabb — oddiy toj; yong'oqsimon toj esa ikkala dominant noallel gen (A-B-) birikmasida hosil bo'ladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Oddiy toj (aabb), no'xatsimon (aaB-), gulsimon (A-bb) va ikkala dominant qo'shilganda yong'oqsimon (A-B-) toj (9:3:3:1) — bu ____.",
+      "answer": "Yong'oqsimon",
+      "explain": "No'xatsimon va gulsimon tojli tovuqlar F1 da yong'oqsimon (A-B-) toj beradi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Xushbo'y no'xat gullari (9:7)» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Ikkala oq gulli xushbo'y no'xat (AAbb × aaBB) F1 da qizil (AaBb), F2 da esa 9 qizil : 7 oq nisbat berishi",
+        "F2 da 13:3 nisbat olinishi",
+        "F1 ning barchasi oq gulli chiqishi",
+        "F2 da 15:1 nisbat olinishi"
+      ],
+      "answer": 0,
+      "explain": "Xushbo'y no'xat guli rangining komplementar irsiylanishida F2 da 9:7 nisbat kuzatiladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Ikkala oq gulli xushbo'y no'xat (AAbb × aaBB) F1 da qizil (AaBb), F2 da esa 9 qizil : 7 oq nisbat berishi»?",
+      "options": [
+        "13:3",
+        "9:7",
+        "15:1",
+        "2:1"
+      ],
+      "answer": 1,
+      "explain": "Xushbo'y no'xat guli rangining komplementar irsiylanishida F2 da 9:7 nisbat kuzatiladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "Xushbo'y no'xat guli rangining komplementar irsiylanishida F2 da 9:7 nisbat kuzatiladi.",
+      "answer": true,
+      "explain": "Xushbo'y no'xat guli rangining komplementar irsiylanishida F2 da 9:7 nisbat kuzatiladi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Xushbo'y no'xatning ikki xil oq gulli navi chatishganda F1 avlod ham oq gulli bo'ladi.",
+      "answer": false,
+      "explain": "Noto'g'ri: AAbb × aaBB → F1 AaBb ikki komplementar dominant gen tufayli qizil gulli bo'ladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Ikkala oq gulli xushbo'y no'xat (AAbb × aaBB) F1 da qizil (AaBb), F2 da esa 9 qizil : 7 oq nisbat berishi — bu ____.",
+      "answer": "9:7",
+      "explain": "Xushbo'y no'xat guli rangining komplementar irsiylanishida F2 da 9:7 nisbat kuzatiladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Epistaz (ingibitor gen)» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Ikki genning bir-birini to'ldirib yangi rang chiqarishi",
+        "Bir juft genning boshqa noallel gen namoyon bo'lishini bo'g'ib, bostirib qo'yishi (tovuq patining oq rangi I geni — 13:3)",
+        "Bir genning ko'plab organlarga ijobiy ta'siri",
+        "Gomozigota holatda o'limga olib kelishi"
+      ],
+      "answer": 1,
+      "explain": "Bir genning boshqa noallel gen ta'sirini bostirishi epistaz deyiladi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Bir juft genning boshqa noallel gen namoyon bo'lishini bo'g'ib, bostirib qo'yishi (tovuq patining oq rangi I geni — 13:3)»?",
+      "options": [
+        "Komplementarlik",
+        "Pleyotropiya",
+        "Polimeriya",
+        "Epistaz"
+      ],
+      "answer": 3,
+      "explain": "Bir genning boshqa noallel gen ta'sirini bostirishi epistaz deyiladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Bir genning boshqa noallel gen ta'sirini bostirishi epistaz deyiladi.",
+      "answer": true,
+      "explain": "Bir genning boshqa noallel gen ta'sirini bostirishi epistaz deyiladi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Epistazda bir gen ikkinchi gen ta'sirini kuchaytirib yangi yong'oqsimon shakl yaratadi.",
+      "answer": false,
+      "explain": "Noto'g'ri: kuchaytirib to'ldirish komplementarlik, bo'g'ib bostirish esa epistazdir.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Bir juft genning boshqa noallel gen namoyon bo'lishini bo'g'ib, bostirib qo'yishi (tovuq patining oq rangi I geni — 13:3) — bu ____.",
+      "answer": "Epistaz",
+      "explain": "Bir genning boshqa noallel gen ta'sirini bostirishi epistaz deyiladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Tovuq pati rangining epistazi (13:3)» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Ingibitor I geni rang beruvchi C genini bostiradi; IIss × iiss dan F1 (IiSs) oq, F2 da 13 oq : 3 rangli nisbat chiqishi",
+        "C geni I genini bo'g'ib qo'yishi",
+        "F2 da 15 rangli : 1 oq chiqishi",
+        "F2 da 9 rangli : 7 oq chiqishi"
+      ],
+      "answer": 0,
+      "explain": "Dominant ingibitor genli tovuq patining F2 avlodida 13 oq : 3 rangli ajralish chiqadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Ingibitor I geni rang beruvchi C genini bostiradi; IIss × iiss dan F1 (IiSs) oq, F2 da 13 oq : 3 rangli nisbat chiqishi»?",
+      "options": [
+        "15:1",
+        "9:6:1",
+        "13:3",
+        "9:7"
+      ],
+      "answer": 2,
+      "explain": "Dominant ingibitor genli tovuq patining F2 avlodida 13 oq : 3 rangli ajralish chiqadi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Dominant ingibitor genli tovuq patining F2 avlodida 13 oq : 3 rangli ajralish chiqadi.",
+      "answer": true,
+      "explain": "Dominant ingibitor genli tovuq patining F2 avlodida 13 oq : 3 rangli ajralish chiqadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Tovuq patida I (ingibitor) geni rangli C genining ta'sirini kuchaytirib patni qoraytiradi.",
+      "answer": false,
+      "explain": "Noto'g'ri: I geni rang hosil qiluvchi S/C genini bostirib, tovuq patini oq qiladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Ingibitor I geni rang beruvchi C genini bostiradi; IIss × iiss dan F1 (IiSs) oq, F2 da 13 oq : 3 rangli nisbat chiqishi — bu ____.",
+      "answer": "13:3",
+      "explain": "Dominant ingibitor genli tovuq patining F2 avlodida 13 oq : 3 rangli ajralish chiqadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Epistaz nisbatlari (13:3, 12:3:1, 9:3:4)» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Faqat 2:1 nisbati",
+        "Dominant epistazda 12:3:1 va 13:3, retsessiv epistazda esa (masalan, it yoki sichqon junida) 9:3:4 ajralish nisbatlari",
+        "Faqat 3:1 nisbati",
+        "Faqat 1:4:6:4:1 nisbati"
+      ],
+      "answer": 1,
+      "explain": "Epistazda F2 avlodda 13:3, 12:3:1 yoki retsessiv epistazda 9:3:4 nisbat kuzatiladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Dominant epistazda 12:3:1 va 13:3, retsessiv epistazda esa (masalan, it yoki sichqon junida) 9:3:4 ajralish nisbatlari»?",
+      "options": [
+        "12:3:1 va 9:3:4",
+        "9:7",
+        "1:4:6:4:1",
+        "2:1"
+      ],
+      "answer": 0,
+      "explain": "Epistazda F2 avlodda 13:3, 12:3:1 yoki retsessiv epistazda 9:3:4 nisbat kuzatiladi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Epistazda F2 avlodda 13:3, 12:3:1 yoki retsessiv epistazda 9:3:4 nisbat kuzatiladi.",
+      "answer": true,
+      "explain": "Epistazda F2 avlodda 13:3, 12:3:1 yoki retsessiv epistazda 9:3:4 nisbat kuzatiladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Retsessiv epistaz natijasida F2 avlodda 1:4:6:4:1 nisbat hosil bo'ladi.",
+      "answer": false,
+      "explain": "Noto'g'ri: 1:4:6:4:1 kumulyativ polimeriyaga, 9:3:4 esa retsessiv epistazga (yoki komplementarlikka) xos.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Dominant epistazda 12:3:1 va 13:3, retsessiv epistazda esa (masalan, it yoki sichqon junida) 9:3:4 ajralish nisbatlari — bu ____.",
+      "answer": "12:3:1 va 9:3:4",
+      "explain": "Epistazda F2 avlodda 13:3, 12:3:1 yoki retsessiv epistazda 9:3:4 nisbat kuzatiladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Polimeriya (Nilson-Ele bug'doyi)» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Bitta genning ikki belgiga ta'siri",
+        "Ikki genning bir-birini bostirishi",
+        "Urug'lanishsiz embrion hosil bo'lishi",
+        "Bir xil yo'nalishda ta'sir etuvchi ko'plab noallel genlarning (A1, A2) bitta miqdoriy belgini kuchaytirishi; bug'doy donida 1:4:6:4:1"
+      ],
+      "answer": 3,
+      "explain": "Polimeriyada bir nechta noallel genlar bitta belgining rivojlanish darajasini belgilaydi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Bir xil yo'nalishda ta'sir etuvchi ko'plab noallel genlarning (A1, A2) bitta miqdoriy belgini kuchaytirishi; bug'doy donida 1:4:6:4:1»?",
+      "options": [
+        "Pleyotropiya",
+        "Komplementarlik",
+        "Polimeriya",
+        "Epistaz"
+      ],
+      "answer": 2,
+      "explain": "Polimeriyada bir nechta noallel genlar bitta belgining rivojlanish darajasini belgilaydi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Polimeriyada bir nechta noallel genlar bitta belgining rivojlanish darajasini belgilaydi.",
+      "answer": true,
+      "explain": "Polimeriyada bir nechta noallel genlar bitta belgining rivojlanish darajasini belgilaydi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Polimeriya hodisasini birinchi bo'lib G. Mendel drozofila pashshasida aniqlagan.",
+      "answer": false,
+      "explain": "Noto'g'ri: polimeriyani 1909-yilda shved olimi Nilson-Ele bug'doy doni rangida isbotlagan.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Bir xil yo'nalishda ta'sir etuvchi ko'plab noallel genlarning (A1, A2) bitta miqdoriy belgini kuchaytirishi; bug'doy donida 1:4:6:4:1 — bu ____.",
+      "answer": "Polimeriya",
+      "explain": "Polimeriyada bir nechta noallel genlar bitta belgining rivojlanish darajasini belgilaydi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Kumulyativ va nokumulyativ polimeriya» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Ikkisida ham F2 nisbati 9:7 bo'lishi",
+        "Kumulyativda atigi bitta dominant gen to'liq rang berishi",
+        "Nokumulyativ polimeriyada 1:4:6:4:1 chiqishi",
+        "Kumulyativda belgi dominant genlar soniga bog'liq (bug'doy 1:4:6:4:1, odam teri rangi); nokumulyativda 1 dominant yetarli (jag'-jag' mevasi 15:1)"
+      ],
+      "answer": 3,
+      "explain": "Nokumulyativ polimeriyada F2 avlod 15:1, kumulyativda esa 1:4:6:4:1 nisbatda ajraladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Kumulyativda belgi dominant genlar soniga bog'liq (bug'doy 1:4:6:4:1, odam teri rangi); nokumulyativda 1 dominant yetarli (jag'-jag' mevasi 15:1)»?",
+      "options": [
+        "15:1",
+        "9:7",
+        "2:1",
+        "13:3"
+      ],
+      "answer": 0,
+      "explain": "Nokumulyativ polimeriyada F2 avlod 15:1, kumulyativda esa 1:4:6:4:1 nisbatda ajraladi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Nokumulyativ polimeriyada F2 avlod 15:1, kumulyativda esa 1:4:6:4:1 nisbatda ajraladi.",
+      "answer": true,
+      "explain": "Nokumulyativ polimeriyada F2 avlod 15:1, kumulyativda esa 1:4:6:4:1 nisbatda ajraladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Jag'-jag' o'simligi mevasining uchburchak va tuxumsimon shakli 13:3 epistaz nisbatida irsiylanadi.",
+      "answer": false,
+      "explain": "Noto'g'ri: jag'-jag' mevasi nokumulyativ polimeriya bo'yicha 15:1 nisbatda irsiylanadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Kumulyativda belgi dominant genlar soniga bog'liq (bug'doy 1:4:6:4:1, odam teri rangi); nokumulyativda 1 dominant yetarli (jag'-jag' mevasi 15:1) — bu ____.",
+      "answer": "15:1",
+      "explain": "Nokumulyativ polimeriyada F2 avlod 15:1, kumulyativda esa 1:4:6:4:1 nisbatda ajraladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Pleyotropiya» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Ikkita genning bir-birini bo'g'ib qo'yishi",
+        "Gomozigotaning embrional davrda o'lishi",
+        "Bitta genning bir vaqtning o'zida bir nechta belgi va xususiyatlarga ta'sir ko'rsatishi (drozofila ko'zi/tanasi, jingalak pat tovuq)",
+        "Ko'plab genlarning bitta belgiga ta'siri"
+      ],
+      "answer": 2,
+      "explain": "Bitta genning bir nechta belgiga ta'sir etish xususiyati pleyotropiya deyiladi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Bitta genning bir vaqtning o'zida bir nechta belgi va xususiyatlarga ta'sir ko'rsatishi (drozofila ko'zi/tanasi, jingalak pat tovuq)»?",
+      "options": [
+        "Epistaz",
+        "Pleyotropiya",
+        "Polimeriya",
+        "Komplementarlik"
+      ],
+      "answer": 1,
+      "explain": "Bitta genning bir nechta belgiga ta'sir etish xususiyati pleyotropiya deyiladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Bitta genning bir nechta belgiga ta'sir etish xususiyati pleyotropiya deyiladi.",
+      "answer": true,
+      "explain": "Bitta genning bir nechta belgiga ta'sir etish xususiyati pleyotropiya deyiladi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Pleyotropiya — bu o'nlab noallel genlarning faqat bitta miqdoriy belgiga ta'sir ko'rsatishidir.",
+      "answer": false,
+      "explain": "Noto'g'ri: ko'p gen → 1 belgi bu polimeriya; 1 gen → ko'p belgi esa pleyotropiyadir.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Bitta genning bir vaqtning o'zida bir nechta belgi va xususiyatlarga ta'sir ko'rsatishi (drozofila ko'zi/tanasi, jingalak pat tovuq) — bu ____.",
+      "answer": "Pleyotropiya",
+      "explain": "Bitta genning bir nechta belgiga ta'sir etish xususiyati pleyotropiya deyiladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Jingalak pat tovuq pleyotropiyasi» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Bu genning faqat 15:1 polimeriyani berishi",
+        "Patning jingalakligini belgilovchi gen bir vaqtda issiqlik almashinuvi, modda almashinuvi va yurak-qon tomir faoliyatini o'zgartirishi",
+        "Sichqonlarda oq yung berishi",
+        "Jingalak pat genining faqat toj shaklini o'zgartirishi"
+      ],
+      "answer": 1,
+      "explain": "Tovuqning jingalak pat geni ko'plab ichki organlar faoliyatiga pleyotrop ta'sir ko'rsatadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Patning jingalakligini belgilovchi gen bir vaqtda issiqlik almashinuvi, modda almashinuvi va yurak-qon tomir faoliyatini o'zgartirishi»?",
+      "options": [
+        "Jingalak pat",
+        "Sariq sichqon",
+        "Yong'oqsimon toj",
+        "Kulrang andaluz"
+      ],
+      "answer": 0,
+      "explain": "Tovuqning jingalak pat geni ko'plab ichki organlar faoliyatiga pleyotrop ta'sir ko'rsatadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "Tovuqning jingalak pat geni ko'plab ichki organlar faoliyatiga pleyotrop ta'sir ko'rsatadi.",
+      "answer": true,
+      "explain": "Tovuqning jingalak pat geni ko'plab ichki organlar faoliyatiga pleyotrop ta'sir ko'rsatadi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Jingalak pat geni tovuq organizmida faqat pat shaklini o'zgartirib, boshqa organlarga ta'sir qilmaydi.",
+      "answer": false,
+      "explain": "Noto'g'ri: u issiqlik yo'qotish, moddalar almashinuvi, yurak va taloq faoliyatiga ham ta'sir qiladi (pleyotropiya).",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Patning jingalakligini belgilovchi gen bir vaqtda issiqlik almashinuvi, modda almashinuvi va yurak-qon tomir faoliyatini o'zgartirishi — bu ____.",
+      "answer": "Jingalak pat",
+      "explain": "Tovuqning jingalak pat geni ko'plab ichki organlar faoliyatiga pleyotrop ta'sir ko'rsatadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Letal genlar (sariq sichqon 2:1)» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Barcha sariq sichqonlarning toza gomozigota AA bo'lishi",
+        "Letal genlar organizm umrini uzaytirishi",
+        "Gomozigota holatga (AA) o'tganda organizmning halok bo'lishiga olib keluvchi genlar; sariq sichqonlarda (Aa × Aa) avlod 2 sariq : 1 qora nisbatda",
+        "Avlodda 3 sariq : 1 qora chiqishi"
+      ],
+      "answer": 2,
+      "explain": "Sariq sichqonlarda dominant gomozigota AA nobud bo'lgani uchun avlod 2:1 nisbatda chiqadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Gomozigota holatga (AA) o'tganda organizmning halok bo'lishiga olib keluvchi genlar; sariq sichqonlarda (Aa × Aa) avlod 2 sariq : 1 qora nisbatda»?",
+      "options": [
+        "Komplementar gen",
+        "Ingibitor gen",
+        "Polimer gen",
+        "Letal gen"
+      ],
+      "answer": 3,
+      "explain": "Sariq sichqonlarda dominant gomozigota AA nobud bo'lgani uchun avlod 2:1 nisbatda chiqadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "Sariq sichqonlarda dominant gomozigota AA nobud bo'lgani uchun avlod 2:1 nisbatda chiqadi.",
+      "answer": true,
+      "explain": "Sariq sichqonlarda dominant gomozigota AA nobud bo'lgani uchun avlod 2:1 nisbatda chiqadi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Ikki sariq sichqon chatishtirilganda avlodda 3 sariq : 1 kulrang nisbat olinadi va hamma bolalar yashab qoladi.",
+      "answer": false,
+      "explain": "Noto'g'ri: sariq rang geni gomozigota AA holatda letal bo'lib embrionda o'ladi, tirik avlodlar 2 Aa : 1 aa (2:1) nisbatda bo'ladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Gomozigota holatga (AA) o'tganda organizmning halok bo'lishiga olib keluvchi genlar; sariq sichqonlarda (Aa × Aa) avlod 2 sariq : 1 qora nisbatda — bu ____.",
+      "answer": "Letal gen",
+      "explain": "Sariq sichqonlarda dominant gomozigota AA nobud bo'lgani uchun avlod 2:1 nisbatda chiqadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Komplementarlikning 9:6:1 va 9:3:4 nisbatlari» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Turli komplementar genlarda (masalan, qovoq shakli 9:6:1 va sichqon jun rangi 9:3:4) kuzatiladigan F2 fenotip nisbatlari",
+        "Har doim faqat 3:1 nisbat berishi",
+        "Faqat 1:2:1 chala dominant nisbat berishi",
+        "Faqat 2:1 letal nisbat berishi"
+      ],
+      "answer": 0,
+      "explain": "Qovoq mevasining shaklida komplementar genlar F2 da 9:6:1 nisbatda ajraladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Turli komplementar genlarda (masalan, qovoq shakli 9:6:1 va sichqon jun rangi 9:3:4) kuzatiladigan F2 fenotip nisbatlari»?",
+      "options": [
+        "3:1",
+        "1:1",
+        "2:1",
+        "9:6:1"
+      ],
+      "answer": 3,
+      "explain": "Qovoq mevasining shaklida komplementar genlar F2 da 9:6:1 nisbatda ajraladi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Qovoq mevasining shaklida komplementar genlar F2 da 9:6:1 nisbatda ajraladi.",
+      "answer": true,
+      "explain": "Qovoq mevasining shaklida komplementar genlar F2 da 9:6:1 nisbatda ajraladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Komplementar ta'sirda F2 da faqat 9:7 nisbat bo'lib, boshqa hech qanday nisbat uchramaydi.",
+      "answer": false,
+      "explain": "Noto'g'ri: komplementar genlarda 9:3:3:1, 9:7, 9:6:1 va 9:3:4 kabi nisbatlar uchraydi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Turli komplementar genlarda (masalan, qovoq shakli 9:6:1 va sichqon jun rangi 9:3:4) kuzatiladigan F2 fenotip nisbatlari — bu ____.",
+      "answer": "9:6:1",
+      "explain": "Qovoq mevasining shaklida komplementar genlar F2 da 9:6:1 nisbatda ajraladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Kodominantlik (IV qon guruhi)» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Gomozigota holatda o'limga olib kelishi",
+        "Noallel genlarning 13:3 nisbatda bostirilishi",
+        "Allel genlar o'zaro ta'sirining shakli bo'lib, IA va IB allellari birga kelganda har ikkalasi ham mustaqil namoyon bo'lib IV (AB) guruhni berishi",
+        "Retsessiv genning dominantni yashirishi"
+      ],
+      "answer": 2,
+      "explain": "Odamda IV (AB) qon guruhining yuzaga chiqishi IA va IB allellarining kodominantlik ta'siridir.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Allel genlar o'zaro ta'sirining shakli bo'lib, IA va IB allellari birga kelganda har ikkalasi ham mustaqil namoyon bo'lib IV (AB) guruhni berishi»?",
+      "options": [
+        "Polimeriya",
+        "Kodominantlik",
+        "Epistaz",
+        "Letal ta'sir"
+      ],
+      "answer": 1,
+      "explain": "Odamda IV (AB) qon guruhining yuzaga chiqishi IA va IB allellarining kodominantlik ta'siridir.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "Odamda IV (AB) qon guruhining yuzaga chiqishi IA va IB allellarining kodominantlik ta'siridir.",
+      "answer": true,
+      "explain": "Odamda IV (AB) qon guruhining yuzaga chiqishi IA va IB allellarining kodominantlik ta'siridir.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "IV qon guruhi (AB) noallel genlarning epistatik bostirishi natijasida hosil bo'ladi.",
+      "answer": false,
+      "explain": "Noto'g'ri: IA va IB bir lokusda joylashgan allellar bo'lib, ularning birga namoyon bo'lishi kodominantlikdir.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Allel genlar o'zaro ta'sirining shakli bo'lib, IA va IB allellari birga kelganda har ikkalasi ham mustaqil namoyon bo'lib IV (AB) guruhni berishi — bu ____.",
+      "answer": "Kodominantlik",
+      "explain": "Odamda IV (AB) qon guruhining yuzaga chiqishi IA va IB allellarining kodominantlik ta'siridir.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Gipostatik va epistatik gen» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Bir gen ko'p belgilarga ta'sir qilishi",
+        "Sariq sichqonlarni nobud qiluvchi gen",
+        "Ikki gen bir-birini to'ldirib yong'oqsimon toj chiqarishi",
+        "Epistazda boshqa gen faoliyatini bostiruvchi gen epistatik (supressor/ingibitor), bostirilgan gen esa gipostatik gen deyiladi"
+      ],
+      "answer": 3,
+      "explain": "Epistazda ingibitor gen ta'sirida namoyon bo'lishi bostiriladigan noallel gen gipostatik gendir.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Epistazda boshqa gen faoliyatini bostiruvchi gen epistatik (supressor/ingibitor), bostirilgan gen esa gipostatik gen deyiladi»?",
+      "options": [
+        "Polimer",
+        "Pleyotrop",
+        "Gipostatik",
+        "Kodominant"
+      ],
+      "answer": 2,
+      "explain": "Epistazda ingibitor gen ta'sirida namoyon bo'lishi bostiriladigan noallel gen gipostatik gendir.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Epistazda ingibitor gen ta'sirida namoyon bo'lishi bostiriladigan noallel gen gipostatik gendir.",
+      "answer": true,
+      "explain": "Epistazda ingibitor gen ta'sirida namoyon bo'lishi bostiriladigan noallel gen gipostatik gendir.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Epistaz hodisasida gipostatik gen ingibitor genni bostirib qo'yadi.",
+      "answer": false,
+      "explain": "Noto'g'ri: epistatik (ingibitor) gen bostiradi, gipostatik gen esa uning ta'siri ostida bostiriladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Epistazda boshqa gen faoliyatini bostiruvchi gen epistatik (supressor/ingibitor), bostirilgan gen esa gipostatik gen deyiladi — bu ____.",
+      "answer": "Gipostatik",
+      "explain": "Epistazda ingibitor gen ta'sirida namoyon bo'lishi bostiriladigan noallel gen gipostatik gendir.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Qovoq mevasining 9:6:1 nisbati» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Oq va qizil gullar 9:7 nisbati",
+        "Qovoqda A va B genlar birga bo'lsa (A-B-) gardishsimon, faqat bittasi bo'lsa sharsimon (6/16), aabb bo'lsa cho'zinchoq (1/16) meva chiqishi",
+        "Bug'doy doni 1:4:6:4:1 nisbati",
+        "Tovuq pati 13:3 nisbati"
+      ],
+      "answer": 1,
+      "explain": "Qovoq mevasida ikki noallel dominant gen (A-B-) birikganda gardishsimon meva (9:6:1) hosil bo'ladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Qovoqda A va B genlar birga bo'lsa (A-B-) gardishsimon, faqat bittasi bo'lsa sharsimon (6/16), aabb bo'lsa cho'zinchoq (1/16) meva chiqishi»?",
+      "options": [
+        "Gardishsimon",
+        "Yong'oqsimon",
+        "Burishgan",
+        "Uchburchak"
+      ],
+      "answer": 0,
+      "explain": "Qovoq mevasida ikki noallel dominant gen (A-B-) birikganda gardishsimon meva (9:6:1) hosil bo'ladi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Qovoq mevasida ikki noallel dominant gen (A-B-) birikganda gardishsimon meva (9:6:1) hosil bo'ladi.",
+      "answer": true,
+      "explain": "Qovoq mevasida ikki noallel dominant gen (A-B-) birikganda gardishsimon meva (9:6:1) hosil bo'ladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Qovoq mevasining cho'zinchoq shakli (aabb) F2 avlodda 9/16 qismni tashkil qiladi.",
+      "answer": false,
+      "explain": "Noto'g'ri: 9/16 gardishsimon (A-B-), 6/16 sharsimon (A-bb va aaB-), atigi 1/16 qismi cho'zinchoq (aabb).",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Qovoqda A va B genlar birga bo'lsa (A-B-) gardishsimon, faqat bittasi bo'lsa sharsimon (6/16), aabb bo'lsa cho'zinchoq (1/16) meva chiqishi — bu ____.",
+      "answer": "Gardishsimon",
+      "explain": "Qovoq mevasida ikki noallel dominant gen (A-B-) birikganda gardishsimon meva (9:6:1) hosil bo'ladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Odam terisining polimer irsiylanishi» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "X xromosomaga birikkan jinsiy belgi ekanligi",
+        "Letal genlar tufayli 2:1 nisbat berishi",
+        "Faqat bitta allel jufti bilan 3:1 nisbatda irsiylanishi",
+        "Teri pigmenti miqdori bir nechta noallel polimer genlarga bog'liq bo'lib, dominant allellar ko'paygan sayin qoramtirlik kuchayadi"
+      ],
+      "answer": 3,
+      "explain": "Odamda teri pigmenti, bo'y uzunligi va sut yog'liligi polimer genlar bilan boshqariladi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Teri pigmenti miqdori bir nechta noallel polimer genlarga bog'liq bo'lib, dominant allellar ko'paygan sayin qoramtirlik kuchayadi»?",
+      "options": [
+        "Polidaktiliya",
+        "Gemofiliya",
+        "Teri rangi",
+        "Daltonizm"
+      ],
+      "answer": 2,
+      "explain": "Odamda teri pigmenti, bo'y uzunligi va sut yog'liligi polimer genlar bilan boshqariladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Odamda teri pigmenti, bo'y uzunligi va sut yog'liligi polimer genlar bilan boshqariladi.",
+      "answer": true,
+      "explain": "Odamda teri pigmenti, bo'y uzunligi va sut yog'liligi polimer genlar bilan boshqariladi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Odam teri rangi nokumulyativ polimeriya bo'yicha 15:1 nisbatda irsiylanadi.",
+      "answer": false,
+      "explain": "Noto'g'ri: odam teri pigmentatsiyasi dominant genlar soniga bog'liq kumulyativ polimeriya misolidir.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Teri pigmenti miqdori bir nechta noallel polimer genlarga bog'liq bo'lib, dominant allellar ko'paygan sayin qoramtirlik kuchayadi — bu ____.",
+      "answer": "Teri rangi",
+      "explain": "Odamda teri pigmenti, bo'y uzunligi va sut yog'liligi polimer genlar bilan boshqariladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Noallel genlar» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Komplementar ta'sirda ikki noallel gen birgalikda yangi belgi hosil qiladi.",
+        "Noallel genlar gomologik xromosomalarning aynan bir xil lokusida joylashadi.",
+        "No'xatsimon va gulsimon tojli tovuqlar F1 da yong'oqsimon (A-B-) toj beradi.",
+        "Xushbo'y no'xat guli rangining komplementar irsiylanishida F2 da 9:7 nisbat kuzatiladi."
+      ],
+      "answer": 1,
+      "explain": "Noto'g'ri: bir xil lokusda allel genlar, har xil lokus yoki turli xromosomalarda noallel genlar joylashadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Noallel genlar» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Xromosomalarning har xil joylarida joylashgan genlar noallel genlar deyiladi.",
+        "Tovuq toji irsiylanishida yong'oqsimon shakl retsessiv gomozigota (aabb) genotipida yuzaga keladi.",
+        "Noallel genlar gomologik xromosomalarning aynan bir xil lokusida joylashadi.",
+        "Komplementar ta'sirda ikki noallel gen bir-birining faoliyatini butunlay to'xtatadi."
+      ],
+      "answer": 0,
+      "explain": "Xromosomalarning har xil joylarida joylashgan genlar noallel genlar deyiladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Darslik jumlasini to'ldiring: Xromosomalarning har xil joylarida joylashgan genlar ____ deyiladi.",
+      "answer": "Noallel genlar",
+      "explain": "Xromosomalarning har xil joylarida joylashgan genlar noallel genlar deyiladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Komplementarlik» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Komplementar ta'sirda ikki noallel gen bir-birining faoliyatini butunlay to'xtatadi.",
+        "No'xatsimon va gulsimon tojli tovuqlar F1 da yong'oqsimon (A-B-) toj beradi.",
+        "Xushbo'y no'xat guli rangining komplementar irsiylanishida F2 da 9:7 nisbat kuzatiladi.",
+        "Bir genning boshqa noallel gen ta'sirini bostirishi epistaz deyiladi."
+      ],
+      "answer": 0,
+      "explain": "Noto'g'ri: bir genning boshqasini to'xtatishi epistaz, to'ldirib yangi belgi chiqarishi komplementarlikdir.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Komplementarlik» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Xushbo'y no'xatning ikki xil oq gulli navi chatishganda F1 avlod ham oq gulli bo'ladi.",
+        "Tovuq toji irsiylanishida yong'oqsimon shakl retsessiv gomozigota (aabb) genotipida yuzaga keladi.",
+        "Komplementar ta'sirda ikki noallel gen bir-birining faoliyatini butunlay to'xtatadi.",
+        "Komplementar ta'sirda ikki noallel gen birgalikda yangi belgi hosil qiladi."
+      ],
+      "answer": 3,
+      "explain": "Komplementar ta'sirda ikki noallel gen birgalikda yangi belgi hosil qiladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Tovuq toji shakllari (komplementar)» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Bir genning boshqa noallel gen ta'sirini bostirishi epistaz deyiladi.",
+        "Xushbo'y no'xat guli rangining komplementar irsiylanishida F2 da 9:7 nisbat kuzatiladi.",
+        "Tovuq toji irsiylanishida yong'oqsimon shakl retsessiv gomozigota (aabb) genotipida yuzaga keladi.",
+        "Dominant ingibitor genli tovuq patining F2 avlodida 13 oq : 3 rangli ajralish chiqadi."
+      ],
+      "answer": 2,
+      "explain": "Noto'g'ri: aabb — oddiy toj; yong'oqsimon toj esa ikkala dominant noallel gen (A-B-) birikmasida hosil bo'ladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Tovuq toji shakllari (komplementar)» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Xushbo'y no'xatning ikki xil oq gulli navi chatishganda F1 avlod ham oq gulli bo'ladi.",
+        "No'xatsimon va gulsimon tojli tovuqlar F1 da yong'oqsimon (A-B-) toj beradi.",
+        "Epistazda bir gen ikkinchi gen ta'sirini kuchaytirib yangi yong'oqsimon shakl yaratadi.",
+        "Tovuq toji irsiylanishida yong'oqsimon shakl retsessiv gomozigota (aabb) genotipida yuzaga keladi."
+      ],
+      "answer": 1,
+      "explain": "No'xatsimon va gulsimon tojli tovuqlar F1 da yong'oqsimon (A-B-) toj beradi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Darslik jumlasini to'ldiring: No'xatsimon va gulsimon tojli tovuqlar F1 da ____ (A-B-) toj beradi.",
+      "answer": "Yong'oqsimon",
+      "explain": "No'xatsimon va gulsimon tojli tovuqlar F1 da yong'oqsimon (A-B-) toj beradi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Xushbo'y no'xat gullari (9:7)» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Xushbo'y no'xatning ikki xil oq gulli navi chatishganda F1 avlod ham oq gulli bo'ladi.",
+        "Dominant ingibitor genli tovuq patining F2 avlodida 13 oq : 3 rangli ajralish chiqadi.",
+        "Bir genning boshqa noallel gen ta'sirini bostirishi epistaz deyiladi.",
+        "Epistazda F2 avlodda 13:3, 12:3:1 yoki retsessiv epistazda 9:3:4 nisbat kuzatiladi."
+      ],
+      "answer": 0,
+      "explain": "Noto'g'ri: AAbb × aaBB → F1 AaBb ikki komplementar dominant gen tufayli qizil gulli bo'ladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Xushbo'y no'xat gullari (9:7)» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Xushbo'y no'xatning ikki xil oq gulli navi chatishganda F1 avlod ham oq gulli bo'ladi.",
+        "Epistazda bir gen ikkinchi gen ta'sirini kuchaytirib yangi yong'oqsimon shakl yaratadi.",
+        "Xushbo'y no'xat guli rangining komplementar irsiylanishida F2 da 9:7 nisbat kuzatiladi.",
+        "Tovuq patida I (ingibitor) geni rangli C genining ta'sirini kuchaytirib patni qoraytiradi."
+      ],
+      "answer": 2,
+      "explain": "Xushbo'y no'xat guli rangining komplementar irsiylanishida F2 da 9:7 nisbat kuzatiladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Epistaz (ingibitor gen)» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Polimeriyada bir nechta noallel genlar bitta belgining rivojlanish darajasini belgilaydi.",
+        "Epistazda bir gen ikkinchi gen ta'sirini kuchaytirib yangi yong'oqsimon shakl yaratadi.",
+        "Epistazda F2 avlodda 13:3, 12:3:1 yoki retsessiv epistazda 9:3:4 nisbat kuzatiladi.",
+        "Dominant ingibitor genli tovuq patining F2 avlodida 13 oq : 3 rangli ajralish chiqadi."
+      ],
+      "answer": 1,
+      "explain": "Noto'g'ri: kuchaytirib to'ldirish komplementarlik, bo'g'ib bostirish esa epistazdir.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Epistaz (ingibitor gen)» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Retsessiv epistaz natijasida F2 avlodda 1:4:6:4:1 nisbat hosil bo'ladi.",
+        "Epistazda bir gen ikkinchi gen ta'sirini kuchaytirib yangi yong'oqsimon shakl yaratadi.",
+        "Tovuq patida I (ingibitor) geni rangli C genining ta'sirini kuchaytirib patni qoraytiradi.",
+        "Bir genning boshqa noallel gen ta'sirini bostirishi epistaz deyiladi."
+      ],
+      "answer": 3,
+      "explain": "Bir genning boshqa noallel gen ta'sirini bostirishi epistaz deyiladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Darslik jumlasini to'ldiring: Bir genning boshqa noallel gen ta'sirini bostirishi ____ deyiladi.",
+      "answer": "Epistaz",
+      "explain": "Bir genning boshqa noallel gen ta'sirini bostirishi epistaz deyiladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Tovuq pati rangining epistazi (13:3)» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Polimeriyada bir nechta noallel genlar bitta belgining rivojlanish darajasini belgilaydi.",
+        "Nokumulyativ polimeriyada F2 avlod 15:1, kumulyativda esa 1:4:6:4:1 nisbatda ajraladi.",
+        "Tovuq patida I (ingibitor) geni rangli C genining ta'sirini kuchaytirib patni qoraytiradi.",
+        "Epistazda F2 avlodda 13:3, 12:3:1 yoki retsessiv epistazda 9:3:4 nisbat kuzatiladi."
+      ],
+      "answer": 2,
+      "explain": "Noto'g'ri: I geni rang hosil qiluvchi S/C genini bostirib, tovuq patini oq qiladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Tovuq pati rangining epistazi (13:3)» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Dominant ingibitor genli tovuq patining F2 avlodida 13 oq : 3 rangli ajralish chiqadi.",
+        "Retsessiv epistaz natijasida F2 avlodda 1:4:6:4:1 nisbat hosil bo'ladi.",
+        "Tovuq patida I (ingibitor) geni rangli C genining ta'sirini kuchaytirib patni qoraytiradi.",
+        "Polimeriya hodisasini birinchi bo'lib G. Mendel drozofila pashshasida aniqlagan."
+      ],
+      "answer": 0,
+      "explain": "Dominant ingibitor genli tovuq patining F2 avlodida 13 oq : 3 rangli ajralish chiqadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Epistaz nisbatlari (13:3, 12:3:1, 9:3:4)» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Nokumulyativ polimeriyada F2 avlod 15:1, kumulyativda esa 1:4:6:4:1 nisbatda ajraladi.",
+        "Bitta genning bir nechta belgiga ta'sir etish xususiyati pleyotropiya deyiladi.",
+        "Polimeriyada bir nechta noallel genlar bitta belgining rivojlanish darajasini belgilaydi.",
+        "Retsessiv epistaz natijasida F2 avlodda 1:4:6:4:1 nisbat hosil bo'ladi."
+      ],
+      "answer": 3,
+      "explain": "Noto'g'ri: 1:4:6:4:1 kumulyativ polimeriyaga, 9:3:4 esa retsessiv epistazga (yoki komplementarlikka) xos.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Epistaz nisbatlari (13:3, 12:3:1, 9:3:4)» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Retsessiv epistaz natijasida F2 avlodda 1:4:6:4:1 nisbat hosil bo'ladi.",
+        "Epistazda F2 avlodda 13:3, 12:3:1 yoki retsessiv epistazda 9:3:4 nisbat kuzatiladi.",
+        "Polimeriya hodisasini birinchi bo'lib G. Mendel drozofila pashshasida aniqlagan.",
+        "Jag'-jag' o'simligi mevasining uchburchak va tuxumsimon shakli 13:3 epistaz nisbatida irsiylanadi."
+      ],
+      "answer": 1,
+      "explain": "Epistazda F2 avlodda 13:3, 12:3:1 yoki retsessiv epistazda 9:3:4 nisbat kuzatiladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Polimeriya (Nilson-Ele bug'doyi)» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Polimeriya hodisasini birinchi bo'lib G. Mendel drozofila pashshasida aniqlagan.",
+        "Tovuqning jingalak pat geni ko'plab ichki organlar faoliyatiga pleyotrop ta'sir ko'rsatadi.",
+        "Bitta genning bir nechta belgiga ta'sir etish xususiyati pleyotropiya deyiladi.",
+        "Nokumulyativ polimeriyada F2 avlod 15:1, kumulyativda esa 1:4:6:4:1 nisbatda ajraladi."
+      ],
+      "answer": 0,
+      "explain": "Noto'g'ri: polimeriyani 1909-yilda shved olimi Nilson-Ele bug'doy doni rangida isbotlagan.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Polimeriya (Nilson-Ele bug'doyi)» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Pleyotropiya — bu o'nlab noallel genlarning faqat bitta miqdoriy belgiga ta'sir ko'rsatishidir.",
+        "Jag'-jag' o'simligi mevasining uchburchak va tuxumsimon shakli 13:3 epistaz nisbatida irsiylanadi.",
+        "Polimeriyada bir nechta noallel genlar bitta belgining rivojlanish darajasini belgilaydi.",
+        "Polimeriya hodisasini birinchi bo'lib G. Mendel drozofila pashshasida aniqlagan."
+      ],
+      "answer": 2,
+      "explain": "Polimeriyada bir nechta noallel genlar bitta belgining rivojlanish darajasini belgilaydi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Kumulyativ va nokumulyativ polimeriya» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Bitta genning bir nechta belgiga ta'sir etish xususiyati pleyotropiya deyiladi.",
+        "Jag'-jag' o'simligi mevasining uchburchak va tuxumsimon shakli 13:3 epistaz nisbatida irsiylanadi.",
+        "Tovuqning jingalak pat geni ko'plab ichki organlar faoliyatiga pleyotrop ta'sir ko'rsatadi.",
+        "Sariq sichqonlarda dominant gomozigota AA nobud bo'lgani uchun avlod 2:1 nisbatda chiqadi."
+      ],
+      "answer": 1,
+      "explain": "Noto'g'ri: jag'-jag' mevasi nokumulyativ polimeriya bo'yicha 15:1 nisbatda irsiylanadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Kumulyativ va nokumulyativ polimeriya» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Jag'-jag' o'simligi mevasining uchburchak va tuxumsimon shakli 13:3 epistaz nisbatida irsiylanadi.",
+        "Pleyotropiya — bu o'nlab noallel genlarning faqat bitta miqdoriy belgiga ta'sir ko'rsatishidir.",
+        "Jingalak pat geni tovuq organizmida faqat pat shaklini o'zgartirib, boshqa organlarga ta'sir qilmaydi.",
+        "Nokumulyativ polimeriyada F2 avlod 15:1, kumulyativda esa 1:4:6:4:1 nisbatda ajraladi."
+      ],
+      "answer": 3,
+      "explain": "Nokumulyativ polimeriyada F2 avlod 15:1, kumulyativda esa 1:4:6:4:1 nisbatda ajraladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Darslik jumlasini to'ldiring: Nokumulyativ polimeriyada F2 avlod ____, kumulyativda esa 1:4:6:4:1 nisbatda ajraladi.",
+      "answer": "15:1",
+      "explain": "Nokumulyativ polimeriyada F2 avlod 15:1, kumulyativda esa 1:4:6:4:1 nisbatda ajraladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Pleyotropiya» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Pleyotropiya — bu o'nlab noallel genlarning faqat bitta miqdoriy belgiga ta'sir ko'rsatishidir.",
+        "Tovuqning jingalak pat geni ko'plab ichki organlar faoliyatiga pleyotrop ta'sir ko'rsatadi.",
+        "Sariq sichqonlarda dominant gomozigota AA nobud bo'lgani uchun avlod 2:1 nisbatda chiqadi.",
+        "Qovoq mevasining shaklida komplementar genlar F2 da 9:6:1 nisbatda ajraladi."
+      ],
+      "answer": 0,
+      "explain": "Noto'g'ri: ko'p gen → 1 belgi bu polimeriya; 1 gen → ko'p belgi esa pleyotropiyadir.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Pleyotropiya» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Ikki sariq sichqon chatishtirilganda avlodda 3 sariq : 1 kulrang nisbat olinadi va hamma bolalar yashab qoladi.",
+        "Pleyotropiya — bu o'nlab noallel genlarning faqat bitta miqdoriy belgiga ta'sir ko'rsatishidir.",
+        "Bitta genning bir nechta belgiga ta'sir etish xususiyati pleyotropiya deyiladi.",
+        "Jingalak pat geni tovuq organizmida faqat pat shaklini o'zgartirib, boshqa organlarga ta'sir qilmaydi."
+      ],
+      "answer": 2,
+      "explain": "Bitta genning bir nechta belgiga ta'sir etish xususiyati pleyotropiya deyiladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Darslik jumlasini to'ldiring: Bitta genning bir nechta belgiga ta'sir etish xususiyati ____ deyiladi.",
+      "answer": "Pleyotropiya",
+      "explain": "Bitta genning bir nechta belgiga ta'sir etish xususiyati pleyotropiya deyiladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Jingalak pat tovuq pleyotropiyasi» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Qovoq mevasining shaklida komplementar genlar F2 da 9:6:1 nisbatda ajraladi.",
+        "Jingalak pat geni tovuq organizmida faqat pat shaklini o'zgartirib, boshqa organlarga ta'sir qilmaydi.",
+        "Sariq sichqonlarda dominant gomozigota AA nobud bo'lgani uchun avlod 2:1 nisbatda chiqadi.",
+        "Odamda IV (AB) qon guruhining yuzaga chiqishi IA va IB allellarining kodominantlik ta'siridir."
+      ],
+      "answer": 1,
+      "explain": "Noto'g'ri: u issiqlik yo'qotish, moddalar almashinuvi, yurak va taloq faoliyatiga ham ta'sir qiladi (pleyotropiya).",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Jingalak pat tovuq pleyotropiyasi» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Ikki sariq sichqon chatishtirilganda avlodda 3 sariq : 1 kulrang nisbat olinadi va hamma bolalar yashab qoladi.",
+        "Komplementar ta'sirda F2 da faqat 9:7 nisbat bo'lib, boshqa hech qanday nisbat uchramaydi.",
+        "Jingalak pat geni tovuq organizmida faqat pat shaklini o'zgartirib, boshqa organlarga ta'sir qilmaydi.",
+        "Tovuqning jingalak pat geni ko'plab ichki organlar faoliyatiga pleyotrop ta'sir ko'rsatadi."
+      ],
+      "answer": 3,
+      "explain": "Tovuqning jingalak pat geni ko'plab ichki organlar faoliyatiga pleyotrop ta'sir ko'rsatadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Darslik jumlasini to'ldiring: Tovuqning ____ geni ko'plab ichki organlar faoliyatiga pleyotrop ta'sir ko'rsatadi.",
+      "answer": "Jingalak pat",
+      "explain": "Tovuqning jingalak pat geni ko'plab ichki organlar faoliyatiga pleyotrop ta'sir ko'rsatadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Letal genlar (sariq sichqon 2:1)» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Ikki sariq sichqon chatishtirilganda avlodda 3 sariq : 1 kulrang nisbat olinadi va hamma bolalar yashab qoladi.",
+        "Qovoq mevasining shaklida komplementar genlar F2 da 9:6:1 nisbatda ajraladi.",
+        "Odamda IV (AB) qon guruhining yuzaga chiqishi IA va IB allellarining kodominantlik ta'siridir.",
+        "Epistazda ingibitor gen ta'sirida namoyon bo'lishi bostiriladigan noallel gen gipostatik gendir."
+      ],
+      "answer": 0,
+      "explain": "Noto'g'ri: sariq rang geni gomozigota AA holatda letal bo'lib embrionda o'ladi, tirik avlodlar 2 Aa : 1 aa (2:1) nisbatda bo'ladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Letal genlar (sariq sichqon 2:1)» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "IV qon guruhi (AB) noallel genlarning epistatik bostirishi natijasida hosil bo'ladi.",
+        "Komplementar ta'sirda F2 da faqat 9:7 nisbat bo'lib, boshqa hech qanday nisbat uchramaydi.",
+        "Sariq sichqonlarda dominant gomozigota AA nobud bo'lgani uchun avlod 2:1 nisbatda chiqadi.",
+        "Ikki sariq sichqon chatishtirilganda avlodda 3 sariq : 1 kulrang nisbat olinadi va hamma bolalar yashab qoladi."
+      ],
+      "answer": 2,
+      "explain": "Sariq sichqonlarda dominant gomozigota AA nobud bo'lgani uchun avlod 2:1 nisbatda chiqadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Komplementarlikning 9:6:1 va 9:3:4 nisbatlari» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Qovoq mevasida ikki noallel dominant gen (A-B-) birikganda gardishsimon meva (9:6:1) hosil bo'ladi.",
+        "Komplementar ta'sirda F2 da faqat 9:7 nisbat bo'lib, boshqa hech qanday nisbat uchramaydi.",
+        "Epistazda ingibitor gen ta'sirida namoyon bo'lishi bostiriladigan noallel gen gipostatik gendir.",
+        "Odamda IV (AB) qon guruhining yuzaga chiqishi IA va IB allellarining kodominantlik ta'siridir."
+      ],
+      "answer": 1,
+      "explain": "Noto'g'ri: komplementar genlarda 9:3:3:1, 9:7, 9:6:1 va 9:3:4 kabi nisbatlar uchraydi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Komplementarlikning 9:6:1 va 9:3:4 nisbatlari» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Komplementar ta'sirda F2 da faqat 9:7 nisbat bo'lib, boshqa hech qanday nisbat uchramaydi.",
+        "Epistaz hodisasida gipostatik gen ingibitor genni bostirib qo'yadi.",
+        "IV qon guruhi (AB) noallel genlarning epistatik bostirishi natijasida hosil bo'ladi.",
+        "Qovoq mevasining shaklida komplementar genlar F2 da 9:6:1 nisbatda ajraladi."
+      ],
+      "answer": 3,
+      "explain": "Qovoq mevasining shaklida komplementar genlar F2 da 9:6:1 nisbatda ajraladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Darslik jumlasini to'ldiring: Qovoq mevasining shaklida komplementar genlar F2 da ____ nisbatda ajraladi.",
+      "answer": "9:6:1",
+      "explain": "Qovoq mevasining shaklida komplementar genlar F2 da 9:6:1 nisbatda ajraladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Kodominantlik (IV qon guruhi)» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Epistazda ingibitor gen ta'sirida namoyon bo'lishi bostiriladigan noallel gen gipostatik gendir.",
+        "IV qon guruhi (AB) noallel genlarning epistatik bostirishi natijasida hosil bo'ladi.",
+        "Qovoq mevasida ikki noallel dominant gen (A-B-) birikganda gardishsimon meva (9:6:1) hosil bo'ladi.",
+        "Odamda teri pigmenti, bo'y uzunligi va sut yog'liligi polimer genlar bilan boshqariladi."
+      ],
+      "answer": 1,
+      "explain": "Noto'g'ri: IA va IB bir lokusda joylashgan allellar bo'lib, ularning birga namoyon bo'lishi kodominantlikdir.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Kodominantlik (IV qon guruhi)» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Epistaz hodisasida gipostatik gen ingibitor genni bostirib qo'yadi.",
+        "IV qon guruhi (AB) noallel genlarning epistatik bostirishi natijasida hosil bo'ladi.",
+        "Odamda IV (AB) qon guruhining yuzaga chiqishi IA va IB allellarining kodominantlik ta'siridir.",
+        "Qovoq mevasining cho'zinchoq shakli (aabb) F2 avlodda 9/16 qismni tashkil qiladi."
+      ],
+      "answer": 2,
+      "explain": "Odamda IV (AB) qon guruhining yuzaga chiqishi IA va IB allellarining kodominantlik ta'siridir.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Darslik jumlasini to'ldiring: Odamda IV (AB) qon guruhining yuzaga chiqishi IA va IB allellarining ____ ta'siridir.",
+      "answer": "Kodominantlik",
+      "explain": "Odamda IV (AB) qon guruhining yuzaga chiqishi IA va IB allellarining kodominantlik ta'siridir.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Gipostatik va epistatik gen» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Epistaz hodisasida gipostatik gen ingibitor genni bostirib qo'yadi.",
+        "Xromosomalarning har xil joylarida joylashgan genlar noallel genlar deyiladi.",
+        "Odamda teri pigmenti, bo'y uzunligi va sut yog'liligi polimer genlar bilan boshqariladi.",
+        "Qovoq mevasida ikki noallel dominant gen (A-B-) birikganda gardishsimon meva (9:6:1) hosil bo'ladi."
+      ],
+      "answer": 0,
+      "explain": "Noto'g'ri: epistatik (ingibitor) gen bostiradi, gipostatik gen esa uning ta'siri ostida bostiriladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Gipostatik va epistatik gen» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Epistaz hodisasida gipostatik gen ingibitor genni bostirib qo'yadi.",
+        "Odam teri rangi nokumulyativ polimeriya bo'yicha 15:1 nisbatda irsiylanadi.",
+        "Qovoq mevasining cho'zinchoq shakli (aabb) F2 avlodda 9/16 qismni tashkil qiladi.",
+        "Epistazda ingibitor gen ta'sirida namoyon bo'lishi bostiriladigan noallel gen gipostatik gendir."
+      ],
+      "answer": 3,
+      "explain": "Epistazda ingibitor gen ta'sirida namoyon bo'lishi bostiriladigan noallel gen gipostatik gendir.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Darslik jumlasini to'ldiring: Epistazda ingibitor gen ta'sirida namoyon bo'lishi bostiriladigan noallel gen ____ gendir.",
+      "answer": "Gipostatik",
+      "explain": "Epistazda ingibitor gen ta'sirida namoyon bo'lishi bostiriladigan noallel gen gipostatik gendir.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Qovoq mevasining 9:6:1 nisbati» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Xromosomalarning har xil joylarida joylashgan genlar noallel genlar deyiladi.",
+        "Komplementar ta'sirda ikki noallel gen birgalikda yangi belgi hosil qiladi.",
+        "Odamda teri pigmenti, bo'y uzunligi va sut yog'liligi polimer genlar bilan boshqariladi.",
+        "Qovoq mevasining cho'zinchoq shakli (aabb) F2 avlodda 9/16 qismni tashkil qiladi."
+      ],
+      "answer": 3,
+      "explain": "Noto'g'ri: 9/16 gardishsimon (A-B-), 6/16 sharsimon (A-bb va aaB-), atigi 1/16 qismi cho'zinchoq (aabb).",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Qovoq mevasining 9:6:1 nisbati» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Odam teri rangi nokumulyativ polimeriya bo'yicha 15:1 nisbatda irsiylanadi.",
+        "Qovoq mevasida ikki noallel dominant gen (A-B-) birikganda gardishsimon meva (9:6:1) hosil bo'ladi.",
+        "Noallel genlar gomologik xromosomalarning aynan bir xil lokusida joylashadi.",
+        "Qovoq mevasining cho'zinchoq shakli (aabb) F2 avlodda 9/16 qismni tashkil qiladi."
+      ],
+      "answer": 1,
+      "explain": "Qovoq mevasida ikki noallel dominant gen (A-B-) birikganda gardishsimon meva (9:6:1) hosil bo'ladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Darslik jumlasini to'ldiring: Qovoq mevasida ikki noallel dominant gen (A-B-) birikganda ____ meva (9:6:1) hosil bo'ladi.",
+      "answer": "Gardishsimon",
+      "explain": "Qovoq mevasida ikki noallel dominant gen (A-B-) birikganda gardishsimon meva (9:6:1) hosil bo'ladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Odam terisining polimer irsiylanishi» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Komplementar ta'sirda ikki noallel gen birgalikda yangi belgi hosil qiladi.",
+        "Xromosomalarning har xil joylarida joylashgan genlar noallel genlar deyiladi.",
+        "Odam teri rangi nokumulyativ polimeriya bo'yicha 15:1 nisbatda irsiylanadi.",
+        "No'xatsimon va gulsimon tojli tovuqlar F1 da yong'oqsimon (A-B-) toj beradi."
+      ],
+      "answer": 2,
+      "explain": "Noto'g'ri: odam teri pigmentatsiyasi dominant genlar soniga bog'liq kumulyativ polimeriya misolidir.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Odam terisining polimer irsiylanishi» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Odamda teri pigmenti, bo'y uzunligi va sut yog'liligi polimer genlar bilan boshqariladi.",
+        "Noallel genlar gomologik xromosomalarning aynan bir xil lokusida joylashadi.",
+        "Odam teri rangi nokumulyativ polimeriya bo'yicha 15:1 nisbatda irsiylanadi.",
+        "Komplementar ta'sirda ikki noallel gen bir-birining faoliyatini butunlay to'xtatadi."
+      ],
+      "answer": 0,
+      "explain": "Odamda teri pigmenti, bo'y uzunligi va sut yog'liligi polimer genlar bilan boshqariladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Biologiya tarixida «Bug'doy doni rangining irsiylanishida polimeriya hodisasini kashf etish» kimning nomi bilan bog'liq?",
+      "options": [
+        "T. Morgan",
+        "V. Betson",
+        "Nilson-Ele",
+        "G. Mendel"
+      ],
+      "answer": 2,
+      "explain": "Nilson-Ele (1909-yil) — Bug'doy doni rangining irsiylanishida polimeriya hodisasini kashf etish.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Nilson-Ele (1909-yil) qaysi ilmiy yutug'i bilan mashhur?",
+      "options": [
+        "Birikkan irsiylanishni ochish",
+        "Sariq sichqonlarda letal genni topish",
+        "Tovuq tojida komplementarlikni topish",
+        "Bug'doy doni rangining irsiylanishida polimeriya hodisasini kashf etish"
+      ],
+      "answer": 3,
+      "explain": "Nilson-Ele (1909-yil) bug'doy doni rangining irsiylanishida polimeriya hodisasini kashf etish bilan tanilgan.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Nilson-Ele tomonidan bug'doy doni rangining irsiylanishida polimeriya hodisasini kashf etish qachon amalga oshirilgan?",
+      "options": [
+        "1909-yil",
+        "1898-yil",
+        "1953-yil",
+        "1865-yil"
+      ],
+      "answer": 0,
+      "explain": "Nilson-Ele 1909-yilda bu kashfiyotni qilgan.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Nilson-Ele ____ davrida bug'doy doni rangining irsiylanishida polimeriya hodisasini kashf etishni amalga oshirgan.",
+      "answer": [
+        "1909-yil",
+        "1909"
+      ],
+      "explain": "Nilson-Ele (1909-yil) — Bug'doy doni rangining irsiylanishida polimeriya hodisasini kashf etish.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "Nilson-Ele (1909-yil) bug'doy doni rangining irsiylanishida polimeriya hodisasini kashf etishni amalga oshirgan.",
+      "answer": true,
+      "explain": "Nilson-Ele (1909-yil) — Bug'doy doni rangining irsiylanishida polimeriya hodisasini kashf etish.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslikka ko'ra, G. Mendel «Bug'doy doni rangining irsiylanishida polimeriya hodisasini kashf etish» muallifi hisoblanadi.",
+      "answer": false,
+      "explain": "Noto'g'ri: bu kashfiyot Nilson-Ele (1909-yil) nomi bilan bog'liq.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Darslik ma'lumotiga ko'ra, Sariq sichqonlar (Aa × Aa) tirik avlodining letal gen tufayli ajralish nisbati nechaga teng?",
+      "options": [
+        "1:2:1",
+        "2:1 (2 sariq : 1 qora/kulrang)",
+        "9:3:3:1",
+        "3:1"
+      ],
+      "answer": 1,
+      "explain": "Sariq sichqonlar chatishtirilganda AA o'lgani uchun tirik avlod 2:1 nisbatda chiqadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Sariq sichqonlar (Aa × Aa) tirik avlodi uchun letal gen tufayli ajralish nisbati — ____.",
+      "answer": [
+        "2:1 (2 sariq : 1 qora/kulrang)",
+        "2:1"
+      ],
+      "explain": "Sariq sichqonlar chatishtirilganda AA o'lgani uchun tirik avlod 2:1 nisbatda chiqadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "Sariq sichqonlar chatishtirilganda AA o'lgani uchun tirik avlod 2:1 nisbatda chiqadi.",
+      "answer": true,
+      "explain": "Sariq sichqonlar chatishtirilganda AA o'lgani uchun tirik avlod 2:1 nisbatda chiqadi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Letal genli chatishtirishda F2 avlodda tirik organizmlar nisbati 13:3 bo'ladi.",
+      "answer": false,
+      "explain": "Noto'g'ri: 13:3 epistazga xos; sariq sichqonda AA nobud bo'lgani uchun tirik avlod 2:1 bo'ladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Sariq sichqonlar (Aa × Aa) tirik avlodi» ko'rsatkichiga oid NOTO'G'RI raqamli ma'lumotni aniqlang:",
+      "options": [
+        "Xromosomalarning har xil joylarida joylashgan genlar noallel genlar deyiladi.",
+        "No'xatsimon va gulsimon tojli tovuqlar F1 da yong'oqsimon (A-B-) toj beradi.",
+        "Letal genli chatishtirishda F2 avlodda tirik organizmlar nisbati 13:3 bo'ladi.",
+        "Komplementar ta'sirda ikki noallel gen birgalikda yangi belgi hosil qiladi."
+      ],
+      "answer": 2,
+      "explain": "Noto'g'ri: 13:3 epistazga xos; sariq sichqonda AA nobud bo'lgani uchun tirik avlod 2:1 bo'ladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslik ma'lumotiga ko'ra, Nilson-Ele bug'doy F2 avlodining kumulyativ polimeriya ajralish nisbati nechaga teng?",
+      "options": [
+        "1:4:6:4:1 (15 qizil/pushti : 1 oq)",
+        "13:3",
+        "2:1",
+        "9:7"
+      ],
+      "answer": 0,
+      "explain": "Bug'doy doni rangining ikki juft polimer genida F2 avlod 1:4:6:4:1 nisbat beradi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Nilson-Ele bug'doy F2 avlodi uchun kumulyativ polimeriya ajralish nisbati — ____.",
+      "answer": [
+        "1:4:6:4:1 (15 qizil/pushti : 1 oq)",
+        "1:4:6:4:1",
+        "15:1"
+      ],
+      "explain": "Bug'doy doni rangining ikki juft polimer genida F2 avlod 1:4:6:4:1 nisbat beradi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "Bug'doy doni rangining ikki juft polimer genida F2 avlod 1:4:6:4:1 nisbat beradi.",
+      "answer": true,
+      "explain": "Bug'doy doni rangining ikki juft polimer genida F2 avlod 1:4:6:4:1 nisbat beradi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Ikki juft polimer gen bo'yicha bug'doy F2 avlodida 9:7 nisbat hosil bo'ladi.",
+      "answer": false,
+      "explain": "Noto'g'ri: 9:7 xushbo'y no'xat komplementarligiga, 1:4:6:4:1 esa bug'doy polimeriyasiga xos.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Nilson-Ele bug'doy F2 avlodi» ko'rsatkichiga oid NOTO'G'RI raqamli ma'lumotni aniqlang:",
+      "options": [
+        "Xushbo'y no'xat guli rangining komplementar irsiylanishida F2 da 9:7 nisbat kuzatiladi.",
+        "Komplementar ta'sirda ikki noallel gen birgalikda yangi belgi hosil qiladi.",
+        "No'xatsimon va gulsimon tojli tovuqlar F1 da yong'oqsimon (A-B-) toj beradi.",
+        "Ikki juft polimer gen bo'yicha bug'doy F2 avlodida 9:7 nisbat hosil bo'ladi."
+      ],
+      "answer": 3,
+      "explain": "Noto'g'ri: 9:7 xushbo'y no'xat komplementarligiga, 1:4:6:4:1 esa bug'doy polimeriyasiga xos.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Polimeriya va Pleyotropiya o'rtasidagi umumiy belgi qaysi?",
+      "options": [
+        "Faqat bitta allel bilan cheklanishi",
+        "Genlar va belgilar o'rtasidagi murakkab ko'p tomonlama bog'liqlik ekanligi",
+        "Har ikkisi ham letal o'lim keltirishi",
+        "13:3 nisbat berishi"
+      ],
+      "answer": 1,
+      "explain": "Polimeriya va Pleyotropiya uchun umumiy belgi: genlar va belgilar o'rtasidagi murakkab ko'p tomonlama bog'liqlik ekanligi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagilardan qaysi belgi Pleyotropiyadan farqli ravishda aynan Polimeriyaga xos?",
+      "options": [
+        "Bitta genning bir yo'la bir nechta belgi va xususiyatga ta'sir ko'rsatishi",
+        "Kapsid hosil qilishi",
+        "Bir nechta noallel genning bitta belgi darajasini birgalikda belgilashi",
+        "Meyozsiz avlod berishi"
+      ],
+      "answer": 2,
+      "explain": "Polimeriyaga xos xususiyat: bir nechta noallel genning bitta belgi darajasini birgalikda belgilashi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagilardan qaysi xususiyat Polimeriyadan farqli ravishda Pleyotropiyaga xos?",
+      "options": [
+        "Bitta genning bir yo'la bir nechta belgi va xususiyatga ta'sir ko'rsatishi",
+        "Kapsid hosil qilishi",
+        "Meyozsiz avlod berishi",
+        "Bir nechta noallel genning bitta belgi darajasini birgalikda belgilashi"
+      ],
+      "answer": 0,
+      "explain": "Pleyotropiyaga xos xususiyat: bitta genning bir yo'la bir nechta belgi va xususiyatga ta'sir ko'rsatishi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Polimeriya» va «Pleyotropiya» juftligiga TEGISHLI BO'LMAGAN fikr qaysi?",
+      "options": [
+        "Pleyotropiya: bitta genning bir yo'la bir nechta belgi va xususiyatga ta'sir ko'rsatishi",
+        "Polimeriya: bir nechta noallel genning bitta belgi darajasini birgalikda belgilashi",
+        "Genlar va belgilar o'rtasidagi murakkab ko'p tomonlama bog'liqlik ekanligi",
+        "Har ikkisi ham letal o'lim keltirishi"
+      ],
+      "answer": 3,
+      "explain": "Noto'g'ri fikr: «Har ikkisi ham letal o'lim keltirishi» ularning hech biriga mos emas.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "Polimeriya uchun xos xususiyat: bir nechta noallel genning bitta belgi darajasini birgalikda belgilashi.",
+      "answer": true,
+      "explain": "Polimeriya — bir nechta noallel genning bitta belgi darajasini birgalikda belgilashi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Pleyotropiya uchun xos xususiyat: bitta genning bir yo'la bir nechta belgi va xususiyatga ta'sir ko'rsatishi.",
+      "answer": true,
+      "explain": "Pleyotropiya — bitta genning bir yo'la bir nechta belgi va xususiyatga ta'sir ko'rsatishi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Pleyotropiya uchun xos belgi aynan «bir nechta noallel genning bitta belgi darajasini birgalikda belgilashi» hisoblanadi.",
+      "answer": false,
+      "explain": "Noto'g'ri: bu xususiyat Polimeriyaga xos, Pleyotropiyaga esa «bitta genning bir yo'la bir nechta belgi va xususiyatga ta'sir ko'rsatishi» xos.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Komplementarlik va Epistaz o'rtasidagi umumiy belgi qaysi?",
+      "options": [
+        "Har ikkisida 2:1 letal nisbat chiqishi",
+        "Noallel genlarning sifat belgilarida o'zaro ta'sir ko'rsatish shakllari ekanligi",
+        "1:4:6:4:1 nisbat berishi",
+        "Allel genlar orasida borishi"
+      ],
+      "answer": 1,
+      "explain": "Komplementarlik va Epistaz uchun umumiy belgi: noallel genlarning sifat belgilarida o'zaro ta'sir ko'rsatish shakllari ekanligi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagilardan qaysi belgi Epistazdan farqli ravishda aynan Komplementarlikga xos?",
+      "options": [
+        "Sitoplazmada borishi",
+        "Bir genning boshqa noallel gen ta'sirini bostirib qo'yishi (13:3, 12:3:1)",
+        "Ikkita noallel genning bir-birini to'ldirib yangi belgi chiqarishi (9:7, 9:6:1)",
+        "Krossingover hosil qilishi"
+      ],
+      "answer": 2,
+      "explain": "Komplementarlikga xos xususiyat: ikkita noallel genning bir-birini to'ldirib yangi belgi chiqarishi (9:7, 9:6:1).",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagilardan qaysi xususiyat Komplementarlikdan farqli ravishda Epistazga xos?",
+      "options": [
+        "Ikkita noallel genning bir-birini to'ldirib yangi belgi chiqarishi (9:7, 9:6:1)",
+        "Krossingover hosil qilishi",
+        "Sitoplazmada borishi",
+        "Bir genning boshqa noallel gen ta'sirini bostirib qo'yishi (13:3, 12:3:1)"
+      ],
+      "answer": 3,
+      "explain": "Epistazga xos xususiyat: bir genning boshqa noallel gen ta'sirini bostirib qo'yishi (13:3, 12:3:1).",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Komplementarlik» va «Epistaz» juftligiga TEGISHLI BO'LMAGAN fikr qaysi?",
+      "options": [
+        "Noallel genlarning sifat belgilarida o'zaro ta'sir ko'rsatish shakllari ekanligi",
+        "Har ikkisida 2:1 letal nisbat chiqishi",
+        "Komplementarlik: ikkita noallel genning bir-birini to'ldirib yangi belgi chiqarishi (9:7, 9:6:1)",
+        "Epistaz: bir genning boshqa noallel gen ta'sirini bostirib qo'yishi (13:3, 12:3:1)"
+      ],
+      "answer": 1,
+      "explain": "Noto'g'ri fikr: «Har ikkisida 2:1 letal nisbat chiqishi» ularning hech biriga mos emas.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "Komplementarlik uchun xos xususiyat: ikkita noallel genning bir-birini to'ldirib yangi belgi chiqarishi (9:7, 9:6:1).",
+      "answer": true,
+      "explain": "Komplementarlik — ikkita noallel genning bir-birini to'ldirib yangi belgi chiqarishi (9:7, 9:6:1).",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Epistaz uchun xos xususiyat: bir genning boshqa noallel gen ta'sirini bostirib qo'yishi (13:3, 12:3:1).",
+      "answer": true,
+      "explain": "Epistaz — bir genning boshqa noallel gen ta'sirini bostirib qo'yishi (13:3, 12:3:1).",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Epistaz uchun xos belgi aynan «ikkita noallel genning bir-birini to'ldirib yangi belgi chiqarishi (9:7, 9:6:1)» hisoblanadi.",
+      "answer": false,
+      "explain": "Noto'g'ri: bu xususiyat Komplementarlikga xos, Epistazga esa «bir genning boshqa noallel gen ta'sirini bostirib qo'yishi (13:3, 12:3:1)» xos.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "2-amaliy mashg'ulotga mos: Oq gulli xushbo'y no'xatlar (AAbb × aaBB) chatishtirilganda F1 avlod qanday bo'ladi va F2 da oq gullilar necha qismni tashkil etadi?",
+      "options": [
+        "F1 barchasi qizil (AaBb), F2 da 7/16 qismi oq gulli (9 qizil : 7 oq)",
+        "F1 qizil, F2 da 3/16 qismi oq gulli",
+        "F1 barchasi oq, F2 da 1/16 qismi qizil",
+        "F1 pushti, F2 da 3/4 qismi qizil"
+      ],
+      "answer": 0,
+      "explain": "Komplementarlik tufayli A va B birikkan F1 (AaBb) qizil bo'ladi; F2 da A-bb (3) + aaB- (3) + aabb (1) = 7/16 oq gulli.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Tovuqlarda yong'oqsimon toj (AaBb) va oddiy toj (aabb) chatishtirilganda avlodda qanday toj shakllari va qaysi nisbatda olinadi?",
+      "options": [
+        "9:3:3:1 nisbatda",
+        "3 yong'oqsimon : 1 oddiy",
+        "1 yong'oqsimon : 1 gulsimon : 1 no'xatsimon : 1 oddiy (1:1:1:1)",
+        "Barchasi yong'oqsimon"
+      ],
+      "answer": 2,
+      "explain": "AaBb (4 xil gameta) × aabb (ab) → AaBb (yong'oqsimon), Aabb (gulsimon), aaBb (no'xatsimon), aabb (oddiy) — teng 1:1:1:1.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Odam terisi pigmentatsiyasi polimer genlarga bog'liq. O'rta qoramtir (A1a1A2a2 × A1a1A2a2) ota-onadan eng och (a1a1a2a2) farzand tug'ilish ehtimoli qancha?",
+      "options": [
+        "1/16",
+        "9/16",
+        "1/4",
+        "4/16"
+      ],
+      "answer": 0,
+      "explain": "4 ta dominant alleldan hech biri bo'lmagan a1a1a2a2 genotipi 16 katakning 1 tasida (1/16) uchraydi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Oq patli IIss va IiSs genotipli tovuqlar chatishtirilsa, avlodning necha foizida rangli pat (iiS-) rivojlanadi?",
+      "options": [
+        "50%",
+        "18,75%",
+        "25%",
+        "0% (barcha avlodda dominant I ingibitor geni bo'lgani uchun hammasi oq)"
+      ],
+      "answer": 3,
+      "explain": "Ota-onaning biri IIss bo'lgani uchun har bir farzandga kamida bitta dominant I ingibitor geni o'tadi → barchasi oq patli bo'ladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «Noallel genlar» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "Xushbo'y no'xat komplementar nisbati",
+        "Turli lokus yoki xromosomadagi genlar",
+        "Bir genning boshqa genni bo'g'ishi",
+        "Ikki gen qo'shilib yangi belgi chiqishi"
+      ],
+      "answer": 1,
+      "explain": "Noallel genlar — turli lokus yoki xromosomadagi genlar.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«Turli lokus yoki xromosomadagi genlar» izohi qaysi atama yoki ko'rsatkichga tegishli?",
+      "options": [
+        "9:7",
+        "Epistaz",
+        "Noallel genlar",
+        "Komplementarlik"
+      ],
+      "answer": 2,
+      "explain": "Noallel genlar — turli lokus yoki xromosomadagi genlar.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Noallel genlar» — turli lokus yoki xromosomadagi genlar.",
+      "answer": true,
+      "explain": "Noallel genlar — turli lokus yoki xromosomadagi genlar.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «Komplementarlik» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "Ikki gen qo'shilib yangi belgi chiqishi",
+        "Xushbo'y no'xat komplementar nisbati",
+        "Turli lokus yoki xromosomadagi genlar",
+        "Bir genning boshqa genni bo'g'ishi"
+      ],
+      "answer": 0,
+      "explain": "Komplementarlik — ikki gen qo'shilib yangi belgi chiqishi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«Ikki gen qo'shilib yangi belgi chiqishi» izohi qaysi atama yoki ko'rsatkichga tegishli?",
+      "options": [
+        "Epistaz",
+        "Komplementarlik",
+        "Noallel genlar",
+        "9:7"
+      ],
+      "answer": 1,
+      "explain": "Komplementarlik — ikki gen qo'shilib yangi belgi chiqishi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Komplementarlik» — ikki gen qo'shilib yangi belgi chiqishi.",
+      "answer": true,
+      "explain": "Komplementarlik — ikki gen qo'shilib yangi belgi chiqishi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «9:7» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "Bir genning boshqa genni bo'g'ishi",
+        "Turli lokus yoki xromosomadagi genlar",
+        "Ikki gen qo'shilib yangi belgi chiqishi",
+        "Xushbo'y no'xat komplementar nisbati"
+      ],
+      "answer": 3,
+      "explain": "9:7 — xushbo'y no'xat komplementar nisbati.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«Xushbo'y no'xat komplementar nisbati» izohi qaysi atama yoki ko'rsatkichga tegishli?",
+      "options": [
+        "9:7",
+        "Noallel genlar",
+        "Epistaz",
+        "Komplementarlik"
+      ],
+      "answer": 0,
+      "explain": "9:7 — xushbo'y no'xat komplementar nisbati.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «9:7» — xushbo'y no'xat komplementar nisbati.",
+      "answer": true,
+      "explain": "9:7 — xushbo'y no'xat komplementar nisbati.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «Epistaz» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "Xushbo'y no'xat komplementar nisbati",
+        "Turli lokus yoki xromosomadagi genlar",
+        "Ikki gen qo'shilib yangi belgi chiqishi",
+        "Bir genning boshqa genni bo'g'ishi"
+      ],
+      "answer": 3,
+      "explain": "Epistaz — bir genning boshqa genni bo'g'ishi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«Bir genning boshqa genni bo'g'ishi» izohi qaysi atama yoki ko'rsatkichga tegishli?",
+      "options": [
+        "9:7",
+        "Komplementarlik",
+        "Epistaz",
+        "Noallel genlar"
+      ],
+      "answer": 2,
+      "explain": "Epistaz — bir genning boshqa genni bo'g'ishi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Epistaz» — bir genning boshqa genni bo'g'ishi.",
+      "answer": true,
+      "explain": "Epistaz — bir genning boshqa genni bo'g'ishi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «13:3» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "Turli lokus yoki xromosomadagi genlar",
+        "Tovuq pati ingibitor I epistazi",
+        "Ikki gen qo'shilib yangi belgi chiqishi",
+        "Xushbo'y no'xat komplementar nisbati"
+      ],
+      "answer": 1,
+      "explain": "13:3 — tovuq pati ingibitor I epistazi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«Tovuq pati ingibitor I epistazi» izohi qaysi atama yoki ko'rsatkichga tegishli?",
+      "options": [
+        "Komplementarlik",
+        "13:3",
+        "Noallel genlar",
+        "9:7"
+      ],
+      "answer": 1,
+      "explain": "13:3 — tovuq pati ingibitor I epistazi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «13:3» — tovuq pati ingibitor I epistazi.",
+      "answer": true,
+      "explain": "13:3 — tovuq pati ingibitor I epistazi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «Polimeriya» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "Ko'p genning bitta belgini kuchaytirishi",
+        "Ikki gen qo'shilib yangi belgi chiqishi",
+        "Turli lokus yoki xromosomadagi genlar",
+        "Xushbo'y no'xat komplementar nisbati"
+      ],
+      "answer": 0,
+      "explain": "Polimeriya — ko'p genning bitta belgini kuchaytirishi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«Ko'p genning bitta belgini kuchaytirishi» izohi qaysi atama yoki ko'rsatkichga tegishli?",
+      "options": [
+        "Komplementarlik",
+        "Noallel genlar",
+        "9:7",
+        "Polimeriya"
+      ],
+      "answer": 3,
+      "explain": "Polimeriya — ko'p genning bitta belgini kuchaytirishi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Polimeriya» — ko'p genning bitta belgini kuchaytirishi.",
+      "answer": true,
+      "explain": "Polimeriya — ko'p genning bitta belgini kuchaytirishi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «1:4:6:4:1» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "Turli lokus yoki xromosomadagi genlar",
+        "Ikki gen qo'shilib yangi belgi chiqishi",
+        "Bug'doy doni kumulyativ polimeriyasi",
+        "Xushbo'y no'xat komplementar nisbati"
+      ],
+      "answer": 2,
+      "explain": "1:4:6:4:1 — bug'doy doni kumulyativ polimeriyasi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«Bug'doy doni kumulyativ polimeriyasi» izohi qaysi atama yoki ko'rsatkichga tegishli?",
+      "options": [
+        "1:4:6:4:1",
+        "Noallel genlar",
+        "Komplementarlik",
+        "9:7"
+      ],
+      "answer": 0,
+      "explain": "1:4:6:4:1 — bug'doy doni kumulyativ polimeriyasi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «1:4:6:4:1» — bug'doy doni kumulyativ polimeriyasi.",
+      "answer": true,
+      "explain": "1:4:6:4:1 — bug'doy doni kumulyativ polimeriyasi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «15:1» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "Xushbo'y no'xat komplementar nisbati",
+        "Ikki gen qo'shilib yangi belgi chiqishi",
+        "Turli lokus yoki xromosomadagi genlar",
+        "Jag'-jag' nokumulyativ polimeriyasi"
+      ],
+      "answer": 3,
+      "explain": "15:1 — jag'-jag' nokumulyativ polimeriyasi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«Jag'-jag' nokumulyativ polimeriyasi» izohi qaysi atama yoki ko'rsatkichga tegishli?",
+      "options": [
+        "9:7",
+        "15:1",
+        "Komplementarlik",
+        "Noallel genlar"
+      ],
+      "answer": 1,
+      "explain": "15:1 — jag'-jag' nokumulyativ polimeriyasi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «15:1» — jag'-jag' nokumulyativ polimeriyasi.",
+      "answer": true,
+      "explain": "15:1 — jag'-jag' nokumulyativ polimeriyasi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «Pleyotropiya» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "Ikki gen qo'shilib yangi belgi chiqishi",
+        "Turli lokus yoki xromosomadagi genlar",
+        "Bitta genning ko'p belgiga ta'siri",
+        "Xushbo'y no'xat komplementar nisbati"
+      ],
+      "answer": 2,
+      "explain": "Pleyotropiya — bitta genning ko'p belgiga ta'siri.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«Bitta genning ko'p belgiga ta'siri» izohi qaysi atama yoki ko'rsatkichga tegishli?",
+      "options": [
+        "9:7",
+        "Pleyotropiya",
+        "Noallel genlar",
+        "Komplementarlik"
+      ],
+      "answer": 1,
+      "explain": "Pleyotropiya — bitta genning ko'p belgiga ta'siri.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Pleyotropiya» — bitta genning ko'p belgiga ta'siri.",
+      "answer": true,
+      "explain": "Pleyotropiya — bitta genning ko'p belgiga ta'siri.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «2:1» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "Ikki gen qo'shilib yangi belgi chiqishi",
+        "Xushbo'y no'xat komplementar nisbati",
+        "Sariq sichqon letal gen nisbati",
+        "Turli lokus yoki xromosomadagi genlar"
+      ],
+      "answer": 2,
+      "explain": "2:1 — sariq sichqon letal gen nisbati.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«Sariq sichqon letal gen nisbati» izohi qaysi atama yoki ko'rsatkichga tegishli?",
+      "options": [
+        "Komplementarlik",
+        "Noallel genlar",
+        "9:7",
+        "2:1"
+      ],
+      "answer": 3,
+      "explain": "2:1 — sariq sichqon letal gen nisbati.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «2:1» — sariq sichqon letal gen nisbati.",
+      "answer": true,
+      "explain": "2:1 — sariq sichqon letal gen nisbati.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «Kodominantlik» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "IA va IB ning IV qon guruhida chiqishi",
+        "Turli lokus yoki xromosomadagi genlar",
+        "Xushbo'y no'xat komplementar nisbati",
+        "Ikki gen qo'shilib yangi belgi chiqishi"
+      ],
+      "answer": 0,
+      "explain": "Kodominantlik — iA va IB ning IV qon guruhida chiqishi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«IA va IB ning IV qon guruhida chiqishi» izohi qaysi atama yoki ko'rsatkichga tegishli?",
+      "options": [
+        "Noallel genlar",
+        "Kodominantlik",
+        "9:7",
+        "Komplementarlik"
+      ],
+      "answer": 1,
+      "explain": "Kodominantlik — iA va IB ning IV qon guruhida chiqishi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Kodominantlik» — iA va IB ning IV qon guruhida chiqishi.",
+      "answer": true,
+      "explain": "Kodominantlik — iA va IB ning IV qon guruhida chiqishi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «Gipostatik gen» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "Epistazda bostiriladigan gen",
+        "Turli lokus yoki xromosomadagi genlar",
+        "Xushbo'y no'xat komplementar nisbati",
+        "Ikki gen qo'shilib yangi belgi chiqishi"
+      ],
+      "answer": 0,
+      "explain": "Gipostatik gen — epistazda bostiriladigan gen.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«Epistazda bostiriladigan gen» izohi qaysi atama yoki ko'rsatkichga tegishli?",
+      "options": [
+        "Komplementarlik",
+        "Noallel genlar",
+        "9:7",
+        "Gipostatik gen"
+      ],
+      "answer": 3,
+      "explain": "Gipostatik gen — epistazda bostiriladigan gen.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Gipostatik gen» — epistazda bostiriladigan gen.",
+      "answer": true,
+      "explain": "Gipostatik gen — epistazda bostiriladigan gen.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «Gardishsimon» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "Ikki gen qo'shilib yangi belgi chiqishi",
+        "Turli lokus yoki xromosomadagi genlar",
+        "Qovoqda A-B- komplementar shakli",
+        "Xushbo'y no'xat komplementar nisbati"
+      ],
+      "answer": 2,
+      "explain": "Gardishsimon — qovoqda A-B- komplementar shakli.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«Qovoqda A-B- komplementar shakli» izohi qaysi atama yoki ko'rsatkichga tegishli?",
+      "options": [
+        "Komplementarlik",
+        "9:7",
+        "Noallel genlar",
+        "Gardishsimon"
+      ],
+      "answer": 3,
+      "explain": "Gardishsimon — qovoqda A-B- komplementar shakli.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Gardishsimon» — qovoqda A-B- komplementar shakli.",
+      "answer": true,
+      "explain": "Gardishsimon — qovoqda A-B- komplementar shakli.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Komplementarlik», «Tovuq toji shakllari (komplementar)» yoki «Xushbo'y no'xat gullari (9:7)»ga emas, balki «Noallel genlar»ga tegishli?",
+      "options": [
+        "Ikki noallel dominant genning birgalikda ishtirok etgandagina yangi belgini yuzaga keltirishi (tovuq toji, xushbo'y no'xat)",
+        "Gomologik xromosomalarning turli lokuslarida yoki nohomologik xromosomalarda joylashgan genlar",
+        "Ikkala oq gulli xushbo'y no'xat (AAbb × aaBB) F1 da qizil (AaBb), F2 da esa 9 qizil : 7 oq nisbat berishi",
+        "Oddiy toj (aabb), no'xatsimon (aaB-), gulsimon (A-bb) va ikkala dominant qo'shilganda yong'oqsimon (A-B-) toj (9:3:3:1)"
+      ],
+      "answer": 1,
+      "explain": "Xromosomalarning har xil joylarida joylashgan genlar noallel genlar deyiladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Noallel genlarning o'zaro ta'siri va letal genlar» mavzusida qaysi tushuncha «gomologik xromosomalarning turli lokuslarida yoki nohomologik xromosomalarda joylashgan genlar» mazmunini ifodalaydi?",
+      "options": [
+        "Noallel genlar",
+        "Xushbo'y no'xat gullari (9:7)",
+        "Tovuq toji shakllari (komplementar)",
+        "Komplementarlik"
+      ],
+      "answer": 0,
+      "explain": "Xromosomalarning har xil joylarida joylashgan genlar noallel genlar deyiladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Tovuq toji shakllari (komplementar)», «Xushbo'y no'xat gullari (9:7)» yoki «Epistaz (ingibitor gen)»ga emas, balki «Komplementarlik»ga tegishli?",
+      "options": [
+        "Ikkala oq gulli xushbo'y no'xat (AAbb × aaBB) F1 da qizil (AaBb), F2 da esa 9 qizil : 7 oq nisbat berishi",
+        "Oddiy toj (aabb), no'xatsimon (aaB-), gulsimon (A-bb) va ikkala dominant qo'shilganda yong'oqsimon (A-B-) toj (9:3:3:1)",
+        "Ikki noallel dominant genning birgalikda ishtirok etgandagina yangi belgini yuzaga keltirishi (tovuq toji, xushbo'y no'xat)",
+        "Bir juft genning boshqa noallel gen namoyon bo'lishini bo'g'ib, bostirib qo'yishi (tovuq patining oq rangi I geni — 13:3)"
+      ],
+      "answer": 2,
+      "explain": "Komplementar ta'sirda ikki noallel gen birgalikda yangi belgi hosil qiladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Noallel genlarning o'zaro ta'siri va letal genlar» mavzusida qaysi tushuncha «ikki noallel dominant genning birgalikda ishtirok etgandagina yangi belgini yuzaga keltirishi (tovuq toji, xushbo'y no'xat)» mazmunini ifodalaydi?",
+      "options": [
+        "Epistaz (ingibitor gen)",
+        "Tovuq toji shakllari (komplementar)",
+        "Xushbo'y no'xat gullari (9:7)",
+        "Komplementarlik"
+      ],
+      "answer": 3,
+      "explain": "Komplementar ta'sirda ikki noallel gen birgalikda yangi belgi hosil qiladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Xushbo'y no'xat gullari (9:7)», «Epistaz (ingibitor gen)» yoki «Tovuq pati rangining epistazi (13:3)»ga emas, balki «Tovuq toji shakllari (komplementar)»ga tegishli?",
+      "options": [
+        "Bir juft genning boshqa noallel gen namoyon bo'lishini bo'g'ib, bostirib qo'yishi (tovuq patining oq rangi I geni — 13:3)",
+        "Ikkala oq gulli xushbo'y no'xat (AAbb × aaBB) F1 da qizil (AaBb), F2 da esa 9 qizil : 7 oq nisbat berishi",
+        "Oddiy toj (aabb), no'xatsimon (aaB-), gulsimon (A-bb) va ikkala dominant qo'shilganda yong'oqsimon (A-B-) toj (9:3:3:1)",
+        "Ingibitor I geni rang beruvchi C genini bostiradi; IIss × iiss dan F1 (IiSs) oq, F2 da 13 oq : 3 rangli nisbat chiqishi"
+      ],
+      "answer": 2,
+      "explain": "No'xatsimon va gulsimon tojli tovuqlar F1 da yong'oqsimon (A-B-) toj beradi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Noallel genlarning o'zaro ta'siri va letal genlar» mavzusida qaysi tushuncha «oddiy toj (aabb), no'xatsimon (aaB-), gulsimon (A-bb) va ikkala dominant qo'shilganda yong'oqsimon (A-B-) toj (9:3:3:1)» mazmunini ifodalaydi?",
+      "options": [
+        "Tovuq pati rangining epistazi (13:3)",
+        "Tovuq toji shakllari (komplementar)",
+        "Xushbo'y no'xat gullari (9:7)",
+        "Epistaz (ingibitor gen)"
+      ],
+      "answer": 1,
+      "explain": "No'xatsimon va gulsimon tojli tovuqlar F1 da yong'oqsimon (A-B-) toj beradi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Epistaz (ingibitor gen)», «Tovuq pati rangining epistazi (13:3)» yoki «Epistaz nisbatlari (13:3, 12:3:1, 9:3:4)»ga emas, balki «Xushbo'y no'xat gullari (9:7)»ga tegishli?",
+      "options": [
+        "Ikkala oq gulli xushbo'y no'xat (AAbb × aaBB) F1 da qizil (AaBb), F2 da esa 9 qizil : 7 oq nisbat berishi",
+        "Bir juft genning boshqa noallel gen namoyon bo'lishini bo'g'ib, bostirib qo'yishi (tovuq patining oq rangi I geni — 13:3)",
+        "Dominant epistazda 12:3:1 va 13:3, retsessiv epistazda esa (masalan, it yoki sichqon junida) 9:3:4 ajralish nisbatlari",
+        "Ingibitor I geni rang beruvchi C genini bostiradi; IIss × iiss dan F1 (IiSs) oq, F2 da 13 oq : 3 rangli nisbat chiqishi"
+      ],
+      "answer": 0,
+      "explain": "Xushbo'y no'xat guli rangining komplementar irsiylanishida F2 da 9:7 nisbat kuzatiladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Noallel genlarning o'zaro ta'siri va letal genlar» mavzusida qaysi tushuncha «ikkala oq gulli xushbo'y no'xat (AAbb × aaBB) F1 da qizil (AaBb), F2 da esa 9 qizil : 7 oq nisbat berishi» mazmunini ifodalaydi?",
+      "options": [
+        "Tovuq pati rangining epistazi (13:3)",
+        "Xushbo'y no'xat gullari (9:7)",
+        "Epistaz (ingibitor gen)",
+        "Epistaz nisbatlari (13:3, 12:3:1, 9:3:4)"
+      ],
+      "answer": 1,
+      "explain": "Xushbo'y no'xat guli rangining komplementar irsiylanishida F2 da 9:7 nisbat kuzatiladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Tovuq pati rangining epistazi (13:3)», «Epistaz nisbatlari (13:3, 12:3:1, 9:3:4)» yoki «Polimeriya (Nilson-Ele bug'doyi)»ga emas, balki «Epistaz (ingibitor gen)»ga tegishli?",
+      "options": [
+        "Ingibitor I geni rang beruvchi C genini bostiradi; IIss × iiss dan F1 (IiSs) oq, F2 da 13 oq : 3 rangli nisbat chiqishi",
+        "Bir xil yo'nalishda ta'sir etuvchi ko'plab noallel genlarning (A1, A2) bitta miqdoriy belgini kuchaytirishi; bug'doy donida 1:4:6:4:1",
+        "Dominant epistazda 12:3:1 va 13:3, retsessiv epistazda esa (masalan, it yoki sichqon junida) 9:3:4 ajralish nisbatlari",
+        "Bir juft genning boshqa noallel gen namoyon bo'lishini bo'g'ib, bostirib qo'yishi (tovuq patining oq rangi I geni — 13:3)"
+      ],
+      "answer": 3,
+      "explain": "Bir genning boshqa noallel gen ta'sirini bostirishi epistaz deyiladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Noallel genlarning o'zaro ta'siri va letal genlar» mavzusida qaysi tushuncha «bir juft genning boshqa noallel gen namoyon bo'lishini bo'g'ib, bostirib qo'yishi (tovuq patining oq rangi I geni — 13:3)» mazmunini ifodalaydi?",
+      "options": [
+        "Epistaz (ingibitor gen)",
+        "Epistaz nisbatlari (13:3, 12:3:1, 9:3:4)",
+        "Polimeriya (Nilson-Ele bug'doyi)",
+        "Tovuq pati rangining epistazi (13:3)"
+      ],
+      "answer": 0,
+      "explain": "Bir genning boshqa noallel gen ta'sirini bostirishi epistaz deyiladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Epistaz nisbatlari (13:3, 12:3:1, 9:3:4)», «Polimeriya (Nilson-Ele bug'doyi)» yoki «Kumulyativ va nokumulyativ polimeriya»ga emas, balki «Tovuq pati rangining epistazi (13:3)»ga tegishli?",
+      "options": [
+        "Bir xil yo'nalishda ta'sir etuvchi ko'plab noallel genlarning (A1, A2) bitta miqdoriy belgini kuchaytirishi; bug'doy donida 1:4:6:4:1",
+        "Kumulyativda belgi dominant genlar soniga bog'liq (bug'doy 1:4:6:4:1, odam teri rangi); nokumulyativda 1 dominant yetarli (jag'-jag' mevasi 15:1)",
+        "Ingibitor I geni rang beruvchi C genini bostiradi; IIss × iiss dan F1 (IiSs) oq, F2 da 13 oq : 3 rangli nisbat chiqishi",
+        "Dominant epistazda 12:3:1 va 13:3, retsessiv epistazda esa (masalan, it yoki sichqon junida) 9:3:4 ajralish nisbatlari"
+      ],
+      "answer": 2,
+      "explain": "Dominant ingibitor genli tovuq patining F2 avlodida 13 oq : 3 rangli ajralish chiqadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Noallel genlarning o'zaro ta'siri va letal genlar» mavzusida qaysi tushuncha «ingibitor I geni rang beruvchi C genini bostiradi; IIss × iiss dan F1 (IiSs) oq, F2 da 13 oq : 3 rangli nisbat chiqishi» mazmunini ifodalaydi?",
+      "options": [
+        "Kumulyativ va nokumulyativ polimeriya",
+        "Tovuq pati rangining epistazi (13:3)",
+        "Polimeriya (Nilson-Ele bug'doyi)",
+        "Epistaz nisbatlari (13:3, 12:3:1, 9:3:4)"
+      ],
+      "answer": 1,
+      "explain": "Dominant ingibitor genli tovuq patining F2 avlodida 13 oq : 3 rangli ajralish chiqadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Polimeriya (Nilson-Ele bug'doyi)», «Kumulyativ va nokumulyativ polimeriya» yoki «Pleyotropiya»ga emas, balki «Epistaz nisbatlari (13:3, 12:3:1, 9:3:4)»ga tegishli?",
+      "options": [
+        "Bir xil yo'nalishda ta'sir etuvchi ko'plab noallel genlarning (A1, A2) bitta miqdoriy belgini kuchaytirishi; bug'doy donida 1:4:6:4:1",
+        "Bitta genning bir vaqtning o'zida bir nechta belgi va xususiyatlarga ta'sir ko'rsatishi (drozofila ko'zi/tanasi, jingalak pat tovuq)",
+        "Kumulyativda belgi dominant genlar soniga bog'liq (bug'doy 1:4:6:4:1, odam teri rangi); nokumulyativda 1 dominant yetarli (jag'-jag' mevasi 15:1)",
+        "Dominant epistazda 12:3:1 va 13:3, retsessiv epistazda esa (masalan, it yoki sichqon junida) 9:3:4 ajralish nisbatlari"
+      ],
+      "answer": 3,
+      "explain": "Epistazda F2 avlodda 13:3, 12:3:1 yoki retsessiv epistazda 9:3:4 nisbat kuzatiladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Noallel genlarning o'zaro ta'siri va letal genlar» mavzusida qaysi tushuncha «dominant epistazda 12:3:1 va 13:3, retsessiv epistazda esa (masalan, it yoki sichqon junida) 9:3:4 ajralish nisbatlari» mazmunini ifodalaydi?",
+      "options": [
+        "Pleyotropiya",
+        "Kumulyativ va nokumulyativ polimeriya",
+        "Epistaz nisbatlari (13:3, 12:3:1, 9:3:4)",
+        "Polimeriya (Nilson-Ele bug'doyi)"
+      ],
+      "answer": 2,
+      "explain": "Epistazda F2 avlodda 13:3, 12:3:1 yoki retsessiv epistazda 9:3:4 nisbat kuzatiladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Kumulyativ va nokumulyativ polimeriya», «Pleyotropiya» yoki «Jingalak pat tovuq pleyotropiyasi»ga emas, balki «Polimeriya (Nilson-Ele bug'doyi)»ga tegishli?",
+      "options": [
+        "Bir xil yo'nalishda ta'sir etuvchi ko'plab noallel genlarning (A1, A2) bitta miqdoriy belgini kuchaytirishi; bug'doy donida 1:4:6:4:1",
+        "Bitta genning bir vaqtning o'zida bir nechta belgi va xususiyatlarga ta'sir ko'rsatishi (drozofila ko'zi/tanasi, jingalak pat tovuq)",
+        "Patning jingalakligini belgilovchi gen bir vaqtda issiqlik almashinuvi, modda almashinuvi va yurak-qon tomir faoliyatini o'zgartirishi",
+        "Kumulyativda belgi dominant genlar soniga bog'liq (bug'doy 1:4:6:4:1, odam teri rangi); nokumulyativda 1 dominant yetarli (jag'-jag' mevasi 15:1)"
+      ],
+      "answer": 0,
+      "explain": "Polimeriyada bir nechta noallel genlar bitta belgining rivojlanish darajasini belgilaydi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Noallel genlarning o'zaro ta'siri va letal genlar» mavzusida qaysi tushuncha «bir xil yo'nalishda ta'sir etuvchi ko'plab noallel genlarning (A1, A2) bitta miqdoriy belgini kuchaytirishi; bug'doy donida 1:4:6:4:1» mazmunini ifodalaydi?",
+      "options": [
+        "Pleyotropiya",
+        "Polimeriya (Nilson-Ele bug'doyi)",
+        "Kumulyativ va nokumulyativ polimeriya",
+        "Jingalak pat tovuq pleyotropiyasi"
+      ],
+      "answer": 1,
+      "explain": "Polimeriyada bir nechta noallel genlar bitta belgining rivojlanish darajasini belgilaydi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Pleyotropiya», «Jingalak pat tovuq pleyotropiyasi» yoki «Letal genlar (sariq sichqon 2:1)»ga emas, balki «Kumulyativ va nokumulyativ polimeriya»ga tegishli?",
+      "options": [
+        "Gomozigota holatga (AA) o'tganda organizmning halok bo'lishiga olib keluvchi genlar; sariq sichqonlarda (Aa × Aa) avlod 2 sariq : 1 qora nisbatda",
+        "Bitta genning bir vaqtning o'zida bir nechta belgi va xususiyatlarga ta'sir ko'rsatishi (drozofila ko'zi/tanasi, jingalak pat tovuq)",
+        "Kumulyativda belgi dominant genlar soniga bog'liq (bug'doy 1:4:6:4:1, odam teri rangi); nokumulyativda 1 dominant yetarli (jag'-jag' mevasi 15:1)",
+        "Patning jingalakligini belgilovchi gen bir vaqtda issiqlik almashinuvi, modda almashinuvi va yurak-qon tomir faoliyatini o'zgartirishi"
+      ],
+      "answer": 2,
+      "explain": "Nokumulyativ polimeriyada F2 avlod 15:1, kumulyativda esa 1:4:6:4:1 nisbatda ajraladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Noallel genlarning o'zaro ta'siri va letal genlar» mavzusida qaysi tushuncha «kumulyativda belgi dominant genlar soniga bog'liq (bug'doy 1:4:6:4:1, odam teri rangi); nokumulyativda 1 dominant yetarli (jag'-jag' mevasi 15:1)» mazmunini ifodalaydi?",
+      "options": [
+        "Kumulyativ va nokumulyativ polimeriya",
+        "Pleyotropiya",
+        "Letal genlar (sariq sichqon 2:1)",
+        "Jingalak pat tovuq pleyotropiyasi"
+      ],
+      "answer": 0,
+      "explain": "Nokumulyativ polimeriyada F2 avlod 15:1, kumulyativda esa 1:4:6:4:1 nisbatda ajraladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Jingalak pat tovuq pleyotropiyasi», «Letal genlar (sariq sichqon 2:1)» yoki «Komplementarlikning 9:6:1 va 9:3:4 nisbatlari»ga emas, balki «Pleyotropiya»ga tegishli?",
+      "options": [
+        "Gomozigota holatga (AA) o'tganda organizmning halok bo'lishiga olib keluvchi genlar; sariq sichqonlarda (Aa × Aa) avlod 2 sariq : 1 qora nisbatda",
+        "Turli komplementar genlarda (masalan, qovoq shakli 9:6:1 va sichqon jun rangi 9:3:4) kuzatiladigan F2 fenotip nisbatlari",
+        "Patning jingalakligini belgilovchi gen bir vaqtda issiqlik almashinuvi, modda almashinuvi va yurak-qon tomir faoliyatini o'zgartirishi",
+        "Bitta genning bir vaqtning o'zida bir nechta belgi va xususiyatlarga ta'sir ko'rsatishi (drozofila ko'zi/tanasi, jingalak pat tovuq)"
+      ],
+      "answer": 3,
+      "explain": "Bitta genning bir nechta belgiga ta'sir etish xususiyati pleyotropiya deyiladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Noallel genlarning o'zaro ta'siri va letal genlar» mavzusida qaysi tushuncha «bitta genning bir vaqtning o'zida bir nechta belgi va xususiyatlarga ta'sir ko'rsatishi (drozofila ko'zi/tanasi, jingalak pat tovuq)» mazmunini ifodalaydi?",
+      "options": [
+        "Pleyotropiya",
+        "Jingalak pat tovuq pleyotropiyasi",
+        "Komplementarlikning 9:6:1 va 9:3:4 nisbatlari",
+        "Letal genlar (sariq sichqon 2:1)"
+      ],
+      "answer": 0,
+      "explain": "Bitta genning bir nechta belgiga ta'sir etish xususiyati pleyotropiya deyiladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Letal genlar (sariq sichqon 2:1)», «Komplementarlikning 9:6:1 va 9:3:4 nisbatlari» yoki «Kodominantlik (IV qon guruhi)»ga emas, balki «Jingalak pat tovuq pleyotropiyasi»ga tegishli?",
+      "options": [
+        "Turli komplementar genlarda (masalan, qovoq shakli 9:6:1 va sichqon jun rangi 9:3:4) kuzatiladigan F2 fenotip nisbatlari",
+        "Allel genlar o'zaro ta'sirining shakli bo'lib, IA va IB allellari birga kelganda har ikkalasi ham mustaqil namoyon bo'lib IV (AB) guruhni berishi",
+        "Gomozigota holatga (AA) o'tganda organizmning halok bo'lishiga olib keluvchi genlar; sariq sichqonlarda (Aa × Aa) avlod 2 sariq : 1 qora nisbatda",
+        "Patning jingalakligini belgilovchi gen bir vaqtda issiqlik almashinuvi, modda almashinuvi va yurak-qon tomir faoliyatini o'zgartirishi"
+      ],
+      "answer": 3,
+      "explain": "Tovuqning jingalak pat geni ko'plab ichki organlar faoliyatiga pleyotrop ta'sir ko'rsatadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Noallel genlarning o'zaro ta'siri va letal genlar» mavzusida qaysi tushuncha «patning jingalakligini belgilovchi gen bir vaqtda issiqlik almashinuvi, modda almashinuvi va yurak-qon tomir faoliyatini o'zgartirishi» mazmunini ifodalaydi?",
+      "options": [
+        "Komplementarlikning 9:6:1 va 9:3:4 nisbatlari",
+        "Jingalak pat tovuq pleyotropiyasi",
+        "Kodominantlik (IV qon guruhi)",
+        "Letal genlar (sariq sichqon 2:1)"
+      ],
+      "answer": 1,
+      "explain": "Tovuqning jingalak pat geni ko'plab ichki organlar faoliyatiga pleyotrop ta'sir ko'rsatadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Komplementarlikning 9:6:1 va 9:3:4 nisbatlari», «Kodominantlik (IV qon guruhi)» yoki «Gipostatik va epistatik gen»ga emas, balki «Letal genlar (sariq sichqon 2:1)»ga tegishli?",
+      "options": [
+        "Allel genlar o'zaro ta'sirining shakli bo'lib, IA va IB allellari birga kelganda har ikkalasi ham mustaqil namoyon bo'lib IV (AB) guruhni berishi",
+        "Turli komplementar genlarda (masalan, qovoq shakli 9:6:1 va sichqon jun rangi 9:3:4) kuzatiladigan F2 fenotip nisbatlari",
+        "Gomozigota holatga (AA) o'tganda organizmning halok bo'lishiga olib keluvchi genlar; sariq sichqonlarda (Aa × Aa) avlod 2 sariq : 1 qora nisbatda",
+        "Epistazda boshqa gen faoliyatini bostiruvchi gen epistatik (supressor/ingibitor), bostirilgan gen esa gipostatik gen deyiladi"
+      ],
+      "answer": 2,
+      "explain": "Sariq sichqonlarda dominant gomozigota AA nobud bo'lgani uchun avlod 2:1 nisbatda chiqadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Noallel genlarning o'zaro ta'siri va letal genlar» mavzusida qaysi tushuncha «gomozigota holatga (AA) o'tganda organizmning halok bo'lishiga olib keluvchi genlar; sariq sichqonlarda (Aa × Aa) avlod 2 sariq : 1 qora nisbatda» mazmunini ifodalaydi?",
+      "options": [
+        "Kodominantlik (IV qon guruhi)",
+        "Komplementarlikning 9:6:1 va 9:3:4 nisbatlari",
+        "Letal genlar (sariq sichqon 2:1)",
+        "Gipostatik va epistatik gen"
+      ],
+      "answer": 2,
+      "explain": "Sariq sichqonlarda dominant gomozigota AA nobud bo'lgani uchun avlod 2:1 nisbatda chiqadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Kodominantlik (IV qon guruhi)», «Gipostatik va epistatik gen» yoki «Qovoq mevasining 9:6:1 nisbati»ga emas, balki «Komplementarlikning 9:6:1 va 9:3:4 nisbatlari»ga tegishli?",
+      "options": [
+        "Turli komplementar genlarda (masalan, qovoq shakli 9:6:1 va sichqon jun rangi 9:3:4) kuzatiladigan F2 fenotip nisbatlari",
+        "Epistazda boshqa gen faoliyatini bostiruvchi gen epistatik (supressor/ingibitor), bostirilgan gen esa gipostatik gen deyiladi",
+        "Allel genlar o'zaro ta'sirining shakli bo'lib, IA va IB allellari birga kelganda har ikkalasi ham mustaqil namoyon bo'lib IV (AB) guruhni berishi",
+        "Qovoqda A va B genlar birga bo'lsa (A-B-) gardishsimon, faqat bittasi bo'lsa sharsimon (6/16), aabb bo'lsa cho'zinchoq (1/16) meva chiqishi"
+      ],
+      "answer": 0,
+      "explain": "Qovoq mevasining shaklida komplementar genlar F2 da 9:6:1 nisbatda ajraladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Noallel genlarning o'zaro ta'siri va letal genlar» mavzusida qaysi tushuncha «turli komplementar genlarda (masalan, qovoq shakli 9:6:1 va sichqon jun rangi 9:3:4) kuzatiladigan F2 fenotip nisbatlari» mazmunini ifodalaydi?",
+      "options": [
+        "Qovoq mevasining 9:6:1 nisbati",
+        "Komplementarlikning 9:6:1 va 9:3:4 nisbatlari",
+        "Kodominantlik (IV qon guruhi)",
+        "Gipostatik va epistatik gen"
+      ],
+      "answer": 1,
+      "explain": "Qovoq mevasining shaklida komplementar genlar F2 da 9:6:1 nisbatda ajraladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Gipostatik va epistatik gen», «Qovoq mevasining 9:6:1 nisbati» yoki «Odam terisining polimer irsiylanishi»ga emas, balki «Kodominantlik (IV qon guruhi)»ga tegishli?",
+      "options": [
+        "Teri pigmenti miqdori bir nechta noallel polimer genlarga bog'liq bo'lib, dominant allellar ko'paygan sayin qoramtirlik kuchayadi",
+        "Qovoqda A va B genlar birga bo'lsa (A-B-) gardishsimon, faqat bittasi bo'lsa sharsimon (6/16), aabb bo'lsa cho'zinchoq (1/16) meva chiqishi",
+        "Epistazda boshqa gen faoliyatini bostiruvchi gen epistatik (supressor/ingibitor), bostirilgan gen esa gipostatik gen deyiladi",
+        "Allel genlar o'zaro ta'sirining shakli bo'lib, IA va IB allellari birga kelganda har ikkalasi ham mustaqil namoyon bo'lib IV (AB) guruhni berishi"
+      ],
+      "answer": 3,
+      "explain": "Odamda IV (AB) qon guruhining yuzaga chiqishi IA va IB allellarining kodominantlik ta'siridir.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Noallel genlarning o'zaro ta'siri va letal genlar» mavzusida qaysi tushuncha «allel genlar o'zaro ta'sirining shakli bo'lib, IA va IB allellari birga kelganda har ikkalasi ham mustaqil namoyon bo'lib IV (AB) guruhni berishi» mazmunini ifodalaydi?",
+      "options": [
+        "Kodominantlik (IV qon guruhi)",
+        "Gipostatik va epistatik gen",
+        "Odam terisining polimer irsiylanishi",
+        "Qovoq mevasining 9:6:1 nisbati"
+      ],
+      "answer": 0,
+      "explain": "Odamda IV (AB) qon guruhining yuzaga chiqishi IA va IB allellarining kodominantlik ta'siridir.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Qovoq mevasining 9:6:1 nisbati», «Odam terisining polimer irsiylanishi» yoki «Noallel genlar»ga emas, balki «Gipostatik va epistatik gen»ga tegishli?",
+      "options": [
+        "Gomologik xromosomalarning turli lokuslarida yoki nohomologik xromosomalarda joylashgan genlar",
+        "Epistazda boshqa gen faoliyatini bostiruvchi gen epistatik (supressor/ingibitor), bostirilgan gen esa gipostatik gen deyiladi",
+        "Qovoqda A va B genlar birga bo'lsa (A-B-) gardishsimon, faqat bittasi bo'lsa sharsimon (6/16), aabb bo'lsa cho'zinchoq (1/16) meva chiqishi",
+        "Teri pigmenti miqdori bir nechta noallel polimer genlarga bog'liq bo'lib, dominant allellar ko'paygan sayin qoramtirlik kuchayadi"
+      ],
+      "answer": 1,
+      "explain": "Epistazda ingibitor gen ta'sirida namoyon bo'lishi bostiriladigan noallel gen gipostatik gendir.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Noallel genlarning o'zaro ta'siri va letal genlar» mavzusida qaysi tushuncha «epistazda boshqa gen faoliyatini bostiruvchi gen epistatik (supressor/ingibitor), bostirilgan gen esa gipostatik gen deyiladi» mazmunini ifodalaydi?",
+      "options": [
+        "Qovoq mevasining 9:6:1 nisbati",
+        "Noallel genlar",
+        "Gipostatik va epistatik gen",
+        "Odam terisining polimer irsiylanishi"
+      ],
+      "answer": 2,
+      "explain": "Epistazda ingibitor gen ta'sirida namoyon bo'lishi bostiriladigan noallel gen gipostatik gendir.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Odam terisining polimer irsiylanishi», «Noallel genlar» yoki «Komplementarlik»ga emas, balki «Qovoq mevasining 9:6:1 nisbati»ga tegishli?",
+      "options": [
+        "Teri pigmenti miqdori bir nechta noallel polimer genlarga bog'liq bo'lib, dominant allellar ko'paygan sayin qoramtirlik kuchayadi",
+        "Gomologik xromosomalarning turli lokuslarida yoki nohomologik xromosomalarda joylashgan genlar",
+        "Ikki noallel dominant genning birgalikda ishtirok etgandagina yangi belgini yuzaga keltirishi (tovuq toji, xushbo'y no'xat)",
+        "Qovoqda A va B genlar birga bo'lsa (A-B-) gardishsimon, faqat bittasi bo'lsa sharsimon (6/16), aabb bo'lsa cho'zinchoq (1/16) meva chiqishi"
+      ],
+      "answer": 3,
+      "explain": "Qovoq mevasida ikki noallel dominant gen (A-B-) birikganda gardishsimon meva (9:6:1) hosil bo'ladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Noallel genlarning o'zaro ta'siri va letal genlar» mavzusida qaysi tushuncha «qovoqda A va B genlar birga bo'lsa (A-B-) gardishsimon, faqat bittasi bo'lsa sharsimon (6/16), aabb bo'lsa cho'zinchoq (1/16) meva chiqishi» mazmunini ifodalaydi?",
+      "options": [
+        "Odam terisining polimer irsiylanishi",
+        "Komplementarlik",
+        "Noallel genlar",
+        "Qovoq mevasining 9:6:1 nisbati"
+      ],
+      "answer": 3,
+      "explain": "Qovoq mevasida ikki noallel dominant gen (A-B-) birikganda gardishsimon meva (9:6:1) hosil bo'ladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Noallel genlar», «Komplementarlik» yoki «Tovuq toji shakllari (komplementar)»ga emas, balki «Odam terisining polimer irsiylanishi»ga tegishli?",
+      "options": [
+        "Gomologik xromosomalarning turli lokuslarida yoki nohomologik xromosomalarda joylashgan genlar",
+        "Teri pigmenti miqdori bir nechta noallel polimer genlarga bog'liq bo'lib, dominant allellar ko'paygan sayin qoramtirlik kuchayadi",
+        "Ikki noallel dominant genning birgalikda ishtirok etgandagina yangi belgini yuzaga keltirishi (tovuq toji, xushbo'y no'xat)",
+        "Oddiy toj (aabb), no'xatsimon (aaB-), gulsimon (A-bb) va ikkala dominant qo'shilganda yong'oqsimon (A-B-) toj (9:3:3:1)"
+      ],
+      "answer": 1,
+      "explain": "Odamda teri pigmenti, bo'y uzunligi va sut yog'liligi polimer genlar bilan boshqariladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Noallel genlarning o'zaro ta'siri va letal genlar» mavzusida qaysi tushuncha «teri pigmenti miqdori bir nechta noallel polimer genlarga bog'liq bo'lib, dominant allellar ko'paygan sayin qoramtirlik kuchayadi» mazmunini ifodalaydi?",
+      "options": [
+        "Odam terisining polimer irsiylanishi",
+        "Tovuq toji shakllari (komplementar)",
+        "Komplementarlik",
+        "Noallel genlar"
+      ],
+      "answer": 0,
+      "explain": "Odamda teri pigmenti, bo'y uzunligi va sut yog'liligi polimer genlar bilan boshqariladi.",
+      "difficulty": "medium"
+    }
+  ],
+  "cards": [
+    [
+      "Noallel genlar",
+      "Gomologik xromosomalarning turli lokuslarida yoki nohomologik"
+    ],
+    [
+      "Komplementarlik",
+      "Ikki noallel dominant genning birgalikda ishtirok etgandagina yangi"
+    ],
+    [
+      "Yong'oqsimon",
+      "Oddiy toj (aabb)"
+    ],
+    [
+      "9:7",
+      "Ikkala oq gulli xushbo'y no'xat"
+    ],
+    [
+      "Epistaz",
+      "Bir genning boshqa noallel gen ta'sirini bostirishi epistaz deyiladi."
+    ],
+    [
+      "13:3",
+      "Ingibitor I geni rang beruvchi C genini bostiradi"
+    ],
+    [
+      "12:3:1 va 9:3:4",
+      "Dominant epistazda 12:3:1 va 13:3, retsessiv epistazda esa"
+    ],
+    [
+      "Polimeriya",
+      "Bir xil yo'nalishda ta'sir etuvchi ko'plab noallel genlarning"
+    ],
+    [
+      "15:1",
+      "Kumulyativda belgi dominant genlar soniga bog'liq"
+    ],
+    [
+      "Pleyotropiya",
+      "Bitta genning bir vaqtning o'zida bir nechta belgi va xususiyatlarga"
+    ],
+    [
+      "Jingalak pat",
+      "Patning jingalakligini belgilovchi gen bir vaqtda issiqlik almashinuvi"
+    ],
+    [
+      "Letal gen",
+      "Gomozigota holatga"
+    ],
+    [
+      "9:6:1",
+      "Turli komplementar genlarda"
+    ],
+    [
+      "Kodominantlik",
+      "Allel genlar o'zaro ta'sirining shakli bo'lib"
+    ],
+    [
+      "Gipostatik",
+      "Epistazda boshqa gen faoliyatini bostiruvchi gen epistatik"
+    ],
+    [
+      "Gardishsimon",
+      "Qovoqda A va B genlar birga bo'lsa"
+    ],
+    [
+      "Teri rangi",
+      "Teri pigmenti miqdori bir nechta noallel polimer genlarga bog'liq"
+    ],
+    [
+      "Nilson-Ele",
+      "1909-yil: Bug'doy doni rangining irsiylanishida polimeriya hodisasini"
+    ],
+    [
+      "Sariq sichqonlar (Aa × Aa) tirik avlodi",
+      "2:1 (2 sariq : 1 qora/kulrang)"
+    ],
+    [
+      "Nilson-Ele bug'doy F2 avlodi",
+      "1:4:6:4:1 (15 qizil/pushti : 1 oq)"
+    ],
+    [
+      "1:4:6:4:1",
+      "Bug'doy doni kumulyativ polimeriyasi"
+    ],
+    [
+      "2:1",
+      "Sariq sichqon letal gen nisbati"
+    ],
+    [
+      "Gipostatik gen",
+      "Epistazda bostiriladigan gen"
+    ]
+  ]
+}

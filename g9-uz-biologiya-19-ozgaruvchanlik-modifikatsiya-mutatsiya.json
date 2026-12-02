@@ -1,0 +1,2619 @@
+{
+  "id": "g9-uz-biologiya-19-ozgaruvchanlik-modifikatsiya-mutatsiya",
+  "subjectId": "g9-uz-biologiya",
+  "grade": "9",
+  "lang": "uz",
+  "subjectName": "Biologiya",
+  "topicTitle": "59–61-§. O'zgaruvchanlik turlari: kombinativ, modifikatsion va mutatsion",
+  "title": "59–61-§. O'zgaruvchanlik turlari: kombinativ, modifikatsion va mutatsion",
+  "source": "Biologiya 9-sinf (2019), VII bob, 59–61-§, 158–166-betlar",
+  "questions": [
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Irsiy va noirsiy o'zgaruvchanlik» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Modifikatsion o'zgaruvchanlik avloddan avlodga o'tadi",
+        "Kombinativ o'zgaruvchanlik genotipni o'zgartirmaydi",
+        "Mutatsiyalar hech qachon avlodga berilmaydi",
+        "Irsiy o'zgaruvchanlik genotip o'zgarishi bilan (kombinativ, mutatsion), noirsiy esa genotipni o'zgartirmay (modifikatsion) kechadi"
+      ],
+      "answer": 3,
+      "explain": "Modifikatsion o'zgaruvchanlik genotipga daxl qilmaydigan noirsiy o'zgaruvchanlikdir.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Irsiy o'zgaruvchanlik genotip o'zgarishi bilan (kombinativ, mutatsion), noirsiy esa genotipni o'zgartirmay (modifikatsion) kechadi»?",
+      "options": [
+        "Modifikatsion",
+        "Kombinativ",
+        "Mutatsion",
+        "Poliploidiya"
+      ],
+      "answer": 0,
+      "explain": "Modifikatsion o'zgaruvchanlik genotipga daxl qilmaydigan noirsiy o'zgaruvchanlikdir.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Modifikatsion o'zgaruvchanlik genotipga daxl qilmaydigan noirsiy o'zgaruvchanlikdir.",
+      "answer": true,
+      "explain": "Modifikatsion o'zgaruvchanlik genotipga daxl qilmaydigan noirsiy o'zgaruvchanlikdir.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Modifikatsion o'zgaruvchanlikda paydo bo'lgan belgilar keyingi avlodga irsiylanadi.",
+      "answer": false,
+      "explain": "Noto'g'ri: modifikatsiyalar genotipni o'zgartirmagani uchun avlodlarga irsiylanmaydi (faqat reaksiya normasi irsiylanadi).",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Irsiy o'zgaruvchanlik genotip o'zgarishi bilan (kombinativ, mutatsion), noirsiy esa genotipni o'zgartirmay (modifikatsion) kechadi — bu ____.",
+      "answer": "Modifikatsion",
+      "explain": "Modifikatsion o'zgaruvchanlik genotipga daxl qilmaydigan noirsiy o'zgaruvchanlikdir.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Kombinativ o'zgaruvchanlik» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Xromosomalar sonining 4n ga ortishi",
+        "Meyozda krossingover, xromosomalarning mustaqil tarqalishi va urug'lanishda tasodifiy qo'shilish tufayli genlarning qayta birikishi",
+        "Quyosh nuri ta'sirida terining qorayishi",
+        "DNK tarkibida tasodifiy kimyoviy xato chiqishi"
+      ],
+      "answer": 1,
+      "explain": "Krossingover va gametalarning tasodifiy qo'shilishi kombinativ o'zgaruvchanlikni ta'minlaydi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Meyozda krossingover, xromosomalarning mustaqil tarqalishi va urug'lanishda tasodifiy qo'shilish tufayli genlarning qayta birikishi»?",
+      "options": [
+        "Ontogenetik",
+        "Genom mutatsiyasi",
+        "Kombinativ",
+        "Modifikatsion"
+      ],
+      "answer": 2,
+      "explain": "Krossingover va gametalarning tasodifiy qo'shilishi kombinativ o'zgaruvchanlikni ta'minlaydi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Krossingover va gametalarning tasodifiy qo'shilishi kombinativ o'zgaruvchanlikni ta'minlaydi.",
+      "answer": true,
+      "explain": "Krossingover va gametalarning tasodifiy qo'shilishi kombinativ o'zgaruvchanlikni ta'minlaydi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Kombinativ o'zgaruvchanlik jinssiz ko'payadigan klonlarda eng kuchli namoyon bo'ladi.",
+      "answer": false,
+      "explain": "Noto'g'ri: kombinativ o'zgaruvchanlik jinsiy ko'payish (meyoz va urug'lanish) natijasida yuzaga keladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Meyozda krossingover, xromosomalarning mustaqil tarqalishi va urug'lanishda tasodifiy qo'shilish tufayli genlarning qayta birikishi — bu ____.",
+      "answer": "Kombinativ",
+      "explain": "Krossingover va gametalarning tasodifiy qo'shilishi kombinativ o'zgaruvchanlikni ta'minlaydi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Himolay quyoni tajribasi» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "30 °C dan yuqorida junlari oq o'sishi, sovuq joyda esa (quloq, dum, panja) qora rang chiqishi modifikatsion o'zgaruvchanlik misolidir",
+        "Qora junli quyon bolalarining hamisha qora tug'ilishi",
+        "Sovuq ta'sirida quyonda xromosoma mutatsiyasi ro'y berishi",
+        "30 °C da quyon albinizm irsiy kasalligiga uchrashi"
+      ],
+      "answer": 0,
+      "explain": "Himolay quyoni juni rangining haroratga bog'liqligi modifikatsion o'zgaruvchanlikdir.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «30 °C dan yuqorida junlari oq o'sishi, sovuq joyda esa (quloq, dum, panja) qora rang chiqishi modifikatsion o'zgaruvchanlik misolidir»?",
+      "options": [
+        "Sariq sichqon",
+        "Oq lekgorn",
+        "Himolay quyoni",
+        "Andaluz tovuq"
+      ],
+      "answer": 2,
+      "explain": "Himolay quyoni juni rangining haroratga bog'liqligi modifikatsion o'zgaruvchanlikdir.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "Himolay quyoni juni rangining haroratga bog'liqligi modifikatsion o'zgaruvchanlikdir.",
+      "answer": true,
+      "explain": "Himolay quyoni juni rangining haroratga bog'liqligi modifikatsion o'zgaruvchanlikdir.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Himolay quyonining qulog'idagi jun sovuqda qora o'ssa, bu belgi gen mutatsiyasi bo'lib irsiylanadi.",
+      "answer": false,
+      "explain": "Noto'g'ri: Himolay quyonidagi rang o'zgarishi harorat ta'siridagi noirsiy modifikatsiyadir.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: 30 °C dan yuqorida junlari oq o'sishi, sovuq joyda esa (quloq, dum, panja) qora rang chiqishi modifikatsion o'zgaruvchanlik misolidir — bu ____.",
+      "answer": "Himolay quyoni",
+      "explain": "Himolay quyoni juni rangining haroratga bog'liqligi modifikatsion o'zgaruvchanlikdir.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Suv yong'og'i va nilufar» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Poliploidiyaning ko'rinishi",
+        "Bir o'simlikda xromosoma soni har xil bo'lishi",
+        "Gen mutatsiyasi tufayli barg shaklini yo'qotishi",
+        "Suv ichida ipsimon, suv yuzasida esa keng yaproqli barglar chiqarishi muhit ta'siridagi modifikatsiyaning yorqin misolidir"
+      ],
+      "answer": 3,
+      "explain": "Suv yong'og'ida suv osti va havo barglarining har xilligi modifikatsion o'zgaruvchanlikdir.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Suv ichida ipsimon, suv yuzasida esa keng yaproqli barglar chiqarishi muhit ta'siridagi modifikatsiyaning yorqin misolidir»?",
+      "options": [
+        "G'o'za",
+        "Suv yong'og'i",
+        "No'xat",
+        "Bug'doy"
+      ],
+      "answer": 1,
+      "explain": "Suv yong'og'ida suv osti va havo barglarining har xilligi modifikatsion o'zgaruvchanlikdir.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Suv yong'og'ida suv osti va havo barglarining har xilligi modifikatsion o'zgaruvchanlikdir.",
+      "answer": true,
+      "explain": "Suv yong'og'ida suv osti va havo barglarining har xilligi modifikatsion o'zgaruvchanlikdir.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Suv yong'og'ining suv ostidagi barglari boshqa biologik turga mansub mutatsiyadir.",
+      "answer": false,
+      "explain": "Noto'g'ri: genetik bir xil o'simlik suv va havo muhitiga qarab ikki xil barg (modifikatsiya) hosil qiladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Suv ichida ipsimon, suv yuzasida esa keng yaproqli barglar chiqarishi muhit ta'siridagi modifikatsiyaning yorqin misolidir — bu ____.",
+      "answer": "Suv yong'og'i",
+      "explain": "Suv yong'og'ida suv osti va havo barglarining har xilligi modifikatsion o'zgaruvchanlikdir.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Reaksiya normasi» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Tirik organizmning maksimal yashash yoshi",
+        "Mutatsiyalarning har avlodda uchrash tezligi",
+        "Muayyan genotip asosida tashqi muhit ta'sirida belgining o'zgarish chegarasi (tor yoki keng reaksiya normasi)",
+        "DNK zanjiridagi nukleotidlar soni"
+      ],
+      "answer": 2,
+      "explain": "Genotip belgilaydigan belgi o'zgarishining chegarasi reaksiya normasi deyiladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Muayyan genotip asosida tashqi muhit ta'sirida belgining o'zgarish chegarasi (tor yoki keng reaksiya normasi)»?",
+      "options": [
+        "Reaksiya normasi",
+        "Genotip",
+        "Kariotip",
+        "Variatsion qator"
+      ],
+      "answer": 0,
+      "explain": "Genotip belgilaydigan belgi o'zgarishining chegarasi reaksiya normasi deyiladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "Genotip belgilaydigan belgi o'zgarishining chegarasi reaksiya normasi deyiladi.",
+      "answer": true,
+      "explain": "Genotip belgilaydigan belgi o'zgarishining chegarasi reaksiya normasi deyiladi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Sigirning sut mahsuldorligi tor reaksiya normasiga, ko'z rangi esa keng reaksiya normasiga ega.",
+      "answer": false,
+      "explain": "Noto'g'ri: ko'z rangi kabi belgilar tor, sut mahsuldorligi va tana vazni esa keng reaksiya normasiga ega.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Muayyan genotip asosida tashqi muhit ta'sirida belgining o'zgarish chegarasi (tor yoki keng reaksiya normasi) — bu ____.",
+      "answer": "Reaksiya normasi",
+      "explain": "Genotip belgilaydigan belgi o'zgarishining chegarasi reaksiya normasi deyiladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Variatsion qator va egri chiziq (8-lab)» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Pennet katakchasini to'ldirish",
+        "Suv va kraxmal reaksiyasini aniqlash",
+        "Xromosomalarni metafazada sanash jadvali",
+        "Belgilarning o'zgarish qatorini kattalashish tartibida joylashtirib o'rtacha qiymatini (M) va tarqalishini topish (olma, loviya bargi)"
+      ],
+      "answer": 3,
+      "explain": "8-laboratoriyada o'lchangan belgilarning o'sib borish tartibi variatsion qator deyiladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Belgilarning o'zgarish qatorini kattalashish tartibida joylashtirib o'rtacha qiymatini (M) va tarqalishini topish (olma, loviya bargi)»?",
+      "options": [
+        "Pennet katakchasi",
+        "Variatsion qator",
+        "Gomologik qator",
+        "Kariotip"
+      ],
+      "answer": 1,
+      "explain": "8-laboratoriyada o'lchangan belgilarning o'sib borish tartibi variatsion qator deyiladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "8-laboratoriyada o'lchangan belgilarning o'sib borish tartibi variatsion qator deyiladi.",
+      "answer": true,
+      "explain": "8-laboratoriyada o'lchangan belgilarning o'sib borish tartibi variatsion qator deyiladi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Variatsion egri chiziqda eng kam uchraydigan belgilar doimo markazda joylashadi.",
+      "answer": false,
+      "explain": "Noto'g'ri: variatsion egri chiziqda eng ko'p uchraydigan o'rtacha qiymat markazda, chetki qiymatlar kamroq uchraydi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Belgilarning o'zgarish qatorini kattalashish tartibida joylashtirib o'rtacha qiymatini (M) va tarqalishini topish (olma, loviya bargi) — bu ____.",
+      "answer": "Variatsion qator",
+      "explain": "8-laboratoriyada o'lchangan belgilarning o'sib borish tartibi variatsion qator deyiladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Mutatsion o'zgaruvchanlik» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Krossingover natijasidagi normal kombinatsiya",
+        "G. de-Friz nomlagan, irsiy material (DNK, xromosoma) ning to'satdan, sakrashsimon va avlodga beriladigan barqaror o'zgarishi",
+        "Turgor bosimining pasayishi",
+        "Harorat ta'sirida vaqtincha yuz beradigan noirsiy o'zgarish"
+      ],
+      "answer": 1,
+      "explain": "Mutatsiyalar irsiy materialning to'satdan o'zgarishi bo'lib, avlodga beriladi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «G. de-Friz nomlagan, irsiy material (DNK, xromosoma) ning to'satdan, sakrashsimon va avlodga beriladigan barqaror o'zgarishi»?",
+      "options": [
+        "Modifikatsiya",
+        "Kombinatsiya",
+        "Mutatsiya",
+        "Akseleratsiya"
+      ],
+      "answer": 2,
+      "explain": "Mutatsiyalar irsiy materialning to'satdan o'zgarishi bo'lib, avlodga beriladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Mutatsiyalar irsiy materialning to'satdan o'zgarishi bo'lib, avlodga beriladi.",
+      "answer": true,
+      "explain": "Mutatsiyalar irsiy materialning to'satdan o'zgarishi bo'lib, avlodga beriladi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Mutatsion o'zgaruvchanlik genotipni o'zgartirmasdan faqat tashqi muhitga moslashishdir.",
+      "answer": false,
+      "explain": "Noto'g'ri: bu modifikatsion o'zgaruvchanlikka xos, mutatsiya esa bevosita genotipni (DNK/xromosomani) o'zgartiradi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: G. de-Friz nomlagan, irsiy material (DNK, xromosoma) ning to'satdan, sakrashsimon va avlodga beriladigan barqaror o'zgarishi — bu ____.",
+      "answer": "Mutatsiya",
+      "explain": "Mutatsiyalar irsiy materialning to'satdan o'zgarishi bo'lib, avlodga beriladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Gen (nuqtali) mutatsiyalar» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "DNK molekulasining ma'lum qismida bitta yoki bir nechta nukleotid tushib qolishi, qo'shilishi yoki almashishi (albinizm, o'roqsimon anemiya)",
+        "Butun xromosomalar to'plamining 4n ga oshishi",
+        "Xromosoma yelkasi uzilib boshqasiga birikishi",
+        "Organizmning yorug'da qorayishi"
+      ],
+      "answer": 0,
+      "explain": "DNK dagi nukleotidlar tartibining o'zgarishi gen (nuqtali) mutatsiya deyiladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «DNK molekulasining ma'lum qismida bitta yoki bir nechta nukleotid tushib qolishi, qo'shilishi yoki almashishi (albinizm, o'roqsimon anemiya)»?",
+      "options": [
+        "Poliploidiya",
+        "Modifikatsiya",
+        "Aneuploidiya",
+        "Gen mutatsiyasi"
+      ],
+      "answer": 3,
+      "explain": "DNK dagi nukleotidlar tartibining o'zgarishi gen (nuqtali) mutatsiya deyiladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "DNK dagi nukleotidlar tartibining o'zgarishi gen (nuqtali) mutatsiya deyiladi.",
+      "answer": true,
+      "explain": "DNK dagi nukleotidlar tartibining o'zgarishi gen (nuqtali) mutatsiya deyiladi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Gen mutatsiyalari har doim yorug'lik mikroskopida xromosomalarning soni o'zgargani ko'rinishida seziladi.",
+      "answer": false,
+      "explain": "Noto'g'ri: gen mutatsiyasi DNK ning molekular darajadagi o'zgarishi bo'lib, xromosoma sonini o'zgartirmaydi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: DNK molekulasining ma'lum qismida bitta yoki bir nechta nukleotid tushib qolishi, qo'shilishi yoki almashishi (albinizm, o'roqsimon anemiya) — bu ____.",
+      "answer": "Gen mutatsiyasi",
+      "explain": "DNK dagi nukleotidlar tartibining o'zgarishi gen (nuqtali) mutatsiya deyiladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Xromosoma mutatsiyalari» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Quyoshda teri rangining to'qlashishi",
+        "Xromosoma tuzilishining buzilishi: ma'lum qismning uzilib tushishi (deletsiya), ikkilanishi (duplikatsiya), 180° burilishi (inversiya) yoki ko'chishi (translokatsiya)",
+        "Nukleotidda bitta asosning almashishi",
+        "Xromosoma sonining karrali ortishi"
+      ],
+      "answer": 1,
+      "explain": "Xromosoma qismining uzilishi, ikkilanishi yoki ko'chishi xromosoma mutatsiyasidir.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Xromosoma tuzilishining buzilishi: ma'lum qismning uzilib tushishi (deletsiya), ikkilanishi (duplikatsiya), 180° burilishi (inversiya) yoki ko'chishi (translokatsiya)»?",
+      "options": [
+        "Poliploidiya",
+        "Modifikatsiya",
+        "Gen mutatsiyasi",
+        "Xromosoma mutatsiyasi"
+      ],
+      "answer": 3,
+      "explain": "Xromosoma qismining uzilishi, ikkilanishi yoki ko'chishi xromosoma mutatsiyasidir.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Xromosoma qismining uzilishi, ikkilanishi yoki ko'chishi xromosoma mutatsiyasidir.",
+      "answer": true,
+      "explain": "Xromosoma qismining uzilishi, ikkilanishi yoki ko'chishi xromosoma mutatsiyasidir.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Translokatsiya xromosomaning bitta nukleotidida uratsil paydo bo'lishidir.",
+      "answer": false,
+      "explain": "Noto'g'ri: translokatsiya xromosoma bo'lagining nohomologik boshqa xromosomaga ko'chib o'tishidir.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Xromosoma tuzilishining buzilishi: ma'lum qismning uzilib tushishi (deletsiya), ikkilanishi (duplikatsiya), 180° burilishi (inversiya) yoki ko'chishi (translokatsiya) — bu ____.",
+      "answer": "Xromosoma mutatsiyasi",
+      "explain": "Xromosoma qismining uzilishi, ikkilanishi yoki ko'chishi xromosoma mutatsiyasidir.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Poliploidiya (genom mutatsiyasi)» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Odamda aql va kuchning keskin oshishi",
+        "Bitta xromosomaning ortiqcha yoki kam bo'lishi",
+        "Xromosomalar gaploid to'plamining karrali (3n, 4n, 6n, 8n) ortib ketishi; o'simliklarda yirik meva va yuqori hosil beradi",
+        "Bitta gen nukleotidining tushib qolishi"
+      ],
+      "answer": 2,
+      "explain": "Poliploidiya o'simliklarda xromosomalar to'plamining karrali ortishi bo'lib, hosildorlikni oshiradi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Xromosomalar gaploid to'plamining karrali (3n, 4n, 6n, 8n) ortib ketishi; o'simliklarda yirik meva va yuqori hosil beradi»?",
+      "options": [
+        "Poliploidiya",
+        "Modifikatsiya",
+        "Inversiya",
+        "Deletsiya"
+      ],
+      "answer": 0,
+      "explain": "Poliploidiya o'simliklarda xromosomalar to'plamining karrali ortishi bo'lib, hosildorlikni oshiradi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "Poliploidiya o'simliklarda xromosomalar to'plamining karrali ortishi bo'lib, hosildorlikni oshiradi.",
+      "answer": true,
+      "explain": "Poliploidiya o'simliklarda xromosomalar to'plamining karrali ortishi bo'lib, hosildorlikni oshiradi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Poliploidiya odam va sutemizuvchi hayvonlarda juda keng tarqalgan va foydali hodisadir.",
+      "answer": false,
+      "explain": "Noto'g'ri: poliploidiya ko'proq o'simliklarda foydali (yirik don va meva), hayvon va odamlarda esa hayotga qobiliyatsiz bo'ladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Xromosomalar gaploid to'plamining karrali (3n, 4n, 6n, 8n) ortib ketishi; o'simliklarda yirik meva va yuqori hosil beradi — bu ____.",
+      "answer": "Poliploidiya",
+      "explain": "Poliploidiya o'simliklarda xromosomalar to'plamining karrali ortishi bo'lib, hosildorlikni oshiradi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Generativ va somatik mutatsiyalar» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Somatik mutatsiya jinsiy gametalarga darhol o'tadi",
+        "Jinsiy hujayralarda ro'y bergan generativ mutatsiya jinsiy yo'l bilan irsiylanadi; somatik mutatsiya faqat vegetativ ko'payishda o'tadi",
+        "Generativ mutatsiya hech qachon avlodga o'tmaydi",
+        "Ikkalasi ham hech qanday ahamiyatga ega emas"
+      ],
+      "answer": 1,
+      "explain": "Jinsiy hujayralardagi generativ mutatsiya avlodlarga jinsiy yo'l bilan beriladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Jinsiy hujayralarda ro'y bergan generativ mutatsiya jinsiy yo'l bilan irsiylanadi; somatik mutatsiya faqat vegetativ ko'payishda o'tadi»?",
+      "options": [
+        "Generativ mutatsiya",
+        "Modifikatsiya",
+        "Akseleratsiya",
+        "Somatik mutatsiya"
+      ],
+      "answer": 0,
+      "explain": "Jinsiy hujayralardagi generativ mutatsiya avlodlarga jinsiy yo'l bilan beriladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "Jinsiy hujayralardagi generativ mutatsiya avlodlarga jinsiy yo'l bilan beriladi.",
+      "answer": true,
+      "explain": "Jinsiy hujayralardagi generativ mutatsiya avlodlarga jinsiy yo'l bilan beriladi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Teri hujayralaridagi somatik mutatsiya odamda jinsiy yo'l bilan bolalariga meros bo'ladi.",
+      "answer": false,
+      "explain": "Noto'g'ri: somatik mutatsiya odamda avlodga o'tmaydi (faqat o'simliklarda vegetativ ko'paytirilsa saqlanishi mumkin).",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Jinsiy hujayralarda ro'y bergan generativ mutatsiya jinsiy yo'l bilan irsiylanadi; somatik mutatsiya faqat vegetativ ko'payishda o'tadi — bu ____.",
+      "answer": "Generativ mutatsiya",
+      "explain": "Jinsiy hujayralardagi generativ mutatsiya avlodlarga jinsiy yo'l bilan beriladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Mutagenlar va rentgen nurlari (150x)» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Faqat toza suv mutagen hisoblanadi",
+        "Rentgen nurlari mutatsiyalarni butunlay to'xtatib qo'yadi",
+        "Mutagenlar faqat foydali belgilar chiqaradi",
+        "Mutatsiya chastotasini rentgen nurlari 150 martagacha oshiradi; shuningdek ultrabinafsha nurlar, kimyoviy moddalar va viruslar mutagenlardir"
+      ],
+      "answer": 3,
+      "explain": "Rentgen nurlari mutatsiya tezligini 150 martagacha oshiradigan kuchli mutagendir.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Mutatsiya chastotasini rentgen nurlari 150 martagacha oshiradi; shuningdek ultrabinafsha nurlar, kimyoviy moddalar va viruslar mutagenlardir»?",
+      "options": [
+        "Gormonlar",
+        "Vitaminlar",
+        "Mutagenlar",
+        "Fermentlar"
+      ],
+      "answer": 2,
+      "explain": "Rentgen nurlari mutatsiya tezligini 150 martagacha oshiradigan kuchli mutagendir.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Rentgen nurlari mutatsiya tezligini 150 martagacha oshiradigan kuchli mutagendir.",
+      "answer": true,
+      "explain": "Rentgen nurlari mutatsiya tezligini 150 martagacha oshiradigan kuchli mutagendir.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Mutatsiyalar tezligi sun'iy ravishda nurlanish yoki kimyoviy moddalar bilan oshirib bo'lmaydi.",
+      "answer": false,
+      "explain": "Noto'g'ri: fizik (rentgen, radiatsiya) va kimyoviy mutagenlar mutatsiyalar sonini keskin oshiradi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Mutatsiya chastotasini rentgen nurlari 150 martagacha oshiradi; shuningdek ultrabinafsha nurlar, kimyoviy moddalar va viruslar mutagenlardir — bu ____.",
+      "answer": "Mutagenlar",
+      "explain": "Rentgen nurlari mutatsiya tezligini 150 martagacha oshiradigan kuchli mutagendir.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Ontogenetik o'zgaruvchanlik» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Faqat virus infektsiyasi ta'siridagi o'zgarish",
+        "Xromosomalar sonining 4n ga ortishi",
+        "Suv muhiti ta'sirida barg shakli o'zgarishi",
+        "Organizm individual rivojlanishi davomida yosh o'tishi bilan ma'lum genlar faollashuvi yoki so'nishi tufayli yuzaga keladigan o'zgaruvchanlik"
+      ],
+      "answer": 3,
+      "explain": "Organizm rivojlanishi davomida genlar faolligining o'zgarishi ontogenetik o'zgaruvchanlikdir.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Organizm individual rivojlanishi davomida yosh o'tishi bilan ma'lum genlar faollashuvi yoki so'nishi tufayli yuzaga keladigan o'zgaruvchanlik»?",
+      "options": [
+        "Ontogenetik",
+        "Kombinativ",
+        "Somatik",
+        "Genom"
+      ],
+      "answer": 0,
+      "explain": "Organizm rivojlanishi davomida genlar faolligining o'zgarishi ontogenetik o'zgaruvchanlikdir.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Organizm rivojlanishi davomida genlar faolligining o'zgarishi ontogenetik o'zgaruvchanlikdir.",
+      "answer": true,
+      "explain": "Organizm rivojlanishi davomida genlar faolligining o'zgarishi ontogenetik o'zgaruvchanlikdir.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Tirik organizmning barcha genlari hayoti davomida tug'ilishdan o'limigacha bir xil faollikda ishlaydi.",
+      "answer": false,
+      "explain": "Noto'g'ri: ontogenez davrida turli genlar ma'lum yosh va bosqichlarda navbat bilan yoqilib-o'chadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Organizm individual rivojlanishi davomida yosh o'tishi bilan ma'lum genlar faollashuvi yoki so'nishi tufayli yuzaga keladigan o'zgaruvchanlik — bu ____.",
+      "answer": "Ontogenetik",
+      "explain": "Organizm rivojlanishi davomida genlar faolligining o'zgarishi ontogenetik o'zgaruvchanlikdir.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Rekombinogenez» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Moddalarning gidrolizi",
+        "Yangi gen kombinatsiyalarining krossingover va mustaqil tarqalish orqali shakllanish jarayoni",
+        "Mutagenlar bilan DNK ni buzish",
+        "To'qimaning qaytadan tiklanishi"
+      ],
+      "answer": 1,
+      "explain": "Yangi gen kombinatsiyalari hosil bo'lishi rekombinogenez jarayoni orqali amalga oshadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Yangi gen kombinatsiyalarining krossingover va mustaqil tarqalish orqali shakllanish jarayoni»?",
+      "options": [
+        "Anabioz",
+        "Gidroliz",
+        "Rekombinogenez",
+        "Mutagenez"
+      ],
+      "answer": 2,
+      "explain": "Yangi gen kombinatsiyalari hosil bo'lishi rekombinogenez jarayoni orqali amalga oshadi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Yangi gen kombinatsiyalari hosil bo'lishi rekombinogenez jarayoni orqali amalga oshadi.",
+      "answer": true,
+      "explain": "Yangi gen kombinatsiyalari hosil bo'lishi rekombinogenez jarayoni orqali amalga oshadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Rekombinogenez jarayoni faqat bakteriyalarning spora hosil qilishida uchraydi.",
+      "answer": false,
+      "explain": "Noto'g'ri: rekombinogenez jinsiy ko'payuvchi organizmlarda genlarning qayta birikishidir.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Yangi gen kombinatsiyalarining krossingover va mustaqil tarqalish orqali shakllanish jarayoni — bu ____.",
+      "answer": "Rekombinogenez",
+      "explain": "Yangi gen kombinatsiyalari hosil bo'lishi rekombinogenez jarayoni orqali amalga oshadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Tor va keng reaksiya normasi» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Sut mahsuldorligi mutlaqo o'zgarmas tor normaga egaligi",
+        "Qon guruhi keng reaksiya normasiga ega bo'lib ovqatga qarab o'zgarishi",
+        "Barcha belgilar reaksiya normasiga ega emasligi",
+        "Ko'z rangi, qon guruhi kabi sifat belgilari tor, tana vazni, bo'y va sut mahsuldorligi kabi miqdoriy belgilar keng reaksiya normasiga ega"
+      ],
+      "answer": 3,
+      "explain": "Qon guruhi va ko'z rangi tor, sut mahsuldorligi va tana massasi esa keng reaksiya normasiga ega.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Ko'z rangi, qon guruhi kabi sifat belgilari tor, tana vazni, bo'y va sut mahsuldorligi kabi miqdoriy belgilar keng reaksiya normasiga ega»?",
+      "options": [
+        "Letal",
+        "Poliploid",
+        "Tor va keng",
+        "Dominant"
+      ],
+      "answer": 2,
+      "explain": "Qon guruhi va ko'z rangi tor, sut mahsuldorligi va tana massasi esa keng reaksiya normasiga ega.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Qon guruhi va ko'z rangi tor, sut mahsuldorligi va tana massasi esa keng reaksiya normasiga ega.",
+      "answer": true,
+      "explain": "Qon guruhi va ko'z rangi tor, sut mahsuldorligi va tana massasi esa keng reaksiya normasiga ega.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Insonning qon guruhi ovqatlanish sharoitiga qarab keng reaksiya normasida o'zgarib turadi.",
+      "answer": false,
+      "explain": "Noto'g'ri: qon guruhi tashqi muhit ta'sirida o'zgarmaydigan o'ta tor reaksiya normasiga ega.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Ko'z rangi, qon guruhi kabi sifat belgilari tor, tana vazni, bo'y va sut mahsuldorligi kabi miqdoriy belgilar keng reaksiya normasiga ega — bu ____.",
+      "answer": "Tor va keng",
+      "explain": "Qon guruhi va ko'z rangi tor, sut mahsuldorligi va tana massasi esa keng reaksiya normasiga ega.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Aneuploidiya (geteroploidiya)» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Diploid to'plamdagi xromosomalar sonining bitta yoki bir nechta xromosomaga ortishi (2n+1, trisomiya) yoki kamayishi (2n−1, monosomiya)",
+        "Bitta nukleotidning tushib qolishi",
+        "Xromosoma yelkasi 180 gradusga burilishi",
+        "Butun xromosoma to'plamining 3n, 4n ga karrali ortishi"
+      ],
+      "answer": 0,
+      "explain": "Xromosomalar sonining bir-ikkitaga ortishi yoki kamayishi aneuploidiya (geteroploidiya) deyiladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Diploid to'plamdagi xromosomalar sonining bitta yoki bir nechta xromosomaga ortishi (2n+1, trisomiya) yoki kamayishi (2n−1, monosomiya)»?",
+      "options": [
+        "Inversiya",
+        "Aneuploidiya",
+        "Deletsiya",
+        "Poliploidiya"
+      ],
+      "answer": 1,
+      "explain": "Xromosomalar sonining bir-ikkitaga ortishi yoki kamayishi aneuploidiya (geteroploidiya) deyiladi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Xromosomalar sonining bir-ikkitaga ortishi yoki kamayishi aneuploidiya (geteroploidiya) deyiladi.",
+      "answer": true,
+      "explain": "Xromosomalar sonining bir-ikkitaga ortishi yoki kamayishi aneuploidiya (geteroploidiya) deyiladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Aneuploidiya xromosomalar gaploid to'plamining butunlay karrali (4n, 6n) ko'payishidir.",
+      "answer": false,
+      "explain": "Noto'g'ri: karrali ortish (3n, 4n) poliploidiya, bitta-ikkitaga ortish/kamayish (2n±1) esa aneuploidiyadir.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Diploid to'plamdagi xromosomalar sonining bitta yoki bir nechta xromosomaga ortishi (2n+1, trisomiya) yoki kamayishi (2n−1, monosomiya) — bu ____.",
+      "answer": "Aneuploidiya",
+      "explain": "Xromosomalar sonining bir-ikkitaga ortishi yoki kamayishi aneuploidiya (geteroploidiya) deyiladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «O'roqsimon hujayrali anemiya» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Gemoglobin oqsili genida bitta nukleotid almashishi tufayli eritrotsitlar o'roqsimon shaklga kirib kislorodni yomon tashuvchi gen mutatsiyasi",
+        "21-xromosoma uchlanishidan kelib chiqadigan genom mutatsiyasi",
+        "Suv va havo ta'siridagi noirsiy modifikatsiya",
+        "Yod yetishmasligidan kelib chiqadigan kasallik"
+      ],
+      "answer": 0,
+      "explain": "O'roqsimon hujayrali anemiya gemoglobin genidagi bitta nukleotid o'zgarishi — gen mutatsiyasidir.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Gemoglobin oqsili genida bitta nukleotid almashishi tufayli eritrotsitlar o'roqsimon shaklga kirib kislorodni yomon tashuvchi gen mutatsiyasi»?",
+      "options": [
+        "Raxit",
+        "O'roqsimon anemiya",
+        "Klaynfelter",
+        "Daun sindromi"
+      ],
+      "answer": 1,
+      "explain": "O'roqsimon hujayrali anemiya gemoglobin genidagi bitta nukleotid o'zgarishi — gen mutatsiyasidir.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "O'roqsimon hujayrali anemiya gemoglobin genidagi bitta nukleotid o'zgarishi — gen mutatsiyasidir.",
+      "answer": true,
+      "explain": "O'roqsimon hujayrali anemiya gemoglobin genidagi bitta nukleotid o'zgarishi — gen mutatsiyasidir.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "O'roqsimon hujayrali anemiya xromosoma soni 47 taga yetadigan xromosoma mutatsiyasidir.",
+      "answer": false,
+      "explain": "Noto'g'ri: u DNK ning bitta nukleotid jufti o'zgarishidan kelib chiqadigan gen (nuqtali) mutatsiyadir.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Gemoglobin oqsili genida bitta nukleotid almashishi tufayli eritrotsitlar o'roqsimon shaklga kirib kislorodni yomon tashuvchi gen mutatsiyasi — bu ____.",
+      "answer": "O'roqsimon anemiya",
+      "explain": "O'roqsimon hujayrali anemiya gemoglobin genidagi bitta nukleotid o'zgarishi — gen mutatsiyasidir.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «N. I. Vavilovning gomologik qatorlar qonuni» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Jinsiy xromosomalar birikish guruhi",
+        "Yaqin turlarda hech qachon o'xshash mutatsiyalar bo'lmasligi",
+        "Faqat bitta tur ichidagi modifikatsiyalar jadvali",
+        "Kelib chiqishi va genetik jihatdan yaqin turlar hamda avlodlarda o'xshash irsiy o'zgaruvchanlik qatorlari uchrash qonuniyati"
+      ],
+      "answer": 3,
+      "explain": "Gomologik qatorlar qonuniga ko'ra yaqin turlar va avlodlarda o'xshash irsiy o'zgaruvchanlik kuzatiladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Kelib chiqishi va genetik jihatdan yaqin turlar hamda avlodlarda o'xshash irsiy o'zgaruvchanlik qatorlari uchrash qonuniyati»?",
+      "options": [
+        "Morganida",
+        "Pennet katakchasi",
+        "Gomologik qatorlar",
+        "Reaksiya normasi"
+      ],
+      "answer": 2,
+      "explain": "Gomologik qatorlar qonuniga ko'ra yaqin turlar va avlodlarda o'xshash irsiy o'zgaruvchanlik kuzatiladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "Gomologik qatorlar qonuniga ko'ra yaqin turlar va avlodlarda o'xshash irsiy o'zgaruvchanlik kuzatiladi.",
+      "answer": true,
+      "explain": "Gomologik qatorlar qonuniga ko'ra yaqin turlar va avlodlarda o'xshash irsiy o'zgaruvchanlik kuzatiladi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Gomologik qatorlar qonuni faqat modifikatsion o'zgaruvchanlikning muhitga moslashuvini tushuntiradi.",
+      "answer": false,
+      "explain": "Noto'g'ri: N. I. Vavilovning gomologik qatorlar qonuni irsiy o'zgaruvchanlik (mutatsiyalar) qonuniyatidir.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Kelib chiqishi va genetik jihatdan yaqin turlar hamda avlodlarda o'xshash irsiy o'zgaruvchanlik qatorlari uchrash qonuniyati — bu ____.",
+      "answer": "Gomologik qatorlar",
+      "explain": "Gomologik qatorlar qonuniga ko'ra yaqin turlar va avlodlarda o'xshash irsiy o'zgaruvchanlik kuzatiladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Inversiya va deletsiya» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Nukleotiddagi uratsil almashinuvi",
+        "Deletsiya — xromosoma bir qismining uzilib tushib qolishi; inversiya — uzilgan bo'lakning 180° burilib qayta ulanishi",
+        "Poliploid 4n to'plam paydo bo'lishi",
+        "Geterozigotalik darajasi"
+      ],
+      "answer": 1,
+      "explain": "Xromosoma qismining yo'qolishi deletsiya, 180° burilib ulanishi inversiya deb ataladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Deletsiya — xromosoma bir qismining uzilib tushib qolishi; inversiya — uzilgan bo'lakning 180° burilib qayta ulanishi»?",
+      "options": [
+        "Deletsiya",
+        "Aneuploidiya",
+        "Poliploidiya",
+        "Modifikatsiya"
+      ],
+      "answer": 0,
+      "explain": "Xromosoma qismining yo'qolishi deletsiya, 180° burilib ulanishi inversiya deb ataladi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Xromosoma qismining yo'qolishi deletsiya, 180° burilib ulanishi inversiya deb ataladi.",
+      "answer": true,
+      "explain": "Xromosoma qismining yo'qolishi deletsiya, 180° burilib ulanishi inversiya deb ataladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Deletsiya va inversiya genlarning nukleotid tarkibiga tegishli bo'lmagan modifikatsiyalardir.",
+      "answer": false,
+      "explain": "Noto'g'ri: deletsiya, duplikatsiya, inversiya va translokatsiya — xromosoma mutatsiyalari turlaridir.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Deletsiya — xromosoma bir qismining uzilib tushib qolishi; inversiya — uzilgan bo'lakning 180° burilib qayta ulanishi — bu ____.",
+      "answer": "Deletsiya",
+      "explain": "Xromosoma qismining yo'qolishi deletsiya, 180° burilib ulanishi inversiya deb ataladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Irsiy va noirsiy o'zgaruvchanlik» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Suv yong'og'ida suv osti va havo barglarining har xilligi modifikatsion o'zgaruvchanlikdir.",
+        "Himolay quyoni juni rangining haroratga bog'liqligi modifikatsion o'zgaruvchanlikdir.",
+        "Krossingover va gametalarning tasodifiy qo'shilishi kombinativ o'zgaruvchanlikni ta'minlaydi.",
+        "Modifikatsion o'zgaruvchanlikda paydo bo'lgan belgilar keyingi avlodga irsiylanadi."
+      ],
+      "answer": 3,
+      "explain": "Noto'g'ri: modifikatsiyalar genotipni o'zgartirmagani uchun avlodlarga irsiylanmaydi (faqat reaksiya normasi irsiylanadi).",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Irsiy va noirsiy o'zgaruvchanlik» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Modifikatsion o'zgaruvchanlikda paydo bo'lgan belgilar keyingi avlodga irsiylanadi.",
+        "Kombinativ o'zgaruvchanlik jinssiz ko'payadigan klonlarda eng kuchli namoyon bo'ladi.",
+        "Modifikatsion o'zgaruvchanlik genotipga daxl qilmaydigan noirsiy o'zgaruvchanlikdir.",
+        "Himolay quyonining qulog'idagi jun sovuqda qora o'ssa, bu belgi gen mutatsiyasi bo'lib irsiylanadi."
+      ],
+      "answer": 2,
+      "explain": "Modifikatsion o'zgaruvchanlik genotipga daxl qilmaydigan noirsiy o'zgaruvchanlikdir.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Darslik jumlasini to'ldiring: ____ o'zgaruvchanlik genotipga daxl qilmaydigan noirsiy o'zgaruvchanlikdir.",
+      "answer": "Modifikatsion",
+      "explain": "Modifikatsion o'zgaruvchanlik genotipga daxl qilmaydigan noirsiy o'zgaruvchanlikdir.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Kombinativ o'zgaruvchanlik» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Suv yong'og'ida suv osti va havo barglarining har xilligi modifikatsion o'zgaruvchanlikdir.",
+        "Kombinativ o'zgaruvchanlik jinssiz ko'payadigan klonlarda eng kuchli namoyon bo'ladi.",
+        "Genotip belgilaydigan belgi o'zgarishining chegarasi reaksiya normasi deyiladi.",
+        "Himolay quyoni juni rangining haroratga bog'liqligi modifikatsion o'zgaruvchanlikdir."
+      ],
+      "answer": 1,
+      "explain": "Noto'g'ri: kombinativ o'zgaruvchanlik jinsiy ko'payish (meyoz va urug'lanish) natijasida yuzaga keladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Kombinativ o'zgaruvchanlik» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Suv yong'og'ining suv ostidagi barglari boshqa biologik turga mansub mutatsiyadir.",
+        "Kombinativ o'zgaruvchanlik jinssiz ko'payadigan klonlarda eng kuchli namoyon bo'ladi.",
+        "Himolay quyonining qulog'idagi jun sovuqda qora o'ssa, bu belgi gen mutatsiyasi bo'lib irsiylanadi.",
+        "Krossingover va gametalarning tasodifiy qo'shilishi kombinativ o'zgaruvchanlikni ta'minlaydi."
+      ],
+      "answer": 3,
+      "explain": "Krossingover va gametalarning tasodifiy qo'shilishi kombinativ o'zgaruvchanlikni ta'minlaydi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Darslik jumlasini to'ldiring: Krossingover va gametalarning tasodifiy qo'shilishi ____ o'zgaruvchanlikni ta'minlaydi.",
+      "answer": "Kombinativ",
+      "explain": "Krossingover va gametalarning tasodifiy qo'shilishi kombinativ o'zgaruvchanlikni ta'minlaydi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Himolay quyoni tajribasi» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Himolay quyonining qulog'idagi jun sovuqda qora o'ssa, bu belgi gen mutatsiyasi bo'lib irsiylanadi.",
+        "Genotip belgilaydigan belgi o'zgarishining chegarasi reaksiya normasi deyiladi.",
+        "Suv yong'og'ida suv osti va havo barglarining har xilligi modifikatsion o'zgaruvchanlikdir.",
+        "8-laboratoriyada o'lchangan belgilarning o'sib borish tartibi variatsion qator deyiladi."
+      ],
+      "answer": 0,
+      "explain": "Noto'g'ri: Himolay quyonidagi rang o'zgarishi harorat ta'siridagi noirsiy modifikatsiyadir.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Himolay quyoni tajribasi» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Himolay quyonining qulog'idagi jun sovuqda qora o'ssa, bu belgi gen mutatsiyasi bo'lib irsiylanadi.",
+        "Suv yong'og'ining suv ostidagi barglari boshqa biologik turga mansub mutatsiyadir.",
+        "Himolay quyoni juni rangining haroratga bog'liqligi modifikatsion o'zgaruvchanlikdir.",
+        "Sigirning sut mahsuldorligi tor reaksiya normasiga, ko'z rangi esa keng reaksiya normasiga ega."
+      ],
+      "answer": 2,
+      "explain": "Himolay quyoni juni rangining haroratga bog'liqligi modifikatsion o'zgaruvchanlikdir.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Darslik jumlasini to'ldiring: ____ juni rangining haroratga bog'liqligi modifikatsion o'zgaruvchanlikdir.",
+      "answer": "Himolay quyoni",
+      "explain": "Himolay quyoni juni rangining haroratga bog'liqligi modifikatsion o'zgaruvchanlikdir.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Suv yong'og'i va nilufar» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Mutatsiyalar irsiy materialning to'satdan o'zgarishi bo'lib, avlodga beriladi.",
+        "Genotip belgilaydigan belgi o'zgarishining chegarasi reaksiya normasi deyiladi.",
+        "8-laboratoriyada o'lchangan belgilarning o'sib borish tartibi variatsion qator deyiladi.",
+        "Suv yong'og'ining suv ostidagi barglari boshqa biologik turga mansub mutatsiyadir."
+      ],
+      "answer": 3,
+      "explain": "Noto'g'ri: genetik bir xil o'simlik suv va havo muhitiga qarab ikki xil barg (modifikatsiya) hosil qiladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Suv yong'og'i va nilufar» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Suv yong'og'ining suv ostidagi barglari boshqa biologik turga mansub mutatsiyadir.",
+        "Sigirning sut mahsuldorligi tor reaksiya normasiga, ko'z rangi esa keng reaksiya normasiga ega.",
+        "Suv yong'og'ida suv osti va havo barglarining har xilligi modifikatsion o'zgaruvchanlikdir.",
+        "Variatsion egri chiziqda eng kam uchraydigan belgilar doimo markazda joylashadi."
+      ],
+      "answer": 2,
+      "explain": "Suv yong'og'ida suv osti va havo barglarining har xilligi modifikatsion o'zgaruvchanlikdir.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Reaksiya normasi» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Sigirning sut mahsuldorligi tor reaksiya normasiga, ko'z rangi esa keng reaksiya normasiga ega.",
+        "8-laboratoriyada o'lchangan belgilarning o'sib borish tartibi variatsion qator deyiladi.",
+        "DNK dagi nukleotidlar tartibining o'zgarishi gen (nuqtali) mutatsiya deyiladi.",
+        "Mutatsiyalar irsiy materialning to'satdan o'zgarishi bo'lib, avlodga beriladi."
+      ],
+      "answer": 0,
+      "explain": "Noto'g'ri: ko'z rangi kabi belgilar tor, sut mahsuldorligi va tana vazni esa keng reaksiya normasiga ega.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Reaksiya normasi» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Variatsion egri chiziqda eng kam uchraydigan belgilar doimo markazda joylashadi.",
+        "Genotip belgilaydigan belgi o'zgarishining chegarasi reaksiya normasi deyiladi.",
+        "Sigirning sut mahsuldorligi tor reaksiya normasiga, ko'z rangi esa keng reaksiya normasiga ega.",
+        "Mutatsion o'zgaruvchanlik genotipni o'zgartirmasdan faqat tashqi muhitga moslashishdir."
+      ],
+      "answer": 1,
+      "explain": "Genotip belgilaydigan belgi o'zgarishining chegarasi reaksiya normasi deyiladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Darslik jumlasini to'ldiring: Genotip belgilaydigan belgi o'zgarishining chegarasi ____ deyiladi.",
+      "answer": "Reaksiya normasi",
+      "explain": "Genotip belgilaydigan belgi o'zgarishining chegarasi reaksiya normasi deyiladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Variatsion qator va egri chiziq (8-lab)» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "DNK dagi nukleotidlar tartibining o'zgarishi gen (nuqtali) mutatsiya deyiladi.",
+        "Mutatsiyalar irsiy materialning to'satdan o'zgarishi bo'lib, avlodga beriladi.",
+        "Xromosoma qismining uzilishi, ikkilanishi yoki ko'chishi xromosoma mutatsiyasidir.",
+        "Variatsion egri chiziqda eng kam uchraydigan belgilar doimo markazda joylashadi."
+      ],
+      "answer": 3,
+      "explain": "Noto'g'ri: variatsion egri chiziqda eng ko'p uchraydigan o'rtacha qiymat markazda, chetki qiymatlar kamroq uchraydi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Variatsion qator va egri chiziq (8-lab)» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Variatsion egri chiziqda eng kam uchraydigan belgilar doimo markazda joylashadi.",
+        "Gen mutatsiyalari har doim yorug'lik mikroskopida xromosomalarning soni o'zgargani ko'rinishida seziladi.",
+        "8-laboratoriyada o'lchangan belgilarning o'sib borish tartibi variatsion qator deyiladi.",
+        "Mutatsion o'zgaruvchanlik genotipni o'zgartirmasdan faqat tashqi muhitga moslashishdir."
+      ],
+      "answer": 2,
+      "explain": "8-laboratoriyada o'lchangan belgilarning o'sib borish tartibi variatsion qator deyiladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Darslik jumlasini to'ldiring: 8-laboratoriyada o'lchangan belgilarning o'sib borish tartibi ____ deyiladi.",
+      "answer": "Variatsion qator",
+      "explain": "8-laboratoriyada o'lchangan belgilarning o'sib borish tartibi variatsion qator deyiladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Mutatsion o'zgaruvchanlik» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Poliploidiya o'simliklarda xromosomalar to'plamining karrali ortishi bo'lib, hosildorlikni oshiradi.",
+        "Mutatsion o'zgaruvchanlik genotipni o'zgartirmasdan faqat tashqi muhitga moslashishdir.",
+        "DNK dagi nukleotidlar tartibining o'zgarishi gen (nuqtali) mutatsiya deyiladi.",
+        "Xromosoma qismining uzilishi, ikkilanishi yoki ko'chishi xromosoma mutatsiyasidir."
+      ],
+      "answer": 1,
+      "explain": "Noto'g'ri: bu modifikatsion o'zgaruvchanlikka xos, mutatsiya esa bevosita genotipni (DNK/xromosomani) o'zgartiradi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Mutatsion o'zgaruvchanlik» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Mutatsiyalar irsiy materialning to'satdan o'zgarishi bo'lib, avlodga beriladi.",
+        "Translokatsiya xromosomaning bitta nukleotidida uratsil paydo bo'lishidir.",
+        "Gen mutatsiyalari har doim yorug'lik mikroskopida xromosomalarning soni o'zgargani ko'rinishida seziladi.",
+        "Mutatsion o'zgaruvchanlik genotipni o'zgartirmasdan faqat tashqi muhitga moslashishdir."
+      ],
+      "answer": 0,
+      "explain": "Mutatsiyalar irsiy materialning to'satdan o'zgarishi bo'lib, avlodga beriladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Gen (nuqtali) mutatsiyalar» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Xromosoma qismining uzilishi, ikkilanishi yoki ko'chishi xromosoma mutatsiyasidir.",
+        "Jinsiy hujayralardagi generativ mutatsiya avlodlarga jinsiy yo'l bilan beriladi.",
+        "Poliploidiya o'simliklarda xromosomalar to'plamining karrali ortishi bo'lib, hosildorlikni oshiradi.",
+        "Gen mutatsiyalari har doim yorug'lik mikroskopida xromosomalarning soni o'zgargani ko'rinishida seziladi."
+      ],
+      "answer": 3,
+      "explain": "Noto'g'ri: gen mutatsiyasi DNK ning molekular darajadagi o'zgarishi bo'lib, xromosoma sonini o'zgartirmaydi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Gen (nuqtali) mutatsiyalar» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "DNK dagi nukleotidlar tartibining o'zgarishi gen (nuqtali) mutatsiya deyiladi.",
+        "Poliploidiya odam va sutemizuvchi hayvonlarda juda keng tarqalgan va foydali hodisadir.",
+        "Translokatsiya xromosomaning bitta nukleotidida uratsil paydo bo'lishidir.",
+        "Gen mutatsiyalari har doim yorug'lik mikroskopida xromosomalarning soni o'zgargani ko'rinishida seziladi."
+      ],
+      "answer": 0,
+      "explain": "DNK dagi nukleotidlar tartibining o'zgarishi gen (nuqtali) mutatsiya deyiladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Xromosoma mutatsiyalari» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Rentgen nurlari mutatsiya tezligini 150 martagacha oshiradigan kuchli mutagendir.",
+        "Jinsiy hujayralardagi generativ mutatsiya avlodlarga jinsiy yo'l bilan beriladi.",
+        "Translokatsiya xromosomaning bitta nukleotidida uratsil paydo bo'lishidir.",
+        "Poliploidiya o'simliklarda xromosomalar to'plamining karrali ortishi bo'lib, hosildorlikni oshiradi."
+      ],
+      "answer": 2,
+      "explain": "Noto'g'ri: translokatsiya xromosoma bo'lagining nohomologik boshqa xromosomaga ko'chib o'tishidir.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Xromosoma mutatsiyalari» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Teri hujayralaridagi somatik mutatsiya odamda jinsiy yo'l bilan bolalariga meros bo'ladi.",
+        "Xromosoma qismining uzilishi, ikkilanishi yoki ko'chishi xromosoma mutatsiyasidir.",
+        "Poliploidiya odam va sutemizuvchi hayvonlarda juda keng tarqalgan va foydali hodisadir.",
+        "Translokatsiya xromosomaning bitta nukleotidida uratsil paydo bo'lishidir."
+      ],
+      "answer": 1,
+      "explain": "Xromosoma qismining uzilishi, ikkilanishi yoki ko'chishi xromosoma mutatsiyasidir.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Poliploidiya (genom mutatsiyasi)» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Jinsiy hujayralardagi generativ mutatsiya avlodlarga jinsiy yo'l bilan beriladi.",
+        "Rentgen nurlari mutatsiya tezligini 150 martagacha oshiradigan kuchli mutagendir.",
+        "Organizm rivojlanishi davomida genlar faolligining o'zgarishi ontogenetik o'zgaruvchanlikdir.",
+        "Poliploidiya odam va sutemizuvchi hayvonlarda juda keng tarqalgan va foydali hodisadir."
+      ],
+      "answer": 3,
+      "explain": "Noto'g'ri: poliploidiya ko'proq o'simliklarda foydali (yirik don va meva), hayvon va odamlarda esa hayotga qobiliyatsiz bo'ladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Poliploidiya (genom mutatsiyasi)» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Poliploidiya o'simliklarda xromosomalar to'plamining karrali ortishi bo'lib, hosildorlikni oshiradi.",
+        "Teri hujayralaridagi somatik mutatsiya odamda jinsiy yo'l bilan bolalariga meros bo'ladi.",
+        "Poliploidiya odam va sutemizuvchi hayvonlarda juda keng tarqalgan va foydali hodisadir.",
+        "Mutatsiyalar tezligi sun'iy ravishda nurlanish yoki kimyoviy moddalar bilan oshirib bo'lmaydi."
+      ],
+      "answer": 0,
+      "explain": "Poliploidiya o'simliklarda xromosomalar to'plamining karrali ortishi bo'lib, hosildorlikni oshiradi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Darslik jumlasini to'ldiring: ____ o'simliklarda xromosomalar to'plamining karrali ortishi bo'lib, hosildorlikni oshiradi.",
+      "answer": "Poliploidiya",
+      "explain": "Poliploidiya o'simliklarda xromosomalar to'plamining karrali ortishi bo'lib, hosildorlikni oshiradi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Generativ va somatik mutatsiyalar» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Yangi gen kombinatsiyalari hosil bo'lishi rekombinogenez jarayoni orqali amalga oshadi.",
+        "Rentgen nurlari mutatsiya tezligini 150 martagacha oshiradigan kuchli mutagendir.",
+        "Teri hujayralaridagi somatik mutatsiya odamda jinsiy yo'l bilan bolalariga meros bo'ladi.",
+        "Organizm rivojlanishi davomida genlar faolligining o'zgarishi ontogenetik o'zgaruvchanlikdir."
+      ],
+      "answer": 2,
+      "explain": "Noto'g'ri: somatik mutatsiya odamda avlodga o'tmaydi (faqat o'simliklarda vegetativ ko'paytirilsa saqlanishi mumkin).",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Generativ va somatik mutatsiyalar» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Tirik organizmning barcha genlari hayoti davomida tug'ilishdan o'limigacha bir xil faollikda ishlaydi.",
+        "Jinsiy hujayralardagi generativ mutatsiya avlodlarga jinsiy yo'l bilan beriladi.",
+        "Teri hujayralaridagi somatik mutatsiya odamda jinsiy yo'l bilan bolalariga meros bo'ladi.",
+        "Mutatsiyalar tezligi sun'iy ravishda nurlanish yoki kimyoviy moddalar bilan oshirib bo'lmaydi."
+      ],
+      "answer": 1,
+      "explain": "Jinsiy hujayralardagi generativ mutatsiya avlodlarga jinsiy yo'l bilan beriladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Darslik jumlasini to'ldiring: Jinsiy hujayralardagi ____ avlodlarga jinsiy yo'l bilan beriladi.",
+      "answer": "Generativ mutatsiya",
+      "explain": "Jinsiy hujayralardagi generativ mutatsiya avlodlarga jinsiy yo'l bilan beriladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Mutagenlar va rentgen nurlari (150x)» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Yangi gen kombinatsiyalari hosil bo'lishi rekombinogenez jarayoni orqali amalga oshadi.",
+        "Qon guruhi va ko'z rangi tor, sut mahsuldorligi va tana massasi esa keng reaksiya normasiga ega.",
+        "Mutatsiyalar tezligi sun'iy ravishda nurlanish yoki kimyoviy moddalar bilan oshirib bo'lmaydi.",
+        "Organizm rivojlanishi davomida genlar faolligining o'zgarishi ontogenetik o'zgaruvchanlikdir."
+      ],
+      "answer": 2,
+      "explain": "Noto'g'ri: fizik (rentgen, radiatsiya) va kimyoviy mutagenlar mutatsiyalar sonini keskin oshiradi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Mutagenlar va rentgen nurlari (150x)» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Rentgen nurlari mutatsiya tezligini 150 martagacha oshiradigan kuchli mutagendir.",
+        "Rekombinogenez jarayoni faqat bakteriyalarning spora hosil qilishida uchraydi.",
+        "Mutatsiyalar tezligi sun'iy ravishda nurlanish yoki kimyoviy moddalar bilan oshirib bo'lmaydi.",
+        "Tirik organizmning barcha genlari hayoti davomida tug'ilishdan o'limigacha bir xil faollikda ishlaydi."
+      ],
+      "answer": 0,
+      "explain": "Rentgen nurlari mutatsiya tezligini 150 martagacha oshiradigan kuchli mutagendir.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Ontogenetik o'zgaruvchanlik» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Xromosomalar sonining bir-ikkitaga ortishi yoki kamayishi aneuploidiya (geteroploidiya) deyiladi.",
+        "Tirik organizmning barcha genlari hayoti davomida tug'ilishdan o'limigacha bir xil faollikda ishlaydi.",
+        "Qon guruhi va ko'z rangi tor, sut mahsuldorligi va tana massasi esa keng reaksiya normasiga ega.",
+        "Yangi gen kombinatsiyalari hosil bo'lishi rekombinogenez jarayoni orqali amalga oshadi."
+      ],
+      "answer": 1,
+      "explain": "Noto'g'ri: ontogenez davrida turli genlar ma'lum yosh va bosqichlarda navbat bilan yoqilib-o'chadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Ontogenetik o'zgaruvchanlik» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Rekombinogenez jarayoni faqat bakteriyalarning spora hosil qilishida uchraydi.",
+        "Insonning qon guruhi ovqatlanish sharoitiga qarab keng reaksiya normasida o'zgarib turadi.",
+        "Tirik organizmning barcha genlari hayoti davomida tug'ilishdan o'limigacha bir xil faollikda ishlaydi.",
+        "Organizm rivojlanishi davomida genlar faolligining o'zgarishi ontogenetik o'zgaruvchanlikdir."
+      ],
+      "answer": 3,
+      "explain": "Organizm rivojlanishi davomida genlar faolligining o'zgarishi ontogenetik o'zgaruvchanlikdir.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Darslik jumlasini to'ldiring: Organizm rivojlanishi davomida genlar faolligining o'zgarishi ____ o'zgaruvchanlikdir.",
+      "answer": "Ontogenetik",
+      "explain": "Organizm rivojlanishi davomida genlar faolligining o'zgarishi ontogenetik o'zgaruvchanlikdir.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Rekombinogenez» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "O'roqsimon hujayrali anemiya gemoglobin genidagi bitta nukleotid o'zgarishi — gen mutatsiyasidir.",
+        "Xromosomalar sonining bir-ikkitaga ortishi yoki kamayishi aneuploidiya (geteroploidiya) deyiladi.",
+        "Rekombinogenez jarayoni faqat bakteriyalarning spora hosil qilishida uchraydi.",
+        "Qon guruhi va ko'z rangi tor, sut mahsuldorligi va tana massasi esa keng reaksiya normasiga ega."
+      ],
+      "answer": 2,
+      "explain": "Noto'g'ri: rekombinogenez jinsiy ko'payuvchi organizmlarda genlarning qayta birikishidir.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Rekombinogenez» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Rekombinogenez jarayoni faqat bakteriyalarning spora hosil qilishida uchraydi.",
+        "Insonning qon guruhi ovqatlanish sharoitiga qarab keng reaksiya normasida o'zgarib turadi.",
+        "Aneuploidiya xromosomalar gaploid to'plamining butunlay karrali (4n, 6n) ko'payishidir.",
+        "Yangi gen kombinatsiyalari hosil bo'lishi rekombinogenez jarayoni orqali amalga oshadi."
+      ],
+      "answer": 3,
+      "explain": "Yangi gen kombinatsiyalari hosil bo'lishi rekombinogenez jarayoni orqali amalga oshadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Darslik jumlasini to'ldiring: Yangi gen kombinatsiyalari hosil bo'lishi ____ jarayoni orqali amalga oshadi.",
+      "answer": "Rekombinogenez",
+      "explain": "Yangi gen kombinatsiyalari hosil bo'lishi rekombinogenez jarayoni orqali amalga oshadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Tor va keng reaksiya normasi» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Xromosomalar sonining bir-ikkitaga ortishi yoki kamayishi aneuploidiya (geteroploidiya) deyiladi.",
+        "Insonning qon guruhi ovqatlanish sharoitiga qarab keng reaksiya normasida o'zgarib turadi.",
+        "O'roqsimon hujayrali anemiya gemoglobin genidagi bitta nukleotid o'zgarishi — gen mutatsiyasidir.",
+        "Gomologik qatorlar qonuniga ko'ra yaqin turlar va avlodlarda o'xshash irsiy o'zgaruvchanlik kuzatiladi."
+      ],
+      "answer": 1,
+      "explain": "Noto'g'ri: qon guruhi tashqi muhit ta'sirida o'zgarmaydigan o'ta tor reaksiya normasiga ega.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Tor va keng reaksiya normasi» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Qon guruhi va ko'z rangi tor, sut mahsuldorligi va tana massasi esa keng reaksiya normasiga ega.",
+        "Aneuploidiya xromosomalar gaploid to'plamining butunlay karrali (4n, 6n) ko'payishidir.",
+        "O'roqsimon hujayrali anemiya xromosoma soni 47 taga yetadigan xromosoma mutatsiyasidir.",
+        "Insonning qon guruhi ovqatlanish sharoitiga qarab keng reaksiya normasida o'zgarib turadi."
+      ],
+      "answer": 0,
+      "explain": "Qon guruhi va ko'z rangi tor, sut mahsuldorligi va tana massasi esa keng reaksiya normasiga ega.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Aneuploidiya (geteroploidiya)» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Aneuploidiya xromosomalar gaploid to'plamining butunlay karrali (4n, 6n) ko'payishidir.",
+        "O'roqsimon hujayrali anemiya gemoglobin genidagi bitta nukleotid o'zgarishi — gen mutatsiyasidir.",
+        "Gomologik qatorlar qonuniga ko'ra yaqin turlar va avlodlarda o'xshash irsiy o'zgaruvchanlik kuzatiladi.",
+        "Xromosoma qismining yo'qolishi deletsiya, 180° burilib ulanishi inversiya deb ataladi."
+      ],
+      "answer": 0,
+      "explain": "Noto'g'ri: karrali ortish (3n, 4n) poliploidiya, bitta-ikkitaga ortish/kamayish (2n±1) esa aneuploidiyadir.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Aneuploidiya (geteroploidiya)» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Gomologik qatorlar qonuni faqat modifikatsion o'zgaruvchanlikning muhitga moslashuvini tushuntiradi.",
+        "Xromosomalar sonining bir-ikkitaga ortishi yoki kamayishi aneuploidiya (geteroploidiya) deyiladi.",
+        "Aneuploidiya xromosomalar gaploid to'plamining butunlay karrali (4n, 6n) ko'payishidir.",
+        "O'roqsimon hujayrali anemiya xromosoma soni 47 taga yetadigan xromosoma mutatsiyasidir."
+      ],
+      "answer": 1,
+      "explain": "Xromosomalar sonining bir-ikkitaga ortishi yoki kamayishi aneuploidiya (geteroploidiya) deyiladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Darslik jumlasini to'ldiring: Xromosomalar sonining bir-ikkitaga ortishi yoki kamayishi ____ (geteroploidiya) deyiladi.",
+      "answer": "Aneuploidiya",
+      "explain": "Xromosomalar sonining bir-ikkitaga ortishi yoki kamayishi aneuploidiya (geteroploidiya) deyiladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«O'roqsimon hujayrali anemiya» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Xromosoma qismining yo'qolishi deletsiya, 180° burilib ulanishi inversiya deb ataladi.",
+        "Modifikatsion o'zgaruvchanlik genotipga daxl qilmaydigan noirsiy o'zgaruvchanlikdir.",
+        "Gomologik qatorlar qonuniga ko'ra yaqin turlar va avlodlarda o'xshash irsiy o'zgaruvchanlik kuzatiladi.",
+        "O'roqsimon hujayrali anemiya xromosoma soni 47 taga yetadigan xromosoma mutatsiyasidir."
+      ],
+      "answer": 3,
+      "explain": "Noto'g'ri: u DNK ning bitta nukleotid jufti o'zgarishidan kelib chiqadigan gen (nuqtali) mutatsiyadir.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«O'roqsimon hujayrali anemiya» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "O'roqsimon hujayrali anemiya xromosoma soni 47 taga yetadigan xromosoma mutatsiyasidir.",
+        "Gomologik qatorlar qonuni faqat modifikatsion o'zgaruvchanlikning muhitga moslashuvini tushuntiradi.",
+        "O'roqsimon hujayrali anemiya gemoglobin genidagi bitta nukleotid o'zgarishi — gen mutatsiyasidir.",
+        "Deletsiya va inversiya genlarning nukleotid tarkibiga tegishli bo'lmagan modifikatsiyalardir."
+      ],
+      "answer": 2,
+      "explain": "O'roqsimon hujayrali anemiya gemoglobin genidagi bitta nukleotid o'zgarishi — gen mutatsiyasidir.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«N. I. Vavilovning gomologik qatorlar qonuni» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Krossingover va gametalarning tasodifiy qo'shilishi kombinativ o'zgaruvchanlikni ta'minlaydi.",
+        "Modifikatsion o'zgaruvchanlik genotipga daxl qilmaydigan noirsiy o'zgaruvchanlikdir.",
+        "Gomologik qatorlar qonuni faqat modifikatsion o'zgaruvchanlikning muhitga moslashuvini tushuntiradi.",
+        "Xromosoma qismining yo'qolishi deletsiya, 180° burilib ulanishi inversiya deb ataladi."
+      ],
+      "answer": 2,
+      "explain": "Noto'g'ri: N. I. Vavilovning gomologik qatorlar qonuni irsiy o'zgaruvchanlik (mutatsiyalar) qonuniyatidir.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«N. I. Vavilovning gomologik qatorlar qonuni» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Modifikatsion o'zgaruvchanlikda paydo bo'lgan belgilar keyingi avlodga irsiylanadi.",
+        "Gomologik qatorlar qonuniga ko'ra yaqin turlar va avlodlarda o'xshash irsiy o'zgaruvchanlik kuzatiladi.",
+        "Deletsiya va inversiya genlarning nukleotid tarkibiga tegishli bo'lmagan modifikatsiyalardir.",
+        "Gomologik qatorlar qonuni faqat modifikatsion o'zgaruvchanlikning muhitga moslashuvini tushuntiradi."
+      ],
+      "answer": 1,
+      "explain": "Gomologik qatorlar qonuniga ko'ra yaqin turlar va avlodlarda o'xshash irsiy o'zgaruvchanlik kuzatiladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Darslik jumlasini to'ldiring: ____ qonuniga ko'ra yaqin turlar va avlodlarda o'xshash irsiy o'zgaruvchanlik kuzatiladi.",
+      "answer": "Gomologik qatorlar",
+      "explain": "Gomologik qatorlar qonuniga ko'ra yaqin turlar va avlodlarda o'xshash irsiy o'zgaruvchanlik kuzatiladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Inversiya va deletsiya» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Himolay quyoni juni rangining haroratga bog'liqligi modifikatsion o'zgaruvchanlikdir.",
+        "Krossingover va gametalarning tasodifiy qo'shilishi kombinativ o'zgaruvchanlikni ta'minlaydi.",
+        "Modifikatsion o'zgaruvchanlik genotipga daxl qilmaydigan noirsiy o'zgaruvchanlikdir.",
+        "Deletsiya va inversiya genlarning nukleotid tarkibiga tegishli bo'lmagan modifikatsiyalardir."
+      ],
+      "answer": 3,
+      "explain": "Noto'g'ri: deletsiya, duplikatsiya, inversiya va translokatsiya — xromosoma mutatsiyalari turlaridir.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Inversiya va deletsiya» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Xromosoma qismining yo'qolishi deletsiya, 180° burilib ulanishi inversiya deb ataladi.",
+        "Deletsiya va inversiya genlarning nukleotid tarkibiga tegishli bo'lmagan modifikatsiyalardir.",
+        "Kombinativ o'zgaruvchanlik jinssiz ko'payadigan klonlarda eng kuchli namoyon bo'ladi.",
+        "Modifikatsion o'zgaruvchanlikda paydo bo'lgan belgilar keyingi avlodga irsiylanadi."
+      ],
+      "answer": 0,
+      "explain": "Xromosoma qismining yo'qolishi deletsiya, 180° burilib ulanishi inversiya deb ataladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Darslik jumlasini to'ldiring: Xromosoma qismining yo'qolishi ____, 180° burilib ulanishi inversiya deb ataladi.",
+      "answer": "Deletsiya",
+      "explain": "Xromosoma qismining yo'qolishi deletsiya, 180° burilib ulanishi inversiya deb ataladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Biologiya tarixida ««Mutatsiya» tushunchasini fanga kiritish va mutatsion o'zgaruvchanlik ta'limotini yaratish» kimning nomi bilan bog'liq?",
+      "options": [
+        "N. Vavilov",
+        "G. de-Friz",
+        "T. Morgan",
+        "F. Galton"
+      ],
+      "answer": 1,
+      "explain": "G. de-Friz (1901-yil) — «Mutatsiya» tushunchasini fanga kiritish va mutatsion o'zgaruvchanlik ta'limotini yaratish.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "G. de-Friz (1901-yil) qaysi ilmiy yutug'i bilan mashhur?",
+      "options": [
+        "Genetik kodni ochish",
+        "Geneologik usulni yaratish",
+        "Birikkan irsiylanishni ochish",
+        "«Mutatsiya» tushunchasini fanga kiritish va mutatsion o'zgaruvchanlik ta'limotini yaratish"
+      ],
+      "answer": 3,
+      "explain": "G. de-Friz (1901-yil) «Mutatsiya» tushunchasini fanga kiritish va mutatsion o'zgaruvchanlik ta'limotini yaratish bilan tanilgan.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill",
+      "q": "««Mutatsiya» tushunchasini fanga kiritish va mutatsion o'zgaruvchanlik ta'limotini yaratish» kashfiyoti yoki tadqiqoti muallifi — ____.",
+      "answer": "G. de-Friz",
+      "explain": "G. de-Friz (1901-yil) — «Mutatsiya» tushunchasini fanga kiritish va mutatsion o'zgaruvchanlik ta'limotini yaratish.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "G. de-Friz (1901-yil) «Mutatsiya» tushunchasini fanga kiritish va mutatsion o'zgaruvchanlik ta'limotini yaratishni amalga oshirgan.",
+      "answer": true,
+      "explain": "G. de-Friz (1901-yil) — «Mutatsiya» tushunchasini fanga kiritish va mutatsion o'zgaruvchanlik ta'limotini yaratish.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslikka ko'ra, T. Morgan ««Mutatsiya» tushunchasini fanga kiritish va mutatsion o'zgaruvchanlik ta'limotini yaratish» muallifi hisoblanadi.",
+      "answer": false,
+      "explain": "Noto'g'ri: bu kashfiyot G. de-Friz (1901-yil) nomi bilan bog'liq.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Darslik ma'lumotiga ko'ra, Rentgen nurlanishi ta'sirining mutatsiya chastotasining oshishi nechaga teng?",
+      "options": [
+        "10000 marta",
+        "5 marta",
+        "150 martagacha",
+        "2 marta"
+      ],
+      "answer": 2,
+      "explain": "Tajribalarda rentgen nurlari mutatsiya tezligini 150 martagacha oshirishi aniqlangan.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Rentgen nurlanishi ta'siri uchun mutatsiya chastotasining oshishi — ____.",
+      "answer": [
+        "150 martagacha",
+        "150",
+        "150x"
+      ],
+      "explain": "Tajribalarda rentgen nurlari mutatsiya tezligini 150 martagacha oshirishi aniqlangan.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "Tajribalarda rentgen nurlari mutatsiya tezligini 150 martagacha oshirishi aniqlangan.",
+      "answer": true,
+      "explain": "Tajribalarda rentgen nurlari mutatsiya tezligini 150 martagacha oshirishi aniqlangan.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Rentgen nurlari drozofila mutatsiya chastotasini atigi 2 foizga o'zgartiradi.",
+      "answer": false,
+      "explain": "Noto'g'ri: rentgen nurlari ta'sirida mutatsiyalar soni 150 martagacha ortadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Rentgen nurlanishi ta'siri» ko'rsatkichiga oid NOTO'G'RI raqamli ma'lumotni aniqlang:",
+      "options": [
+        "Rentgen nurlari drozofila mutatsiya chastotasini atigi 2 foizga o'zgartiradi.",
+        "Modifikatsion o'zgaruvchanlik genotipga daxl qilmaydigan noirsiy o'zgaruvchanlikdir.",
+        "Krossingover va gametalarning tasodifiy qo'shilishi kombinativ o'zgaruvchanlikni ta'minlaydi.",
+        "Himolay quyoni juni rangining haroratga bog'liqligi modifikatsion o'zgaruvchanlikdir."
+      ],
+      "answer": 0,
+      "explain": "Noto'g'ri: rentgen nurlari ta'sirida mutatsiyalar soni 150 martagacha ortadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Modifikatsion o'zgaruvchanlik va Mutatsion o'zgaruvchanlik o'rtasidagi umumiy belgi qaysi?",
+      "options": [
+        "Faqat zararli bo'lishi",
+        "Genotipni o'zgartirishi",
+        "Organizm fenotipida yangi xususiyat va farqlanishlar paydo qilishi",
+        "Har ikkisining avlodga irsiylanishi"
+      ],
+      "answer": 2,
+      "explain": "Modifikatsion o'zgaruvchanlik va Mutatsion o'zgaruvchanlik uchun umumiy belgi: organizm fenotipida yangi xususiyat va farqlanishlar paydo qilishi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagilardan qaysi belgi Mutatsion o'zgaruvchanlikdan farqli ravishda aynan Modifikatsion o'zgaruvchanlikga xos?",
+      "options": [
+        "Genotipni (DNK/xromosoma) to'satdan o'zgartirib, individual va irsiy bo'lishi",
+        "Krossingoverdan chiqishi",
+        "Meyozda yuz berishi",
+        "Genotipni o'zgartirmasligi, guruhiy va muhitga moslashgan, noirsiy bo'lishi"
+      ],
+      "answer": 3,
+      "explain": "Modifikatsion o'zgaruvchanlikga xos xususiyat: genotipni o'zgartirmasligi, guruhiy va muhitga moslashgan, noirsiy bo'lishi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagilardan qaysi xususiyat Modifikatsion o'zgaruvchanlikdan farqli ravishda Mutatsion o'zgaruvchanlikga xos?",
+      "options": [
+        "Genotipni (DNK/xromosoma) to'satdan o'zgartirib, individual va irsiy bo'lishi",
+        "Genotipni o'zgartirmasligi, guruhiy va muhitga moslashgan, noirsiy bo'lishi",
+        "Meyozda yuz berishi",
+        "Krossingoverdan chiqishi"
+      ],
+      "answer": 0,
+      "explain": "Mutatsion o'zgaruvchanlikga xos xususiyat: genotipni (DNK/xromosoma) to'satdan o'zgartirib, individual va irsiy bo'lishi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Modifikatsion o'zgaruvchanlik» va «Mutatsion o'zgaruvchanlik» juftligiga TEGISHLI BO'LMAGAN fikr qaysi?",
+      "options": [
+        "Modifikatsion o'zgaruvchanlik: genotipni o'zgartirmasligi, guruhiy va muhitga moslashgan, noirsiy bo'lishi",
+        "Har ikkisining avlodga irsiylanishi",
+        "Organizm fenotipida yangi xususiyat va farqlanishlar paydo qilishi",
+        "Mutatsion o'zgaruvchanlik: genotipni (DNK/xromosoma) to'satdan o'zgartirib, individual va irsiy bo'lishi"
+      ],
+      "answer": 1,
+      "explain": "Noto'g'ri fikr: «Har ikkisining avlodga irsiylanishi» ularning hech biriga mos emas.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "Modifikatsion o'zgaruvchanlik uchun xos xususiyat: genotipni o'zgartirmasligi, guruhiy va muhitga moslashgan, noirsiy bo'lishi.",
+      "answer": true,
+      "explain": "Modifikatsion o'zgaruvchanlik — genotipni o'zgartirmasligi, guruhiy va muhitga moslashgan, noirsiy bo'lishi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Mutatsion o'zgaruvchanlik uchun xos xususiyat: genotipni (DNK/xromosoma) to'satdan o'zgartirib, individual va irsiy bo'lishi.",
+      "answer": true,
+      "explain": "Mutatsion o'zgaruvchanlik — genotipni (DNK/xromosoma) to'satdan o'zgartirib, individual va irsiy bo'lishi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Mutatsion o'zgaruvchanlik uchun xos belgi aynan «genotipni o'zgartirmasligi, guruhiy va muhitga moslashgan, noirsiy bo'lishi» hisoblanadi.",
+      "answer": false,
+      "explain": "Noto'g'ri: bu xususiyat Modifikatsion o'zgaruvchanlikga xos, Mutatsion o'zgaruvchanlikga esa «genotipni (DNK/xromosoma) to'satdan o'zgartirib, individual va irsiy bo'lishi» xos.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi o'zgarishlardan qaysi biri modifikatsion (noirsiy) o'zgaruvchanlikka MISOL BO'LADI?",
+      "options": [
+        "Drozofilada to'satdan oq ko'zli avlod paydo bo'lishi",
+        "Albinizm va polidaktiliya belgilari",
+        "Odamda 21-juft xromosoma sonining 3 taga yetishi",
+        "Yaxshi parvarish qilingan bug'doyda boshog'ining yiriklashishi va Himolay quyonining 30 °C da oq o'sishi"
+      ],
+      "answer": 3,
+      "explain": "Oziq va harorat ta'siridagi o'zgarishlar genotipni o'zgartirmaydigan modifikatsiyalardir.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Odamda uchraydigan albinizm (pigment yo'qligi), polidaktiliya (ko'p barmoqlilik) va braxidaktiliya (kalta barmoqlilik) qaysi mutatsiya turiga kiradi?",
+      "options": [
+        "Gen (nuqtali) mutatsiyalariga",
+        "Xromosoma bo'laklarining yo'qolishiga",
+        "Poliploidiya (genom) mutatsiyasiga",
+        "Modifikatsion o'zgaruvchanlikka"
+      ],
+      "answer": 0,
+      "explain": "Albinizm, polidaktiliya va braxidaktiliya ayrim genlardagi o'zgarish — gen mutatsiyalari natijasidir.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Nima sababdan o'simlik seleksiyasida poliploid (4n, 6n, 8n) formalarni yaratishga alohida e'tibor beriladi?",
+      "options": [
+        "Poliploidlarda fotosintez umuman bo'lmaydi",
+        "Poliploid o'simliklar urug' bermasdan tez quriydi",
+        "Poliploid o'simliklar yirik hujayrali, katta mevali, chidamli va yuqori hosilli bo'ladi",
+        "Poliploid o'simliklar mutlaqo kichik o'lchamli bo'ladi"
+      ],
+      "answer": 2,
+      "explain": "Poliploidiya tufayli madaniy bug'doy, g'o'za, kartoshka, qand lavlagi kabi ekinlarda yuqori hosil olingan.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "8-laboratoriya ishida bir xil daraxt barglari yoki loviya donlarining uzunligini o'lchab variatsion egri chiziq tuzilganda, eng katta cho'qqi nimani ko'rsatadi?",
+      "options": [
+        "Eng kam uchraydigan ko'rsatkichni",
+        "Shu tur va sharoit uchun eng ko'p uchraydigan o'rtacha belgi qiymatini",
+        "Mutantlar sonini",
+        "Xromosomalar sonini"
+      ],
+      "answer": 1,
+      "explain": "Variatsion egri chiziqning o'rta cho'qqisi eng ko'p uchraydigan o'rtacha kattalikni bildiradi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «Modifikatsiya» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "Belgining o'zgarish chegarasi",
+        "Suv va havoda ikki xil barg",
+        "Haroratga bog'liq jun rangi modifikatsiyasi",
+        "Genotipni o'zgartirmaydigan noirsiy o'zgarish"
+      ],
+      "answer": 3,
+      "explain": "Modifikatsiya — genotipni o'zgartirmaydigan noirsiy o'zgarish.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«Genotipni o'zgartirmaydigan noirsiy o'zgarish» izohi qaysi atama yoki ko'rsatkichga tegishli?",
+      "options": [
+        "Modifikatsiya",
+        "Suv yong'og'i",
+        "Reaksiya normasi",
+        "Himolay quyoni"
+      ],
+      "answer": 0,
+      "explain": "Modifikatsiya — genotipni o'zgartirmaydigan noirsiy o'zgarish.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Modifikatsiya» — genotipni o'zgartirmaydigan noirsiy o'zgarish.",
+      "answer": true,
+      "explain": "Modifikatsiya — genotipni o'zgartirmaydigan noirsiy o'zgarish.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «Reaksiya normasi» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "Haroratga bog'liq jun rangi modifikatsiyasi",
+        "Suv va havoda ikki xil barg",
+        "Belgining o'zgarish chegarasi",
+        "Genotipni o'zgartirmaydigan noirsiy o'zgarish"
+      ],
+      "answer": 2,
+      "explain": "Reaksiya normasi — belgining o'zgarish chegarasi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«Belgining o'zgarish chegarasi» izohi qaysi atama yoki ko'rsatkichga tegishli?",
+      "options": [
+        "Suv yong'og'i",
+        "Reaksiya normasi",
+        "Modifikatsiya",
+        "Himolay quyoni"
+      ],
+      "answer": 1,
+      "explain": "Reaksiya normasi — belgining o'zgarish chegarasi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Reaksiya normasi» — belgining o'zgarish chegarasi.",
+      "answer": true,
+      "explain": "Reaksiya normasi — belgining o'zgarish chegarasi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «Himolay quyoni» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "Suv va havoda ikki xil barg",
+        "Belgining o'zgarish chegarasi",
+        "Genotipni o'zgartirmaydigan noirsiy o'zgarish",
+        "Haroratga bog'liq jun rangi modifikatsiyasi"
+      ],
+      "answer": 3,
+      "explain": "Himolay quyoni — haroratga bog'liq jun rangi modifikatsiyasi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«Haroratga bog'liq jun rangi modifikatsiyasi» izohi qaysi atama yoki ko'rsatkichga tegishli?",
+      "options": [
+        "Himolay quyoni",
+        "Modifikatsiya",
+        "Suv yong'og'i",
+        "Reaksiya normasi"
+      ],
+      "answer": 0,
+      "explain": "Himolay quyoni — haroratga bog'liq jun rangi modifikatsiyasi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Himolay quyoni» — haroratga bog'liq jun rangi modifikatsiyasi.",
+      "answer": true,
+      "explain": "Himolay quyoni — haroratga bog'liq jun rangi modifikatsiyasi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «Suv yong'og'i» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "Belgining o'zgarish chegarasi",
+        "Suv va havoda ikki xil barg",
+        "Genotipni o'zgartirmaydigan noirsiy o'zgarish",
+        "Haroratga bog'liq jun rangi modifikatsiyasi"
+      ],
+      "answer": 1,
+      "explain": "Suv yong'og'i — suv va havoda ikki xil barg.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«Suv va havoda ikki xil barg» izohi qaysi atama yoki ko'rsatkichga tegishli?",
+      "options": [
+        "Himolay quyoni",
+        "Modifikatsiya",
+        "Suv yong'og'i",
+        "Reaksiya normasi"
+      ],
+      "answer": 2,
+      "explain": "Suv yong'og'i — suv va havoda ikki xil barg.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Suv yong'og'i» — suv va havoda ikki xil barg.",
+      "answer": true,
+      "explain": "Suv yong'og'i — suv va havoda ikki xil barg.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «Kombinativ» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "Genotipni o'zgartirmaydigan noirsiy o'zgarish",
+        "Haroratga bog'liq jun rangi modifikatsiyasi",
+        "Belgining o'zgarish chegarasi",
+        "Krossingover va urug'lanish natijasi"
+      ],
+      "answer": 3,
+      "explain": "Kombinativ — krossingover va urug'lanish natijasi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«Krossingover va urug'lanish natijasi» izohi qaysi atama yoki ko'rsatkichga tegishli?",
+      "options": [
+        "Himolay quyoni",
+        "Reaksiya normasi",
+        "Kombinativ",
+        "Modifikatsiya"
+      ],
+      "answer": 2,
+      "explain": "Kombinativ — krossingover va urug'lanish natijasi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Kombinativ» — krossingover va urug'lanish natijasi.",
+      "answer": true,
+      "explain": "Kombinativ — krossingover va urug'lanish natijasi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «Mutatsiya» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "Belgining o'zgarish chegarasi",
+        "Irsiy materialning to'satdan o'zgarishi",
+        "Haroratga bog'liq jun rangi modifikatsiyasi",
+        "Genotipni o'zgartirmaydigan noirsiy o'zgarish"
+      ],
+      "answer": 1,
+      "explain": "Mutatsiya — irsiy materialning to'satdan o'zgarishi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«Irsiy materialning to'satdan o'zgarishi» izohi qaysi atama yoki ko'rsatkichga tegishli?",
+      "options": [
+        "Mutatsiya",
+        "Modifikatsiya",
+        "Himolay quyoni",
+        "Reaksiya normasi"
+      ],
+      "answer": 0,
+      "explain": "Mutatsiya — irsiy materialning to'satdan o'zgarishi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Mutatsiya» — irsiy materialning to'satdan o'zgarishi.",
+      "answer": true,
+      "explain": "Mutatsiya — irsiy materialning to'satdan o'zgarishi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «Gen mutatsiyasi» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "Nukleotidlar tartibining o'zgarishi",
+        "Belgining o'zgarish chegarasi",
+        "Haroratga bog'liq jun rangi modifikatsiyasi",
+        "Genotipni o'zgartirmaydigan noirsiy o'zgarish"
+      ],
+      "answer": 0,
+      "explain": "Gen mutatsiyasi — nukleotidlar tartibining o'zgarishi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«Nukleotidlar tartibining o'zgarishi» izohi qaysi atama yoki ko'rsatkichga tegishli?",
+      "options": [
+        "Modifikatsiya",
+        "Gen mutatsiyasi",
+        "Reaksiya normasi",
+        "Himolay quyoni"
+      ],
+      "answer": 1,
+      "explain": "Gen mutatsiyasi — nukleotidlar tartibining o'zgarishi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Gen mutatsiyasi» — nukleotidlar tartibining o'zgarishi.",
+      "answer": true,
+      "explain": "Gen mutatsiyasi — nukleotidlar tartibining o'zgarishi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «Poliploidiya» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "Haroratga bog'liq jun rangi modifikatsiyasi",
+        "Belgining o'zgarish chegarasi",
+        "Genotipni o'zgartirmaydigan noirsiy o'zgarish",
+        "Xromosoma to'plamining karrali ortishi"
+      ],
+      "answer": 3,
+      "explain": "Poliploidiya — xromosoma to'plamining karrali ortishi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«Xromosoma to'plamining karrali ortishi» izohi qaysi atama yoki ko'rsatkichga tegishli?",
+      "options": [
+        "Himolay quyoni",
+        "Modifikatsiya",
+        "Poliploidiya",
+        "Reaksiya normasi"
+      ],
+      "answer": 2,
+      "explain": "Poliploidiya — xromosoma to'plamining karrali ortishi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Poliploidiya» — xromosoma to'plamining karrali ortishi.",
+      "answer": true,
+      "explain": "Poliploidiya — xromosoma to'plamining karrali ortishi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «150 marta» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "Haroratga bog'liq jun rangi modifikatsiyasi",
+        "Genotipni o'zgartirmaydigan noirsiy o'zgarish",
+        "Rentgen nuri mutatsiya oshirishi",
+        "Belgining o'zgarish chegarasi"
+      ],
+      "answer": 2,
+      "explain": "150 marta — rentgen nuri mutatsiya oshirishi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«Rentgen nuri mutatsiya oshirishi» izohi qaysi atama yoki ko'rsatkichga tegishli?",
+      "options": [
+        "150 marta",
+        "Reaksiya normasi",
+        "Himolay quyoni",
+        "Modifikatsiya"
+      ],
+      "answer": 0,
+      "explain": "150 marta — rentgen nuri mutatsiya oshirishi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «150 marta» — rentgen nuri mutatsiya oshirishi.",
+      "answer": true,
+      "explain": "150 marta — rentgen nuri mutatsiya oshirishi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «Variatsion qator» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "Belgining o'zgarish chegarasi",
+        "Belgilarning o'sib borish tartibi",
+        "Haroratga bog'liq jun rangi modifikatsiyasi",
+        "Genotipni o'zgartirmaydigan noirsiy o'zgarish"
+      ],
+      "answer": 1,
+      "explain": "Variatsion qator — belgilarning o'sib borish tartibi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«Belgilarning o'sib borish tartibi» izohi qaysi atama yoki ko'rsatkichga tegishli?",
+      "options": [
+        "Himolay quyoni",
+        "Modifikatsiya",
+        "Reaksiya normasi",
+        "Variatsion qator"
+      ],
+      "answer": 3,
+      "explain": "Variatsion qator — belgilarning o'sib borish tartibi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Variatsion qator» — belgilarning o'sib borish tartibi.",
+      "answer": true,
+      "explain": "Variatsion qator — belgilarning o'sib borish tartibi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «Aneuploidiya» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "Genotipni o'zgartirmaydigan noirsiy o'zgarish",
+        "Belgining o'zgarish chegarasi",
+        "Xromosoma sonining 2n±1 o'zgarishi",
+        "Haroratga bog'liq jun rangi modifikatsiyasi"
+      ],
+      "answer": 2,
+      "explain": "Aneuploidiya — xromosoma sonining 2n±1 o'zgarishi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«Xromosoma sonining 2n±1 o'zgarishi» izohi qaysi atama yoki ko'rsatkichga tegishli?",
+      "options": [
+        "Himolay quyoni",
+        "Modifikatsiya",
+        "Reaksiya normasi",
+        "Aneuploidiya"
+      ],
+      "answer": 3,
+      "explain": "Aneuploidiya — xromosoma sonining 2n±1 o'zgarishi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Aneuploidiya» — xromosoma sonining 2n±1 o'zgarishi.",
+      "answer": true,
+      "explain": "Aneuploidiya — xromosoma sonining 2n±1 o'zgarishi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «Gomologik qatorlar» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "Belgining o'zgarish chegarasi",
+        "Vavilov irsiy o'zgaruvchanlik qonuni",
+        "Genotipni o'zgartirmaydigan noirsiy o'zgarish",
+        "Haroratga bog'liq jun rangi modifikatsiyasi"
+      ],
+      "answer": 1,
+      "explain": "Gomologik qatorlar — vavilov irsiy o'zgaruvchanlik qonuni.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«Vavilov irsiy o'zgaruvchanlik qonuni» izohi qaysi atama yoki ko'rsatkichga tegishli?",
+      "options": [
+        "Gomologik qatorlar",
+        "Reaksiya normasi",
+        "Himolay quyoni",
+        "Modifikatsiya"
+      ],
+      "answer": 0,
+      "explain": "Gomologik qatorlar — vavilov irsiy o'zgaruvchanlik qonuni.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Gomologik qatorlar» — vavilov irsiy o'zgaruvchanlik qonuni.",
+      "answer": true,
+      "explain": "Gomologik qatorlar — vavilov irsiy o'zgaruvchanlik qonuni.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «Deletsiya» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "Genotipni o'zgartirmaydigan noirsiy o'zgarish",
+        "Haroratga bog'liq jun rangi modifikatsiyasi",
+        "Belgining o'zgarish chegarasi",
+        "Xromosoma bir qismining yo'qolishi"
+      ],
+      "answer": 3,
+      "explain": "Deletsiya — xromosoma bir qismining yo'qolishi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«Xromosoma bir qismining yo'qolishi» izohi qaysi atama yoki ko'rsatkichga tegishli?",
+      "options": [
+        "Modifikatsiya",
+        "Himolay quyoni",
+        "Deletsiya",
+        "Reaksiya normasi"
+      ],
+      "answer": 2,
+      "explain": "Deletsiya — xromosoma bir qismining yo'qolishi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Deletsiya» — xromosoma bir qismining yo'qolishi.",
+      "answer": true,
+      "explain": "Deletsiya — xromosoma bir qismining yo'qolishi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Kombinativ o'zgaruvchanlik», «Himolay quyoni tajribasi» yoki «Suv yong'og'i va nilufar»ga emas, balki «Irsiy va noirsiy o'zgaruvchanlik»ga tegishli?",
+      "options": [
+        "Irsiy o'zgaruvchanlik genotip o'zgarishi bilan (kombinativ, mutatsion), noirsiy esa genotipni o'zgartirmay (modifikatsion) kechadi",
+        "Meyozda krossingover, xromosomalarning mustaqil tarqalishi va urug'lanishda tasodifiy qo'shilish tufayli genlarning qayta birikishi",
+        "Suv ichida ipsimon, suv yuzasida esa keng yaproqli barglar chiqarishi muhit ta'siridagi modifikatsiyaning yorqin misolidir",
+        "30 °C dan yuqorida junlari oq o'sishi, sovuq joyda esa (quloq, dum, panja) qora rang chiqishi modifikatsion o'zgaruvchanlik misolidir"
+      ],
+      "answer": 0,
+      "explain": "Modifikatsion o'zgaruvchanlik genotipga daxl qilmaydigan noirsiy o'zgaruvchanlikdir.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«O'zgaruvchanlik turlari: kombinativ, modifikatsion va mutatsion» mavzusida qaysi tushuncha «irsiy o'zgaruvchanlik genotip o'zgarishi bilan (kombinativ, mutatsion), noirsiy esa genotipni o'zgartirmay (modifikatsion) kechadi» mazmunini ifodalaydi?",
+      "options": [
+        "Suv yong'og'i va nilufar",
+        "Irsiy va noirsiy o'zgaruvchanlik",
+        "Kombinativ o'zgaruvchanlik",
+        "Himolay quyoni tajribasi"
+      ],
+      "answer": 1,
+      "explain": "Modifikatsion o'zgaruvchanlik genotipga daxl qilmaydigan noirsiy o'zgaruvchanlikdir.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Himolay quyoni tajribasi», «Suv yong'og'i va nilufar» yoki «Reaksiya normasi»ga emas, balki «Kombinativ o'zgaruvchanlik»ga tegishli?",
+      "options": [
+        "Suv ichida ipsimon, suv yuzasida esa keng yaproqli barglar chiqarishi muhit ta'siridagi modifikatsiyaning yorqin misolidir",
+        "Meyozda krossingover, xromosomalarning mustaqil tarqalishi va urug'lanishda tasodifiy qo'shilish tufayli genlarning qayta birikishi",
+        "Muayyan genotip asosida tashqi muhit ta'sirida belgining o'zgarish chegarasi (tor yoki keng reaksiya normasi)",
+        "30 °C dan yuqorida junlari oq o'sishi, sovuq joyda esa (quloq, dum, panja) qora rang chiqishi modifikatsion o'zgaruvchanlik misolidir"
+      ],
+      "answer": 1,
+      "explain": "Krossingover va gametalarning tasodifiy qo'shilishi kombinativ o'zgaruvchanlikni ta'minlaydi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«O'zgaruvchanlik turlari: kombinativ, modifikatsion va mutatsion» mavzusida qaysi tushuncha «meyozda krossingover, xromosomalarning mustaqil tarqalishi va urug'lanishda tasodifiy qo'shilish tufayli genlarning qayta birikishi» mazmunini ifodalaydi?",
+      "options": [
+        "Kombinativ o'zgaruvchanlik",
+        "Himolay quyoni tajribasi",
+        "Reaksiya normasi",
+        "Suv yong'og'i va nilufar"
+      ],
+      "answer": 0,
+      "explain": "Krossingover va gametalarning tasodifiy qo'shilishi kombinativ o'zgaruvchanlikni ta'minlaydi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Suv yong'og'i va nilufar», «Reaksiya normasi» yoki «Variatsion qator va egri chiziq (8-lab)»ga emas, balki «Himolay quyoni tajribasi»ga tegishli?",
+      "options": [
+        "Muayyan genotip asosida tashqi muhit ta'sirida belgining o'zgarish chegarasi (tor yoki keng reaksiya normasi)",
+        "Belgilarning o'zgarish qatorini kattalashish tartibida joylashtirib o'rtacha qiymatini (M) va tarqalishini topish (olma, loviya bargi)",
+        "Suv ichida ipsimon, suv yuzasida esa keng yaproqli barglar chiqarishi muhit ta'siridagi modifikatsiyaning yorqin misolidir",
+        "30 °C dan yuqorida junlari oq o'sishi, sovuq joyda esa (quloq, dum, panja) qora rang chiqishi modifikatsion o'zgaruvchanlik misolidir"
+      ],
+      "answer": 3,
+      "explain": "Himolay quyoni juni rangining haroratga bog'liqligi modifikatsion o'zgaruvchanlikdir.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«O'zgaruvchanlik turlari: kombinativ, modifikatsion va mutatsion» mavzusida qaysi tushuncha «30 °C dan yuqorida junlari oq o'sishi, sovuq joyda esa (quloq, dum, panja) qora rang chiqishi modifikatsion o'zgaruvchanlik misolidir» mazmunini ifodalaydi?",
+      "options": [
+        "Reaksiya normasi",
+        "Variatsion qator va egri chiziq (8-lab)",
+        "Himolay quyoni tajribasi",
+        "Suv yong'og'i va nilufar"
+      ],
+      "answer": 2,
+      "explain": "Himolay quyoni juni rangining haroratga bog'liqligi modifikatsion o'zgaruvchanlikdir.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Reaksiya normasi», «Variatsion qator va egri chiziq (8-lab)» yoki «Mutatsion o'zgaruvchanlik»ga emas, balki «Suv yong'og'i va nilufar»ga tegishli?",
+      "options": [
+        "Suv ichida ipsimon, suv yuzasida esa keng yaproqli barglar chiqarishi muhit ta'siridagi modifikatsiyaning yorqin misolidir",
+        "G. de-Friz nomlagan, irsiy material (DNK, xromosoma) ning to'satdan, sakrashsimon va avlodga beriladigan barqaror o'zgarishi",
+        "Belgilarning o'zgarish qatorini kattalashish tartibida joylashtirib o'rtacha qiymatini (M) va tarqalishini topish (olma, loviya bargi)",
+        "Muayyan genotip asosida tashqi muhit ta'sirida belgining o'zgarish chegarasi (tor yoki keng reaksiya normasi)"
+      ],
+      "answer": 0,
+      "explain": "Suv yong'og'ida suv osti va havo barglarining har xilligi modifikatsion o'zgaruvchanlikdir.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«O'zgaruvchanlik turlari: kombinativ, modifikatsion va mutatsion» mavzusida qaysi tushuncha «suv ichida ipsimon, suv yuzasida esa keng yaproqli barglar chiqarishi muhit ta'siridagi modifikatsiyaning yorqin misolidir» mazmunini ifodalaydi?",
+      "options": [
+        "Variatsion qator va egri chiziq (8-lab)",
+        "Reaksiya normasi",
+        "Mutatsion o'zgaruvchanlik",
+        "Suv yong'og'i va nilufar"
+      ],
+      "answer": 3,
+      "explain": "Suv yong'og'ida suv osti va havo barglarining har xilligi modifikatsion o'zgaruvchanlikdir.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Variatsion qator va egri chiziq (8-lab)», «Mutatsion o'zgaruvchanlik» yoki «Gen (nuqtali) mutatsiyalar»ga emas, balki «Reaksiya normasi»ga tegishli?",
+      "options": [
+        "DNK molekulasining ma'lum qismida bitta yoki bir nechta nukleotid tushib qolishi, qo'shilishi yoki almashishi (albinizm, o'roqsimon anemiya)",
+        "Muayyan genotip asosida tashqi muhit ta'sirida belgining o'zgarish chegarasi (tor yoki keng reaksiya normasi)",
+        "Belgilarning o'zgarish qatorini kattalashish tartibida joylashtirib o'rtacha qiymatini (M) va tarqalishini topish (olma, loviya bargi)",
+        "G. de-Friz nomlagan, irsiy material (DNK, xromosoma) ning to'satdan, sakrashsimon va avlodga beriladigan barqaror o'zgarishi"
+      ],
+      "answer": 1,
+      "explain": "Genotip belgilaydigan belgi o'zgarishining chegarasi reaksiya normasi deyiladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«O'zgaruvchanlik turlari: kombinativ, modifikatsion va mutatsion» mavzusida qaysi tushuncha «muayyan genotip asosida tashqi muhit ta'sirida belgining o'zgarish chegarasi (tor yoki keng reaksiya normasi)» mazmunini ifodalaydi?",
+      "options": [
+        "Variatsion qator va egri chiziq (8-lab)",
+        "Gen (nuqtali) mutatsiyalar",
+        "Reaksiya normasi",
+        "Mutatsion o'zgaruvchanlik"
+      ],
+      "answer": 2,
+      "explain": "Genotip belgilaydigan belgi o'zgarishining chegarasi reaksiya normasi deyiladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Mutatsion o'zgaruvchanlik», «Gen (nuqtali) mutatsiyalar» yoki «Xromosoma mutatsiyalari»ga emas, balki «Variatsion qator va egri chiziq (8-lab)»ga tegishli?",
+      "options": [
+        "DNK molekulasining ma'lum qismida bitta yoki bir nechta nukleotid tushib qolishi, qo'shilishi yoki almashishi (albinizm, o'roqsimon anemiya)",
+        "Xromosoma tuzilishining buzilishi: ma'lum qismning uzilib tushishi (deletsiya), ikkilanishi (duplikatsiya), 180° burilishi (inversiya) yoki ko'chishi (translokatsiya)",
+        "G. de-Friz nomlagan, irsiy material (DNK, xromosoma) ning to'satdan, sakrashsimon va avlodga beriladigan barqaror o'zgarishi",
+        "Belgilarning o'zgarish qatorini kattalashish tartibida joylashtirib o'rtacha qiymatini (M) va tarqalishini topish (olma, loviya bargi)"
+      ],
+      "answer": 3,
+      "explain": "8-laboratoriyada o'lchangan belgilarning o'sib borish tartibi variatsion qator deyiladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«O'zgaruvchanlik turlari: kombinativ, modifikatsion va mutatsion» mavzusida qaysi tushuncha «belgilarning o'zgarish qatorini kattalashish tartibida joylashtirib o'rtacha qiymatini (M) va tarqalishini topish (olma, loviya bargi)» mazmunini ifodalaydi?",
+      "options": [
+        "Mutatsion o'zgaruvchanlik",
+        "Variatsion qator va egri chiziq (8-lab)",
+        "Xromosoma mutatsiyalari",
+        "Gen (nuqtali) mutatsiyalar"
+      ],
+      "answer": 1,
+      "explain": "8-laboratoriyada o'lchangan belgilarning o'sib borish tartibi variatsion qator deyiladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Gen (nuqtali) mutatsiyalar», «Xromosoma mutatsiyalari» yoki «Poliploidiya (genom mutatsiyasi)»ga emas, balki «Mutatsion o'zgaruvchanlik»ga tegishli?",
+      "options": [
+        "DNK molekulasining ma'lum qismida bitta yoki bir nechta nukleotid tushib qolishi, qo'shilishi yoki almashishi (albinizm, o'roqsimon anemiya)",
+        "Xromosoma tuzilishining buzilishi: ma'lum qismning uzilib tushishi (deletsiya), ikkilanishi (duplikatsiya), 180° burilishi (inversiya) yoki ko'chishi (translokatsiya)",
+        "G. de-Friz nomlagan, irsiy material (DNK, xromosoma) ning to'satdan, sakrashsimon va avlodga beriladigan barqaror o'zgarishi",
+        "Xromosomalar gaploid to'plamining karrali (3n, 4n, 6n, 8n) ortib ketishi; o'simliklarda yirik meva va yuqori hosil beradi"
+      ],
+      "answer": 2,
+      "explain": "Mutatsiyalar irsiy materialning to'satdan o'zgarishi bo'lib, avlodga beriladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«O'zgaruvchanlik turlari: kombinativ, modifikatsion va mutatsion» mavzusida qaysi tushuncha «g. de-Friz nomlagan, irsiy material (DNK, xromosoma) ning to'satdan, sakrashsimon va avlodga beriladigan barqaror o'zgarishi» mazmunini ifodalaydi?",
+      "options": [
+        "Mutatsion o'zgaruvchanlik",
+        "Gen (nuqtali) mutatsiyalar",
+        "Xromosoma mutatsiyalari",
+        "Poliploidiya (genom mutatsiyasi)"
+      ],
+      "answer": 0,
+      "explain": "Mutatsiyalar irsiy materialning to'satdan o'zgarishi bo'lib, avlodga beriladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Xromosoma mutatsiyalari», «Poliploidiya (genom mutatsiyasi)» yoki «Generativ va somatik mutatsiyalar»ga emas, balki «Gen (nuqtali) mutatsiyalar»ga tegishli?",
+      "options": [
+        "Jinsiy hujayralarda ro'y bergan generativ mutatsiya jinsiy yo'l bilan irsiylanadi; somatik mutatsiya faqat vegetativ ko'payishda o'tadi",
+        "Xromosomalar gaploid to'plamining karrali (3n, 4n, 6n, 8n) ortib ketishi; o'simliklarda yirik meva va yuqori hosil beradi",
+        "Xromosoma tuzilishining buzilishi: ma'lum qismning uzilib tushishi (deletsiya), ikkilanishi (duplikatsiya), 180° burilishi (inversiya) yoki ko'chishi (translokatsiya)",
+        "DNK molekulasining ma'lum qismida bitta yoki bir nechta nukleotid tushib qolishi, qo'shilishi yoki almashishi (albinizm, o'roqsimon anemiya)"
+      ],
+      "answer": 3,
+      "explain": "DNK dagi nukleotidlar tartibining o'zgarishi gen (nuqtali) mutatsiya deyiladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«O'zgaruvchanlik turlari: kombinativ, modifikatsion va mutatsion» mavzusida qaysi tushuncha «dNK molekulasining ma'lum qismida bitta yoki bir nechta nukleotid tushib qolishi, qo'shilishi yoki almashishi (albinizm, o'roqsimon anemiya)» mazmunini ifodalaydi?",
+      "options": [
+        "Poliploidiya (genom mutatsiyasi)",
+        "Gen (nuqtali) mutatsiyalar",
+        "Generativ va somatik mutatsiyalar",
+        "Xromosoma mutatsiyalari"
+      ],
+      "answer": 1,
+      "explain": "DNK dagi nukleotidlar tartibining o'zgarishi gen (nuqtali) mutatsiya deyiladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Poliploidiya (genom mutatsiyasi)», «Generativ va somatik mutatsiyalar» yoki «Mutagenlar va rentgen nurlari (150x)»ga emas, balki «Xromosoma mutatsiyalari»ga tegishli?",
+      "options": [
+        "Jinsiy hujayralarda ro'y bergan generativ mutatsiya jinsiy yo'l bilan irsiylanadi; somatik mutatsiya faqat vegetativ ko'payishda o'tadi",
+        "Xromosomalar gaploid to'plamining karrali (3n, 4n, 6n, 8n) ortib ketishi; o'simliklarda yirik meva va yuqori hosil beradi",
+        "Xromosoma tuzilishining buzilishi: ma'lum qismning uzilib tushishi (deletsiya), ikkilanishi (duplikatsiya), 180° burilishi (inversiya) yoki ko'chishi (translokatsiya)",
+        "Mutatsiya chastotasini rentgen nurlari 150 martagacha oshiradi; shuningdek ultrabinafsha nurlar, kimyoviy moddalar va viruslar mutagenlardir"
+      ],
+      "answer": 2,
+      "explain": "Xromosoma qismining uzilishi, ikkilanishi yoki ko'chishi xromosoma mutatsiyasidir.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«O'zgaruvchanlik turlari: kombinativ, modifikatsion va mutatsion» mavzusida qaysi tushuncha «xromosoma tuzilishining buzilishi: ma'lum qismning uzilib tushishi (deletsiya), ikkilanishi (duplikatsiya), 180° burilishi (inversiya) yoki ko'chishi (translokatsiya)» mazmunini ifodalaydi?",
+      "options": [
+        "Xromosoma mutatsiyalari",
+        "Generativ va somatik mutatsiyalar",
+        "Mutagenlar va rentgen nurlari (150x)",
+        "Poliploidiya (genom mutatsiyasi)"
+      ],
+      "answer": 0,
+      "explain": "Xromosoma qismining uzilishi, ikkilanishi yoki ko'chishi xromosoma mutatsiyasidir.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Generativ va somatik mutatsiyalar», «Mutagenlar va rentgen nurlari (150x)» yoki «Ontogenetik o'zgaruvchanlik»ga emas, balki «Poliploidiya (genom mutatsiyasi)»ga tegishli?",
+      "options": [
+        "Organizm individual rivojlanishi davomida yosh o'tishi bilan ma'lum genlar faollashuvi yoki so'nishi tufayli yuzaga keladigan o'zgaruvchanlik",
+        "Jinsiy hujayralarda ro'y bergan generativ mutatsiya jinsiy yo'l bilan irsiylanadi; somatik mutatsiya faqat vegetativ ko'payishda o'tadi",
+        "Mutatsiya chastotasini rentgen nurlari 150 martagacha oshiradi; shuningdek ultrabinafsha nurlar, kimyoviy moddalar va viruslar mutagenlardir",
+        "Xromosomalar gaploid to'plamining karrali (3n, 4n, 6n, 8n) ortib ketishi; o'simliklarda yirik meva va yuqori hosil beradi"
+      ],
+      "answer": 3,
+      "explain": "Poliploidiya o'simliklarda xromosomalar to'plamining karrali ortishi bo'lib, hosildorlikni oshiradi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«O'zgaruvchanlik turlari: kombinativ, modifikatsion va mutatsion» mavzusida qaysi tushuncha «xromosomalar gaploid to'plamining karrali (3n, 4n, 6n, 8n) ortib ketishi; o'simliklarda yirik meva va yuqori hosil beradi» mazmunini ifodalaydi?",
+      "options": [
+        "Ontogenetik o'zgaruvchanlik",
+        "Poliploidiya (genom mutatsiyasi)",
+        "Mutagenlar va rentgen nurlari (150x)",
+        "Generativ va somatik mutatsiyalar"
+      ],
+      "answer": 1,
+      "explain": "Poliploidiya o'simliklarda xromosomalar to'plamining karrali ortishi bo'lib, hosildorlikni oshiradi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Mutagenlar va rentgen nurlari (150x)», «Ontogenetik o'zgaruvchanlik» yoki «Rekombinogenez»ga emas, balki «Generativ va somatik mutatsiyalar»ga tegishli?",
+      "options": [
+        "Jinsiy hujayralarda ro'y bergan generativ mutatsiya jinsiy yo'l bilan irsiylanadi; somatik mutatsiya faqat vegetativ ko'payishda o'tadi",
+        "Mutatsiya chastotasini rentgen nurlari 150 martagacha oshiradi; shuningdek ultrabinafsha nurlar, kimyoviy moddalar va viruslar mutagenlardir",
+        "Organizm individual rivojlanishi davomida yosh o'tishi bilan ma'lum genlar faollashuvi yoki so'nishi tufayli yuzaga keladigan o'zgaruvchanlik",
+        "Yangi gen kombinatsiyalarining krossingover va mustaqil tarqalish orqali shakllanish jarayoni"
+      ],
+      "answer": 0,
+      "explain": "Jinsiy hujayralardagi generativ mutatsiya avlodlarga jinsiy yo'l bilan beriladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«O'zgaruvchanlik turlari: kombinativ, modifikatsion va mutatsion» mavzusida qaysi tushuncha «jinsiy hujayralarda ro'y bergan generativ mutatsiya jinsiy yo'l bilan irsiylanadi; somatik mutatsiya faqat vegetativ ko'payishda o'tadi» mazmunini ifodalaydi?",
+      "options": [
+        "Mutagenlar va rentgen nurlari (150x)",
+        "Rekombinogenez",
+        "Generativ va somatik mutatsiyalar",
+        "Ontogenetik o'zgaruvchanlik"
+      ],
+      "answer": 2,
+      "explain": "Jinsiy hujayralardagi generativ mutatsiya avlodlarga jinsiy yo'l bilan beriladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Ontogenetik o'zgaruvchanlik», «Rekombinogenez» yoki «Tor va keng reaksiya normasi»ga emas, balki «Mutagenlar va rentgen nurlari (150x)»ga tegishli?",
+      "options": [
+        "Yangi gen kombinatsiyalarining krossingover va mustaqil tarqalish orqali shakllanish jarayoni",
+        "Mutatsiya chastotasini rentgen nurlari 150 martagacha oshiradi; shuningdek ultrabinafsha nurlar, kimyoviy moddalar va viruslar mutagenlardir",
+        "Ko'z rangi, qon guruhi kabi sifat belgilari tor, tana vazni, bo'y va sut mahsuldorligi kabi miqdoriy belgilar keng reaksiya normasiga ega",
+        "Organizm individual rivojlanishi davomida yosh o'tishi bilan ma'lum genlar faollashuvi yoki so'nishi tufayli yuzaga keladigan o'zgaruvchanlik"
+      ],
+      "answer": 1,
+      "explain": "Rentgen nurlari mutatsiya tezligini 150 martagacha oshiradigan kuchli mutagendir.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«O'zgaruvchanlik turlari: kombinativ, modifikatsion va mutatsion» mavzusida qaysi tushuncha «mutatsiya chastotasini rentgen nurlari 150 martagacha oshiradi; shuningdek ultrabinafsha nurlar, kimyoviy moddalar va viruslar mutagenlardir» mazmunini ifodalaydi?",
+      "options": [
+        "Ontogenetik o'zgaruvchanlik",
+        "Rekombinogenez",
+        "Tor va keng reaksiya normasi",
+        "Mutagenlar va rentgen nurlari (150x)"
+      ],
+      "answer": 3,
+      "explain": "Rentgen nurlari mutatsiya tezligini 150 martagacha oshiradigan kuchli mutagendir.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Rekombinogenez», «Tor va keng reaksiya normasi» yoki «Aneuploidiya (geteroploidiya)»ga emas, balki «Ontogenetik o'zgaruvchanlik»ga tegishli?",
+      "options": [
+        "Organizm individual rivojlanishi davomida yosh o'tishi bilan ma'lum genlar faollashuvi yoki so'nishi tufayli yuzaga keladigan o'zgaruvchanlik",
+        "Yangi gen kombinatsiyalarining krossingover va mustaqil tarqalish orqali shakllanish jarayoni",
+        "Diploid to'plamdagi xromosomalar sonining bitta yoki bir nechta xromosomaga ortishi (2n+1, trisomiya) yoki kamayishi (2n−1, monosomiya)",
+        "Ko'z rangi, qon guruhi kabi sifat belgilari tor, tana vazni, bo'y va sut mahsuldorligi kabi miqdoriy belgilar keng reaksiya normasiga ega"
+      ],
+      "answer": 0,
+      "explain": "Organizm rivojlanishi davomida genlar faolligining o'zgarishi ontogenetik o'zgaruvchanlikdir.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«O'zgaruvchanlik turlari: kombinativ, modifikatsion va mutatsion» mavzusida qaysi tushuncha «organizm individual rivojlanishi davomida yosh o'tishi bilan ma'lum genlar faollashuvi yoki so'nishi tufayli yuzaga keladigan o'zgaruvchanlik» mazmunini ifodalaydi?",
+      "options": [
+        "Rekombinogenez",
+        "Tor va keng reaksiya normasi",
+        "Ontogenetik o'zgaruvchanlik",
+        "Aneuploidiya (geteroploidiya)"
+      ],
+      "answer": 2,
+      "explain": "Organizm rivojlanishi davomida genlar faolligining o'zgarishi ontogenetik o'zgaruvchanlikdir.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Tor va keng reaksiya normasi», «Aneuploidiya (geteroploidiya)» yoki «O'roqsimon hujayrali anemiya»ga emas, balki «Rekombinogenez»ga tegishli?",
+      "options": [
+        "Gemoglobin oqsili genida bitta nukleotid almashishi tufayli eritrotsitlar o'roqsimon shaklga kirib kislorodni yomon tashuvchi gen mutatsiyasi",
+        "Diploid to'plamdagi xromosomalar sonining bitta yoki bir nechta xromosomaga ortishi (2n+1, trisomiya) yoki kamayishi (2n−1, monosomiya)",
+        "Ko'z rangi, qon guruhi kabi sifat belgilari tor, tana vazni, bo'y va sut mahsuldorligi kabi miqdoriy belgilar keng reaksiya normasiga ega",
+        "Yangi gen kombinatsiyalarining krossingover va mustaqil tarqalish orqali shakllanish jarayoni"
+      ],
+      "answer": 3,
+      "explain": "Yangi gen kombinatsiyalari hosil bo'lishi rekombinogenez jarayoni orqali amalga oshadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«O'zgaruvchanlik turlari: kombinativ, modifikatsion va mutatsion» mavzusida qaysi tushuncha «yangi gen kombinatsiyalarining krossingover va mustaqil tarqalish orqali shakllanish jarayoni» mazmunini ifodalaydi?",
+      "options": [
+        "Rekombinogenez",
+        "Tor va keng reaksiya normasi",
+        "Aneuploidiya (geteroploidiya)",
+        "O'roqsimon hujayrali anemiya"
+      ],
+      "answer": 0,
+      "explain": "Yangi gen kombinatsiyalari hosil bo'lishi rekombinogenez jarayoni orqali amalga oshadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Aneuploidiya (geteroploidiya)», «O'roqsimon hujayrali anemiya» yoki «N. I. Vavilovning gomologik qatorlar qonuni»ga emas, balki «Tor va keng reaksiya normasi»ga tegishli?",
+      "options": [
+        "Gemoglobin oqsili genida bitta nukleotid almashishi tufayli eritrotsitlar o'roqsimon shaklga kirib kislorodni yomon tashuvchi gen mutatsiyasi",
+        "Kelib chiqishi va genetik jihatdan yaqin turlar hamda avlodlarda o'xshash irsiy o'zgaruvchanlik qatorlari uchrash qonuniyati",
+        "Ko'z rangi, qon guruhi kabi sifat belgilari tor, tana vazni, bo'y va sut mahsuldorligi kabi miqdoriy belgilar keng reaksiya normasiga ega",
+        "Diploid to'plamdagi xromosomalar sonining bitta yoki bir nechta xromosomaga ortishi (2n+1, trisomiya) yoki kamayishi (2n−1, monosomiya)"
+      ],
+      "answer": 2,
+      "explain": "Qon guruhi va ko'z rangi tor, sut mahsuldorligi va tana massasi esa keng reaksiya normasiga ega.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«O'zgaruvchanlik turlari: kombinativ, modifikatsion va mutatsion» mavzusida qaysi tushuncha «ko'z rangi, qon guruhi kabi sifat belgilari tor, tana vazni, bo'y va sut mahsuldorligi kabi miqdoriy belgilar keng reaksiya normasiga ega» mazmunini ifodalaydi?",
+      "options": [
+        "N. I. Vavilovning gomologik qatorlar qonuni",
+        "Tor va keng reaksiya normasi",
+        "Aneuploidiya (geteroploidiya)",
+        "O'roqsimon hujayrali anemiya"
+      ],
+      "answer": 1,
+      "explain": "Qon guruhi va ko'z rangi tor, sut mahsuldorligi va tana massasi esa keng reaksiya normasiga ega.",
+      "difficulty": "medium"
+    }
+  ],
+  "cards": [
+    [
+      "Modifikatsion",
+      "Irsiy o'zgaruvchanlik genotip o'zgarishi bilan"
+    ],
+    [
+      "Kombinativ",
+      "Meyozda krossingover"
+    ],
+    [
+      "Himolay quyoni",
+      "30 °C dan yuqorida junlari oq o'sishi, sovuq joyda esa"
+    ],
+    [
+      "Suv yong'og'i",
+      "Suv ichida ipsimon"
+    ],
+    [
+      "Reaksiya normasi",
+      "Muayyan genotip asosida tashqi muhit ta'sirida belgining o'zgarish"
+    ],
+    [
+      "Variatsion qator",
+      "Belgilarning o'zgarish qatorini kattalashish tartibida joylashtirib"
+    ],
+    [
+      "Mutatsiya",
+      "G. de-Friz nomlagan, irsiy material"
+    ],
+    [
+      "Gen mutatsiyasi",
+      "DNK molekulasining ma'lum qismida bitta yoki bir nechta nukleotid"
+    ],
+    [
+      "Xromosoma mutatsiyasi",
+      "Xromosoma tuzilishining buzilishi: ma'lum qismning uzilib tushishi"
+    ],
+    [
+      "Poliploidiya",
+      "Xromosomalar gaploid to'plamining karrali"
+    ],
+    [
+      "Generativ mutatsiya",
+      "Jinsiy hujayralarda ro'y bergan generativ mutatsiya jinsiy yo'l bilan"
+    ],
+    [
+      "Mutagenlar",
+      "Mutatsiya chastotasini rentgen nurlari 150 martagacha oshiradi"
+    ],
+    [
+      "Ontogenetik",
+      "Organizm individual rivojlanishi davomida yosh o'tishi bilan ma'lum"
+    ],
+    [
+      "Rekombinogenez",
+      "Yangi gen kombinatsiyalarining krossingover va mustaqil tarqalish"
+    ],
+    [
+      "Tor va keng",
+      "Ko'z rangi, qon guruhi kabi sifat belgilari tor, tana vazni, bo'y va"
+    ],
+    [
+      "Aneuploidiya",
+      "Diploid to'plamdagi xromosomalar sonining bitta yoki bir nechta"
+    ],
+    [
+      "O'roqsimon anemiya",
+      "Gemoglobin oqsili genida bitta nukleotid almashishi tufayli"
+    ],
+    [
+      "Gomologik qatorlar",
+      "Kelib chiqishi va genetik jihatdan yaqin turlar hamda avlodlarda"
+    ],
+    [
+      "Deletsiya",
+      "Deletsiya — xromosoma bir qismining uzilib tushib qolishi"
+    ],
+    [
+      "G. de-Friz",
+      "1901-yil: «Mutatsiya» tushunchasini fanga kiritish va mutatsion o'zgar"
+    ],
+    [
+      "Rentgen nurlanishi ta'siri",
+      "150 martagacha"
+    ],
+    [
+      "Modifikatsiya",
+      "Genotipni o'zgartirmaydigan noirsiy o'zgarish"
+    ],
+    [
+      "150 marta",
+      "Rentgen nuri mutatsiya oshirishi"
+    ]
+  ]
+}

@@ -1,0 +1,2795 @@
+{
+  "id": "g9-uz-biologiya-01-kirish-hayot-xossalari-tuzilish-darajalari",
+  "subjectId": "g9-uz-biologiya",
+  "grade": "9",
+  "lang": "uz",
+  "subjectName": "Biologiya",
+  "topicTitle": "Kirish, 1–2-§. Biologiya usullari, tirik organizm xossalari va hayotning tuzilish darajalari",
+  "title": "Kirish, 1–2-§. Biologiya usullari, tirik organizm xossalari va hayotning tuzilish darajalari",
+  "source": "Biologiya 9-sinf (2019), Kirish va I bob, 1–2-§, 3–9-betlar",
+  "questions": [
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Biologiya atamasi» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "1665-yilda Robert Guk tomonidan hujayralarni nomlash uchun kiritilgan fan",
+        "1906-yilda V. Betson tomonidan genetikani tavsiflash uchun kiritilgan tushuncha",
+        "1802-yilda J. B. Lamark va G. R. Treviranus tomonidan fanga kiritilgan tirik tabiat haqidagi fan",
+        "1865-yilda Gregor Mendel tomonidan irsiyatni o'rganish uchun kiritilgan fan"
+      ],
+      "answer": 2,
+      "explain": "Biologiya atamasini 1802-yilda Lamark va Treviranus kiritgan.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Biologiya atamasini 1802-yilda Lamark va Treviranus kiritgan.",
+      "answer": true,
+      "explain": "Biologiya atamasini 1802-yilda Lamark va Treviranus kiritgan.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Kuzatish usuli» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Tirik organizmni qandaydir biror omil ta'siriga solib ko'rish usuli",
+        "Faqat mikroskop ostida hujayra organoidlarini bo'yash usuli",
+        "Organik olamning tarixiy rivojlanishini o'rganuvchi usul",
+        "Tirik organizmlar va tabiat hodisalarini tasvirlash va taqqoslashga asoslangan qadimiy tadqiqot usuli"
+      ],
+      "answer": 3,
+      "explain": "Kuzatish usuli tabiat hodisalarini tasvirlash va taqqoslashga asoslanadi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Kuzatish usuli tabiat hodisalarini tasvirlash va taqqoslashga asoslanadi.",
+      "answer": true,
+      "explain": "Kuzatish usuli tabiat hodisalarini tasvirlash va taqqoslashga asoslanadi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Taqqoslash usuli hujayra nazariyasini yaratishga asos bo'ldi.",
+      "answer": true,
+      "explain": "Taqqoslash usuli hujayra nazariyasini yaratishga asos bo'ldi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Tarixiy usul organik olamning evolyutsion rivojlanishini ochib beradi.",
+      "answer": true,
+      "explain": "Tarixiy usul organik olamning evolyutsion rivojlanishini ochib beradi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Eksperimental usul» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Organizmlar o'rtasidagi o'xshashlik va farqlarni faqat jadvalga tushirish usuli",
+        "Turlar shajarasini faqat qazilma qoldiqlar orqali chizish usuli",
+        "Hech qanday aralashuvsiz tabiatda ketayotgan hodisalarni yozib borish usuli",
+        "Abu Ali ibn Sino tomonidan keng qo'llanilgan, tirik organizmga ma'lum omil ta'sirini tajribada sinab ko'rish usuli"
+      ],
+      "answer": 3,
+      "explain": "Eksperimental usulni Abu Ali ibn Sino keng qo'llagan.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Eksperimental usulni Abu Ali ibn Sino keng qo'llagan.",
+      "answer": true,
+      "explain": "Eksperimental usulni Abu Ali ibn Sino keng qo'llagan.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Botanika va zoologiya» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Tirik organizmlarning tarixiy kelib chiqishini o'rganuvchi bo'lim",
+        "Faqat mikroskopik viruslar va bakteriyalarni o'rganuvchi fanlar",
+        "O'simliklar olami va hayvonot olamini o'rganuvchi biologiyaning klassik tarmoqlari",
+        "Hujayra ichidagi kimyoviy reaksiyalar va elektr hodisalarini o'rganuvchi fanlar"
+      ],
+      "answer": 2,
+      "explain": "Botanika o'simliklarni, zoologiya esa hayvonlarni o'rganadi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Botanika o'simliklarni, zoologiya esa hayvonlarni o'rganadi.",
+      "answer": true,
+      "explain": "Botanika o'simliklarni, zoologiya esa hayvonlarni o'rganadi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Assimilyatsiya jarayonida hujayrada murakkab organik moddalar sintezlanadi.",
+      "answer": true,
+      "explain": "Assimilyatsiya jarayonida hujayrada murakkab organik moddalar sintezlanadi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Dissimilyatsiya jarayonida organik birikmalar parchalanib energiya ajratadi.",
+      "answer": true,
+      "explain": "Dissimilyatsiya jarayonida organik birikmalar parchalanib energiya ajratadi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Gomeostaz» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Tashqi muhit sharoitlari o'zgarganda ham tirik organizm ichki muhitining doimiyligini saqlash xossasi",
+        "Tashqi ta'sirlarga javob qaytarish xususiyati",
+        "Organizmlarning yangi belgilarni paydo qilish qobiliyati",
+        "Hujayralarning mitoz yo'li bilan ko'payish bosqichi"
+      ],
+      "answer": 0,
+      "explain": "Gomeostaz organizm ichki muhiti doimiyligini saqlash xususiyatidir.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Gomeostaz organizm ichki muhiti doimiyligini saqlash xususiyatidir.",
+      "answer": true,
+      "explain": "Gomeostaz organizm ichki muhiti doimiyligini saqlash xususiyatidir.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Qo'zg'aluvchanlik» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Ozuqa moddalarini qabul qilish va hazm qilish jarayoni",
+        "Organizmning o'ziga o'xshash avlod qoldirish qobiliyati",
+        "Moddalar almashinuvi qoldiqlarini tashqariga chiqarish",
+        "Tirik organizmlarning tashqi va ichki muhit ta'sirlariga tanlab javob qaytarish xususiyati"
+      ],
+      "answer": 3,
+      "explain": "Qo'zg'aluvchanlik tirik organizmning tashqi ta'sirga javob reaksiyasidir.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Qo'zg'aluvchanlik tirik organizmning tashqi ta'sirga javob reaksiyasidir.",
+      "answer": true,
+      "explain": "Qo'zg'aluvchanlik tirik organizmning tashqi ta'sirga javob reaksiyasidir.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Irsiyat» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Organizmning rivojlanish davomida yangi belgilar orttirishi",
+        "Yashash muhitida organizmning faol harakatlanishi",
+        "Tashqi muhitdan kislorod yutib karbonat angidrid chiqarishi",
+        "Tirik organizmlarning o'z belgi va xususiyatlarini kelgusi avlodlarga o'tkazish xossasi"
+      ],
+      "answer": 3,
+      "explain": "Irsiyat organizm belgilarini avlodlarga uzatishni ta'minlaydi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Irsiyat organizm belgilarini avlodlarga uzatishni ta'minlaydi.",
+      "answer": true,
+      "explain": "Irsiyat organizm belgilarini avlodlarga uzatishni ta'minlaydi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «O'zgaruvchanlik» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Bir avlod belgilarining o'zgarmasdan saqlanishi",
+        "Organizm ichki haroratining doimiy saqlanib turishi",
+        "Organizmlarning o'z ajdodlaridan farq qiluvchi yangi belgi va xususiyatlarni namoyon etish xossasi",
+        "Hujayra membranasi orqali moddalarning o'tishi"
+      ],
+      "answer": 2,
+      "explain": "O'zgaruvchanlik organizmda yangi belgilar paydo bo'lishini ta'minlaydi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "O'zgaruvchanlik organizmda yangi belgilar paydo bo'lishini ta'minlaydi.",
+      "answer": true,
+      "explain": "O'zgaruvchanlik organizmda yangi belgilar paydo bo'lishini ta'minlaydi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "O'sish miqdoriy ortish, rivojlanish esa sifat o'zgarishidir.",
+      "answer": true,
+      "explain": "O'sish miqdoriy ortish, rivojlanish esa sifat o'zgarishidir.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Molekular daraja» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Bir turga mansub individlar guruhini o'z ichiga olgan daraja",
+        "Barcha tirik organizmlar hayotning birlamchi struktur birligi bo'lgan daraja",
+        "Tirik va o'lik tabiat o'rtasidagi modda va energiya almashinuvining eng yuqori darajasi",
+        "Biologik makromolekulalar — oqsil, nuklein kislotalar va uglevodlar darajasida hayotiy jarayonlar kechadigan eng quyi daraja"
+      ],
+      "answer": 3,
+      "explain": "Molekular darajada irsiy axborotni saqlash va uzatish boshlanadi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Molekular darajada irsiy axborotni saqlash va uzatish boshlanadi.",
+      "answer": true,
+      "explain": "Molekular darajada irsiy axborotni saqlash va uzatish boshlanadi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Hujayra darajasi» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Organizmlar guruhining tarixiy rivojlanish darajasi",
+        "Bir biogeotsenozdagi turli turlarning yig'indisi",
+        "Yer yuzidagi barcha tirik organizmlar tuzilishi va hayot faoliyatining birlamchi tuzilish darajasi",
+        "Faqat viruslarda kuzatiladigan hayotning hujayrasiz darajasi"
+      ],
+      "answer": 2,
+      "explain": "Hujayra barcha tirik organizmlar tuzilishining asosiy birligidir.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Hujayra barcha tirik organizmlar tuzilishining asosiy birligidir.",
+      "answer": true,
+      "explain": "Hujayra barcha tirik organizmlar tuzilishining asosiy birligidir.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Organizm darajasining asosiy tuzilish birligi individ hisoblanadi.",
+      "answer": true,
+      "explain": "Organizm darajasining asosiy tuzilish birligi individ hisoblanadi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Dastlabki evolyutsion o'zgarishlar populyatsiya va tur darajasida kechadi.",
+      "answer": true,
+      "explain": "Dastlabki evolyutsion o'zgarishlar populyatsiya va tur darajasida kechadi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Turli turlarning anorganik muhit bilan bog'langan jamoasi bo'lib, biosferaning elementar birligi sanaladi»?",
+      "options": [
+        "Biosfera",
+        "Individ",
+        "Biogeotsenoz",
+        "Populyatsiya"
+      ],
+      "answer": 2,
+      "explain": "Biogeotsenoz biosferaning energiya to'plovchi elementar birligidir.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Biosfera darajasi» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Yer yuzidagi barcha tirik organizmlar va ular bilan bog'liq muhitni birlashtiruvchi eng yuqori daraja",
+        "Populyatsiyalar ichidagi irsiy o'zgaruvchanlik darajasi",
+        "Faqat okean tubida yashovchi organizmlar jamoasi",
+        "Hujayra organoidlarining o'zaro munosabat darajasi"
+      ],
+      "answer": 0,
+      "explain": "Biosfera hayotning tuzilish darajalari orasida eng yuqorisidir.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Biosfera hayotning tuzilish darajalari orasida eng yuqorisidir.",
+      "answer": true,
+      "explain": "Biosfera hayotning tuzilish darajalari orasida eng yuqorisidir.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Individ tushunchasi» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Populyatsiya tashqarisidagi abiotik omillar majmuasi",
+        "Biogeotsenozning energiya taqsimlovchi asosiy qismi",
+        "Genetik axborot saqlaydigan DNK bo'lagi",
+        "Organizm darajasining asosiy birligi sifatida qaraladigan alohida mustaqil tirik mavjudot"
+      ],
+      "answer": 3,
+      "explain": "Alohida mustaqil yashovchi tirik organizm individ deb ataladi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Alohida mustaqil yashovchi tirik organizm individ deb ataladi.",
+      "answer": true,
+      "explain": "Alohida mustaqil yashovchi tirik organizm individ deb ataladi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Mikrobiologiya va virusologiya» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Irsiyat va o'zgaruvchanlik qonuniyatlarini tekshiruvchi fan",
+        "Organizmlardagi elektr va mexanik jarayonlarni o'rganuvchi bo'lim",
+        "O'simlik va hayvon organlarining tashqi tuzilishini o'rganuvchi fanlar",
+        "Ko'zga ko'rinmas mayda bakteriyalar hamda hayotning hujayrasiz shakli — viruslarni o'rganuvchi fanlar"
+      ],
+      "answer": 3,
+      "explain": "Mikrobiologiya bakteriyalarni, virusologiya esa viruslarni o'rganadi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Mikrobiologiya bakteriyalarni, virusologiya esa viruslarni o'rganadi.",
+      "answer": true,
+      "explain": "Mikrobiologiya bakteriyalarni, virusologiya esa viruslarni o'rganadi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Biokimyo hujayradagi kimyoviy tarkib va reaksiyalarni o'rganadi.",
+      "answer": true,
+      "explain": "Biokimyo hujayradagi kimyoviy tarkib va reaksiyalarni o'rganadi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Ekologiya fani» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Mikroorganizmlardan antibiotik olish texnologiyasi",
+        "Hujayra yadrosi va xromosomalar tuzilishini tekshiruvchi fan",
+        "Organizmlarning o'zaro hamda tashqi muhit omillari bilan munosabatlarini o'rganuvchi biologiya tarmog'i",
+        "Murtak rivojlanishining dastlabki bosqichlarini o'rganuvchi fan"
+      ],
+      "answer": 2,
+      "explain": "Ekologiya organizm va muhit o'rtasidagi munosabatlarni o'rganadi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Ekologiya organizm va muhit o'rtasidagi munosabatlarni o'rganadi.",
+      "answer": true,
+      "explain": "Ekologiya organizm va muhit o'rtasidagi munosabatlarni o'rganadi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Sitologiya va gistologiya» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Yangi nav va zotlar yaratishning ilmiy asoslari",
+        "Hujayralarning tuzilishi va funksiyasini hamda to'qimalarning tuzilish xususiyatlarini o'rganuvchi fanlar",
+        "Organizmlarning embrional davrdan keksalikkacha bo'lgan o'zgarishlari",
+        "O'simlik va hayvonlarning geografik tarqalishini o'rganuvchi bo'limlar"
+      ],
+      "answer": 1,
+      "explain": "Sitologiya hujayrani, gistologiya esa to'qimalarni o'rganadi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Sitologiya hujayrani, gistologiya esa to'qimalarni o'rganadi.",
+      "answer": true,
+      "explain": "Sitologiya hujayrani, gistologiya esa to'qimalarni o'rganadi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Morfologiya tuzilishni, fiziologiya esa organlar funksiyasini o'rganadi.",
+      "answer": true,
+      "explain": "Morfologiya tuzilishni, fiziologiya esa organlar funksiyasini o'rganadi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Ko'payish va o'zini tiklash hayotning uzluksizligini ta'minlaydi.",
+      "answer": true,
+      "explain": "Ko'payish va o'zini tiklash hayotning uzluksizligini ta'minlaydi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Biologiyada keng qo'llanilgan taqqoslash usuli tufayli shakllangan muhim umumiy nazariy xulosalar»?",
+      "options": [
+        "Gipoteza",
+        "Tajriba",
+        "Eksperiment",
+        "Qonuniyat"
+      ],
+      "answer": 3,
+      "explain": "Taqqoslash usuli yordamida biogenetik qonun va gomologik qatorlar yaratilgan.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Nafas olish xossasi» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Tashqi muhitdagi barcha qattiq jismlarni mexanik maydalash",
+        "Organizmning og'irligini kamaytirish uchun suv yo'qotish",
+        "Tirik organizmlarning organik moddalarni parchalab energiya olish uchun gaz almashinuvini amalga oshirishi",
+        "Faqat kunduzi yorug'lik yordamida kraxmal to'plash"
+      ],
+      "answer": 2,
+      "explain": "Nafas olish barcha tirik organizmlarga xos muhim xususiyatdir.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Nafas olish barcha tirik organizmlarga xos muhim xususiyatdir.",
+      "answer": true,
+      "explain": "Nafas olish barcha tirik organizmlarga xos muhim xususiyatdir.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Biologiya tarixida ««Biologiya» atamasini mustaqil fan nomi sifatida kiritish» kimning nomi bilan bog'liq?",
+      "options": [
+        "Abu Ali ibn Sino",
+        "R. Guk",
+        "Ch. Darvin",
+        "J. B. Lamark va G. R. Treviranus"
+      ],
+      "answer": 3,
+      "explain": "J. B. Lamark va G. R. Treviranus (1802-yil) — «Biologiya» atamasini mustaqil fan nomi sifatida kiritish.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "J. B. Lamark va G. R. Treviranus (1802-yil) qaysi ilmiy yutug'i bilan mashhur?",
+      "options": [
+        "Viruslarni kashf etish",
+        "«Biologiya» atamasini mustaqil fan nomi sifatida kiritish",
+        "Tarixiy usulni ishlab chiqish",
+        "Hujayra nazariyasini yaratish"
+      ],
+      "answer": 1,
+      "explain": "J. B. Lamark va G. R. Treviranus (1802-yil) «Biologiya» atamasini mustaqil fan nomi sifatida kiritish bilan tanilgan.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "J. B. Lamark va G. R. Treviranus (1802-yil) «Biologiya» atamasini mustaqil fan nomi sifatida kiritishni amalga oshirgan.",
+      "answer": true,
+      "explain": "J. B. Lamark va G. R. Treviranus (1802-yil) — «Biologiya» atamasini mustaqil fan nomi sifatida kiritish.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Biologiya tarixida «Biologiyada tarixiy usul asosida evolyutsion ta'limotni asoslash» kimning nomi bilan bog'liq?",
+      "options": [
+        "Ch. Darvin",
+        "G. R. Treviranus",
+        "V. Betson",
+        "K. Ber"
+      ],
+      "answer": 0,
+      "explain": "Ch. Darvin (XIX asr) — Biologiyada tarixiy usul asosida evolyutsion ta'limotni asoslash.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Ch. Darvin (XIX asr) qaysi ilmiy yutug'i bilan mashhur?",
+      "options": [
+        "Biologiya atamasini kiritish",
+        "Biologiyada tarixiy usul asosida evolyutsion ta'limotni asoslash",
+        "Eksperimental usulni tibbiyotda qo'llash",
+        "Gomeostaz atamasini yaratish"
+      ],
+      "answer": 1,
+      "explain": "Ch. Darvin (XIX asr) biologiyada tarixiy usul asosida evolyutsion ta'limotni asoslash bilan tanilgan.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Ch. Darvin (XIX asr) biologiyada tarixiy usul asosida evolyutsion ta'limotni asoslashni amalga oshirgan.",
+      "answer": true,
+      "explain": "Ch. Darvin (XIX asr) — Biologiyada tarixiy usul asosida evolyutsion ta'limotni asoslash.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Biologiya tarixida «Biologiya va tibbiyotda eksperimental usulni keng qo'llash» kimning nomi bilan bog'liq?",
+      "options": [
+        "M. Shleyden",
+        "J. B. Lamark",
+        "Abu Ali ibn Sino",
+        "Ch. Darvin"
+      ],
+      "answer": 2,
+      "explain": "Abu Ali ibn Sino (X–XI asrlar) — Biologiya va tibbiyotda eksperimental usulni keng qo'llash.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Abu Ali ibn Sino (X–XI asrlar) qaysi ilmiy yutug'i bilan mashhur?",
+      "options": [
+        "Biologiya va tibbiyotda eksperimental usulni keng qo'llash",
+        "Irsiyat qonunlarini kashf etish",
+        "Biogeotsenoz ta'limotini yaratish",
+        "Hujayrani mikroskopda ko'rish"
+      ],
+      "answer": 0,
+      "explain": "Abu Ali ibn Sino (X–XI asrlar) biologiya va tibbiyotda eksperimental usulni keng qo'llash bilan tanilgan.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Abu Ali ibn Sino (X–XI asrlar) biologiya va tibbiyotda eksperimental usulni keng qo'llashni amalga oshirgan.",
+      "answer": true,
+      "explain": "Abu Ali ibn Sino (X–XI asrlar) — Biologiya va tibbiyotda eksperimental usulni keng qo'llash.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Darslik ma'lumotiga ko'ra, Hayotning tuzilish darajalarining umumiy soni nechaga teng?",
+      "options": [
+        "5 ta",
+        "4 ta",
+        "8 ta",
+        "6 ta"
+      ],
+      "answer": 3,
+      "explain": "Tirik tabiatda hayotning oltita asosiy tuzilish darajasi ajratiladi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Tirik tabiatda hayotning oltita asosiy tuzilish darajasi ajratiladi.",
+      "answer": true,
+      "explain": "Tirik tabiatda hayotning oltita asosiy tuzilish darajasi ajratiladi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Darslik ma'lumotiga ko'ra, Biologiya tadqiqot usullarining asosiy turlari soni nechaga teng?",
+      "options": [
+        "2 ta",
+        "4 ta",
+        "7 ta",
+        "6 ta"
+      ],
+      "answer": 1,
+      "explain": "Biologiyada kuzatish, taqqoslash, tarixiy va eksperimental usullar qo'llaniladi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Biologiyada kuzatish, taqqoslash, tarixiy va eksperimental usullar qo'llaniladi.",
+      "answer": true,
+      "explain": "Biologiyada kuzatish, taqqoslash, tarixiy va eksperimental usullar qo'llaniladi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Assimilyatsiya uchun xos xususiyat: organik moddalarning sintezlanishi va energiya sarflanishi.",
+      "answer": true,
+      "explain": "Assimilyatsiya — organik moddalarning sintezlanishi va energiya sarflanishi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Dissimilyatsiya uchun xos xususiyat: organik moddalarning parchalanishi va energiya ajralishi.",
+      "answer": true,
+      "explain": "Dissimilyatsiya — organik moddalarning parchalanishi va energiya ajralishi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Populyatsiya-tur darajasi uchun xos xususiyat: bir turga mansub individlar jamoasi bo'lib, evolyutsion o'zgarishlar boshlanishi.",
+      "answer": true,
+      "explain": "Populyatsiya-tur darajasi — bir turga mansub individlar jamoasi bo'lib, evolyutsion o'zgarishlar boshlanishi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Biogeotsenoz darajasi uchun xos xususiyat: turli turlar va anorganik muhit birligi bo'lib, biosferaning elementar birligi ekanligi.",
+      "answer": true,
+      "explain": "Biogeotsenoz darajasi — turli turlar va anorganik muhit birligi bo'lib, biosferaning elementar birligi ekanligi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «Assimilyatsiya» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "Ichki muhit doimiyligini saqlash",
+        "Organik moddalarning sintezlanishi",
+        "Organizm darajasining asosiy birligi",
+        "Organik moddalarning parchalanishi"
+      ],
+      "answer": 1,
+      "explain": "Assimilyatsiya — organik moddalarning sintezlanishi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Assimilyatsiya» — organik moddalarning sintezlanishi.",
+      "answer": true,
+      "explain": "Assimilyatsiya — organik moddalarning sintezlanishi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «Dissimilyatsiya» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "Ichki muhit doimiyligini saqlash",
+        "Organik moddalarning parchalanishi",
+        "Organizm darajasining asosiy birligi",
+        "Organik moddalarning sintezlanishi"
+      ],
+      "answer": 1,
+      "explain": "Dissimilyatsiya — organik moddalarning parchalanishi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Dissimilyatsiya» — organik moddalarning parchalanishi.",
+      "answer": true,
+      "explain": "Dissimilyatsiya — organik moddalarning parchalanishi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «Gomeostaz» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "Organik moddalarning sintezlanishi",
+        "Organik moddalarning parchalanishi",
+        "Ichki muhit doimiyligini saqlash",
+        "Organizm darajasining asosiy birligi"
+      ],
+      "answer": 2,
+      "explain": "Gomeostaz — ichki muhit doimiyligini saqlash.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Gomeostaz» — ichki muhit doimiyligini saqlash.",
+      "answer": true,
+      "explain": "Gomeostaz — ichki muhit doimiyligini saqlash.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «Individ» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "Ichki muhit doimiyligini saqlash",
+        "Organik moddalarning parchalanishi",
+        "Organik moddalarning sintezlanishi",
+        "Organizm darajasining asosiy birligi"
+      ],
+      "answer": 3,
+      "explain": "Individ — organizm darajasining asosiy birligi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Individ» — organizm darajasining asosiy birligi.",
+      "answer": true,
+      "explain": "Individ — organizm darajasining asosiy birligi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «Biogeotsenoz» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "Biosferaning elementar birligi",
+        "Organik moddalarning parchalanishi",
+        "Ichki muhit doimiyligini saqlash",
+        "Organik moddalarning sintezlanishi"
+      ],
+      "answer": 0,
+      "explain": "Biogeotsenoz — biosferaning elementar birligi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Biogeotsenoz» — biosferaning elementar birligi.",
+      "answer": true,
+      "explain": "Biogeotsenoz — biosferaning elementar birligi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «Biosfera» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "Organik moddalarning sintezlanishi",
+        "Organik moddalarning parchalanishi",
+        "Ichki muhit doimiyligini saqlash",
+        "Hayotning eng yuqori tuzilish darajasi"
+      ],
+      "answer": 3,
+      "explain": "Biosfera — hayotning eng yuqori tuzilish darajasi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Biosfera» — hayotning eng yuqori tuzilish darajasi.",
+      "answer": true,
+      "explain": "Biosfera — hayotning eng yuqori tuzilish darajasi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «Mikologiya» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "Organik moddalarning sintezlanishi",
+        "Organik moddalarning parchalanishi",
+        "Zamburug'larni o'rganuvchi fan",
+        "Ichki muhit doimiyligini saqlash"
+      ],
+      "answer": 2,
+      "explain": "Mikologiya — zamburug'larni o'rganuvchi fan.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Mikologiya» — zamburug'larni o'rganuvchi fan.",
+      "answer": true,
+      "explain": "Mikologiya — zamburug'larni o'rganuvchi fan.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «Gistologiya» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "Organik moddalarning parchalanishi",
+        "Ichki muhit doimiyligini saqlash",
+        "Organik moddalarning sintezlanishi",
+        "To'qimalarni o'rganuvchi fan"
+      ],
+      "answer": 3,
+      "explain": "Gistologiya — to'qimalarni o'rganuvchi fan.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Gistologiya» — to'qimalarni o'rganuvchi fan.",
+      "answer": true,
+      "explain": "Gistologiya — to'qimalarni o'rganuvchi fan.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «Embriologiya» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "Organik moddalarning sintezlanishi",
+        "Murtak rivojlanishini o'rganuvchi fan",
+        "Ichki muhit doimiyligini saqlash",
+        "Organik moddalarning parchalanishi"
+      ],
+      "answer": 1,
+      "explain": "Embriologiya — murtak rivojlanishini o'rganuvchi fan.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Embriologiya» — murtak rivojlanishini o'rganuvchi fan.",
+      "answer": true,
+      "explain": "Embriologiya — murtak rivojlanishini o'rganuvchi fan.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «Sistematika» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "Organizmlarni tasniflovchi fan",
+        "Organik moddalarning sintezlanishi",
+        "Ichki muhit doimiyligini saqlash",
+        "Organik moddalarning parchalanishi"
+      ],
+      "answer": 0,
+      "explain": "Sistematika — organizmlarni tasniflovchi fan.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Sistematika» — organizmlarni tasniflovchi fan.",
+      "answer": true,
+      "explain": "Sistematika — organizmlarni tasniflovchi fan.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «1802-yilda J. B. Lamark va G. R. Treviranus tomonidan fanga kiritilgan tirik tabiat haqidagi fan»?",
+      "options": [
+        "Genetika",
+        "Biologiya",
+        "Ekologiya",
+        "Sitologiya"
+      ],
+      "answer": 1,
+      "explain": "Biologiya atamasini 1802-yilda Lamark va Treviranus kiritgan.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Biologiya atamasini 1865-yilda Gregor Mendel fanga kiritgan.",
+      "answer": false,
+      "explain": "Noto'g'ri: biologiya atamasini 1802-yilda J. B. Lamark va G. R. Treviranus kiritgan.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Tirik tabiat haqidagi fan nomi ____ 1802-yilda Lamark va Treviranus tomonidan kiritilgan.",
+      "answer": "Biologiya",
+      "explain": "Biologiya atamasini 1802-yilda Lamark va Treviranus kiritgan.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Tirik organizmlar va tabiat hodisalarini tasvirlash va taqqoslashga asoslangan qadimiy tadqiqot usuli»?",
+      "options": [
+        "Kuzatish",
+        "Tarixiy",
+        "Sentrifugalash",
+        "Eksperimental"
+      ],
+      "answer": 0,
+      "explain": "Kuzatish usuli tabiat hodisalarini tasvirlash va taqqoslashga asoslanadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Kuzatish usuli faqat laboratoriya tajribalari o'tkazishga asoslanadi.",
+      "answer": false,
+      "explain": "Noto'g'ri: kuzatish usuli tabiat hodisalarini bevosita tasvirlash va taqqoslashga asoslanadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Tirik organizmlar va tabiat hodisalarini tasvirlash va taqqoslashga asoslangan qadimiy tadqiqot usuli — bu ____.",
+      "answer": "Kuzatish",
+      "explain": "Kuzatish usuli tabiat hodisalarini tasvirlash va taqqoslashga asoslanadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Taqqoslash usuli» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Tirik to'qimalarni yuqori tezlikda aylantirib ajratish usuli",
+        "Qadimgi qazilma qoldiqlarning yoshini radiokarbon yordamida aniqlash usuli",
+        "Tirik organizmlarga turli tashqi omillar ta'sir ettirib o'rganish usuli",
+        "Organizmlardagi umumiylik va farqlarni aniqlab, hujayra nazariyasi hamda biogenetik qonunni yaratishga xizmat qilgan usul"
+      ],
+      "answer": 3,
+      "explain": "Taqqoslash usuli hujayra nazariyasini yaratishga asos bo'ldi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Tarixiy usul» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Ch. Darvin evolyutsion ta'limoti orqali organik olamning tarixiy taraqqiyoti qonuniyatlarini ochib bergan usul",
+        "Sistematika bo'yicha o'simlik turlarini nomlashda qo'llanilgan tasvirlash usuli",
+        "Ibn Sino tomonidan dorivor moddalarni sinashda keng qo'llanilgan usul",
+        "G. Shpeman tomonidan murtak varaqalarini ko'chirib o'tkazishda qo'llanilgan usul"
+      ],
+      "answer": 0,
+      "explain": "Tarixiy usul organik olamning evolyutsion rivojlanishini ochib beradi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Abu Ali ibn Sino tomonidan keng qo'llanilgan, tirik organizmga ma'lum omil ta'sirini tajribada sinab ko'rish usuli»?",
+      "options": [
+        "Tarixiy",
+        "Eksperimental",
+        "Sistematik",
+        "Kuzatish"
+      ],
+      "answer": 1,
+      "explain": "Eksperimental usulni Abu Ali ibn Sino keng qo'llagan.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Eksperimental usulda organizmlarga hech qanday omil ta'sir ettirilmaydi.",
+      "answer": false,
+      "explain": "Noto'g'ri: eksperimental usul aynan organizmga omil ta'sirini sinashga asoslanadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Abu Ali ibn Sino tomonidan keng qo'llanilgan, tirik organizmga ma'lum omil ta'sirini tajribada sinab ko'rish usuli — bu ____.",
+      "answer": "Eksperimental",
+      "explain": "Eksperimental usulni Abu Ali ibn Sino keng qo'llagan.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «O'simliklar olami va hayvonot olamini o'rganuvchi biologiyaning klassik tarmoqlari»?",
+      "options": [
+        "Botanika",
+        "Biofizika",
+        "Embriologiya",
+        "Mikologiya"
+      ],
+      "answer": 0,
+      "explain": "Botanika o'simliklarni, zoologiya esa hayvonlarni o'rganadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Botanika fani zamburug'lar va bakteriyalar tuzilishini maxsus o'rganadi.",
+      "answer": false,
+      "explain": "Noto'g'ri: botanika o'simliklarni, mikologiya zamburug'larni, mikrobiologiya bakteriyalarni o'rganadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: O'simliklar olami va hayvonot olamini o'rganuvchi biologiyaning klassik tarmoqlari — bu ____.",
+      "answer": "Botanika",
+      "explain": "Botanika o'simliklarni, zoologiya esa hayvonlarni o'rganadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Assimilyatsiya» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Moddalarning hujayradan tashqi muhitga chiqarib tashlanishi",
+        "Organik moddalarning parchalanib energiya ajratish jarayoni",
+        "Tashqi muhitdan olingan moddalardan organizmning o'ziga xos organik moddalarini sintezlash jarayoni",
+        "Tirik organizmning ichki muhit doimiyligini saqlash xususiyati"
+      ],
+      "answer": 2,
+      "explain": "Assimilyatsiya jarayonida hujayrada murakkab organik moddalar sintezlanadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Dissimilyatsiya» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Murakkab organik birikmalarning parchalanishi va organizm hayot faoliyati uchun energiya ajralishi",
+        "Yorug'lik energiyasi hisobiga anorganik moddalardan uglevod hosil bo'lishi",
+        "Avloddan avlodga irsiy belgilarning uzatilishi",
+        "Organizmning bo'yi va vazni ortishi jarayoni"
+      ],
+      "answer": 0,
+      "explain": "Dissimilyatsiya jarayonida organik birikmalar parchalanib energiya ajratadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Tashqi muhit sharoitlari o'zgarganda ham tirik organizm ichki muhitining doimiyligini saqlash xossasi»?",
+      "options": [
+        "Irsiyat",
+        "Gomeostaz",
+        "Rivojlanish",
+        "O'sish"
+      ],
+      "answer": 1,
+      "explain": "Gomeostaz organizm ichki muhiti doimiyligini saqlash xususiyatidir.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Gomeostaz organizmning tashqi muhit ta'sirida yangi belgilar hosil qilishidir.",
+      "answer": false,
+      "explain": "Noto'g'ri: yangi belgilar hosil qilish o'zgaruvchanlik, ichki muhit doimiyligi esa gomeostazdir.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Tashqi muhit sharoitlari o'zgarganda ham tirik organizm ichki muhitining doimiyligini saqlash xossasi — bu ____.",
+      "answer": "Gomeostaz",
+      "explain": "Gomeostaz organizm ichki muhiti doimiyligini saqlash xususiyatidir.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Tirik organizmlarning tashqi va ichki muhit ta'sirlariga tanlab javob qaytarish xususiyati»?",
+      "options": [
+        "Gomeostaz",
+        "Irsiyat",
+        "Qo'zg'aluvchanlik",
+        "O'zgaruvchanlik"
+      ],
+      "answer": 2,
+      "explain": "Qo'zg'aluvchanlik tirik organizmning tashqi ta'sirga javob reaksiyasidir.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Qo'zg'aluvchanlik faqat yuksak hayvonlarda mavjud bo'lib, o'simliklarda uchramaydi.",
+      "answer": false,
+      "explain": "Noto'g'ri: qo'zg'aluvchanlik barcha tirik organizmlarga, jumladan o'simliklarga ham xos.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Tirik organizmlarning tashqi va ichki muhit ta'sirlariga tanlab javob qaytarish xususiyati — bu ____.",
+      "answer": "Qo'zg'aluvchanlik",
+      "explain": "Qo'zg'aluvchanlik tirik organizmning tashqi ta'sirga javob reaksiyasidir.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Tirik organizmlarning o'z belgi va xususiyatlarini kelgusi avlodlarga o'tkazish xossasi»?",
+      "options": [
+        "Ko'payish",
+        "Irsiyat",
+        "O'zgaruvchanlik",
+        "Metabolizm"
+      ],
+      "answer": 1,
+      "explain": "Irsiyat organizm belgilarini avlodlarga uzatishni ta'minlaydi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Irsiyat organizmning tashqi muhit ta'sirida o'z belgilarini o'zgartirishidir.",
+      "answer": false,
+      "explain": "Noto'g'ri: belgilarni o'zgartirish o'zgaruvchanlik, avlodlarga uzatish esa irsiyatdir.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Tirik organizmlarning o'z belgi va xususiyatlarini kelgusi avlodlarga o'tkazish xossasi — bu ____.",
+      "answer": "Irsiyat",
+      "explain": "Irsiyat organizm belgilarini avlodlarga uzatishni ta'minlaydi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Organizmlarning o'z ajdodlaridan farq qiluvchi yangi belgi va xususiyatlarni namoyon etish xossasi»?",
+      "options": [
+        "O'zgaruvchanlik",
+        "Nafas olish",
+        "Gomeostaz",
+        "Irsiyat"
+      ],
+      "answer": 0,
+      "explain": "O'zgaruvchanlik organizmda yangi belgilar paydo bo'lishini ta'minlaydi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "O'zgaruvchanlik tirik organizmning ichki muhit tarkibini o'zgarmas saqlashidir.",
+      "answer": false,
+      "explain": "Noto'g'ri: ichki muhit doimiyligi gomeostaz, yangi belgilar hosil bo'lishi o'zgaruvchanlikdir.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Organizmlarning o'z ajdodlaridan farq qiluvchi yangi belgi va xususiyatlarni namoyon etish xossasi — bu ____.",
+      "answer": "O'zgaruvchanlik",
+      "explain": "O'zgaruvchanlik organizmda yangi belgilar paydo bo'lishini ta'minlaydi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «O'sish va rivojlanish» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "O'sishda organizmning o'lchami va massasi ortadi, rivojlanishda esa sifat o'zgarishlari yuz beradi",
+        "O'sish ham, rivojlanish ham faqat embrional davrda kechadi",
+        "O'sish faqat sifat o'zgarishlari, rivojlanish esa faqat vazn ortishidir",
+        "Ikkalasi ham faqat hujayraning bo'linishdan to'xtash bosqichidir"
+      ],
+      "answer": 0,
+      "explain": "O'sish miqdoriy ortish, rivojlanish esa sifat o'zgarishidir.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Biologik makromolekulalar — oqsil, nuklein kislotalar va uglevodlar darajasida hayotiy jarayonlar kechadigan eng quyi daraja»?",
+      "options": [
+        "Populyatsiya",
+        "Hujayra",
+        "Molekular",
+        "Biosfera"
+      ],
+      "answer": 2,
+      "explain": "Molekular darajada irsiy axborotni saqlash va uzatish boshlanadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Molekular daraja hayotning tuzilish darajalari orasida eng yuqorisi hisoblanadi.",
+      "answer": false,
+      "explain": "Noto'g'ri: eng quyi daraja molekular daraja, eng yuqori daraja esa biosferadir.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Biologik makromolekulalar — oqsil, nuklein kislotalar va uglevodlar darajasida hayotiy jarayonlar kechadigan eng quyi daraja — bu ____.",
+      "answer": "Molekular",
+      "explain": "Molekular darajada irsiy axborotni saqlash va uzatish boshlanadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Yer yuzidagi barcha tirik organizmlar tuzilishi va hayot faoliyatining birlamchi tuzilish darajasi»?",
+      "options": [
+        "Molekular",
+        "Biogeotsenoz",
+        "Organizm",
+        "Hujayra"
+      ],
+      "answer": 3,
+      "explain": "Hujayra barcha tirik organizmlar tuzilishining asosiy birligidir.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Hujayra darajasida faqat moddalarning fizik erishi amalga oshadi.",
+      "answer": false,
+      "explain": "Noto'g'ri: hujayra darajasida tiriklikning barcha asosiy xossalari namoyon bo'ladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Yer yuzidagi barcha tirik organizmlar tuzilishi va hayot faoliyatining birlamchi tuzilish darajasi — bu ____.",
+      "answer": "Hujayra",
+      "explain": "Hujayra barcha tirik organizmlar tuzilishining asosiy birligidir.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Organizm darajasi» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Turli turlarning o'zaro munosabatidan hosil bo'lgan jamoa",
+        "Birligi alohida individ bo'lgan, mustaqil yashovchi bir yoki ko'p hujayrali tirik mavjudot darajasi",
+        "Birligi nuklein kislota molekulasi bo'lgan daraja",
+        "Yer sharining barcha tirik qobig'ini qamrab olgan daraja"
+      ],
+      "answer": 1,
+      "explain": "Organizm darajasining asosiy tuzilish birligi individ hisoblanadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Populyatsiya-tur darajasi» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Dastlabki evolyutsion o'zgarishlar boshlanadigan, bir turga mansub individlar jamoasi darajasi",
+        "Hujayra ichidagi organoidlar hamkorligini belgilaydigan daraja",
+        "Faqat bitta individning ontogenezini o'rganadigan daraja",
+        "Turli xil turlarning anorganik muhit bilan birligidan tashkil topgan daraja"
+      ],
+      "answer": 0,
+      "explain": "Dastlabki evolyutsion o'zgarishlar populyatsiya va tur darajasida kechadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Biogeotsenoz biosferaning energiya to'plovchi elementar birligidir.",
+      "answer": true,
+      "explain": "Biogeotsenoz biosferaning energiya to'plovchi elementar birligidir.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Yer yuzidagi barcha tirik organizmlar va ular bilan bog'liq muhitni birlashtiruvchi eng yuqori daraja»?",
+      "options": [
+        "Molekular",
+        "Populyatsiya",
+        "Biosfera",
+        "Biogeotsenoz"
+      ],
+      "answer": 2,
+      "explain": "Biosfera hayotning tuzilish darajalari orasida eng yuqorisidir.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Biosfera darajasi biogeotsenoz darajasidan quyi pog'onada turadi.",
+      "answer": false,
+      "explain": "Noto'g'ri: biosfera barcha biogeotsenozlarni birlashtiruvchi eng yuqori darajadir.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Yer yuzidagi barcha tirik organizmlar va ular bilan bog'liq muhitni birlashtiruvchi eng yuqori daraja — bu ____.",
+      "answer": "Biosfera",
+      "explain": "Biosfera hayotning tuzilish darajalari orasida eng yuqorisidir.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Organizm darajasining asosiy birligi sifatida qaraladigan alohida mustaqil tirik mavjudot»?",
+      "options": [
+        "Populyatsiya",
+        "Individ",
+        "Biotsenoz",
+        "Molekula"
+      ],
+      "answer": 1,
+      "explain": "Alohida mustaqil yashovchi tirik organizm individ deb ataladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Individ tushunchasi faqat bir nechta tur organizmlarining guruhini anglatadi.",
+      "answer": false,
+      "explain": "Noto'g'ri: individ alohida olingan yakka organizm birligidir.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Organizm darajasining asosiy birligi sifatida qaraladigan alohida mustaqil tirik mavjudot — bu ____.",
+      "answer": "Individ",
+      "explain": "Alohida mustaqil yashovchi tirik organizm individ deb ataladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Ko'zga ko'rinmas mayda bakteriyalar hamda hayotning hujayrasiz shakli — viruslarni o'rganuvchi fanlar»?",
+      "options": [
+        "Fiziologiya",
+        "Virusologiya",
+        "Anatomiya",
+        "Morfologiya"
+      ],
+      "answer": 1,
+      "explain": "Mikrobiologiya bakteriyalarni, virusologiya esa viruslarni o'rganadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Virusologiya fani yuksak o'simliklarning urug'lanishini tadqiq qiladi.",
+      "answer": false,
+      "explain": "Noto'g'ri: virusologiya hayotning hujayrasiz shakllari — viruslarni o'rganadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Ko'zga ko'rinmas mayda bakteriyalar hamda hayotning hujayrasiz shakli — viruslarni o'rganuvchi fanlar — bu ____.",
+      "answer": "Virusologiya",
+      "explain": "Mikrobiologiya bakteriyalarni, virusologiya esa viruslarni o'rganadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Biokimyo va biofizika» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Tirik organizmlardagi kimyoviy jarayonlar va biologik tizimlardagi fizik qonuniyatlarni o'rganuvchi fanlar",
+        "Hayvonlarning xatti-harakati va migratsiyasini o'rganuvchi tarmoqlar",
+        "Qadimgi davr o'simlik qoldiqlarini qazib o'rganuvchi fanlar",
+        "Tirik organizmlarni turlarga ajratish va nomlash bilan shug'ullanuvchi fanlar"
+      ],
+      "answer": 0,
+      "explain": "Biokimyo hujayradagi kimyoviy tarkib va reaksiyalarni o'rganadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Organizmlarning o'zaro hamda tashqi muhit omillari bilan munosabatlarini o'rganuvchi biologiya tarmog'i»?",
+      "options": [
+        "Embriologiya",
+        "Sitologiya",
+        "Genetika",
+        "Ekologiya"
+      ],
+      "answer": 3,
+      "explain": "Ekologiya organizm va muhit o'rtasidagi munosabatlarni o'rganadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Ekologiya fani faqat hujayra ichidagi organoidlar ishini o'rganadi.",
+      "answer": false,
+      "explain": "Noto'g'ri: hujayra organoidlarini sitologiya, organizm va muhit munosabatini ekologiya o'rganadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Organizmlarning o'zaro hamda tashqi muhit omillari bilan munosabatlarini o'rganuvchi biologiya tarmog'i — bu ____.",
+      "answer": "Ekologiya",
+      "explain": "Ekologiya organizm va muhit o'rtasidagi munosabatlarni o'rganadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Hujayralarning tuzilishi va funksiyasini hamda to'qimalarning tuzilish xususiyatlarini o'rganuvchi fanlar»?",
+      "options": [
+        "Sitologiya",
+        "Biogeografiya",
+        "Seleksiya",
+        "Evolyutsiya"
+      ],
+      "answer": 0,
+      "explain": "Sitologiya hujayrani, gistologiya esa to'qimalarni o'rganadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Gistologiya fani sayyoramiz biosferasidagi iqlim o'zgarishlarini o'rganadi.",
+      "answer": false,
+      "explain": "Noto'g'ri: gistologiya tirik organizm to'qimalarini o'rganuvchi fan tarmog'idir.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Hujayralarning tuzilishi va funksiyasini hamda to'qimalarning tuzilish xususiyatlarini o'rganuvchi fanlar — bu ____.",
+      "answer": "Sitologiya",
+      "explain": "Sitologiya hujayrani, gistologiya esa to'qimalarni o'rganadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Morfologiya va fiziologiya» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Genetik kod va oqsil biosintezini matematik modellashtiruvchi fanlar",
+        "Organizmlar va organlarning tashqi hamda ichki tuzilishi va hayotiy funksiyalarini o'rganuvchi bo'limlar",
+        "Atmosfera tarkibidagi gazlar miqdorini o'lchovchi fanlar",
+        "Faqat ko'k-yashil suv o'tlari va zamburug'larni tasniflovchi bo'limlar"
+      ],
+      "answer": 1,
+      "explain": "Morfologiya tuzilishni, fiziologiya esa organlar funksiyasini o'rganadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «O'zini-o'zi tiklash» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Organizmlarning oziqlanishdan butunlay voz kechishi",
+        "Barcha tirik organizmlarning bir xil shaklga kelishi",
+        "Faqat noorganik kristallarning eritmadan o'sib chiqishi",
+        "Tirik organizmlarning shikastlangan hujayra, to'qima yoki organlarini qisman yoki to'liq tiklay olish xossasi"
+      ],
+      "answer": 3,
+      "explain": "Ko'payish va o'zini tiklash hayotning uzluksizligini ta'minlaydi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Taqqoslash usuli yordamida biogenetik qonun va gomologik qatorlar yaratilgan.",
+      "answer": true,
+      "explain": "Taqqoslash usuli yordamida biogenetik qonun va gomologik qatorlar yaratilgan.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Tirik organizmlarning organik moddalarni parchalab energiya olish uchun gaz almashinuvini amalga oshirishi»?",
+      "options": [
+        "Nafas olish",
+        "Sistez",
+        "Harakatlanish",
+        "Oziqlanish"
+      ],
+      "answer": 0,
+      "explain": "Nafas olish barcha tirik organizmlarga xos muhim xususiyatdir.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "O'simliklar nafas olmasdan faqat fotosintez jarayonini amalga oshiradi.",
+      "answer": false,
+      "explain": "Noto'g'ri: o'simliklar ham boshqa tirik organizmlar kabi doimiy ravishda nafas oladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Tirik organizmlarning organik moddalarni parchalab energiya olish uchun gaz almashinuvini amalga oshirishi — bu ____.",
+      "answer": "Nafas olish",
+      "explain": "Nafas olish barcha tirik organizmlarga xos muhim xususiyatdir.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Biologiya atamasi» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Biologiya atamasini 1802-yilda Lamark va Treviranus kiritgan.",
+        "Biologiya atamasini 1865-yilda Gregor Mendel fanga kiritgan.",
+        "Kuzatish usuli faqat laboratoriya tajribalari o'tkazishga asoslanadi.",
+        "Taqqoslash usuli faqat bir hujayrali suv o'tlarini o'stirishda qo'llaniladi."
+      ],
+      "answer": 0,
+      "explain": "Biologiya atamasini 1802-yilda Lamark va Treviranus kiritgan.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Darslik jumlasini to'ldiring: ____ atamasini 1802-yilda Lamark va Treviranus kiritgan.",
+      "answer": "Biologiya",
+      "explain": "Biologiya atamasini 1802-yilda Lamark va Treviranus kiritgan.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Kuzatish usuli» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Tarixiy usul biologiyada hujayra organoidlarini tez ajratib olish uchun ishlatiladi.",
+        "Taqqoslash usuli faqat bir hujayrali suv o'tlarini o'stirishda qo'llaniladi.",
+        "Kuzatish usuli tabiat hodisalarini tasvirlash va taqqoslashga asoslanadi.",
+        "Kuzatish usuli faqat laboratoriya tajribalari o'tkazishga asoslanadi."
+      ],
+      "answer": 2,
+      "explain": "Kuzatish usuli tabiat hodisalarini tasvirlash va taqqoslashga asoslanadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Darslik jumlasini to'ldiring: ____ usuli tabiat hodisalarini tasvirlash va taqqoslashga asoslanadi.",
+      "answer": "Kuzatish",
+      "explain": "Kuzatish usuli tabiat hodisalarini tasvirlash va taqqoslashga asoslanadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Taqqoslash usuli» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Taqqoslash usuli faqat bir hujayrali suv o'tlarini o'stirishda qo'llaniladi.",
+        "Eksperimental usulda organizmlarga hech qanday omil ta'sir ettirilmaydi.",
+        "Taqqoslash usuli hujayra nazariyasini yaratishga asos bo'ldi.",
+        "Tarixiy usul biologiyada hujayra organoidlarini tez ajratib olish uchun ishlatiladi."
+      ],
+      "answer": 2,
+      "explain": "Taqqoslash usuli hujayra nazariyasini yaratishga asos bo'ldi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Darslik jumlasini to'ldiring: ____ usuli hujayra nazariyasini yaratishga asos bo'ldi.",
+      "answer": "Taqqoslash",
+      "explain": "Taqqoslash usuli hujayra nazariyasini yaratishga asos bo'ldi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Tarixiy usul» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Tarixiy usul organik olamning evolyutsion rivojlanishini ochib beradi.",
+        "Eksperimental usulda organizmlarga hech qanday omil ta'sir ettirilmaydi.",
+        "Botanika fani zamburug'lar va bakteriyalar tuzilishini maxsus o'rganadi.",
+        "Tarixiy usul biologiyada hujayra organoidlarini tez ajratib olish uchun ishlatiladi."
+      ],
+      "answer": 0,
+      "explain": "Tarixiy usul organik olamning evolyutsion rivojlanishini ochib beradi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Darslik jumlasini to'ldiring: ____ organik olamning evolyutsion rivojlanishini ochib beradi.",
+      "answer": "Tarixiy usul",
+      "explain": "Tarixiy usul organik olamning evolyutsion rivojlanishini ochib beradi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Eksperimental usul» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Assimilyatsiya natijasida murakkab moddalar parchalanib energiya ajraladi.",
+        "Eksperimental usulni Abu Ali ibn Sino keng qo'llagan.",
+        "Botanika fani zamburug'lar va bakteriyalar tuzilishini maxsus o'rganadi.",
+        "Eksperimental usulda organizmlarga hech qanday omil ta'sir ettirilmaydi."
+      ],
+      "answer": 1,
+      "explain": "Eksperimental usulni Abu Ali ibn Sino keng qo'llagan.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Darslik jumlasini to'ldiring: ____ usulni Abu Ali ibn Sino keng qo'llagan.",
+      "answer": "Eksperimental",
+      "explain": "Eksperimental usulni Abu Ali ibn Sino keng qo'llagan.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Botanika va zoologiya» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Assimilyatsiya natijasida murakkab moddalar parchalanib energiya ajraladi.",
+        "Dissimilyatsiya organizmda yangi oqsillar sintezlanishini anglatadi.",
+        "Botanika o'simliklarni, zoologiya esa hayvonlarni o'rganadi.",
+        "Botanika fani zamburug'lar va bakteriyalar tuzilishini maxsus o'rganadi."
+      ],
+      "answer": 2,
+      "explain": "Botanika o'simliklarni, zoologiya esa hayvonlarni o'rganadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Darslik jumlasini to'ldiring: ____ o'simliklarni, zoologiya esa hayvonlarni o'rganadi.",
+      "answer": "Botanika",
+      "explain": "Botanika o'simliklarni, zoologiya esa hayvonlarni o'rganadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Assimilyatsiya» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Dissimilyatsiya organizmda yangi oqsillar sintezlanishini anglatadi.",
+        "Gomeostaz organizmning tashqi muhit ta'sirida yangi belgilar hosil qilishidir.",
+        "Assimilyatsiya natijasida murakkab moddalar parchalanib energiya ajraladi.",
+        "Assimilyatsiya jarayonida hujayrada murakkab organik moddalar sintezlanadi."
+      ],
+      "answer": 3,
+      "explain": "Assimilyatsiya jarayonida hujayrada murakkab organik moddalar sintezlanadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Darslik jumlasini to'ldiring: ____ jarayonida hujayrada murakkab organik moddalar sintezlanadi.",
+      "answer": "Assimilyatsiya",
+      "explain": "Assimilyatsiya jarayonida hujayrada murakkab organik moddalar sintezlanadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Dissimilyatsiya» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Dissimilyatsiya organizmda yangi oqsillar sintezlanishini anglatadi.",
+        "Dissimilyatsiya jarayonida organik birikmalar parchalanib energiya ajratadi.",
+        "Qo'zg'aluvchanlik faqat yuksak hayvonlarda mavjud bo'lib, o'simliklarda uchramaydi.",
+        "Gomeostaz organizmning tashqi muhit ta'sirida yangi belgilar hosil qilishidir."
+      ],
+      "answer": 1,
+      "explain": "Dissimilyatsiya jarayonida organik birikmalar parchalanib energiya ajratadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Darslik jumlasini to'ldiring: ____ jarayonida organik birikmalar parchalanib energiya ajratadi.",
+      "answer": "Dissimilyatsiya",
+      "explain": "Dissimilyatsiya jarayonida organik birikmalar parchalanib energiya ajratadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Gomeostaz» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Irsiyat organizmning tashqi muhit ta'sirida o'z belgilarini o'zgartirishidir.",
+        "Qo'zg'aluvchanlik faqat yuksak hayvonlarda mavjud bo'lib, o'simliklarda uchramaydi.",
+        "Gomeostaz organizm ichki muhiti doimiyligini saqlash xususiyatidir.",
+        "Gomeostaz organizmning tashqi muhit ta'sirida yangi belgilar hosil qilishidir."
+      ],
+      "answer": 2,
+      "explain": "Gomeostaz organizm ichki muhiti doimiyligini saqlash xususiyatidir.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Darslik jumlasini to'ldiring: ____ organizm ichki muhiti doimiyligini saqlash xususiyatidir.",
+      "answer": "Gomeostaz",
+      "explain": "Gomeostaz organizm ichki muhiti doimiyligini saqlash xususiyatidir.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Qo'zg'aluvchanlik» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Qo'zg'aluvchanlik tirik organizmning tashqi ta'sirga javob reaksiyasidir.",
+        "Irsiyat organizmning tashqi muhit ta'sirida o'z belgilarini o'zgartirishidir.",
+        "O'zgaruvchanlik tirik organizmning ichki muhit tarkibini o'zgarmas saqlashidir.",
+        "Qo'zg'aluvchanlik faqat yuksak hayvonlarda mavjud bo'lib, o'simliklarda uchramaydi."
+      ],
+      "answer": 0,
+      "explain": "Qo'zg'aluvchanlik tirik organizmning tashqi ta'sirga javob reaksiyasidir.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Darslik jumlasini to'ldiring: ____ tirik organizmning tashqi ta'sirga javob reaksiyasidir.",
+      "answer": "Qo'zg'aluvchanlik",
+      "explain": "Qo'zg'aluvchanlik tirik organizmning tashqi ta'sirga javob reaksiyasidir.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Irsiyat» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "O'zgaruvchanlik tirik organizmning ichki muhit tarkibini o'zgarmas saqlashidir.",
+        "Irsiyat organizm belgilarini avlodlarga uzatishni ta'minlaydi.",
+        "Irsiyat organizmning tashqi muhit ta'sirida o'z belgilarini o'zgartirishidir.",
+        "O'sish sifat o'zgarishlarini, rivojlanish esa faqat tana vaznining ortishini bildiradi."
+      ],
+      "answer": 1,
+      "explain": "Irsiyat organizm belgilarini avlodlarga uzatishni ta'minlaydi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Darslik jumlasini to'ldiring: ____ organizm belgilarini avlodlarga uzatishni ta'minlaydi.",
+      "answer": "Irsiyat",
+      "explain": "Irsiyat organizm belgilarini avlodlarga uzatishni ta'minlaydi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«O'zgaruvchanlik» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "O'sish sifat o'zgarishlarini, rivojlanish esa faqat tana vaznining ortishini bildiradi.",
+        "Molekular daraja hayotning tuzilish darajalari orasida eng yuqorisi hisoblanadi.",
+        "O'zgaruvchanlik organizmda yangi belgilar paydo bo'lishini ta'minlaydi.",
+        "O'zgaruvchanlik tirik organizmning ichki muhit tarkibini o'zgarmas saqlashidir."
+      ],
+      "answer": 2,
+      "explain": "O'zgaruvchanlik organizmda yangi belgilar paydo bo'lishini ta'minlaydi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Darslik jumlasini to'ldiring: ____ organizmda yangi belgilar paydo bo'lishini ta'minlaydi.",
+      "answer": "O'zgaruvchanlik",
+      "explain": "O'zgaruvchanlik organizmda yangi belgilar paydo bo'lishini ta'minlaydi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«O'sish va rivojlanish» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "O'sish miqdoriy ortish, rivojlanish esa sifat o'zgarishidir.",
+        "Molekular daraja hayotning tuzilish darajalari orasida eng yuqorisi hisoblanadi.",
+        "O'sish sifat o'zgarishlarini, rivojlanish esa faqat tana vaznining ortishini bildiradi.",
+        "Hujayra darajasida faqat moddalarning fizik erishi amalga oshadi."
+      ],
+      "answer": 0,
+      "explain": "O'sish miqdoriy ortish, rivojlanish esa sifat o'zgarishidir.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Darslik jumlasini to'ldiring: O'sish miqdoriy ortish, ____ esa sifat o'zgarishidir.",
+      "answer": "Rivojlanish",
+      "explain": "O'sish miqdoriy ortish, rivojlanish esa sifat o'zgarishidir.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Organizmlardagi umumiylik va farqlarni aniqlab, hujayra nazariyasi hamda biogenetik qonunni yaratishga xizmat qilgan usul»?",
+      "options": [
+        "Biokimyoviy",
+        "Kuzatish",
+        "Taqqoslash",
+        "Gibridologik"
+      ],
+      "answer": 2,
+      "explain": "Taqqoslash usuli hujayra nazariyasini yaratishga asos bo'ldi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "Taqqoslash usuli faqat bir hujayrali suv o'tlarini o'stirishda qo'llaniladi.",
+      "answer": false,
+      "explain": "Noto'g'ri: taqqoslash usuli hujayra nazariyasi va gomologik qatorlar qonuniga asos bo'lgan.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Organizmlardagi umumiylik va farqlarni aniqlab, hujayra nazariyasi hamda biogenetik qonunni yaratishga xizmat qilgan usul — bu ____.",
+      "answer": "Taqqoslash",
+      "explain": "Taqqoslash usuli hujayra nazariyasini yaratishga asos bo'ldi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Ch. Darvin evolyutsion ta'limoti orqali organik olamning tarixiy taraqqiyoti qonuniyatlarini ochib bergan usul»?",
+      "options": [
+        "Taqqoslash usuli",
+        "Tarixiy usul",
+        "Kuzatish usuli",
+        "Eksperimental usul"
+      ],
+      "answer": 1,
+      "explain": "Tarixiy usul organik olamning evolyutsion rivojlanishini ochib beradi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "Tarixiy usul biologiyada hujayra organoidlarini tez ajratib olish uchun ishlatiladi.",
+      "answer": false,
+      "explain": "Noto'g'ri: tarixiy usul organik olamning tarixiy rivojlanish qonuniyatlarini aniqlaydi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Ch. Darvin evolyutsion ta'limoti orqali organik olamning tarixiy taraqqiyoti qonuniyatlarini ochib bergan usul — bu ____.",
+      "answer": "Tarixiy usul",
+      "explain": "Tarixiy usul organik olamning evolyutsion rivojlanishini ochib beradi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Tashqi muhitdan olingan moddalardan organizmning o'ziga xos organik moddalarini sintezlash jarayoni»?",
+      "options": [
+        "Qo'zg'aluvchanlik",
+        "Assimilyatsiya",
+        "Gomeostaz",
+        "Dissimilyatsiya"
+      ],
+      "answer": 1,
+      "explain": "Assimilyatsiya jarayonida hujayrada murakkab organik moddalar sintezlanadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "Assimilyatsiya natijasida murakkab moddalar parchalanib energiya ajraladi.",
+      "answer": false,
+      "explain": "Noto'g'ri: moddalarning parchalanishi dissimilyatsiya, sintezlanishi esa assimilyatsiya deyiladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Tashqi muhitdan olingan moddalardan organizmning o'ziga xos organik moddalarini sintezlash jarayoni — bu ____.",
+      "answer": "Assimilyatsiya",
+      "explain": "Assimilyatsiya jarayonida hujayrada murakkab organik moddalar sintezlanadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Murakkab organik birikmalarning parchalanishi va organizm hayot faoliyati uchun energiya ajralishi»?",
+      "options": [
+        "Regeneratsiya",
+        "Assimilyatsiya",
+        "Fototaksis",
+        "Dissimilyatsiya"
+      ],
+      "answer": 3,
+      "explain": "Dissimilyatsiya jarayonida organik birikmalar parchalanib energiya ajratadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "Dissimilyatsiya organizmda yangi oqsillar sintezlanishini anglatadi.",
+      "answer": false,
+      "explain": "Noto'g'ri: yangi moddalar sintezi assimilyatsiya, parchalanishi esa dissimilyatsiyadir.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Murakkab organik birikmalarning parchalanishi va organizm hayot faoliyati uchun energiya ajralishi — bu ____.",
+      "answer": "Dissimilyatsiya",
+      "explain": "Dissimilyatsiya jarayonida organik birikmalar parchalanib energiya ajratadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «O'sishda organizmning o'lchami va massasi ortadi, rivojlanishda esa sifat o'zgarishlari yuz beradi»?",
+      "options": [
+        "Ajratish",
+        "Rivojlanish",
+        "Gomeostaz",
+        "Qo'zg'aluvchanlik"
+      ],
+      "answer": 1,
+      "explain": "O'sish miqdoriy ortish, rivojlanish esa sifat o'zgarishidir.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "O'sish sifat o'zgarishlarini, rivojlanish esa faqat tana vaznining ortishini bildiradi.",
+      "answer": false,
+      "explain": "Noto'g'ri: tana vazni va o'lchami ortishi o'sish, sifat o'zgarishlari rivojlanishdir.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: O'sishda organizmning o'lchami va massasi ortadi, rivojlanishda esa sifat o'zgarishlari yuz beradi — bu ____.",
+      "answer": "Rivojlanish",
+      "explain": "O'sish miqdoriy ortish, rivojlanish esa sifat o'zgarishidir.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Birligi alohida individ bo'lgan, mustaqil yashovchi bir yoki ko'p hujayrali tirik mavjudot darajasi»?",
+      "options": [
+        "Organizm",
+        "Individ",
+        "Hujayra",
+        "Biosfera"
+      ],
+      "answer": 0,
+      "explain": "Organizm darajasining asosiy tuzilish birligi individ hisoblanadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "Organizm darajasida faqat ko'p hujayrali hayvonlar o'rganiladi.",
+      "answer": false,
+      "explain": "Noto'g'ri: organizm darajasi bir hujayrali va ko'p hujayrali organizmlarni ham qamraydi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Birligi alohida individ bo'lgan, mustaqil yashovchi bir yoki ko'p hujayrali tirik mavjudot darajasi — bu ____.",
+      "answer": "Organizm",
+      "explain": "Organizm darajasining asosiy tuzilish birligi individ hisoblanadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Dastlabki evolyutsion o'zgarishlar boshlanadigan, bir turga mansub individlar jamoasi darajasi»?",
+      "options": [
+        "Biogeotsenoz",
+        "Biosfera",
+        "Organizm",
+        "Populyatsiya"
+      ],
+      "answer": 3,
+      "explain": "Dastlabki evolyutsion o'zgarishlar populyatsiya va tur darajasida kechadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "Dastlabki evolyutsion o'zgarishlar alohida molekula darajasida mustaqil amalga oshadi.",
+      "answer": false,
+      "explain": "Noto'g'ri: elementar evolyutsion o'zgarishlar populyatsiya-tur darajasida boshlanadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Dastlabki evolyutsion o'zgarishlar boshlanadigan, bir turga mansub individlar jamoasi darajasi — bu ____.",
+      "answer": "Populyatsiya",
+      "explain": "Dastlabki evolyutsion o'zgarishlar populyatsiya va tur darajasida kechadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Biogeotsenoz darajasi» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Sayyoramizdagi barcha tirik mavjudotlar yashaydigan qobiq",
+        "Turli turlarning anorganik muhit bilan bog'langan jamoasi bo'lib, biosferaning elementar birligi sanaladi",
+        "Faqat bitta turning erkin chatishuvchi individlari yig'indisi",
+        "Biokimyoviy reaksiyalar ketadigan hujayra bo'limi"
+      ],
+      "answer": 1,
+      "explain": "Biogeotsenoz biosferaning energiya to'plovchi elementar birligidir.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "Biogeotsenoz faqat bitta hayvon turi yashaydigan yopiq hududdir.",
+      "answer": false,
+      "explain": "Noto'g'ri: biogeotsenoz turli turlar va ularning anorganik muhiti birligidan iborat.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Turli turlarning anorganik muhit bilan bog'langan jamoasi bo'lib, biosferaning elementar birligi sanaladi — bu ____.",
+      "answer": "Biogeotsenoz",
+      "explain": "Biogeotsenoz biosferaning energiya to'plovchi elementar birligidir.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Tirik organizmlardagi kimyoviy jarayonlar va biologik tizimlardagi fizik qonuniyatlarni o'rganuvchi fanlar»?",
+      "options": [
+        "Ekologiya",
+        "Paleontologiya",
+        "Biokimyo",
+        "Sistematika"
+      ],
+      "answer": 2,
+      "explain": "Biokimyo hujayradagi kimyoviy tarkib va reaksiyalarni o'rganadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "Biokimyo fani faqat organizmlarning tashqi shaklini tasvirlash bilan cheklanadi.",
+      "answer": false,
+      "explain": "Noto'g'ri: tashqi shaklni morfologiya, kimyoviy jarayonlarni esa biokimyo o'rganadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Tirik organizmlardagi kimyoviy jarayonlar va biologik tizimlardagi fizik qonuniyatlarni o'rganuvchi fanlar — bu ____.",
+      "answer": "Biokimyo",
+      "explain": "Biokimyo hujayradagi kimyoviy tarkib va reaksiyalarni o'rganadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Organizmlar va organlarning tashqi hamda ichki tuzilishi va hayotiy funksiyalarini o'rganuvchi bo'limlar»?",
+      "options": [
+        "Kibernetika",
+        "Sistematika",
+        "Fiziologiya",
+        "Mikologiya"
+      ],
+      "answer": 2,
+      "explain": "Morfologiya tuzilishni, fiziologiya esa organlar funksiyasini o'rganadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "Fiziologiya organizmlarning faqat tashqi ko'rinishi va rangini tasvirlaydi.",
+      "answer": false,
+      "explain": "Noto'g'ri: tashqi tuzilishni morfologiya, organlar funksiyasini fiziologiya o'rganadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Organizmlar va organlarning tashqi hamda ichki tuzilishi va hayotiy funksiyalarini o'rganuvchi bo'limlar — bu ____.",
+      "answer": "Fiziologiya",
+      "explain": "Morfologiya tuzilishni, fiziologiya esa organlar funksiyasini o'rganadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Tirik organizmlarning shikastlangan hujayra, to'qima yoki organlarini qisman yoki to'liq tiklay olish xossasi»?",
+      "options": [
+        "Tiklanish",
+        "Oziqlanish",
+        "Ajratish",
+        "Harakat"
+      ],
+      "answer": 0,
+      "explain": "Ko'payish va o'zini tiklash hayotning uzluksizligini ta'minlaydi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "O'zini tiklash xususiyati tirik organizmlarda umuman uchramaydi.",
+      "answer": false,
+      "explain": "Noto'g'ri: tirik organizmlar moddalar almashinuvi tufayli o'zini tiklash qobiliyatiga ega.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Tirik organizmlarning shikastlangan hujayra, to'qima yoki organlarini qisman yoki to'liq tiklay olish xossasi — bu ____.",
+      "answer": "Tiklanish",
+      "explain": "Ko'payish va o'zini tiklash hayotning uzluksizligini ta'minlaydi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Biogenetik va gomologik qonunlar» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Astronomik kuzatishlar asosida yaratilgan fizik qonunlar",
+        "Biologiyada keng qo'llanilgan taqqoslash usuli tufayli shakllangan muhim umumiy nazariy xulosalar",
+        "Bakteriyalarni faqat bo'yash orqali olingan rasmlar",
+        "Faqat eksperimental jarrohlik yo'li bilan aniqlangan kimyoviy formulalar"
+      ],
+      "answer": 1,
+      "explain": "Taqqoslash usuli yordamida biogenetik qonun va gomologik qatorlar yaratilgan.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "Gomologik qatorlar qonuni biologiyada faqat tarixiy usul natijasida yaratilgan.",
+      "answer": false,
+      "explain": "Noto'g'ri: darslikda taqqoslash usuli asosida hujayra nazariyasi, biogenetik va gomologik qatorlar qonunlari yaratilgani aytiladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Biologiyada keng qo'llanilgan taqqoslash usuli tufayli shakllangan muhim umumiy nazariy xulosalar — bu ____.",
+      "answer": "Qonuniyat",
+      "explain": "Taqqoslash usuli yordamida biogenetik qonun va gomologik qatorlar yaratilgan.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Biologiya atamasi» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Tarixiy usul organik olamning evolyutsion rivojlanishini ochib beradi.",
+        "Biologiya atamasini 1865-yilda Gregor Mendel fanga kiritgan.",
+        "Taqqoslash usuli hujayra nazariyasini yaratishga asos bo'ldi.",
+        "Kuzatish usuli tabiat hodisalarini tasvirlash va taqqoslashga asoslanadi."
+      ],
+      "answer": 1,
+      "explain": "Noto'g'ri: biologiya atamasini 1802-yilda J. B. Lamark va G. R. Treviranus kiritgan.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Kuzatish usuli» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Eksperimental usulni Abu Ali ibn Sino keng qo'llagan.",
+        "Taqqoslash usuli hujayra nazariyasini yaratishga asos bo'ldi.",
+        "Tarixiy usul organik olamning evolyutsion rivojlanishini ochib beradi.",
+        "Kuzatish usuli faqat laboratoriya tajribalari o'tkazishga asoslanadi."
+      ],
+      "answer": 3,
+      "explain": "Noto'g'ri: kuzatish usuli tabiat hodisalarini bevosita tasvirlash va taqqoslashga asoslanadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Taqqoslash usuli» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Eksperimental usulni Abu Ali ibn Sino keng qo'llagan.",
+        "Botanika o'simliklarni, zoologiya esa hayvonlarni o'rganadi.",
+        "Tarixiy usul organik olamning evolyutsion rivojlanishini ochib beradi.",
+        "Taqqoslash usuli faqat bir hujayrali suv o'tlarini o'stirishda qo'llaniladi."
+      ],
+      "answer": 3,
+      "explain": "Noto'g'ri: taqqoslash usuli hujayra nazariyasi va gomologik qatorlar qonuniga asos bo'lgan.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Tarixiy usul» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Eksperimental usulni Abu Ali ibn Sino keng qo'llagan.",
+        "Tarixiy usul biologiyada hujayra organoidlarini tez ajratib olish uchun ishlatiladi.",
+        "Assimilyatsiya jarayonida hujayrada murakkab organik moddalar sintezlanadi.",
+        "Botanika o'simliklarni, zoologiya esa hayvonlarni o'rganadi."
+      ],
+      "answer": 1,
+      "explain": "Noto'g'ri: tarixiy usul organik olamning tarixiy rivojlanish qonuniyatlarini aniqlaydi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Eksperimental usul» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Assimilyatsiya jarayonida hujayrada murakkab organik moddalar sintezlanadi.",
+        "Dissimilyatsiya jarayonida organik birikmalar parchalanib energiya ajratadi.",
+        "Botanika o'simliklarni, zoologiya esa hayvonlarni o'rganadi.",
+        "Eksperimental usulda organizmlarga hech qanday omil ta'sir ettirilmaydi."
+      ],
+      "answer": 3,
+      "explain": "Noto'g'ri: eksperimental usul aynan organizmga omil ta'sirini sinashga asoslanadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Botanika va zoologiya» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Botanika fani zamburug'lar va bakteriyalar tuzilishini maxsus o'rganadi.",
+        "Gomeostaz organizm ichki muhiti doimiyligini saqlash xususiyatidir.",
+        "Assimilyatsiya jarayonida hujayrada murakkab organik moddalar sintezlanadi.",
+        "Dissimilyatsiya jarayonida organik birikmalar parchalanib energiya ajratadi."
+      ],
+      "answer": 0,
+      "explain": "Noto'g'ri: botanika o'simliklarni, mikologiya zamburug'larni, mikrobiologiya bakteriyalarni o'rganadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Assimilyatsiya» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Assimilyatsiya natijasida murakkab moddalar parchalanib energiya ajraladi.",
+        "Qo'zg'aluvchanlik tirik organizmning tashqi ta'sirga javob reaksiyasidir.",
+        "Gomeostaz organizm ichki muhiti doimiyligini saqlash xususiyatidir.",
+        "Dissimilyatsiya jarayonida organik birikmalar parchalanib energiya ajratadi."
+      ],
+      "answer": 0,
+      "explain": "Noto'g'ri: moddalarning parchalanishi dissimilyatsiya, sintezlanishi esa assimilyatsiya deyiladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Dissimilyatsiya» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Gomeostaz organizm ichki muhiti doimiyligini saqlash xususiyatidir.",
+        "Irsiyat organizm belgilarini avlodlarga uzatishni ta'minlaydi.",
+        "Dissimilyatsiya organizmda yangi oqsillar sintezlanishini anglatadi.",
+        "Qo'zg'aluvchanlik tirik organizmning tashqi ta'sirga javob reaksiyasidir."
+      ],
+      "answer": 2,
+      "explain": "Noto'g'ri: yangi moddalar sintezi assimilyatsiya, parchalanishi esa dissimilyatsiyadir.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Gomeostaz» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Qo'zg'aluvchanlik tirik organizmning tashqi ta'sirga javob reaksiyasidir.",
+        "O'zgaruvchanlik organizmda yangi belgilar paydo bo'lishini ta'minlaydi.",
+        "Irsiyat organizm belgilarini avlodlarga uzatishni ta'minlaydi.",
+        "Gomeostaz organizmning tashqi muhit ta'sirida yangi belgilar hosil qilishidir."
+      ],
+      "answer": 3,
+      "explain": "Noto'g'ri: yangi belgilar hosil qilish o'zgaruvchanlik, ichki muhit doimiyligi esa gomeostazdir.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Qo'zg'aluvchanlik» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "O'sish miqdoriy ortish, rivojlanish esa sifat o'zgarishidir.",
+        "Qo'zg'aluvchanlik faqat yuksak hayvonlarda mavjud bo'lib, o'simliklarda uchramaydi.",
+        "O'zgaruvchanlik organizmda yangi belgilar paydo bo'lishini ta'minlaydi.",
+        "Irsiyat organizm belgilarini avlodlarga uzatishni ta'minlaydi."
+      ],
+      "answer": 1,
+      "explain": "Noto'g'ri: qo'zg'aluvchanlik barcha tirik organizmlarga, jumladan o'simliklarga ham xos.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Irsiyat» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "O'sish miqdoriy ortish, rivojlanish esa sifat o'zgarishidir.",
+        "Molekular darajada irsiy axborotni saqlash va uzatish boshlanadi.",
+        "O'zgaruvchanlik organizmda yangi belgilar paydo bo'lishini ta'minlaydi.",
+        "Irsiyat organizmning tashqi muhit ta'sirida o'z belgilarini o'zgartirishidir."
+      ],
+      "answer": 3,
+      "explain": "Noto'g'ri: belgilarni o'zgartirish o'zgaruvchanlik, avlodlarga uzatish esa irsiyatdir.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«O'zgaruvchanlik» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "O'zgaruvchanlik tirik organizmning ichki muhit tarkibini o'zgarmas saqlashidir.",
+        "O'sish miqdoriy ortish, rivojlanish esa sifat o'zgarishidir.",
+        "Hujayra barcha tirik organizmlar tuzilishining asosiy birligidir.",
+        "Molekular darajada irsiy axborotni saqlash va uzatish boshlanadi."
+      ],
+      "answer": 0,
+      "explain": "Noto'g'ri: ichki muhit doimiyligi gomeostaz, yangi belgilar hosil bo'lishi o'zgaruvchanlikdir.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«O'sish va rivojlanish» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Molekular darajada irsiy axborotni saqlash va uzatish boshlanadi.",
+        "Organizm darajasining asosiy tuzilish birligi individ hisoblanadi.",
+        "O'sish sifat o'zgarishlarini, rivojlanish esa faqat tana vaznining ortishini bildiradi.",
+        "Hujayra barcha tirik organizmlar tuzilishining asosiy birligidir."
+      ],
+      "answer": 2,
+      "explain": "Noto'g'ri: tana vazni va o'lchami ortishi o'sish, sifat o'zgarishlari rivojlanishdir.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Molekular daraja» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Hujayra barcha tirik organizmlar tuzilishining asosiy birligidir.",
+        "Molekular daraja hayotning tuzilish darajalari orasida eng yuqorisi hisoblanadi.",
+        "Dastlabki evolyutsion o'zgarishlar populyatsiya va tur darajasida kechadi.",
+        "Organizm darajasining asosiy tuzilish birligi individ hisoblanadi."
+      ],
+      "answer": 1,
+      "explain": "Noto'g'ri: eng quyi daraja molekular daraja, eng yuqori daraja esa biosferadir.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Hujayra darajasi» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Dastlabki evolyutsion o'zgarishlar populyatsiya va tur darajasida kechadi.",
+        "Hujayra darajasida faqat moddalarning fizik erishi amalga oshadi.",
+        "Organizm darajasining asosiy tuzilish birligi individ hisoblanadi.",
+        "Biogeotsenoz biosferaning energiya to'plovchi elementar birligidir."
+      ],
+      "answer": 1,
+      "explain": "Noto'g'ri: hujayra darajasida tiriklikning barcha asosiy xossalari namoyon bo'ladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Organizm darajasi» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Dastlabki evolyutsion o'zgarishlar populyatsiya va tur darajasida kechadi.",
+        "Biosfera hayotning tuzilish darajalari orasida eng yuqorisidir.",
+        "Biogeotsenoz biosferaning energiya to'plovchi elementar birligidir.",
+        "Organizm darajasida faqat ko'p hujayrali hayvonlar o'rganiladi."
+      ],
+      "answer": 3,
+      "explain": "Noto'g'ri: organizm darajasi bir hujayrali va ko'p hujayrali organizmlarni ham qamraydi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Populyatsiya-tur darajasi» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Biogeotsenoz biosferaning energiya to'plovchi elementar birligidir.",
+        "Alohida mustaqil yashovchi tirik organizm individ deb ataladi.",
+        "Biosfera hayotning tuzilish darajalari orasida eng yuqorisidir.",
+        "Dastlabki evolyutsion o'zgarishlar alohida molekula darajasida mustaqil amalga oshadi."
+      ],
+      "answer": 3,
+      "explain": "Noto'g'ri: elementar evolyutsion o'zgarishlar populyatsiya-tur darajasida boshlanadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Biogeotsenoz darajasi» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Biosfera hayotning tuzilish darajalari orasida eng yuqorisidir.",
+        "Alohida mustaqil yashovchi tirik organizm individ deb ataladi.",
+        "Biogeotsenoz faqat bitta hayvon turi yashaydigan yopiq hududdir.",
+        "Mikrobiologiya bakteriyalarni, virusologiya esa viruslarni o'rganadi."
+      ],
+      "answer": 2,
+      "explain": "Noto'g'ri: biogeotsenoz turli turlar va ularning anorganik muhiti birligidan iborat.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Darslik jumlasini to'ldiring: ____ biosferaning energiya to'plovchi elementar birligidir.",
+      "answer": "Biogeotsenoz",
+      "explain": "Biogeotsenoz biosferaning energiya to'plovchi elementar birligidir.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Biosfera darajasi» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Biokimyo hujayradagi kimyoviy tarkib va reaksiyalarni o'rganadi.",
+        "Mikrobiologiya bakteriyalarni, virusologiya esa viruslarni o'rganadi.",
+        "Biosfera darajasi biogeotsenoz darajasidan quyi pog'onada turadi.",
+        "Alohida mustaqil yashovchi tirik organizm individ deb ataladi."
+      ],
+      "answer": 2,
+      "explain": "Noto'g'ri: biosfera barcha biogeotsenozlarni birlashtiruvchi eng yuqori darajadir.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Individ tushunchasi» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Individ tushunchasi faqat bir nechta tur organizmlarining guruhini anglatadi.",
+        "Ekologiya organizm va muhit o'rtasidagi munosabatlarni o'rganadi.",
+        "Mikrobiologiya bakteriyalarni, virusologiya esa viruslarni o'rganadi.",
+        "Biokimyo hujayradagi kimyoviy tarkib va reaksiyalarni o'rganadi."
+      ],
+      "answer": 0,
+      "explain": "Noto'g'ri: individ alohida olingan yakka organizm birligidir.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Mikrobiologiya va virusologiya» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Virusologiya fani yuksak o'simliklarning urug'lanishini tadqiq qiladi.",
+        "Biokimyo hujayradagi kimyoviy tarkib va reaksiyalarni o'rganadi.",
+        "Sitologiya hujayrani, gistologiya esa to'qimalarni o'rganadi.",
+        "Ekologiya organizm va muhit o'rtasidagi munosabatlarni o'rganadi."
+      ],
+      "answer": 0,
+      "explain": "Noto'g'ri: virusologiya hayotning hujayrasiz shakllari — viruslarni o'rganadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Biokimyo va biofizika» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Ekologiya organizm va muhit o'rtasidagi munosabatlarni o'rganadi.",
+        "Sitologiya hujayrani, gistologiya esa to'qimalarni o'rganadi.",
+        "Biokimyo fani faqat organizmlarning tashqi shaklini tasvirlash bilan cheklanadi.",
+        "Morfologiya tuzilishni, fiziologiya esa organlar funksiyasini o'rganadi."
+      ],
+      "answer": 2,
+      "explain": "Noto'g'ri: tashqi shaklni morfologiya, kimyoviy jarayonlarni esa biokimyo o'rganadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Ekologiya fani» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Ko'payish va o'zini tiklash hayotning uzluksizligini ta'minlaydi.",
+        "Ekologiya fani faqat hujayra ichidagi organoidlar ishini o'rganadi.",
+        "Morfologiya tuzilishni, fiziologiya esa organlar funksiyasini o'rganadi.",
+        "Sitologiya hujayrani, gistologiya esa to'qimalarni o'rganadi."
+      ],
+      "answer": 1,
+      "explain": "Noto'g'ri: hujayra organoidlarini sitologiya, organizm va muhit munosabatini ekologiya o'rganadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Sitologiya va gistologiya» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Gistologiya fani sayyoramiz biosferasidagi iqlim o'zgarishlarini o'rganadi.",
+        "Taqqoslash usuli yordamida biogenetik qonun va gomologik qatorlar yaratilgan.",
+        "Morfologiya tuzilishni, fiziologiya esa organlar funksiyasini o'rganadi.",
+        "Ko'payish va o'zini tiklash hayotning uzluksizligini ta'minlaydi."
+      ],
+      "answer": 0,
+      "explain": "Noto'g'ri: gistologiya tirik organizm to'qimalarini o'rganuvchi fan tarmog'idir.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Morfologiya va fiziologiya» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Nafas olish barcha tirik organizmlarga xos muhim xususiyatdir.",
+        "Taqqoslash usuli yordamida biogenetik qonun va gomologik qatorlar yaratilgan.",
+        "Ko'payish va o'zini tiklash hayotning uzluksizligini ta'minlaydi.",
+        "Fiziologiya organizmlarning faqat tashqi ko'rinishi va rangini tasvirlaydi."
+      ],
+      "answer": 3,
+      "explain": "Noto'g'ri: tashqi tuzilishni morfologiya, organlar funksiyasini fiziologiya o'rganadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«O'zini-o'zi tiklash» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Taqqoslash usuli yordamida biogenetik qonun va gomologik qatorlar yaratilgan.",
+        "O'zini tiklash xususiyati tirik organizmlarda umuman uchramaydi.",
+        "Biologiya atamasini 1802-yilda Lamark va Treviranus kiritgan.",
+        "Nafas olish barcha tirik organizmlarga xos muhim xususiyatdir."
+      ],
+      "answer": 1,
+      "explain": "Noto'g'ri: tirik organizmlar moddalar almashinuvi tufayli o'zini tiklash qobiliyatiga ega.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Biogenetik va gomologik qonunlar» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Kuzatish usuli tabiat hodisalarini tasvirlash va taqqoslashga asoslanadi.",
+        "Nafas olish barcha tirik organizmlarga xos muhim xususiyatdir.",
+        "Biologiya atamasini 1802-yilda Lamark va Treviranus kiritgan.",
+        "Gomologik qatorlar qonuni biologiyada faqat tarixiy usul natijasida yaratilgan."
+      ],
+      "answer": 3,
+      "explain": "Noto'g'ri: darslikda taqqoslash usuli asosida hujayra nazariyasi, biogenetik va gomologik qatorlar qonunlari yaratilgani aytiladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Nafas olish xossasi» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Biologiya atamasini 1802-yilda Lamark va Treviranus kiritgan.",
+        "O'simliklar nafas olmasdan faqat fotosintez jarayonini amalga oshiradi.",
+        "Taqqoslash usuli hujayra nazariyasini yaratishga asos bo'ldi.",
+        "Kuzatish usuli tabiat hodisalarini tasvirlash va taqqoslashga asoslanadi."
+      ],
+      "answer": 1,
+      "explain": "Noto'g'ri: o'simliklar ham boshqa tirik organizmlar kabi doimiy ravishda nafas oladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "J. B. Lamark va G. R. Treviranus tomonidan «Biologiya» atamasini mustaqil fan nomi sifatida kiritish qachon amalga oshirilgan?",
+      "options": [
+        "1892-yil",
+        "1859-yil",
+        "1802-yil",
+        "1665-yil"
+      ],
+      "answer": 2,
+      "explain": "J. B. Lamark va G. R. Treviranus 1802-yilda bu kashfiyotni qilgan.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "J. B. Lamark va G. R. Treviranus ____ davrida «Biologiya» atamasini mustaqil fan nomi sifatida kiritishni amalga oshirgan.",
+      "answer": [
+        "1802-yil",
+        "1802"
+      ],
+      "explain": "J. B. Lamark va G. R. Treviranus (1802-yil) — «Biologiya» atamasini mustaqil fan nomi sifatida kiritish.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Hayotning tuzilish darajalari» ko'rsatkichiga oid NOTO'G'RI raqamli ma'lumotni aniqlang:",
+      "options": [
+        "Biologiya atamasini 1802-yilda Lamark va Treviranus kiritgan.",
+        "Kuzatish usuli tabiat hodisalarini tasvirlash va taqqoslashga asoslanadi.",
+        "Biologiya darsligida hayotning faqat uchta tuzilish darajasi ko'rsatilgan.",
+        "Taqqoslash usuli hujayra nazariyasini yaratishga asos bo'ldi."
+      ],
+      "answer": 2,
+      "explain": "Noto'g'ri: hayotning 6 ta tuzilish darajasi mavjud (molekular, hujayra, organizm, populyatsiya-tur, biogeotsenoz, biosfera).",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Biologiya tadqiqot usullari» ko'rsatkichiga oid NOTO'G'RI raqamli ma'lumotni aniqlang:",
+      "options": [
+        "Biologiyada faqat bitta umumiy kuzatish usulidan foydalaniladi.",
+        "Kuzatish usuli tabiat hodisalarini tasvirlash va taqqoslashga asoslanadi.",
+        "Tarixiy usul organik olamning evolyutsion rivojlanishini ochib beradi.",
+        "Taqqoslash usuli hujayra nazariyasini yaratishga asos bo'ldi."
+      ],
+      "answer": 0,
+      "explain": "Noto'g'ri: biologiyada 4 ta asosiy usul (kuzatish, taqqoslash, tarixiy, eksperimental) qo'llaniladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagilardan qaysi belgi Dissimilyatsiyadan farqli ravishda aynan Assimilyatsiyaga xos?",
+      "options": [
+        "Organik moddalarning parchalanishi va energiya ajralishi",
+        "Ichki haroratni saqlash",
+        "Organik moddalarning sintezlanishi va energiya sarflanishi",
+        "Tashqi muhitga chiqindilar ajratish"
+      ],
+      "answer": 2,
+      "explain": "Assimilyatsiyaga xos xususiyat: organik moddalarning sintezlanishi va energiya sarflanishi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagilardan qaysi xususiyat Assimilyatsiyadan farqli ravishda Dissimilyatsiyaga xos?",
+      "options": [
+        "Ichki haroratni saqlash",
+        "Organik moddalarning sintezlanishi va energiya sarflanishi",
+        "Tashqi muhitga chiqindilar ajratish",
+        "Organik moddalarning parchalanishi va energiya ajralishi"
+      ],
+      "answer": 3,
+      "explain": "Dissimilyatsiyaga xos xususiyat: organik moddalarning parchalanishi va energiya ajralishi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Assimilyatsiya» va «Dissimilyatsiya» juftligiga TEGISHLI BO'LMAGAN fikr qaysi?",
+      "options": [
+        "Faqat o'simliklarda kechishi",
+        "Dissimilyatsiya: organik moddalarning parchalanishi va energiya ajralishi",
+        "Moddalar va energiya almashinuvining uzviy ikki tomonini tashkil etishi",
+        "Assimilyatsiya: organik moddalarning sintezlanishi va energiya sarflanishi"
+      ],
+      "answer": 0,
+      "explain": "Noto'g'ri fikr: «Faqat o'simliklarda kechishi» ularning hech biriga mos emas.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "Dissimilyatsiya uchun xos belgi aynan «organik moddalarning sintezlanishi va energiya sarflanishi» hisoblanadi.",
+      "answer": false,
+      "explain": "Noto'g'ri: bu xususiyat Assimilyatsiyaga xos, Dissimilyatsiyaga esa «organik moddalarning parchalanishi va energiya ajralishi» xos.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagilardan qaysi belgi Biogeotsenoz darajasidan farqli ravishda aynan Populyatsiya-tur darajasiga xos?",
+      "options": [
+        "Bir turga mansub individlar jamoasi bo'lib, evolyutsion o'zgarishlar boshlanishi",
+        "Faqat viruslar darajasida kechishi",
+        "Turli turlar va anorganik muhit birligi bo'lib, biosferaning elementar birligi ekanligi",
+        "Plastik almashinuvni boshqarishi"
+      ],
+      "answer": 0,
+      "explain": "Populyatsiya-tur darajasiga xos xususiyat: bir turga mansub individlar jamoasi bo'lib, evolyutsion o'zgarishlar boshlanishi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagilardan qaysi xususiyat Populyatsiya-tur darajasidan farqli ravishda Biogeotsenoz darajasiga xos?",
+      "options": [
+        "Plastik almashinuvni boshqarishi",
+        "Turli turlar va anorganik muhit birligi bo'lib, biosferaning elementar birligi ekanligi",
+        "Bir turga mansub individlar jamoasi bo'lib, evolyutsion o'zgarishlar boshlanishi",
+        "Faqat viruslar darajasida kechishi"
+      ],
+      "answer": 1,
+      "explain": "Biogeotsenoz darajasiga xos xususiyat: turli turlar va anorganik muhit birligi bo'lib, biosferaning elementar birligi ekanligi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Populyatsiya-tur darajasi» va «Biogeotsenoz darajasi» juftligiga TEGISHLI BO'LMAGAN fikr qaysi?",
+      "options": [
+        "Organizmlarning guruh bo'lib yashashi bilan bog'liq yuqori daraja ekanligi",
+        "Populyatsiya-tur darajasi: bir turga mansub individlar jamoasi bo'lib, evolyutsion o'zgarishlar boshlanishi",
+        "Faqat bir hujayrali mavjudotlarga xosligi",
+        "Biogeotsenoz darajasi: turli turlar va anorganik muhit birligi bo'lib, biosferaning elementar birligi ekanligi"
+      ],
+      "answer": 2,
+      "explain": "Noto'g'ri fikr: «Faqat bir hujayrali mavjudotlarga xosligi» ularning hech biriga mos emas.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "Biogeotsenoz darajasi uchun xos belgi aynan «bir turga mansub individlar jamoasi bo'lib, evolyutsion o'zgarishlar boshlanishi» hisoblanadi.",
+      "answer": false,
+      "explain": "Noto'g'ri: bu xususiyat Populyatsiya-tur darajasiga xos, Biogeotsenoz darajasiga esa «turli turlar va anorganik muhit birligi bo'lib, biosferaning elementar birligi ekanligi» xos.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ketma-ketliklardan qaysi biri hayotning tuzilish darajalarini eng quyidan eng yuqoriga to'g'ri tartibda ko'rsatadi?",
+      "options": [
+        "Hujayra -> molekular -> organizm -> biogeotsenoz -> populyatsiya-tur -> biosfera",
+        "Molekular -> organizm -> hujayra -> populyatsiya-tur -> biosfera -> biogeotsenoz",
+        "Organizm -> molekular -> hujayra -> biogeotsenoz -> populyatsiya-tur -> biosfera",
+        "Molekular -> hujayra -> organizm -> populyatsiya-tur -> biogeotsenoz -> biosfera"
+      ],
+      "answer": 3,
+      "explain": "Tuzilish darajalari quyidan yuqoriga: molekular, hujayra, organizm, populyatsiya-tur, biogeotsenoz, biosfera.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Biologiya darsligiga ko'ra, qaysi tuzilish darajasida «energiyani to'plash va taqsimlash» asosiy jarayon sifatida alohida ta'kidlanadi?",
+      "options": [
+        "Biogeotsenoz darajasida",
+        "Organizm darajasida",
+        "Populyatsiya-tur darajasida",
+        "Molekular darajada"
+      ],
+      "answer": 0,
+      "explain": "Biogeotsenoz darajasida energiyani to'plash va taqsimlash kechadi, u biosferaning elementar birligidir.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Qaysi biologik jarayon natijasida organizm yashash muhitining o'zgaruvchan sharoitlariga moslashib boradi?",
+      "options": [
+        "Faqat hujayra membranasi yorilishi",
+        "Faqat modda chiqarish",
+        "O'zgaruvchanlik va evolyutsion rivojlanish",
+        "Nafas olishning to'xtashi"
+      ],
+      "answer": 2,
+      "explain": "O'zgaruvchanlik organizmlarning o'zgaruvchan muhit sharoitlariga moslashishini ta'minlaydi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Tirik organizmlarning harakatlanish xususiyati o'simliklarda qanday shaklda namoyon bo'ladi?",
+      "options": [
+        "O'simliklarda hech qanday harakat shakli kuzatilmaydi",
+        "Faqat ildizlarning tuproqdan butunlay uzilib ko'chishida",
+        "Quyoshga intilish, gul ochilishi va yopilishi kabi harakatlarda",
+        "Faqat qishda barglarning qorayib qolishida"
+      ],
+      "answer": 2,
+      "explain": "O'simliklar o'sib quyoshga intiladi, gullari ochilib-yopiladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Qaysi ikki usul birgalikda hujayra nazariyasi, biogenetik qonun va gomologik qatorlar qonunining shakllanishiga bevosita poydevor bo'lgan?",
+      "options": [
+        "Kuzatish va taqqoslash usullari",
+        "Tarixiy va molekular usullar",
+        "Rentgen va sentrifugalash",
+        "Genetik muhandislik va klonlash"
+      ],
+      "answer": 0,
+      "explain": "Kuzatish va taqqoslash usullari ko'plab biologik nazariya va qonunlarga asos bo'lgan.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Molekular daraja» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Organizm darajasida faqat ko'p hujayrali hayvonlar o'rganiladi.",
+        "Molekular daraja hayotning tuzilish darajalari orasida eng yuqorisi hisoblanadi.",
+        "Hujayra darajasida faqat moddalarning fizik erishi amalga oshadi.",
+        "Molekular darajada irsiy axborotni saqlash va uzatish boshlanadi."
+      ],
+      "answer": 3,
+      "explain": "Molekular darajada irsiy axborotni saqlash va uzatish boshlanadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Darslik jumlasini to'ldiring: ____ darajada irsiy axborotni saqlash va uzatish boshlanadi.",
+      "answer": "Molekular",
+      "explain": "Molekular darajada irsiy axborotni saqlash va uzatish boshlanadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Hujayra darajasi» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Hujayra barcha tirik organizmlar tuzilishining asosiy birligidir.",
+        "Hujayra darajasida faqat moddalarning fizik erishi amalga oshadi.",
+        "Organizm darajasida faqat ko'p hujayrali hayvonlar o'rganiladi.",
+        "Dastlabki evolyutsion o'zgarishlar alohida molekula darajasida mustaqil amalga oshadi."
+      ],
+      "answer": 0,
+      "explain": "Hujayra barcha tirik organizmlar tuzilishining asosiy birligidir.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Darslik jumlasini to'ldiring: ____ barcha tirik organizmlar tuzilishining asosiy birligidir.",
+      "answer": "Hujayra",
+      "explain": "Hujayra barcha tirik organizmlar tuzilishining asosiy birligidir.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Organizm darajasi» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Organizm darajasida faqat ko'p hujayrali hayvonlar o'rganiladi.",
+        "Dastlabki evolyutsion o'zgarishlar alohida molekula darajasida mustaqil amalga oshadi.",
+        "Organizm darajasining asosiy tuzilish birligi individ hisoblanadi.",
+        "Biogeotsenoz faqat bitta hayvon turi yashaydigan yopiq hududdir."
+      ],
+      "answer": 2,
+      "explain": "Organizm darajasining asosiy tuzilish birligi individ hisoblanadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Darslik jumlasini to'ldiring: ____ darajasining asosiy tuzilish birligi individ hisoblanadi.",
+      "answer": "Organizm",
+      "explain": "Organizm darajasining asosiy tuzilish birligi individ hisoblanadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Populyatsiya-tur darajasi» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Dastlabki evolyutsion o'zgarishlar alohida molekula darajasida mustaqil amalga oshadi.",
+        "Dastlabki evolyutsion o'zgarishlar populyatsiya va tur darajasida kechadi.",
+        "Biogeotsenoz faqat bitta hayvon turi yashaydigan yopiq hududdir.",
+        "Biosfera darajasi biogeotsenoz darajasidan quyi pog'onada turadi."
+      ],
+      "answer": 1,
+      "explain": "Dastlabki evolyutsion o'zgarishlar populyatsiya va tur darajasida kechadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Darslik jumlasini to'ldiring: Dastlabki evolyutsion o'zgarishlar ____ va tur darajasida kechadi.",
+      "answer": "Populyatsiya",
+      "explain": "Dastlabki evolyutsion o'zgarishlar populyatsiya va tur darajasida kechadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Biogeotsenoz darajasi» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Biogeotsenoz biosferaning energiya to'plovchi elementar birligidir.",
+        "Biosfera darajasi biogeotsenoz darajasidan quyi pog'onada turadi.",
+        "Individ tushunchasi faqat bir nechta tur organizmlarining guruhini anglatadi.",
+        "Biogeotsenoz faqat bitta hayvon turi yashaydigan yopiq hududdir."
+      ],
+      "answer": 0,
+      "explain": "Biogeotsenoz biosferaning energiya to'plovchi elementar birligidir.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Biosfera darajasi» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Biosfera darajasi biogeotsenoz darajasidan quyi pog'onada turadi.",
+        "Biosfera hayotning tuzilish darajalari orasida eng yuqorisidir.",
+        "Virusologiya fani yuksak o'simliklarning urug'lanishini tadqiq qiladi.",
+        "Individ tushunchasi faqat bir nechta tur organizmlarining guruhini anglatadi."
+      ],
+      "answer": 1,
+      "explain": "Biosfera hayotning tuzilish darajalari orasida eng yuqorisidir.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Darslik jumlasini to'ldiring: ____ hayotning tuzilish darajalari orasida eng yuqorisidir.",
+      "answer": "Biosfera",
+      "explain": "Biosfera hayotning tuzilish darajalari orasida eng yuqorisidir.",
+      "difficulty": "medium"
+    }
+  ],
+  "cards": [
+    [
+      "Biologiya",
+      "Biologiya atamasini 1802-yilda Lamark va Treviranus kiritgan."
+    ],
+    [
+      "Kuzatish",
+      "Tirik organizmlar va tabiat hodisalarini tasvirlash va taqqoslashga"
+    ],
+    [
+      "Taqqoslash",
+      "Taqqoslash usuli hujayra nazariyasini yaratishga asos bo'ldi."
+    ],
+    [
+      "Tarixiy usul",
+      "Tarixiy usul organik olamning evolyutsion rivojlanishini ochib beradi."
+    ],
+    [
+      "Eksperimental",
+      "Eksperimental usulni Abu Ali ibn Sino keng qo'llagan."
+    ],
+    [
+      "Botanika",
+      "Botanika o'simliklarni, zoologiya esa hayvonlarni o'rganadi."
+    ],
+    [
+      "Assimilyatsiya",
+      "Tashqi muhitdan olingan moddalardan organizmning o'ziga xos organik"
+    ],
+    [
+      "Dissimilyatsiya",
+      "Murakkab organik birikmalarning parchalanishi va organizm hayot"
+    ],
+    [
+      "Gomeostaz",
+      "Gomeostaz organizm ichki muhiti doimiyligini saqlash xususiyatidir."
+    ],
+    [
+      "Qo'zg'aluvchanlik",
+      "Tirik organizmlarning tashqi va ichki muhit ta'sirlariga tanlab javob"
+    ],
+    [
+      "Irsiyat",
+      "Irsiyat organizm belgilarini avlodlarga uzatishni ta'minlaydi."
+    ],
+    [
+      "O'zgaruvchanlik",
+      "Organizmlarning o'z ajdodlaridan farq qiluvchi yangi belgi va"
+    ],
+    [
+      "Rivojlanish",
+      "O'sish miqdoriy ortish, rivojlanish esa sifat o'zgarishidir."
+    ],
+    [
+      "Molekular",
+      "Molekular darajada irsiy axborotni saqlash va uzatish boshlanadi."
+    ],
+    [
+      "Hujayra",
+      "Hujayra barcha tirik organizmlar tuzilishining asosiy birligidir."
+    ],
+    [
+      "Organizm",
+      "Organizm darajasining asosiy tuzilish birligi individ hisoblanadi."
+    ],
+    [
+      "Populyatsiya",
+      "Dastlabki evolyutsion o'zgarishlar boshlanadigan"
+    ],
+    [
+      "Biogeotsenoz",
+      "Biogeotsenoz biosferaning energiya to'plovchi elementar birligidir."
+    ],
+    [
+      "Biosfera",
+      "Biosfera hayotning tuzilish darajalari orasida eng yuqorisidir."
+    ],
+    [
+      "Individ",
+      "Alohida mustaqil yashovchi tirik organizm individ deb ataladi."
+    ],
+    [
+      "Virusologiya",
+      "Mikrobiologiya bakteriyalarni, virusologiya esa viruslarni o'rganadi."
+    ],
+    [
+      "Biokimyo",
+      "Biokimyo hujayradagi kimyoviy tarkib va reaksiyalarni o'rganadi."
+    ],
+    [
+      "Ekologiya",
+      "Ekologiya organizm va muhit o'rtasidagi munosabatlarni o'rganadi."
+    ],
+    [
+      "Sitologiya",
+      "Sitologiya hujayrani, gistologiya esa to'qimalarni o'rganadi."
+    ],
+    [
+      "Fiziologiya",
+      "Organizmlar va organlarning tashqi hamda ichki tuzilishi va hayotiy"
+    ],
+    [
+      "Tiklanish",
+      "Ko'payish va o'zini tiklash hayotning uzluksizligini ta'minlaydi."
+    ],
+    [
+      "Qonuniyat",
+      "Biologiyada keng qo'llanilgan taqqoslash usuli tufayli shakllangan"
+    ],
+    [
+      "Nafas olish",
+      "Nafas olish barcha tirik organizmlarga xos muhim xususiyatdir."
+    ],
+    [
+      "J. B. Lamark va G. R. Treviranus",
+      "1802-yil: «Biologiya» atamasini mustaqil fan nomi sifatida kiritish"
+    ],
+    [
+      "Ch. Darvin",
+      "XIX asr: Biologiyada tarixiy usul asosida evolyutsion ta'limotni asosl"
+    ],
+    [
+      "Abu Ali ibn Sino",
+      "X–XI asrlar: Biologiya va tibbiyotda eksperimental usulni keng qo'llas"
+    ],
+    [
+      "Hayotning tuzilish darajalari",
+      "6 ta"
+    ],
+    [
+      "Biologiya tadqiqot usullari",
+      "4 ta"
+    ],
+    [
+      "Mikologiya",
+      "Zamburug'larni o'rganuvchi fan"
+    ],
+    [
+      "Gistologiya",
+      "To'qimalarni o'rganuvchi fan"
+    ],
+    [
+      "Embriologiya",
+      "Murtak rivojlanishini o'rganuvchi fan"
+    ],
+    [
+      "Sistematika",
+      "Organizmlarni tasniflovchi fan"
+    ]
+  ]
+}

@@ -1,0 +1,2679 @@
+{
+  "id": "g9-uz-biologiya-10-moddalar-energiya-almashinuvi-glikoliz",
+  "subjectId": "g9-uz-biologiya",
+  "grade": "9",
+  "lang": "uz",
+  "subjectName": "Biologiya",
+  "topicTitle": "30–32-§. Moddalar almashinuvi (anabolizm, katabolizm) va energiya almashinuvi bosqichlari",
+  "title": "30–32-§. Moddalar almashinuvi (anabolizm, katabolizm) va energiya almashinuvi bosqichlari",
+  "source": "Biologiya 9-sinf (2019), V bob, 30–32-§, 77–84-betlar",
+  "questions": [
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Metabolizm» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Hujayra membranasining tuz eritmasida ajralishi",
+        "Hujayrada kechadigan barcha kimyoviy reaksiyalar (anabolizm va katabolizm) majmuasi",
+        "Faqat organik moddalarning kislorodsiz parchalanishi",
+        "Faqat o'simlik bargida kraxmal to'planishi"
+      ],
+      "answer": 1,
+      "explain": "Hujayradagi barcha assimilyatsiya va dissimilyatsiya reaksiyalari yig'indisi metabolizm deyiladi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Hujayrada kechadigan barcha kimyoviy reaksiyalar (anabolizm va katabolizm) majmuasi»?",
+      "options": [
+        "Anabolizm",
+        "Denaturatsiya",
+        "Metabolizm",
+        "Glikoliz"
+      ],
+      "answer": 2,
+      "explain": "Hujayradagi barcha assimilyatsiya va dissimilyatsiya reaksiyalari yig'indisi metabolizm deyiladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Hujayradagi barcha assimilyatsiya va dissimilyatsiya reaksiyalari yig'indisi metabolizm deyiladi.",
+      "answer": true,
+      "explain": "Hujayradagi barcha assimilyatsiya va dissimilyatsiya reaksiyalari yig'indisi metabolizm deyiladi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Metabolizm faqat oqsillarning parchalanishini anglatib, sintez jarayonlarini qamramaydi.",
+      "answer": false,
+      "explain": "Noto'g'ri: metabolizm anabolizm (plastik) va katabolizm (energetik) almashinuvlarning birligidir.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Hujayrada kechadigan barcha kimyoviy reaksiyalar (anabolizm va katabolizm) majmuasi — bu ____.",
+      "answer": "Metabolizm",
+      "explain": "Hujayradagi barcha assimilyatsiya va dissimilyatsiya reaksiyalari yig'indisi metabolizm deyiladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Anabolizm (plastik almashinuv)» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Oddiy moddalardan hujayraning o'ziga xos oqsil, yog', uglevod va nuklein kislotalarini ATF sarflab sintezlash",
+        "Murakkab moddalarning parchalanib ATF sintezlanishi",
+        "Suyuqlikning vakuolaga kirishi",
+        "Tish emalida tuz to'planishi"
+      ],
+      "answer": 0,
+      "explain": "Plastik almashinuv (anabolizm) ATF energiyasi sarfi hisobiga organik moddalar sintezlaydi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Oddiy moddalardan hujayraning o'ziga xos oqsil, yog', uglevod va nuklein kislotalarini ATF sarflab sintezlash»?",
+      "options": [
+        "Glikoliz",
+        "Katabolizm",
+        "Gidroliz",
+        "Anabolizm"
+      ],
+      "answer": 3,
+      "explain": "Plastik almashinuv (anabolizm) ATF energiyasi sarfi hisobiga organik moddalar sintezlaydi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Plastik almashinuv (anabolizm) ATF energiyasi sarfi hisobiga organik moddalar sintezlaydi.",
+      "answer": true,
+      "explain": "Plastik almashinuv (anabolizm) ATF energiyasi sarfi hisobiga organik moddalar sintezlaydi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Anabolizm jarayonida ATF energiyasi sarflanmasdan balki ko'p miqdorda ATF ajraladi.",
+      "answer": false,
+      "explain": "Noto'g'ri: ATF katabolizm (energetik almashinuv) da hosil bo'lib, anabolizm (plastik almashinuv) da sarflanadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Oddiy moddalardan hujayraning o'ziga xos oqsil, yog', uglevod va nuklein kislotalarini ATF sarflab sintezlash — bu ____.",
+      "answer": "Anabolizm",
+      "explain": "Plastik almashinuv (anabolizm) ATF energiyasi sarfi hisobiga organik moddalar sintezlaydi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Katabolizm (energetik almashinuv)» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Yadroda DNK ning ikki hissa ortishi",
+        "Ribosomada aminokislotalardan oqsil yig'ilishi",
+        "Xloroplastda karbonat angidriddan glukoza hosil bo'lishi",
+        "Murakkab organik birikmalarning parchalanib, energiya (ATF va issiqlik) ajralishi bilan kechuvchi jarayon"
+      ],
+      "answer": 3,
+      "explain": "Energetik almashinuv (katabolizm) moddalarning parchalanib ATF hosil qilishidir.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Murakkab organik birikmalarning parchalanib, energiya (ATF va issiqlik) ajralishi bilan kechuvchi jarayon»?",
+      "options": [
+        "Anabolizm",
+        "Translyatsiya",
+        "Katabolizm",
+        "Replikatsiya"
+      ],
+      "answer": 2,
+      "explain": "Energetik almashinuv (katabolizm) moddalarning parchalanib ATF hosil qilishidir.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Energetik almashinuv (katabolizm) moddalarning parchalanib ATF hosil qilishidir.",
+      "answer": true,
+      "explain": "Energetik almashinuv (katabolizm) moddalarning parchalanib ATF hosil qilishidir.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Katabolizm jarayonida hujayra doimo tashqi energiya sarflab yangi biopolimerlar quradi.",
+      "answer": false,
+      "explain": "Noto'g'ri: katabolizm moddalarni parchalash orqali ATF energiyasi ajratuvchi jarayondir.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Murakkab organik birikmalarning parchalanib, energiya (ATF va issiqlik) ajralishi bilan kechuvchi jarayon — bu ____.",
+      "answer": "Katabolizm",
+      "explain": "Energetik almashinuv (katabolizm) moddalarning parchalanib ATF hosil qilishidir.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Bir kunlik inson ozuqasi» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Katta yoshli insonning bir sutkalik me'yoriy ozuqa ratsioni taxminan 3000 kkal energiya berishi kerak",
+        "Inson bir kunda 30 000 kkal iste'mol qilishi shart",
+        "Bir kunlik inson ehtiyoji atigi 200 kkal",
+        "Energiya faqat suv orqali olinadi"
+      ],
+      "answer": 0,
+      "explain": "Katta yoshli odamning bir kunlik me'yoriy ozuqasi taxminan 3000 kkal ni tashkil etadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Katta yoshli insonning bir sutkalik me'yoriy ozuqa ratsioni taxminan 3000 kkal energiya berishi kerak»?",
+      "options": [
+        "38 ATF",
+        "3000 kkal",
+        "200 kkal",
+        "2800 kJ"
+      ],
+      "answer": 1,
+      "explain": "Katta yoshli odamning bir kunlik me'yoriy ozuqasi taxminan 3000 kkal ni tashkil etadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "Katta yoshli odamning bir kunlik me'yoriy ozuqasi taxminan 3000 kkal ni tashkil etadi.",
+      "answer": true,
+      "explain": "Katta yoshli odamning bir kunlik me'yoriy ozuqasi taxminan 3000 kkal ni tashkil etadi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Odamning bir kunlik ozuqa me'yori bor-yo'g'i 300 kilokaloriyadan oshmaydi.",
+      "answer": false,
+      "explain": "Noto'g'ri: darslikka ko'ra bir kunlik normal ratsion ~3000 kkal energiya beradi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Katta yoshli insonning bir sutkalik me'yoriy ozuqa ratsioni taxminan 3000 kkal energiya berishi kerak — bu ____.",
+      "answer": [
+        "3000 kkal",
+        "3000"
+      ],
+      "explain": "Katta yoshli odamning bir kunlik me'yoriy ozuqasi taxminan 3000 kkal ni tashkil etadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Tayyorgarlik bosqichi» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Faqat o'simlik bargida yorug'likda boradigan bosqich",
+        "Sitoplazmada 2 ATF va sut kislota hosil bo'ladigan bosqich",
+        "Ovqat hazm qilish yo'lida va lizosomalarda kechadigan, ATF hosil bo'lmay 100% issiqlik ajraladigan birinchi bosqich",
+        "Mitoxondriya kristalarida 36 ATF hosil bo'ladigan bosqich"
+      ],
+      "answer": 2,
+      "explain": "Energiya almashinuvining tayyorgarlik bosqichida ATF hosil bo'lmaydi, energiya issiqlikda tarqaladi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Ovqat hazm qilish yo'lida va lizosomalarda kechadigan, ATF hosil bo'lmay 100% issiqlik ajraladigan birinchi bosqich»?",
+      "options": [
+        "Glikoliz",
+        "Fotosintez",
+        "Aerob bosqich",
+        "Tayyorgarlik"
+      ],
+      "answer": 3,
+      "explain": "Energiya almashinuvining tayyorgarlik bosqichida ATF hosil bo'lmaydi, energiya issiqlikda tarqaladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Energiya almashinuvining tayyorgarlik bosqichida ATF hosil bo'lmaydi, energiya issiqlikda tarqaladi.",
+      "answer": true,
+      "explain": "Energiya almashinuvining tayyorgarlik bosqichida ATF hosil bo'lmaydi, energiya issiqlikda tarqaladi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Tayyorgarlik bosqichida 1 mol glukozadan 36 molekula ATF sintezlanadi.",
+      "answer": false,
+      "explain": "Noto'g'ri: 36 ATF aerob bosqichda hosil bo'ladi; tayyorgarlik bosqichida energiyaning 100% i issiqlik sifatida tarqaladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Ovqat hazm qilish yo'lida va lizosomalarda kechadigan, ATF hosil bo'lmay 100% issiqlik ajraladigan birinchi bosqich — bu ____.",
+      "answer": "Tayyorgarlik",
+      "explain": "Energiya almashinuvining tayyorgarlik bosqichida ATF hosil bo'lmaydi, energiya issiqlikda tarqaladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Glikoliz (kislorodsiz bosqich)» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Mitoxondriyada kislorod ishtirokida 36 ATF hosil bo'ladigan bosqich",
+        "Sitoplazmada kechadigan, 1 mol glukoza 2 mol sut kislotaga parchalanib, 2 ATF (80 kJ) va 120 kJ issiqlik beradigan bosqich",
+        "Hazm kanalida kraxmalning glukozagacha gidrolizi",
+        "Xloroplastda suv fotolizi boradigan jarayon"
+      ],
+      "answer": 1,
+      "explain": "Glikoliz sitoplazmada kislorodsiz kechib, 2 molekula ATF va 2 sut kislota beradi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Sitoplazmada kechadigan, 1 mol glukoza 2 mol sut kislotaga parchalanib, 2 ATF (80 kJ) va 120 kJ issiqlik beradigan bosqich»?",
+      "options": [
+        "Glikoliz",
+        "Aerob nafas",
+        "Tayyorgarlik",
+        "Fotoliz"
+      ],
+      "answer": 0,
+      "explain": "Glikoliz sitoplazmada kislorodsiz kechib, 2 molekula ATF va 2 sut kislota beradi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Glikoliz sitoplazmada kislorodsiz kechib, 2 molekula ATF va 2 sut kislota beradi.",
+      "answer": true,
+      "explain": "Glikoliz sitoplazmada kislorodsiz kechib, 2 molekula ATF va 2 sut kislota beradi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Glikoliz jarayoni faqat mitoxondriya ichida ko'p kislorod ishtirokida kechadi.",
+      "answer": false,
+      "explain": "Noto'g'ri: glikoliz sitoplazmada kislorodsiz (anaerob) sharoitda boradi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Sitoplazmada kechadigan, 1 mol glukoza 2 mol sut kislotaga parchalanib, 2 ATF (80 kJ) va 120 kJ issiqlik beradigan bosqich — bu ____.",
+      "answer": "Glikoliz",
+      "explain": "Glikoliz sitoplazmada kislorodsiz kechib, 2 molekula ATF va 2 sut kislota beradi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Spirtli achish» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Bakteriyalarning azot o'zlashtirishi",
+        "Oqsillarning aminokislotalarga gidrolizi",
+        "Achitqi zamburug'i va ayrim o'simliklarda glukozaning kislorodsiz parchalanib etil spirti va CO2 (hamda 2 ATF) hosil qilishi",
+        "Sut kislotasining mitoxondriyada 36 ATF bilan parchalanishi"
+      ],
+      "answer": 2,
+      "explain": "Spirtli achishda 1 mol glukozadan 2 mol etil spirt, 2 CO2 va 2 ATF hosil bo'ladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Achitqi zamburug'i va ayrim o'simliklarda glukozaning kislorodsiz parchalanib etil spirti va CO2 (hamda 2 ATF) hosil qilishi»?",
+      "options": [
+        "Spirtli achish",
+        "Gidroliz",
+        "Fotosintez",
+        "Aerob nafas"
+      ],
+      "answer": 0,
+      "explain": "Spirtli achishda 1 mol glukozadan 2 mol etil spirt, 2 CO2 va 2 ATF hosil bo'ladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "Spirtli achishda 1 mol glukozadan 2 mol etil spirt, 2 CO2 va 2 ATF hosil bo'ladi.",
+      "answer": true,
+      "explain": "Spirtli achishda 1 mol glukozadan 2 mol etil spirt, 2 CO2 va 2 ATF hosil bo'ladi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Spirtli achish jarayonida kislorod yutilib, 38 molekula ATF sintezlanadi.",
+      "answer": false,
+      "explain": "Noto'g'ri: spirtli achish kislorodsiz kechadi va atigi 2 molekula ATF beradi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Achitqi zamburug'i va ayrim o'simliklarda glukozaning kislorodsiz parchalanib etil spirti va CO2 (hamda 2 ATF) hosil qilishi — bu ____.",
+      "answer": "Spirtli achish",
+      "explain": "Spirtli achishda 1 mol glukozadan 2 mol etil spirt, 2 CO2 va 2 ATF hosil bo'ladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Glikoliz energiya samaradorligi (200 kJ)» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "200 kJ ning barchasi 100% ATF ga aylanishi",
+        "Ajraladigan 200 kJ dan 80 kJ (40%) ikkita ATF da to'planishi, 120 kJ (60%) esa issiqlik sifatida tarqalishi",
+        "40% issiqlik va 60% ATF shaklida to'planishi",
+        "2600 kJ energiya ajralib chiqishi"
+      ],
+      "answer": 1,
+      "explain": "Glikolizda ajraladigan 200 kJ energiyaning 40 foizi (80 kJ) ATF da saqlanadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Ajraladigan 200 kJ dan 80 kJ (40%) ikkita ATF da to'planishi, 120 kJ (60%) esa issiqlik sifatida tarqalishi»?",
+      "options": [
+        "120 kJ (60%)",
+        "1520 kJ",
+        "2600 kJ",
+        "80 kJ (40%)"
+      ],
+      "answer": 3,
+      "explain": "Glikolizda ajraladigan 200 kJ energiyaning 40 foizi (80 kJ) ATF da saqlanadi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Glikolizda ajraladigan 200 kJ energiyaning 40 foizi (80 kJ) ATF da saqlanadi.",
+      "answer": true,
+      "explain": "Glikolizda ajraladigan 200 kJ energiyaning 40 foizi (80 kJ) ATF da saqlanadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Glikoliz bosqichida ajraladigan energiyaning 60 foizi ATF da to'planadi.",
+      "answer": false,
+      "explain": "Noto'g'ri: glikolizda 40% (80 kJ) ATF da saqlanadi, 60% (120 kJ) esa issiqlikka ketadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Ajraladigan 200 kJ dan 80 kJ (40%) ikkita ATF da to'planishi, 120 kJ (60%) esa issiqlik sifatida tarqalishi — bu ____.",
+      "answer": [
+        "80 kJ (40%)",
+        "40%",
+        "80 kJ"
+      ],
+      "explain": "Glikolizda ajraladigan 200 kJ energiyaning 40 foizi (80 kJ) ATF da saqlanadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Aerob bosqich (kislorodli)» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Mitoxondriya kristalarida 2 mol sut kislota CO2 va H2O gacha oksidlanib, 36 ATF (1440 kJ) va jami 2600 kJ berishi",
+        "Faqat 200 kJ energiya ajraladigan jarayon",
+        "Sitoplazmada sut kislotaning to'planib qolishi",
+        "Lizosomada kechadigan 2 ATF li bosqich"
+      ],
+      "answer": 0,
+      "explain": "Mitoxondriyadagi aerob bosqichda 1 mol glukoza qoldig'idan 36 ta ATF hosil bo'ladi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Mitoxondriya kristalarida 2 mol sut kislota CO2 va H2O gacha oksidlanib, 36 ATF (1440 kJ) va jami 2600 kJ berishi»?",
+      "options": [
+        "38 ATF",
+        "18 ATF",
+        "2 ATF",
+        "36 ATF"
+      ],
+      "answer": 3,
+      "explain": "Mitoxondriyadagi aerob bosqichda 1 mol glukoza qoldig'idan 36 ta ATF hosil bo'ladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Mitoxondriyadagi aerob bosqichda 1 mol glukoza qoldig'idan 36 ta ATF hosil bo'ladi.",
+      "answer": true,
+      "explain": "Mitoxondriyadagi aerob bosqichda 1 mol glukoza qoldig'idan 36 ta ATF hosil bo'ladi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Kislorodli aerob bosqich hujayra sitoplazmasida borib, atigi 2 ta ATF hosil qiladi.",
+      "answer": false,
+      "explain": "Noto'g'ri: aerob bosqich mitoxondriyada kechib, 36 ta ATF sintezlaydi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Mitoxondriya kristalarida 2 mol sut kislota CO2 va H2O gacha oksidlanib, 36 ATF (1440 kJ) va jami 2600 kJ berishi — bu ____.",
+      "answer": [
+        "36 ATF",
+        "36"
+      ],
+      "explain": "Mitoxondriyadagi aerob bosqichda 1 mol glukoza qoldig'idan 36 ta ATF hosil bo'ladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Aerob bosqich FIK (55,4%)» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Aerob bosqichda 2600 kJ dan 10% i ATF ga o'tishi",
+        "Aerob bosqichda ajraladigan 2600 kJ ning 1440 kJ i (55,4%) 36 ta ATF da to'planib, 44,6% i (1160 kJ) issiqlikka ketishi",
+        "55,4% i issiqlikka ketib, 44,6% i ATF da saqlanishi",
+        "Jami 200 kJ energiya ajralishi"
+      ],
+      "answer": 1,
+      "explain": "Aerob bosqich energiyasining 55,4 foizi ATF bog'larida, 44,6 foizi issiqlikda bo'ladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Aerob bosqichda ajraladigan 2600 kJ ning 1440 kJ i (55,4%) 36 ta ATF da to'planib, 44,6% i (1160 kJ) issiqlikka ketishi»?",
+      "options": [
+        "40%",
+        "60%",
+        "55,4%",
+        "44,6%"
+      ],
+      "answer": 2,
+      "explain": "Aerob bosqich energiyasining 55,4 foizi ATF bog'larida, 44,6 foizi issiqlikda bo'ladi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Aerob bosqich energiyasining 55,4 foizi ATF bog'larida, 44,6 foizi issiqlikda bo'ladi.",
+      "answer": true,
+      "explain": "Aerob bosqich energiyasining 55,4 foizi ATF bog'larida, 44,6 foizi issiqlikda bo'ladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Mitoxondriyadagi aerob bosqichda energiyaning 100 foizi ATF shaklida saqlanadi.",
+      "answer": false,
+      "explain": "Noto'g'ri: aerob bosqichda ~55,4% (1440 kJ) ATF da to'planadi, ~44,6% (1160 kJ) issiqlik sifatida tarqaladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Aerob bosqichda ajraladigan 2600 kJ ning 1440 kJ i (55,4%) 36 ta ATF da to'planib, 44,6% i (1160 kJ) issiqlikka ketishi — bu ____.",
+      "answer": [
+        "55,4%",
+        "55.4%"
+      ],
+      "explain": "Aerob bosqich energiyasining 55,4 foizi ATF bog'larida, 44,6 foizi issiqlikda bo'ladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «To'liq oksidlanish natijasi (38 ATF)» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Jami 40 ATF va 4000 kJ energiya",
+        "Jami 18 ATF va 1000 kJ energiya",
+        "180 g (1 mol) glukoza to'liq oksidlanganda jami 38 ATF (1520 kJ) va 1280 kJ issiqlik (jami 2800 kJ) hosil bo'lishi",
+        "Jami 2 ATF va 200 kJ energiya"
+      ],
+      "answer": 2,
+      "explain": "1 mol glukoza to'liq oksidlanganda jami 38 ATF va 2800 kJ energiya ajraladi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «180 g (1 mol) glukoza to'liq oksidlanganda jami 38 ATF (1520 kJ) va 1280 kJ issiqlik (jami 2800 kJ) hosil bo'lishi»?",
+      "options": [
+        "38 ATF",
+        "76 ATF",
+        "36 ATF",
+        "2 ATF"
+      ],
+      "answer": 0,
+      "explain": "1 mol glukoza to'liq oksidlanganda jami 38 ATF va 2800 kJ energiya ajraladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "1 mol glukoza to'liq oksidlanganda jami 38 ATF va 2800 kJ energiya ajraladi.",
+      "answer": true,
+      "explain": "1 mol glukoza to'liq oksidlanganda jami 38 ATF va 2800 kJ energiya ajraladi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "1 mol glukoza to'liq parchalanganda atigi 2 molekula ATF hosil bo'ladi.",
+      "answer": false,
+      "explain": "Noto'g'ri: 2 ATF faqat glikolizda hosil bo'ladi; to'liq oksidlanishda 2 + 36 = 38 ta ATF sintezlanadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: 180 g (1 mol) glukoza to'liq oksidlanganda jami 38 ATF (1520 kJ) va 1280 kJ issiqlik (jami 2800 kJ) hosil bo'lishi — bu ____.",
+      "answer": [
+        "38 ATF",
+        "38"
+      ],
+      "explain": "1 mol glukoza to'liq oksidlanganda jami 38 ATF va 2800 kJ energiya ajraladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Aerob va anaerob samaradorlik farqi» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Aerob va anaerob nafas bir xil 38 ATF beradi",
+        "Kislorod yetishmaganda hujayra ayni miqdorda ATF olish uchun 18–20 barobar ko'p glukoza sarflashga majbur bo'ladi",
+        "Glikoliz aerob nafasdan 18 barobar samaraliroq",
+        "Kislorodsiz muhitda glukoza 20 marta kamroq sarflanadi"
+      ],
+      "answer": 1,
+      "explain": "Aerob bosqich bo'lmasa, ayni ATF uchun taxminan 20 barobar ko'p glukoza sarflanadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Kislorod yetishmaganda hujayra ayni miqdorda ATF olish uchun 18–20 barobar ko'p glukoza sarflashga majbur bo'ladi»?",
+      "options": [
+        "2 barobar",
+        "100 barobar",
+        "Bir xil",
+        "18–20 barobar"
+      ],
+      "answer": 3,
+      "explain": "Aerob bosqich bo'lmasa, ayni ATF uchun taxminan 20 barobar ko'p glukoza sarflanadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "Aerob bosqich bo'lmasa, ayni ATF uchun taxminan 20 barobar ko'p glukoza sarflanadi.",
+      "answer": true,
+      "explain": "Aerob bosqich bo'lmasa, ayni ATF uchun taxminan 20 barobar ko'p glukoza sarflanadi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Kislorodsiz glikoliz ham mitoxondriyadagi aerob nafas kabi 38 ATF beradi.",
+      "answer": false,
+      "explain": "Noto'g'ri: glikolizda 2 ATF, to'liq oksidlanishda 38 ATF hosil bo'ladi (deyarli 19–20 barobar farq).",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Kislorod yetishmaganda hujayra ayni miqdorda ATF olish uchun 18–20 barobar ko'p glukoza sarflashga majbur bo'ladi — bu ____.",
+      "answer": "18–20 barobar",
+      "explain": "Aerob bosqich bo'lmasa, ayni ATF uchun taxminan 20 barobar ko'p glukoza sarflanadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Hazm fermentlari gidrolizi» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Sut kislota CO2 va H2O gacha oksidlanadi",
+        "Monomerlardan ATF sarflab polimerlar quriladi",
+        "Tayyorgarlik bosqichida oqsillar aminokislotalarga, kraxmal glukozaga, yog'lar glitserin va yog' kislotalarga parchalanadi",
+        "Ribosomada peptid bog'lar tuziladi"
+      ],
+      "answer": 2,
+      "explain": "Tayyorgarlik bosqichida biopolimerlar suv ishtirokida monomerlarga qadar gidrolizlanadi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Tayyorgarlik bosqichida oqsillar aminokislotalarga, kraxmal glukozaga, yog'lar glitserin va yog' kislotalarga parchalanadi»?",
+      "options": [
+        "Replikatsiya",
+        "Fotosintez",
+        "Transkripsiya",
+        "Gidroliz"
+      ],
+      "answer": 3,
+      "explain": "Tayyorgarlik bosqichida biopolimerlar suv ishtirokida monomerlarga qadar gidrolizlanadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Tayyorgarlik bosqichida biopolimerlar suv ishtirokida monomerlarga qadar gidrolizlanadi.",
+      "answer": true,
+      "explain": "Tayyorgarlik bosqichida biopolimerlar suv ishtirokida monomerlarga qadar gidrolizlanadi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Tayyorgarlik bosqichida aminokislotalardan yangi hujayra oqsillari sintezlanadi.",
+      "answer": false,
+      "explain": "Noto'g'ri: tayyorgarlik bosqichi katabolizmning boshlanishi bo'lib, biopolimerlarning parchalanishidir.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Tayyorgarlik bosqichida oqsillar aminokislotalarga, kraxmal glukozaga, yog'lar glitserin va yog' kislotalarga parchalanadi — bu ____.",
+      "answer": "Gidroliz",
+      "explain": "Tayyorgarlik bosqichida biopolimerlar suv ishtirokida monomerlarga qadar gidrolizlanadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Sut kislota (C3H6O3)» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Aerob bosqichda ajraladigan oxirgi gaz modda",
+        "Glikoliz natijasida 1 mol glukozadan hosil bo'ladigan 2 mol uch uglerodli birikma; jismoniy zo'riqishda muskulda to'planadi",
+        "Xloroplastda hosil bo'ladigan pigment",
+        "Oqsil sintezining dastlabki monomeri"
+      ],
+      "answer": 1,
+      "explain": "Anaerob glikolizda 1 molekula glukozadan 2 molekula sut kislota va 2 ATF hosil bo'ladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Glikoliz natijasida 1 mol glukozadan hosil bo'ladigan 2 mol uch uglerodli birikma; jismoniy zo'riqishda muskulda to'planadi»?",
+      "options": [
+        "Sut kislota",
+        "Xlorofill",
+        "Urea",
+        "Etil spirt"
+      ],
+      "answer": 0,
+      "explain": "Anaerob glikolizda 1 molekula glukozadan 2 molekula sut kislota va 2 ATF hosil bo'ladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "Anaerob glikolizda 1 molekula glukozadan 2 molekula sut kislota va 2 ATF hosil bo'ladi.",
+      "answer": true,
+      "explain": "Anaerob glikolizda 1 molekula glukozadan 2 molekula sut kislota va 2 ATF hosil bo'ladi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Odam muskullarida kuchli jismoniy mashq paytida glikolizdan etil spirt to'planadi.",
+      "answer": false,
+      "explain": "Noto'g'ri: hayvon va odam muskullarida kislorodsiz glikolizda sut kislota hosil bo'ladi (spirtli achish achitqiga xos).",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Glikoliz natijasida 1 mol glukozadan hosil bo'ladigan 2 mol uch uglerodli birikma; jismoniy zo'riqishda muskulda to'planadi — bu ____.",
+      "answer": "Sut kislota",
+      "explain": "Anaerob glikolizda 1 molekula glukozadan 2 molekula sut kislota va 2 ATF hosil bo'ladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Mitoxondriya kristalarida oksidlanish» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Aerob bosqich mitoxondriya ichki membranasidagi kristalar sirtida joylashgan maxsus fermentlar ishtirokida kechadi",
+        "Hujayra devori tashqarisida boradi",
+        "Lizosomalarning kislotali muhitida boradi",
+        "Endoplazmatik to'r kanallarida kechadi"
+      ],
+      "answer": 0,
+      "explain": "Energiya almashinuvining kislorodli aerob bosqichi mitoxondriya kristalarida amalga oshadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Aerob bosqich mitoxondriya ichki membranasidagi kristalar sirtida joylashgan maxsus fermentlar ishtirokida kechadi»?",
+      "options": [
+        "Tilakoidlar",
+        "Sitoplazma",
+        "Kristalar",
+        "Yadrocha"
+      ],
+      "answer": 2,
+      "explain": "Energiya almashinuvining kislorodli aerob bosqichi mitoxondriya kristalarida amalga oshadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "Energiya almashinuvining kislorodli aerob bosqichi mitoxondriya kristalarida amalga oshadi.",
+      "answer": true,
+      "explain": "Energiya almashinuvining kislorodli aerob bosqichi mitoxondriya kristalarida amalga oshadi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Kislorodli bosqichdagi 36 ta ATF lizosomalar membranasida sintezlanadi.",
+      "answer": false,
+      "explain": "Noto'g'ri: aerob bosqich va 36 ATF sintezi mitoxondriya kristalarida kechadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Aerob bosqich mitoxondriya ichki membranasidagi kristalar sirtida joylashgan maxsus fermentlar ishtirokida kechadi — bu ____.",
+      "answer": "Kristalar",
+      "explain": "Energiya almashinuvining kislorodli aerob bosqichi mitoxondriya kristalarida amalga oshadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Issiqlik energiyasi ahamiyati» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Hech qanday biologik foyda bermay yo'qoladi",
+        "Faqat yorug'lik chiqarishga ketadi",
+        "Hujayrani darhol qizdirib denaturatsiyaga uchratadi",
+        "Katabolizm bosqichlarida issiqlik ko'rinishida tarqalgan energiya issiqqonli organizmlarda tana haroratini doimiy saqlashga xizmat qiladi"
+      ],
+      "answer": 3,
+      "explain": "Katabolizmda ajralgan issiqlik issiqqonli hayvonlarda tana haroratini saqlashga sarflanadi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Katabolizm bosqichlarida issiqlik ko'rinishida tarqalgan energiya issiqqonli organizmlarda tana haroratini doimiy saqlashga xizmat qiladi»?",
+      "options": [
+        "Xlorofill sintezi",
+        "Tana harorati",
+        "Plazmoliz",
+        "Krossingover"
+      ],
+      "answer": 1,
+      "explain": "Katabolizmda ajralgan issiqlik issiqqonli hayvonlarda tana haroratini saqlashga sarflanadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Katabolizmda ajralgan issiqlik issiqqonli hayvonlarda tana haroratini saqlashga sarflanadi.",
+      "answer": true,
+      "explain": "Katabolizmda ajralgan issiqlik issiqqonli hayvonlarda tana haroratini saqlashga sarflanadi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Katabolizm paytida issiqlik energiyasi faqat o'simlik barglarida ajraladi.",
+      "answer": false,
+      "explain": "Noto'g'ri: barcha tirik hujayralar katabolizmida issiqlik ajraladi va u ayniqsa issiqqonli hayvonlar haroratini ushlaydi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Katabolizm bosqichlarida issiqlik ko'rinishida tarqalgan energiya issiqqonli organizmlarda tana haroratini doimiy saqlashga xizmat qiladi — bu ____.",
+      "answer": "Tana harorati",
+      "explain": "Katabolizmda ajralgan issiqlik issiqqonli hayvonlarda tana haroratini saqlashga sarflanadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Anaerob va aerob bog'liqligi» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Aerob organizmlarda glikolizda hosil bo'lgan sut kislota (pirouzum/sut) keyingi kislorodli bosqich uchun xomashyo bo'lib xizmat qiladi",
+        "Glikolizsiz mitoxondriyada glukoza to'g'ridan to'g'ri yonadi",
+        "Aerob bosqich glikolizdan oldin sodir bo'ladi",
+        "Tayyorgarlik bosqichi faqat aerobdan keyin keladi"
+      ],
+      "answer": 0,
+      "explain": "Energiya almashinuvi tayyorgarlik, kislorodsiz (glikoliz) va kislorodli (aerob) bosqichlardan iborat.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Aerob organizmlarda glikolizda hosil bo'lgan sut kislota (pirouzum/sut) keyingi kislorodli bosqich uchun xomashyo bo'lib xizmat qiladi»?",
+      "options": [
+        "Bitta bosqich",
+        "Uch bosqich",
+        "Faqat fotoliz",
+        "Besh bosqich"
+      ],
+      "answer": 1,
+      "explain": "Energiya almashinuvi tayyorgarlik, kislorodsiz (glikoliz) va kislorodli (aerob) bosqichlardan iborat.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Energiya almashinuvi tayyorgarlik, kislorodsiz (glikoliz) va kislorodli (aerob) bosqichlardan iborat.",
+      "answer": true,
+      "explain": "Energiya almashinuvi tayyorgarlik, kislorodsiz (glikoliz) va kislorodli (aerob) bosqichlardan iborat.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Energiya almashinuvida kislorodli aerob bosqich glikolizdan oldin sodir bo'ladi.",
+      "answer": false,
+      "explain": "Noto'g'ri: tartib — 1) tayyorgarlik, 2) glikoliz (kislorodsiz), 3) aerob (kislorodli) bosqich.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Aerob organizmlarda glikolizda hosil bo'lgan sut kislota (pirouzum/sut) keyingi kislorodli bosqich uchun xomashyo bo'lib xizmat qiladi — bu ____.",
+      "answer": "Uch bosqich",
+      "explain": "Energiya almashinuvi tayyorgarlik, kislorodsiz (glikoliz) va kislorodli (aerob) bosqichlardan iborat.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «1280 kJ issiqlik ulushi» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "200 kJ issiqlik va 2600 kJ ATF ga ketishi",
+        "1520 kJ issiqlik va 1280 kJ ATF ga ketishi",
+        "2800 kJ ning barchasi issiqlikka ketishi",
+        "1 mol glukoza to'liq oksidlanganda ajraladigan jami 2800 kJ dan 1520 kJ i 38 ATF da saqlanib, 1280 kJ i issiqlik bo'lib tarqaladi"
+      ],
+      "answer": 3,
+      "explain": "1 mol glukozaning to'liq parchalanishida 1520 kJ ATF da saqlanadi, 1280 kJ issiqlikka o'tadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «1 mol glukoza to'liq oksidlanganda ajraladigan jami 2800 kJ dan 1520 kJ i 38 ATF da saqlanib, 1280 kJ i issiqlik bo'lib tarqaladi»?",
+      "options": [
+        "2800 kJ",
+        "1520 kJ",
+        "1280 kJ",
+        "120 kJ"
+      ],
+      "answer": 2,
+      "explain": "1 mol glukozaning to'liq parchalanishida 1520 kJ ATF da saqlanadi, 1280 kJ issiqlikka o'tadi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "1 mol glukozaning to'liq parchalanishida 1520 kJ ATF da saqlanadi, 1280 kJ issiqlikka o'tadi.",
+      "answer": true,
+      "explain": "1 mol glukozaning to'liq parchalanishida 1520 kJ ATF da saqlanadi, 1280 kJ issiqlikka o'tadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Glukoza to'liq oksidlanganda 1280 kJ energiya ATF larda, 1520 kJ esa issiqlikda bo'ladi.",
+      "answer": false,
+      "explain": "Noto'g'ri: 38 × 40 = 1520 kJ ATF bog'larida to'planadi, 2800 − 1520 = 1280 kJ issiqlik bo'ladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: 1 mol glukoza to'liq oksidlanganda ajraladigan jami 2800 kJ dan 1520 kJ i 38 ATF da saqlanib, 1280 kJ i issiqlik bo'lib tarqaladi — bu ____.",
+      "answer": [
+        "1280 kJ",
+        "1280"
+      ],
+      "explain": "1 mol glukozaning to'liq parchalanishida 1520 kJ ATF da saqlanadi, 1280 kJ issiqlikka o'tadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Metabolizm» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Metabolizm faqat oqsillarning parchalanishini anglatib, sintez jarayonlarini qamramaydi.",
+        "Katta yoshli odamning bir kunlik me'yoriy ozuqasi taxminan 3000 kkal ni tashkil etadi.",
+        "Energetik almashinuv (katabolizm) moddalarning parchalanib ATF hosil qilishidir.",
+        "Plastik almashinuv (anabolizm) ATF energiyasi sarfi hisobiga organik moddalar sintezlaydi."
+      ],
+      "answer": 0,
+      "explain": "Noto'g'ri: metabolizm anabolizm (plastik) va katabolizm (energetik) almashinuvlarning birligidir.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Metabolizm» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Metabolizm faqat oqsillarning parchalanishini anglatib, sintez jarayonlarini qamramaydi.",
+        "Hujayradagi barcha assimilyatsiya va dissimilyatsiya reaksiyalari yig'indisi metabolizm deyiladi.",
+        "Anabolizm jarayonida ATF energiyasi sarflanmasdan balki ko'p miqdorda ATF ajraladi.",
+        "Katabolizm jarayonida hujayra doimo tashqi energiya sarflab yangi biopolimerlar quradi."
+      ],
+      "answer": 1,
+      "explain": "Hujayradagi barcha assimilyatsiya va dissimilyatsiya reaksiyalari yig'indisi metabolizm deyiladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Darslik jumlasini to'ldiring: Hujayradagi barcha assimilyatsiya va dissimilyatsiya reaksiyalari yig'indisi ____ deyiladi.",
+      "answer": "Metabolizm",
+      "explain": "Hujayradagi barcha assimilyatsiya va dissimilyatsiya reaksiyalari yig'indisi metabolizm deyiladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Anabolizm (plastik almashinuv)» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Katta yoshli odamning bir kunlik me'yoriy ozuqasi taxminan 3000 kkal ni tashkil etadi.",
+        "Energiya almashinuvining tayyorgarlik bosqichida ATF hosil bo'lmaydi, energiya issiqlikda tarqaladi.",
+        "Anabolizm jarayonida ATF energiyasi sarflanmasdan balki ko'p miqdorda ATF ajraladi.",
+        "Energetik almashinuv (katabolizm) moddalarning parchalanib ATF hosil qilishidir."
+      ],
+      "answer": 2,
+      "explain": "Noto'g'ri: ATF katabolizm (energetik almashinuv) da hosil bo'lib, anabolizm (plastik almashinuv) da sarflanadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Anabolizm (plastik almashinuv)» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Odamning bir kunlik ozuqa me'yori bor-yo'g'i 300 kilokaloriyadan oshmaydi.",
+        "Katabolizm jarayonida hujayra doimo tashqi energiya sarflab yangi biopolimerlar quradi.",
+        "Anabolizm jarayonida ATF energiyasi sarflanmasdan balki ko'p miqdorda ATF ajraladi.",
+        "Plastik almashinuv (anabolizm) ATF energiyasi sarfi hisobiga organik moddalar sintezlaydi."
+      ],
+      "answer": 3,
+      "explain": "Plastik almashinuv (anabolizm) ATF energiyasi sarfi hisobiga organik moddalar sintezlaydi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Katabolizm (energetik almashinuv)» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Katabolizm jarayonida hujayra doimo tashqi energiya sarflab yangi biopolimerlar quradi.",
+        "Katta yoshli odamning bir kunlik me'yoriy ozuqasi taxminan 3000 kkal ni tashkil etadi.",
+        "Energiya almashinuvining tayyorgarlik bosqichida ATF hosil bo'lmaydi, energiya issiqlikda tarqaladi.",
+        "Glikoliz sitoplazmada kislorodsiz kechib, 2 molekula ATF va 2 sut kislota beradi."
+      ],
+      "answer": 0,
+      "explain": "Noto'g'ri: katabolizm moddalarni parchalash orqali ATF energiyasi ajratuvchi jarayondir.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Katabolizm (energetik almashinuv)» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Odamning bir kunlik ozuqa me'yori bor-yo'g'i 300 kilokaloriyadan oshmaydi.",
+        "Katabolizm jarayonida hujayra doimo tashqi energiya sarflab yangi biopolimerlar quradi.",
+        "Energetik almashinuv (katabolizm) moddalarning parchalanib ATF hosil qilishidir.",
+        "Tayyorgarlik bosqichida 1 mol glukozadan 36 molekula ATF sintezlanadi."
+      ],
+      "answer": 2,
+      "explain": "Energetik almashinuv (katabolizm) moddalarning parchalanib ATF hosil qilishidir.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Bir kunlik inson ozuqasi» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Energiya almashinuvining tayyorgarlik bosqichida ATF hosil bo'lmaydi, energiya issiqlikda tarqaladi.",
+        "Spirtli achishda 1 mol glukozadan 2 mol etil spirt, 2 CO2 va 2 ATF hosil bo'ladi.",
+        "Glikoliz sitoplazmada kislorodsiz kechib, 2 molekula ATF va 2 sut kislota beradi.",
+        "Odamning bir kunlik ozuqa me'yori bor-yo'g'i 300 kilokaloriyadan oshmaydi."
+      ],
+      "answer": 3,
+      "explain": "Noto'g'ri: darslikka ko'ra bir kunlik normal ratsion ~3000 kkal energiya beradi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Bir kunlik inson ozuqasi» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Glikoliz jarayoni faqat mitoxondriya ichida ko'p kislorod ishtirokida kechadi.",
+        "Katta yoshli odamning bir kunlik me'yoriy ozuqasi taxminan 3000 kkal ni tashkil etadi.",
+        "Odamning bir kunlik ozuqa me'yori bor-yo'g'i 300 kilokaloriyadan oshmaydi.",
+        "Tayyorgarlik bosqichida 1 mol glukozadan 36 molekula ATF sintezlanadi."
+      ],
+      "answer": 1,
+      "explain": "Katta yoshli odamning bir kunlik me'yoriy ozuqasi taxminan 3000 kkal ni tashkil etadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Darslik jumlasini to'ldiring: Katta yoshli odamning bir kunlik me'yoriy ozuqasi taxminan ____ ni tashkil etadi.",
+      "answer": [
+        "3000 kkal",
+        "3000"
+      ],
+      "explain": "Katta yoshli odamning bir kunlik me'yoriy ozuqasi taxminan 3000 kkal ni tashkil etadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Tayyorgarlik bosqichi» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Glikolizda ajraladigan 200 kJ energiyaning 40 foizi (80 kJ) ATF da saqlanadi.",
+        "Glikoliz sitoplazmada kislorodsiz kechib, 2 molekula ATF va 2 sut kislota beradi.",
+        "Tayyorgarlik bosqichida 1 mol glukozadan 36 molekula ATF sintezlanadi.",
+        "Spirtli achishda 1 mol glukozadan 2 mol etil spirt, 2 CO2 va 2 ATF hosil bo'ladi."
+      ],
+      "answer": 2,
+      "explain": "Noto'g'ri: 36 ATF aerob bosqichda hosil bo'ladi; tayyorgarlik bosqichida energiyaning 100% i issiqlik sifatida tarqaladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Tayyorgarlik bosqichi» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Tayyorgarlik bosqichida 1 mol glukozadan 36 molekula ATF sintezlanadi.",
+        "Energiya almashinuvining tayyorgarlik bosqichida ATF hosil bo'lmaydi, energiya issiqlikda tarqaladi.",
+        "Glikoliz jarayoni faqat mitoxondriya ichida ko'p kislorod ishtirokida kechadi.",
+        "Spirtli achish jarayonida kislorod yutilib, 38 molekula ATF sintezlanadi."
+      ],
+      "answer": 1,
+      "explain": "Energiya almashinuvining tayyorgarlik bosqichida ATF hosil bo'lmaydi, energiya issiqlikda tarqaladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Darslik jumlasini to'ldiring: Energiya almashinuvining ____ bosqichida ATF hosil bo'lmaydi, energiya issiqlikda tarqaladi.",
+      "answer": "Tayyorgarlik",
+      "explain": "Energiya almashinuvining tayyorgarlik bosqichida ATF hosil bo'lmaydi, energiya issiqlikda tarqaladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Glikoliz (kislorodsiz bosqich)» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Glikoliz jarayoni faqat mitoxondriya ichida ko'p kislorod ishtirokida kechadi.",
+        "Mitoxondriyadagi aerob bosqichda 1 mol glukoza qoldig'idan 36 ta ATF hosil bo'ladi.",
+        "Spirtli achishda 1 mol glukozadan 2 mol etil spirt, 2 CO2 va 2 ATF hosil bo'ladi.",
+        "Glikolizda ajraladigan 200 kJ energiyaning 40 foizi (80 kJ) ATF da saqlanadi."
+      ],
+      "answer": 0,
+      "explain": "Noto'g'ri: glikoliz sitoplazmada kislorodsiz (anaerob) sharoitda boradi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Glikoliz (kislorodsiz bosqich)» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Glikoliz bosqichida ajraladigan energiyaning 60 foizi ATF da to'planadi.",
+        "Spirtli achish jarayonida kislorod yutilib, 38 molekula ATF sintezlanadi.",
+        "Glikoliz jarayoni faqat mitoxondriya ichida ko'p kislorod ishtirokida kechadi.",
+        "Glikoliz sitoplazmada kislorodsiz kechib, 2 molekula ATF va 2 sut kislota beradi."
+      ],
+      "answer": 3,
+      "explain": "Glikoliz sitoplazmada kislorodsiz kechib, 2 molekula ATF va 2 sut kislota beradi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Darslik jumlasini to'ldiring: ____ sitoplazmada kislorodsiz kechib, 2 molekula ATF va 2 sut kislota beradi.",
+      "answer": "Glikoliz",
+      "explain": "Glikoliz sitoplazmada kislorodsiz kechib, 2 molekula ATF va 2 sut kislota beradi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Spirtli achish» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Glikolizda ajraladigan 200 kJ energiyaning 40 foizi (80 kJ) ATF da saqlanadi.",
+        "Mitoxondriyadagi aerob bosqichda 1 mol glukoza qoldig'idan 36 ta ATF hosil bo'ladi.",
+        "Spirtli achish jarayonida kislorod yutilib, 38 molekula ATF sintezlanadi.",
+        "Aerob bosqich energiyasining 55,4 foizi ATF bog'larida, 44,6 foizi issiqlikda bo'ladi."
+      ],
+      "answer": 2,
+      "explain": "Noto'g'ri: spirtli achish kislorodsiz kechadi va atigi 2 molekula ATF beradi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Spirtli achish» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Kislorodli aerob bosqich hujayra sitoplazmasida borib, atigi 2 ta ATF hosil qiladi.",
+        "Spirtli achishda 1 mol glukozadan 2 mol etil spirt, 2 CO2 va 2 ATF hosil bo'ladi.",
+        "Glikoliz bosqichida ajraladigan energiyaning 60 foizi ATF da to'planadi.",
+        "Spirtli achish jarayonida kislorod yutilib, 38 molekula ATF sintezlanadi."
+      ],
+      "answer": 1,
+      "explain": "Spirtli achishda 1 mol glukozadan 2 mol etil spirt, 2 CO2 va 2 ATF hosil bo'ladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Glikoliz energiya samaradorligi (200 kJ)» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "1 mol glukoza to'liq oksidlanganda jami 38 ATF va 2800 kJ energiya ajraladi.",
+        "Mitoxondriyadagi aerob bosqichda 1 mol glukoza qoldig'idan 36 ta ATF hosil bo'ladi.",
+        "Aerob bosqich energiyasining 55,4 foizi ATF bog'larida, 44,6 foizi issiqlikda bo'ladi.",
+        "Glikoliz bosqichida ajraladigan energiyaning 60 foizi ATF da to'planadi."
+      ],
+      "answer": 3,
+      "explain": "Noto'g'ri: glikolizda 40% (80 kJ) ATF da saqlanadi, 60% (120 kJ) esa issiqlikka ketadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Glikoliz energiya samaradorligi (200 kJ)» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Glikolizda ajraladigan 200 kJ energiyaning 40 foizi (80 kJ) ATF da saqlanadi.",
+        "Glikoliz bosqichida ajraladigan energiyaning 60 foizi ATF da to'planadi.",
+        "Kislorodli aerob bosqich hujayra sitoplazmasida borib, atigi 2 ta ATF hosil qiladi.",
+        "Mitoxondriyadagi aerob bosqichda energiyaning 100 foizi ATF shaklida saqlanadi."
+      ],
+      "answer": 0,
+      "explain": "Glikolizda ajraladigan 200 kJ energiyaning 40 foizi (80 kJ) ATF da saqlanadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Aerob bosqich (kislorodli)» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "1 mol glukoza to'liq oksidlanganda jami 38 ATF va 2800 kJ energiya ajraladi.",
+        "Kislorodli aerob bosqich hujayra sitoplazmasida borib, atigi 2 ta ATF hosil qiladi.",
+        "Aerob bosqich bo'lmasa, ayni ATF uchun taxminan 20 barobar ko'p glukoza sarflanadi.",
+        "Aerob bosqich energiyasining 55,4 foizi ATF bog'larida, 44,6 foizi issiqlikda bo'ladi."
+      ],
+      "answer": 1,
+      "explain": "Noto'g'ri: aerob bosqich mitoxondriyada kechib, 36 ta ATF sintezlaydi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Aerob bosqich (kislorodli)» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "1 mol glukoza to'liq parchalanganda atigi 2 molekula ATF hosil bo'ladi.",
+        "Kislorodli aerob bosqich hujayra sitoplazmasida borib, atigi 2 ta ATF hosil qiladi.",
+        "Mitoxondriyadagi aerob bosqichda 1 mol glukoza qoldig'idan 36 ta ATF hosil bo'ladi.",
+        "Mitoxondriyadagi aerob bosqichda energiyaning 100 foizi ATF shaklida saqlanadi."
+      ],
+      "answer": 2,
+      "explain": "Mitoxondriyadagi aerob bosqichda 1 mol glukoza qoldig'idan 36 ta ATF hosil bo'ladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Aerob bosqich FIK (55,4%)» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Mitoxondriyadagi aerob bosqichda energiyaning 100 foizi ATF shaklida saqlanadi.",
+        "Aerob bosqich bo'lmasa, ayni ATF uchun taxminan 20 barobar ko'p glukoza sarflanadi.",
+        "Tayyorgarlik bosqichida biopolimerlar suv ishtirokida monomerlarga qadar gidrolizlanadi.",
+        "1 mol glukoza to'liq oksidlanganda jami 38 ATF va 2800 kJ energiya ajraladi."
+      ],
+      "answer": 0,
+      "explain": "Noto'g'ri: aerob bosqichda ~55,4% (1440 kJ) ATF da to'planadi, ~44,6% (1160 kJ) issiqlik sifatida tarqaladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Aerob bosqich FIK (55,4%)» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Kislorodsiz glikoliz ham mitoxondriyadagi aerob nafas kabi 38 ATF beradi.",
+        "Mitoxondriyadagi aerob bosqichda energiyaning 100 foizi ATF shaklida saqlanadi.",
+        "1 mol glukoza to'liq parchalanganda atigi 2 molekula ATF hosil bo'ladi.",
+        "Aerob bosqich energiyasining 55,4 foizi ATF bog'larida, 44,6 foizi issiqlikda bo'ladi."
+      ],
+      "answer": 3,
+      "explain": "Aerob bosqich energiyasining 55,4 foizi ATF bog'larida, 44,6 foizi issiqlikda bo'ladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«To'liq oksidlanish natijasi (38 ATF)» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Tayyorgarlik bosqichida biopolimerlar suv ishtirokida monomerlarga qadar gidrolizlanadi.",
+        "1 mol glukoza to'liq parchalanganda atigi 2 molekula ATF hosil bo'ladi.",
+        "Aerob bosqich bo'lmasa, ayni ATF uchun taxminan 20 barobar ko'p glukoza sarflanadi.",
+        "Anaerob glikolizda 1 molekula glukozadan 2 molekula sut kislota va 2 ATF hosil bo'ladi."
+      ],
+      "answer": 1,
+      "explain": "Noto'g'ri: 2 ATF faqat glikolizda hosil bo'ladi; to'liq oksidlanishda 2 + 36 = 38 ta ATF sintezlanadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«To'liq oksidlanish natijasi (38 ATF)» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "1 mol glukoza to'liq oksidlanganda jami 38 ATF va 2800 kJ energiya ajraladi.",
+        "1 mol glukoza to'liq parchalanganda atigi 2 molekula ATF hosil bo'ladi.",
+        "Tayyorgarlik bosqichida aminokislotalardan yangi hujayra oqsillari sintezlanadi.",
+        "Kislorodsiz glikoliz ham mitoxondriyadagi aerob nafas kabi 38 ATF beradi."
+      ],
+      "answer": 0,
+      "explain": "1 mol glukoza to'liq oksidlanganda jami 38 ATF va 2800 kJ energiya ajraladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Darslik jumlasini to'ldiring: 1 mol glukoza to'liq oksidlanganda jami ____ va 2800 kJ energiya ajraladi.",
+      "answer": [
+        "38 ATF",
+        "38"
+      ],
+      "explain": "1 mol glukoza to'liq oksidlanganda jami 38 ATF va 2800 kJ energiya ajraladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Aerob va anaerob samaradorlik farqi» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Anaerob glikolizda 1 molekula glukozadan 2 molekula sut kislota va 2 ATF hosil bo'ladi.",
+        "Energiya almashinuvining kislorodli aerob bosqichi mitoxondriya kristalarida amalga oshadi.",
+        "Tayyorgarlik bosqichida biopolimerlar suv ishtirokida monomerlarga qadar gidrolizlanadi.",
+        "Kislorodsiz glikoliz ham mitoxondriyadagi aerob nafas kabi 38 ATF beradi."
+      ],
+      "answer": 3,
+      "explain": "Noto'g'ri: glikolizda 2 ATF, to'liq oksidlanishda 38 ATF hosil bo'ladi (deyarli 19–20 barobar farq).",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Aerob va anaerob samaradorlik farqi» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Odam muskullarida kuchli jismoniy mashq paytida glikolizdan etil spirt to'planadi.",
+        "Kislorodsiz glikoliz ham mitoxondriyadagi aerob nafas kabi 38 ATF beradi.",
+        "Aerob bosqich bo'lmasa, ayni ATF uchun taxminan 20 barobar ko'p glukoza sarflanadi.",
+        "Tayyorgarlik bosqichida aminokislotalardan yangi hujayra oqsillari sintezlanadi."
+      ],
+      "answer": 2,
+      "explain": "Aerob bosqich bo'lmasa, ayni ATF uchun taxminan 20 barobar ko'p glukoza sarflanadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Hazm fermentlari gidrolizi» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Tayyorgarlik bosqichida aminokislotalardan yangi hujayra oqsillari sintezlanadi.",
+        "Katabolizmda ajralgan issiqlik issiqqonli hayvonlarda tana haroratini saqlashga sarflanadi.",
+        "Energiya almashinuvining kislorodli aerob bosqichi mitoxondriya kristalarida amalga oshadi.",
+        "Anaerob glikolizda 1 molekula glukozadan 2 molekula sut kislota va 2 ATF hosil bo'ladi."
+      ],
+      "answer": 0,
+      "explain": "Noto'g'ri: tayyorgarlik bosqichi katabolizmning boshlanishi bo'lib, biopolimerlarning parchalanishidir.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Hazm fermentlari gidrolizi» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Odam muskullarida kuchli jismoniy mashq paytida glikolizdan etil spirt to'planadi.",
+        "Tayyorgarlik bosqichida biopolimerlar suv ishtirokida monomerlarga qadar gidrolizlanadi.",
+        "Kislorodli bosqichdagi 36 ta ATF lizosomalar membranasida sintezlanadi.",
+        "Tayyorgarlik bosqichida aminokislotalardan yangi hujayra oqsillari sintezlanadi."
+      ],
+      "answer": 1,
+      "explain": "Tayyorgarlik bosqichida biopolimerlar suv ishtirokida monomerlarga qadar gidrolizlanadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Sut kislota (C3H6O3)» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Energiya almashinuvining kislorodli aerob bosqichi mitoxondriya kristalarida amalga oshadi.",
+        "Energiya almashinuvi tayyorgarlik, kislorodsiz (glikoliz) va kislorodli (aerob) bosqichlardan iborat.",
+        "Odam muskullarida kuchli jismoniy mashq paytida glikolizdan etil spirt to'planadi.",
+        "Katabolizmda ajralgan issiqlik issiqqonli hayvonlarda tana haroratini saqlashga sarflanadi."
+      ],
+      "answer": 2,
+      "explain": "Noto'g'ri: hayvon va odam muskullarida kislorodsiz glikolizda sut kislota hosil bo'ladi (spirtli achish achitqiga xos).",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Sut kislota (C3H6O3)» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Odam muskullarida kuchli jismoniy mashq paytida glikolizdan etil spirt to'planadi.",
+        "Kislorodli bosqichdagi 36 ta ATF lizosomalar membranasida sintezlanadi.",
+        "Katabolizm paytida issiqlik energiyasi faqat o'simlik barglarida ajraladi.",
+        "Anaerob glikolizda 1 molekula glukozadan 2 molekula sut kislota va 2 ATF hosil bo'ladi."
+      ],
+      "answer": 3,
+      "explain": "Anaerob glikolizda 1 molekula glukozadan 2 molekula sut kislota va 2 ATF hosil bo'ladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Darslik jumlasini to'ldiring: Anaerob glikolizda 1 molekula glukozadan 2 molekula ____ va 2 ATF hosil bo'ladi.",
+      "answer": "Sut kislota",
+      "explain": "Anaerob glikolizda 1 molekula glukozadan 2 molekula sut kislota va 2 ATF hosil bo'ladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Mitoxondriya kristalarida oksidlanish» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "1 mol glukozaning to'liq parchalanishida 1520 kJ ATF da saqlanadi, 1280 kJ issiqlikka o'tadi.",
+        "Energiya almashinuvi tayyorgarlik, kislorodsiz (glikoliz) va kislorodli (aerob) bosqichlardan iborat.",
+        "Kislorodli bosqichdagi 36 ta ATF lizosomalar membranasida sintezlanadi.",
+        "Katabolizmda ajralgan issiqlik issiqqonli hayvonlarda tana haroratini saqlashga sarflanadi."
+      ],
+      "answer": 2,
+      "explain": "Noto'g'ri: aerob bosqich va 36 ATF sintezi mitoxondriya kristalarida kechadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Mitoxondriya kristalarida oksidlanish» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Energiya almashinuvining kislorodli aerob bosqichi mitoxondriya kristalarida amalga oshadi.",
+        "Energiya almashinuvida kislorodli aerob bosqich glikolizdan oldin sodir bo'ladi.",
+        "Kislorodli bosqichdagi 36 ta ATF lizosomalar membranasida sintezlanadi.",
+        "Katabolizm paytida issiqlik energiyasi faqat o'simlik barglarida ajraladi."
+      ],
+      "answer": 0,
+      "explain": "Energiya almashinuvining kislorodli aerob bosqichi mitoxondriya kristalarida amalga oshadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Issiqlik energiyasi ahamiyati» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Hujayradagi barcha assimilyatsiya va dissimilyatsiya reaksiyalari yig'indisi metabolizm deyiladi.",
+        "1 mol glukozaning to'liq parchalanishida 1520 kJ ATF da saqlanadi, 1280 kJ issiqlikka o'tadi.",
+        "Energiya almashinuvi tayyorgarlik, kislorodsiz (glikoliz) va kislorodli (aerob) bosqichlardan iborat.",
+        "Katabolizm paytida issiqlik energiyasi faqat o'simlik barglarida ajraladi."
+      ],
+      "answer": 3,
+      "explain": "Noto'g'ri: barcha tirik hujayralar katabolizmida issiqlik ajraladi va u ayniqsa issiqqonli hayvonlar haroratini ushlaydi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Issiqlik energiyasi ahamiyati» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Glukoza to'liq oksidlanganda 1280 kJ energiya ATF larda, 1520 kJ esa issiqlikda bo'ladi.",
+        "Katabolizmda ajralgan issiqlik issiqqonli hayvonlarda tana haroratini saqlashga sarflanadi.",
+        "Katabolizm paytida issiqlik energiyasi faqat o'simlik barglarida ajraladi.",
+        "Energiya almashinuvida kislorodli aerob bosqich glikolizdan oldin sodir bo'ladi."
+      ],
+      "answer": 1,
+      "explain": "Katabolizmda ajralgan issiqlik issiqqonli hayvonlarda tana haroratini saqlashga sarflanadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Anaerob va aerob bog'liqligi» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Plastik almashinuv (anabolizm) ATF energiyasi sarfi hisobiga organik moddalar sintezlaydi.",
+        "1 mol glukozaning to'liq parchalanishida 1520 kJ ATF da saqlanadi, 1280 kJ issiqlikka o'tadi.",
+        "Hujayradagi barcha assimilyatsiya va dissimilyatsiya reaksiyalari yig'indisi metabolizm deyiladi.",
+        "Energiya almashinuvida kislorodli aerob bosqich glikolizdan oldin sodir bo'ladi."
+      ],
+      "answer": 3,
+      "explain": "Noto'g'ri: tartib — 1) tayyorgarlik, 2) glikoliz (kislorodsiz), 3) aerob (kislorodli) bosqich.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Anaerob va aerob bog'liqligi» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Glukoza to'liq oksidlanganda 1280 kJ energiya ATF larda, 1520 kJ esa issiqlikda bo'ladi.",
+        "Energiya almashinuvi tayyorgarlik, kislorodsiz (glikoliz) va kislorodli (aerob) bosqichlardan iborat.",
+        "Metabolizm faqat oqsillarning parchalanishini anglatib, sintez jarayonlarini qamramaydi.",
+        "Energiya almashinuvida kislorodli aerob bosqich glikolizdan oldin sodir bo'ladi."
+      ],
+      "answer": 1,
+      "explain": "Energiya almashinuvi tayyorgarlik, kislorodsiz (glikoliz) va kislorodli (aerob) bosqichlardan iborat.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«1280 kJ issiqlik ulushi» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Glukoza to'liq oksidlanganda 1280 kJ energiya ATF larda, 1520 kJ esa issiqlikda bo'ladi.",
+        "Energetik almashinuv (katabolizm) moddalarning parchalanib ATF hosil qilishidir.",
+        "Hujayradagi barcha assimilyatsiya va dissimilyatsiya reaksiyalari yig'indisi metabolizm deyiladi.",
+        "Plastik almashinuv (anabolizm) ATF energiyasi sarfi hisobiga organik moddalar sintezlaydi."
+      ],
+      "answer": 0,
+      "explain": "Noto'g'ri: 38 × 40 = 1520 kJ ATF bog'larida to'planadi, 2800 − 1520 = 1280 kJ issiqlik bo'ladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«1280 kJ issiqlik ulushi» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Glukoza to'liq oksidlanganda 1280 kJ energiya ATF larda, 1520 kJ esa issiqlikda bo'ladi.",
+        "Metabolizm faqat oqsillarning parchalanishini anglatib, sintez jarayonlarini qamramaydi.",
+        "1 mol glukozaning to'liq parchalanishida 1520 kJ ATF da saqlanadi, 1280 kJ issiqlikka o'tadi.",
+        "Anabolizm jarayonida ATF energiyasi sarflanmasdan balki ko'p miqdorda ATF ajraladi."
+      ],
+      "answer": 2,
+      "explain": "1 mol glukozaning to'liq parchalanishida 1520 kJ ATF da saqlanadi, 1280 kJ issiqlikka o'tadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Darslik jumlasini to'ldiring: 1 mol glukozaning to'liq parchalanishida 1520 kJ ATF da saqlanadi, ____ issiqlikka o'tadi.",
+      "answer": [
+        "1280 kJ",
+        "1280"
+      ],
+      "explain": "1 mol glukozaning to'liq parchalanishida 1520 kJ ATF da saqlanadi, 1280 kJ issiqlikka o'tadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslik ma'lumotiga ko'ra, 1 mol (180 g) glukoza to'liq oksidlanishining umumiy ajraladigan energiya nechaga teng?",
+      "options": [
+        "2800 kJ",
+        "1520 kJ",
+        "200 kJ",
+        "3890 kJ"
+      ],
+      "answer": 0,
+      "explain": "180 gramm glukoza to'liq parchalanganda jami 2800 kilojoul energiya ajraladi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "fill",
+      "q": "1 mol (180 g) glukoza to'liq oksidlanishi uchun umumiy ajraladigan energiya — ____.",
+      "answer": [
+        "2800 kJ",
+        "2800"
+      ],
+      "explain": "180 gramm glukoza to'liq parchalanganda jami 2800 kilojoul energiya ajraladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "180 gramm glukoza to'liq parchalanganda jami 2800 kilojoul energiya ajraladi.",
+      "answer": true,
+      "explain": "180 gramm glukoza to'liq parchalanganda jami 2800 kilojoul energiya ajraladi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "1 mol glukoza to'liq oksidlanganda jami 200 kJ energiya ajraladi.",
+      "answer": false,
+      "explain": "Noto'g'ri: 200 kJ faqat glikolizga, 2800 kJ esa to'liq (glikoliz + aerob) oksidlanishga tegishli.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«1 mol (180 g) glukoza to'liq oksidlanishi» ko'rsatkichiga oid NOTO'G'RI raqamli ma'lumotni aniqlang:",
+      "options": [
+        "Energetik almashinuv (katabolizm) moddalarning parchalanib ATF hosil qilishidir.",
+        "Hujayradagi barcha assimilyatsiya va dissimilyatsiya reaksiyalari yig'indisi metabolizm deyiladi.",
+        "1 mol glukoza to'liq oksidlanganda jami 200 kJ energiya ajraladi.",
+        "Plastik almashinuv (anabolizm) ATF energiyasi sarfi hisobiga organik moddalar sintezlaydi."
+      ],
+      "answer": 2,
+      "explain": "Noto'g'ri: 200 kJ faqat glikolizga, 2800 kJ esa to'liq (glikoliz + aerob) oksidlanishga tegishli.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslik ma'lumotiga ko'ra, 38 ATF molekulasidagi energiyaning ATF bog'larida jamg'arilgan energiya nechaga teng?",
+      "options": [
+        "2800 kJ",
+        "80 kJ",
+        "1280 kJ",
+        "1520 kJ"
+      ],
+      "answer": 3,
+      "explain": "38 molekula ATF ning makroergik bog'larida 38 × 40 = 1520 kJ energiya to'planadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "38 ATF molekulasidagi energiya uchun ATF bog'larida jamg'arilgan energiya — ____.",
+      "answer": [
+        "1520 kJ",
+        "1520"
+      ],
+      "explain": "38 molekula ATF ning makroergik bog'larida 38 × 40 = 1520 kJ energiya to'planadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "38 molekula ATF ning makroergik bog'larida 38 × 40 = 1520 kJ energiya to'planadi.",
+      "answer": true,
+      "explain": "38 molekula ATF ning makroergik bog'larida 38 × 40 = 1520 kJ energiya to'planadi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "38 ta ATF molekulasida jami 2800 kJ energiya jamg'ariladi.",
+      "answer": false,
+      "explain": "Noto'g'ri: 2800 kJ dan 1520 kJ i 38 ATF da saqlanadi, qolgan 1280 kJ issiqlik bo'lib tarqaladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«38 ATF molekulasidagi energiya» ko'rsatkichiga oid NOTO'G'RI raqamli ma'lumotni aniqlang:",
+      "options": [
+        "Energetik almashinuv (katabolizm) moddalarning parchalanib ATF hosil qilishidir.",
+        "38 ta ATF molekulasida jami 2800 kJ energiya jamg'ariladi.",
+        "Katta yoshli odamning bir kunlik me'yoriy ozuqasi taxminan 3000 kkal ni tashkil etadi.",
+        "Plastik almashinuv (anabolizm) ATF energiyasi sarfi hisobiga organik moddalar sintezlaydi."
+      ],
+      "answer": 1,
+      "explain": "Noto'g'ri: 2800 kJ dan 1520 kJ i 38 ATF da saqlanadi, qolgan 1280 kJ issiqlik bo'lib tarqaladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Glikoliz bosqichi va Aerob bosqich o'rtasidagi umumiy belgi qaysi?",
+      "options": [
+        "Glukozadan ATF energiyasi olishga qaratilgan katabolik jarayonligi",
+        "ATF sarflamay fotosintez qilishi",
+        "Faqat lizosomada borishi",
+        "100% issiqlik ajratishi"
+      ],
+      "answer": 0,
+      "explain": "Glikoliz bosqichi va Aerob bosqich uchun umumiy belgi: glukozadan ATF energiyasi olishga qaratilgan katabolik jarayonligi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagilardan qaysi belgi Aerob bosqichdan farqli ravishda aynan Glikoliz bosqichiga xos?",
+      "options": [
+        "Kraxmalni monomerlarga gidroliz qilishi",
+        "Sitoplazmada kislorodsiz kechishi va 2 ATF (200 kJ) hosil qilishi",
+        "Ribosomada kechishi",
+        "Mitoxondriyada kislorod bilan borishi va 36 ATF (2600 kJ) hosil qilishi"
+      ],
+      "answer": 1,
+      "explain": "Glikoliz bosqichiga xos xususiyat: sitoplazmada kislorodsiz kechishi va 2 ATF (200 kJ) hosil qilishi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagilardan qaysi xususiyat Glikoliz bosqichidan farqli ravishda Aerob bosqichga xos?",
+      "options": [
+        "Kraxmalni monomerlarga gidroliz qilishi",
+        "Sitoplazmada kislorodsiz kechishi va 2 ATF (200 kJ) hosil qilishi",
+        "Ribosomada kechishi",
+        "Mitoxondriyada kislorod bilan borishi va 36 ATF (2600 kJ) hosil qilishi"
+      ],
+      "answer": 3,
+      "explain": "Aerob bosqichga xos xususiyat: mitoxondriyada kislorod bilan borishi va 36 ATF (2600 kJ) hosil qilishi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Glikoliz bosqichi» va «Aerob bosqich» juftligiga TEGISHLI BO'LMAGAN fikr qaysi?",
+      "options": [
+        "Aerob bosqich: mitoxondriyada kislorod bilan borishi va 36 ATF (2600 kJ) hosil qilishi",
+        "Glukozadan ATF energiyasi olishga qaratilgan katabolik jarayonligi",
+        "Faqat lizosomada borishi",
+        "Glikoliz bosqichi: sitoplazmada kislorodsiz kechishi va 2 ATF (200 kJ) hosil qilishi"
+      ],
+      "answer": 2,
+      "explain": "Noto'g'ri fikr: «Faqat lizosomada borishi» ularning hech biriga mos emas.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "Glikoliz bosqichi uchun xos xususiyat: sitoplazmada kislorodsiz kechishi va 2 ATF (200 kJ) hosil qilishi.",
+      "answer": true,
+      "explain": "Glikoliz bosqichi — sitoplazmada kislorodsiz kechishi va 2 ATF (200 kJ) hosil qilishi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Aerob bosqich uchun xos xususiyat: mitoxondriyada kislorod bilan borishi va 36 ATF (2600 kJ) hosil qilishi.",
+      "answer": true,
+      "explain": "Aerob bosqich — mitoxondriyada kislorod bilan borishi va 36 ATF (2600 kJ) hosil qilishi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Aerob bosqich uchun xos belgi aynan «sitoplazmada kislorodsiz kechishi va 2 ATF (200 kJ) hosil qilishi» hisoblanadi.",
+      "answer": false,
+      "explain": "Noto'g'ri: bu xususiyat Glikoliz bosqichiga xos, Aerob bosqichga esa «mitoxondriyada kislorod bilan borishi va 36 ATF (2600 kJ) hosil qilishi» xos.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Anabolizm va Katabolizm o'rtasidagi umumiy belgi qaysi?",
+      "options": [
+        "Hujayra metabolizmining bir-biriga bog'liq qarama-qarshi tomonlari ekanligi",
+        "Faqat kislorodsiz muhitda borishi",
+        "Ikkitasi ham energiya ajratishi",
+        "Faqat o'simliklarda kechishi"
+      ],
+      "answer": 0,
+      "explain": "Anabolizm va Katabolizm uchun umumiy belgi: hujayra metabolizmining bir-biriga bog'liq qarama-qarshi tomonlari ekanligi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagilardan qaysi belgi Katabolizmdan farqli ravishda aynan Anabolizmga xos?",
+      "options": [
+        "Murakkab moddalarni parchalab ATF energiyasini hosil qilish",
+        "Faqat yadrochada borishi",
+        "Oddiy moddalardan ATF sarflab murakkab moddalar sintezlash",
+        "Suv bug'latishi"
+      ],
+      "answer": 2,
+      "explain": "Anabolizmga xos xususiyat: oddiy moddalardan ATF sarflab murakkab moddalar sintezlash.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagilardan qaysi xususiyat Anabolizmdan farqli ravishda Katabolizmga xos?",
+      "options": [
+        "Oddiy moddalardan ATF sarflab murakkab moddalar sintezlash",
+        "Suv bug'latishi",
+        "Faqat yadrochada borishi",
+        "Murakkab moddalarni parchalab ATF energiyasini hosil qilish"
+      ],
+      "answer": 3,
+      "explain": "Katabolizmga xos xususiyat: murakkab moddalarni parchalab ATF energiyasini hosil qilish.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Anabolizm» va «Katabolizm» juftligiga TEGISHLI BO'LMAGAN fikr qaysi?",
+      "options": [
+        "Hujayra metabolizmining bir-biriga bog'liq qarama-qarshi tomonlari ekanligi",
+        "Faqat kislorodsiz muhitda borishi",
+        "Katabolizm: murakkab moddalarni parchalab ATF energiyasini hosil qilish",
+        "Anabolizm: oddiy moddalardan ATF sarflab murakkab moddalar sintezlash"
+      ],
+      "answer": 1,
+      "explain": "Noto'g'ri fikr: «Faqat kislorodsiz muhitda borishi» ularning hech biriga mos emas.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "Anabolizm uchun xos xususiyat: oddiy moddalardan ATF sarflab murakkab moddalar sintezlash.",
+      "answer": true,
+      "explain": "Anabolizm — oddiy moddalardan ATF sarflab murakkab moddalar sintezlash.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Katabolizm uchun xos xususiyat: murakkab moddalarni parchalab ATF energiyasini hosil qilish.",
+      "answer": true,
+      "explain": "Katabolizm — murakkab moddalarni parchalab ATF energiyasini hosil qilish.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Katabolizm uchun xos belgi aynan «oddiy moddalardan ATF sarflab murakkab moddalar sintezlash» hisoblanadi.",
+      "answer": false,
+      "explain": "Noto'g'ri: bu xususiyat Anabolizmga xos, Katabolizmga esa «murakkab moddalarni parchalab ATF energiyasini hosil qilish» xos.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikdagi masalaga ko'ra, 2,5 mol glukoza to'liq oksidlanganda qancha molekula ATF va qancha kJ energiya hosil bo'ladi?",
+      "options": [
+        "38 ta ATF va 2800 kJ umumiy energiya",
+        "5 ta ATF va 500 kJ energiya",
+        "90 ta ATF va 6500 kJ energiya",
+        "95 ta ATF (3800 kJ) va jami 7000 kJ umumiy energiya"
+      ],
+      "answer": 3,
+      "explain": "2,5 × 38 = 95 ATF; 95 × 40 = 3800 kJ; umumiy energiya = 2,5 × 2800 = 7000 kJ.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Agar hujayrada 4 mol glukoza glikolizga uchrab, undan hosil bo'lgan sut kislota to'liq oksidlansa, jami nechta ATF sintezlanadi?",
+      "options": [
+        "144 ta ATF",
+        "8 ta ATF",
+        "152 ta ATF",
+        "76 ta ATF"
+      ],
+      "answer": 2,
+      "explain": "Har 1 mol glukoza to'liq oksidlanganda 38 ATF beradi: 4 × 38 = 152 ta ATF.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Darslik masalasiga ko'ra, no'xat o'simligi hujayralarida nafas olish davomida jami 2356 molekula ATF sintezlangan. Necha mol glukoza to'liq parchalangan?",
+      "options": [
+        "124 mol glukoza",
+        "62 mol glukoza",
+        "65 mol glukoza",
+        "31 mol glukoza"
+      ],
+      "answer": 1,
+      "explain": "2356 / 38 = 62 mol glukoza to'liq parchalangan.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Agar hujayrada nafas olish va spirtli achish jarayonida jami 40 mol ATF hosil bo'lib, 8 mol CO2 ajralib chiqqan bo'lsa, necha mol glukoza to'liq oksidlangan va necha mol spirtli achishga uchragan?",
+      "options": [
+        "1 mol glukoza to'liq oksidlangan (38 ATF, 6 CO2) va 1 mol glukoza spirtli achishga uchragan (2 ATF, 2 CO2)",
+        "3 mol glukoza to'liq oksidlangan va 1 mol achigan",
+        "4 mol glukoza spirtli achishga uchragan",
+        "2 mol glukoza to'liq oksidlangan"
+      ],
+      "answer": 0,
+      "explain": "1 mol glukoza to'liq oksidlanganda 38 ATF + 6 mol CO2, 1 mol spirtli achishda 2 ATF + 2 mol CO2 hosil bo'ladi: jami 40 ATF va 8 mol CO2.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Agar 3 mol glukoza faqat glikoliz (kislorodsiz) bosqichigacha parchalansa, nechta ATF va qancha issiqlik energiyasi ajraladi?",
+      "options": [
+        "108 ta ATF va 7800 kJ energiya",
+        "6 ta ATF va 200 kJ issiqlik",
+        "6 ta ATF (240 kJ) va 360 kJ issiqlik (jami 600 kJ)",
+        "114 ta ATF va 8400 kJ energiya"
+      ],
+      "answer": 2,
+      "explain": "1 mol glikolizda 2 ATF (80 kJ) + 120 kJ issiqlik = 200 kJ; 3 mol uchun 6 ATF (240 kJ) va 360 kJ issiqlik.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Agar 2 mol glukozaning biri to'liq oksidlansa, ikkinchisi esa faqat glikoliz bosqichida to'xtasa, jami nechta ATF sintezlanadi?",
+      "options": [
+        "4 ta ATF",
+        "40 ta ATF",
+        "76 ta ATF",
+        "38 ta ATF"
+      ],
+      "answer": 1,
+      "explain": "1 mol to'liq = 38 ATF, 1 mol glikoliz = 2 ATF; jami 38 + 2 = 40 ta ATF.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikdagi 2 mol glukoza spirtli achishga uchragan masalada qancha CO2 va qancha ATF hosil bo'ladi?",
+      "options": [
+        "12 mol CO2 va 76 mol ATF",
+        "6 mol CO2 va 38 mol ATF",
+        "2 mol CO2 va 2 mol ATF",
+        "4 mol CO2 va 4 mol ATF"
+      ],
+      "answer": 3,
+      "explain": "1 mol glukoza spirtli achiganda 2 CO2 + 2 C2H5OH + 2 ATF beradi; 2 mol uchun 4 CO2 va 4 ATF.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «Metabolizm» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "Anabolizm va katabolizm majmuasi",
+        "Moddalarni parchalab ATF olish",
+        "Katta odamning sutkalik ozuqasi",
+        "ATF sarflab moddalar sintezi"
+      ],
+      "answer": 0,
+      "explain": "Metabolizm — anabolizm va katabolizm majmuasi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«Anabolizm va katabolizm majmuasi» izohi qaysi atama yoki ko'rsatkichga tegishli?",
+      "options": [
+        "Metabolizm",
+        "Katabolizm",
+        "Anabolizm",
+        "3000 kkal"
+      ],
+      "answer": 0,
+      "explain": "Metabolizm — anabolizm va katabolizm majmuasi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Metabolizm» — anabolizm va katabolizm majmuasi.",
+      "answer": true,
+      "explain": "Metabolizm — anabolizm va katabolizm majmuasi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «Anabolizm» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "Anabolizm va katabolizm majmuasi",
+        "Katta odamning sutkalik ozuqasi",
+        "Moddalarni parchalab ATF olish",
+        "ATF sarflab moddalar sintezi"
+      ],
+      "answer": 3,
+      "explain": "Anabolizm — aTF sarflab moddalar sintezi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«ATF sarflab moddalar sintezi» izohi qaysi atama yoki ko'rsatkichga tegishli?",
+      "options": [
+        "Metabolizm",
+        "Anabolizm",
+        "Katabolizm",
+        "3000 kkal"
+      ],
+      "answer": 1,
+      "explain": "Anabolizm — aTF sarflab moddalar sintezi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Anabolizm» — aTF sarflab moddalar sintezi.",
+      "answer": true,
+      "explain": "Anabolizm — aTF sarflab moddalar sintezi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «Katabolizm» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "Katta odamning sutkalik ozuqasi",
+        "ATF sarflab moddalar sintezi",
+        "Moddalarni parchalab ATF olish",
+        "Anabolizm va katabolizm majmuasi"
+      ],
+      "answer": 2,
+      "explain": "Katabolizm — moddalarni parchalab ATF olish.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«Moddalarni parchalab ATF olish» izohi qaysi atama yoki ko'rsatkichga tegishli?",
+      "options": [
+        "3000 kkal",
+        "Katabolizm",
+        "Anabolizm",
+        "Metabolizm"
+      ],
+      "answer": 1,
+      "explain": "Katabolizm — moddalarni parchalab ATF olish.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Katabolizm» — moddalarni parchalab ATF olish.",
+      "answer": true,
+      "explain": "Katabolizm — moddalarni parchalab ATF olish.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «3000 kkal» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "Anabolizm va katabolizm majmuasi",
+        "Moddalarni parchalab ATF olish",
+        "ATF sarflab moddalar sintezi",
+        "Katta odamning sutkalik ozuqasi"
+      ],
+      "answer": 3,
+      "explain": "3000 kkal — katta odamning sutkalik ozuqasi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«Katta odamning sutkalik ozuqasi» izohi qaysi atama yoki ko'rsatkichga tegishli?",
+      "options": [
+        "Metabolizm",
+        "Anabolizm",
+        "3000 kkal",
+        "Katabolizm"
+      ],
+      "answer": 2,
+      "explain": "3000 kkal — katta odamning sutkalik ozuqasi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «3000 kkal» — katta odamning sutkalik ozuqasi.",
+      "answer": true,
+      "explain": "3000 kkal — katta odamning sutkalik ozuqasi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «Glikoliz» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "Sitoplazmadagi kislorodsiz bosqich",
+        "Moddalarni parchalab ATF olish",
+        "ATF sarflab moddalar sintezi",
+        "Anabolizm va katabolizm majmuasi"
+      ],
+      "answer": 0,
+      "explain": "Glikoliz — sitoplazmadagi kislorodsiz bosqich.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«Sitoplazmadagi kislorodsiz bosqich» izohi qaysi atama yoki ko'rsatkichga tegishli?",
+      "options": [
+        "Anabolizm",
+        "Metabolizm",
+        "Glikoliz",
+        "Katabolizm"
+      ],
+      "answer": 2,
+      "explain": "Glikoliz — sitoplazmadagi kislorodsiz bosqich.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Glikoliz» — sitoplazmadagi kislorodsiz bosqich.",
+      "answer": true,
+      "explain": "Glikoliz — sitoplazmadagi kislorodsiz bosqich.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «2 ATF» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "Moddalarni parchalab ATF olish",
+        "ATF sarflab moddalar sintezi",
+        "Anabolizm va katabolizm majmuasi",
+        "Glikolizda hosil bo'ladigan ATF"
+      ],
+      "answer": 3,
+      "explain": "2 ATF — glikolizda hosil bo'ladigan ATF.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«Glikolizda hosil bo'ladigan ATF» izohi qaysi atama yoki ko'rsatkichga tegishli?",
+      "options": [
+        "Katabolizm",
+        "2 ATF",
+        "Metabolizm",
+        "Anabolizm"
+      ],
+      "answer": 1,
+      "explain": "2 ATF — glikolizda hosil bo'ladigan ATF.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «2 ATF» — glikolizda hosil bo'ladigan ATF.",
+      "answer": true,
+      "explain": "2 ATF — glikolizda hosil bo'ladigan ATF.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «36 ATF» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "Mitoxondriya aerob bosqichida ATF",
+        "Anabolizm va katabolizm majmuasi",
+        "ATF sarflab moddalar sintezi",
+        "Moddalarni parchalab ATF olish"
+      ],
+      "answer": 0,
+      "explain": "36 ATF — mitoxondriya aerob bosqichida ATF.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«Mitoxondriya aerob bosqichida ATF» izohi qaysi atama yoki ko'rsatkichga tegishli?",
+      "options": [
+        "36 ATF",
+        "Katabolizm",
+        "Anabolizm",
+        "Metabolizm"
+      ],
+      "answer": 0,
+      "explain": "36 ATF — mitoxondriya aerob bosqichida ATF.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «36 ATF» — mitoxondriya aerob bosqichida ATF.",
+      "answer": true,
+      "explain": "36 ATF — mitoxondriya aerob bosqichida ATF.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «38 ATF» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "Anabolizm va katabolizm majmuasi",
+        "Moddalarni parchalab ATF olish",
+        "1 mol glukozadan jami ATF",
+        "ATF sarflab moddalar sintezi"
+      ],
+      "answer": 2,
+      "explain": "38 ATF — 1 mol glukozadan jami ATF.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«1 mol glukozadan jami ATF» izohi qaysi atama yoki ko'rsatkichga tegishli?",
+      "options": [
+        "Anabolizm",
+        "Metabolizm",
+        "Katabolizm",
+        "38 ATF"
+      ],
+      "answer": 3,
+      "explain": "38 ATF — 1 mol glukozadan jami ATF.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «38 ATF» — 1 mol glukozadan jami ATF.",
+      "answer": true,
+      "explain": "38 ATF — 1 mol glukozadan jami ATF.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «2800 kJ» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "Anabolizm va katabolizm majmuasi",
+        "1 mol glukozadan jami energiya",
+        "ATF sarflab moddalar sintezi",
+        "Moddalarni parchalab ATF olish"
+      ],
+      "answer": 1,
+      "explain": "2800 kJ — 1 mol glukozadan jami energiya.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«1 mol glukozadan jami energiya» izohi qaysi atama yoki ko'rsatkichga tegishli?",
+      "options": [
+        "Anabolizm",
+        "Metabolizm",
+        "2800 kJ",
+        "Katabolizm"
+      ],
+      "answer": 2,
+      "explain": "2800 kJ — 1 mol glukozadan jami energiya.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «2800 kJ» — 1 mol glukozadan jami energiya.",
+      "answer": true,
+      "explain": "2800 kJ — 1 mol glukozadan jami energiya.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «1520 kJ» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "Moddalarni parchalab ATF olish",
+        "38 ta ATF dagi sof energiya",
+        "Anabolizm va katabolizm majmuasi",
+        "ATF sarflab moddalar sintezi"
+      ],
+      "answer": 1,
+      "explain": "1520 kJ — 38 ta ATF dagi sof energiya.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«38 ta ATF dagi sof energiya» izohi qaysi atama yoki ko'rsatkichga tegishli?",
+      "options": [
+        "Metabolizm",
+        "Katabolizm",
+        "Anabolizm",
+        "1520 kJ"
+      ],
+      "answer": 3,
+      "explain": "1520 kJ — 38 ta ATF dagi sof energiya.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «1520 kJ» — 38 ta ATF dagi sof energiya.",
+      "answer": true,
+      "explain": "1520 kJ — 38 ta ATF dagi sof energiya.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «Sut kislota» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "Glikolizda 1 glukozadan 2 ta chiqadi",
+        "Anabolizm va katabolizm majmuasi",
+        "Moddalarni parchalab ATF olish",
+        "ATF sarflab moddalar sintezi"
+      ],
+      "answer": 0,
+      "explain": "Sut kislota — glikolizda 1 glukozadan 2 ta chiqadi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«Glikolizda 1 glukozadan 2 ta chiqadi» izohi qaysi atama yoki ko'rsatkichga tegishli?",
+      "options": [
+        "Sut kislota",
+        "Katabolizm",
+        "Metabolizm",
+        "Anabolizm"
+      ],
+      "answer": 0,
+      "explain": "Sut kislota — glikolizda 1 glukozadan 2 ta chiqadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Sut kislota» — glikolizda 1 glukozadan 2 ta chiqadi.",
+      "answer": true,
+      "explain": "Sut kislota — glikolizda 1 glukozadan 2 ta chiqadi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «1280 kJ» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "Anabolizm va katabolizm majmuasi",
+        "ATF sarflab moddalar sintezi",
+        "Moddalarni parchalab ATF olish",
+        "To'liq oksidlanishdagi issiqlik ulushi"
+      ],
+      "answer": 3,
+      "explain": "1280 kJ — to'liq oksidlanishdagi issiqlik ulushi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«To'liq oksidlanishdagi issiqlik ulushi» izohi qaysi atama yoki ko'rsatkichga tegishli?",
+      "options": [
+        "Anabolizm",
+        "Katabolizm",
+        "1280 kJ",
+        "Metabolizm"
+      ],
+      "answer": 2,
+      "explain": "1280 kJ — to'liq oksidlanishdagi issiqlik ulushi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «1280 kJ» — to'liq oksidlanishdagi issiqlik ulushi.",
+      "answer": true,
+      "explain": "1280 kJ — to'liq oksidlanishdagi issiqlik ulushi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «Spirtli achish» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "Moddalarni parchalab ATF olish",
+        "Achitqida 2 etil spirt + 2 CO2",
+        "Anabolizm va katabolizm majmuasi",
+        "ATF sarflab moddalar sintezi"
+      ],
+      "answer": 1,
+      "explain": "Spirtli achish — achitqida 2 etil spirt + 2 CO2.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«Achitqida 2 etil spirt + 2 CO2» izohi qaysi atama yoki ko'rsatkichga tegishli?",
+      "options": [
+        "Katabolizm",
+        "Spirtli achish",
+        "Anabolizm",
+        "Metabolizm"
+      ],
+      "answer": 1,
+      "explain": "Spirtli achish — achitqida 2 etil spirt + 2 CO2.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Spirtli achish» — achitqida 2 etil spirt + 2 CO2.",
+      "answer": true,
+      "explain": "Spirtli achish — achitqida 2 etil spirt + 2 CO2.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Anabolizm (plastik almashinuv)», «Katabolizm (energetik almashinuv)» yoki «Bir kunlik inson ozuqasi»ga emas, balki «Metabolizm»ga tegishli?",
+      "options": [
+        "Hujayrada kechadigan barcha kimyoviy reaksiyalar (anabolizm va katabolizm) majmuasi",
+        "Katta yoshli insonning bir sutkalik me'yoriy ozuqa ratsioni taxminan 3000 kkal energiya berishi kerak",
+        "Murakkab organik birikmalarning parchalanib, energiya (ATF va issiqlik) ajralishi bilan kechuvchi jarayon",
+        "Oddiy moddalardan hujayraning o'ziga xos oqsil, yog', uglevod va nuklein kislotalarini ATF sarflab sintezlash"
+      ],
+      "answer": 0,
+      "explain": "Hujayradagi barcha assimilyatsiya va dissimilyatsiya reaksiyalari yig'indisi metabolizm deyiladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Moddalar almashinuvi (anabolizm, katabolizm) va energiya almashinuvi bosqichlari» mavzusida qaysi tushuncha «hujayrada kechadigan barcha kimyoviy reaksiyalar (anabolizm va katabolizm) majmuasi» mazmunini ifodalaydi?",
+      "options": [
+        "Katabolizm (energetik almashinuv)",
+        "Anabolizm (plastik almashinuv)",
+        "Metabolizm",
+        "Bir kunlik inson ozuqasi"
+      ],
+      "answer": 2,
+      "explain": "Hujayradagi barcha assimilyatsiya va dissimilyatsiya reaksiyalari yig'indisi metabolizm deyiladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Katabolizm (energetik almashinuv)», «Bir kunlik inson ozuqasi» yoki «Tayyorgarlik bosqichi»ga emas, balki «Anabolizm (plastik almashinuv)»ga tegishli?",
+      "options": [
+        "Katta yoshli insonning bir sutkalik me'yoriy ozuqa ratsioni taxminan 3000 kkal energiya berishi kerak",
+        "Ovqat hazm qilish yo'lida va lizosomalarda kechadigan, ATF hosil bo'lmay 100% issiqlik ajraladigan birinchi bosqich",
+        "Murakkab organik birikmalarning parchalanib, energiya (ATF va issiqlik) ajralishi bilan kechuvchi jarayon",
+        "Oddiy moddalardan hujayraning o'ziga xos oqsil, yog', uglevod va nuklein kislotalarini ATF sarflab sintezlash"
+      ],
+      "answer": 3,
+      "explain": "Plastik almashinuv (anabolizm) ATF energiyasi sarfi hisobiga organik moddalar sintezlaydi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Moddalar almashinuvi (anabolizm, katabolizm) va energiya almashinuvi bosqichlari» mavzusida qaysi tushuncha «oddiy moddalardan hujayraning o'ziga xos oqsil, yog', uglevod va nuklein kislotalarini ATF sarflab sintezlash» mazmunini ifodalaydi?",
+      "options": [
+        "Bir kunlik inson ozuqasi",
+        "Katabolizm (energetik almashinuv)",
+        "Anabolizm (plastik almashinuv)",
+        "Tayyorgarlik bosqichi"
+      ],
+      "answer": 2,
+      "explain": "Plastik almashinuv (anabolizm) ATF energiyasi sarfi hisobiga organik moddalar sintezlaydi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Bir kunlik inson ozuqasi», «Tayyorgarlik bosqichi» yoki «Glikoliz (kislorodsiz bosqich)»ga emas, balki «Katabolizm (energetik almashinuv)»ga tegishli?",
+      "options": [
+        "Ovqat hazm qilish yo'lida va lizosomalarda kechadigan, ATF hosil bo'lmay 100% issiqlik ajraladigan birinchi bosqich",
+        "Katta yoshli insonning bir sutkalik me'yoriy ozuqa ratsioni taxminan 3000 kkal energiya berishi kerak",
+        "Sitoplazmada kechadigan, 1 mol glukoza 2 mol sut kislotaga parchalanib, 2 ATF (80 kJ) va 120 kJ issiqlik beradigan bosqich",
+        "Murakkab organik birikmalarning parchalanib, energiya (ATF va issiqlik) ajralishi bilan kechuvchi jarayon"
+      ],
+      "answer": 3,
+      "explain": "Energetik almashinuv (katabolizm) moddalarning parchalanib ATF hosil qilishidir.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Moddalar almashinuvi (anabolizm, katabolizm) va energiya almashinuvi bosqichlari» mavzusida qaysi tushuncha «murakkab organik birikmalarning parchalanib, energiya (ATF va issiqlik) ajralishi bilan kechuvchi jarayon» mazmunini ifodalaydi?",
+      "options": [
+        "Katabolizm (energetik almashinuv)",
+        "Tayyorgarlik bosqichi",
+        "Bir kunlik inson ozuqasi",
+        "Glikoliz (kislorodsiz bosqich)"
+      ],
+      "answer": 0,
+      "explain": "Energetik almashinuv (katabolizm) moddalarning parchalanib ATF hosil qilishidir.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Tayyorgarlik bosqichi», «Glikoliz (kislorodsiz bosqich)» yoki «Spirtli achish»ga emas, balki «Bir kunlik inson ozuqasi»ga tegishli?",
+      "options": [
+        "Ovqat hazm qilish yo'lida va lizosomalarda kechadigan, ATF hosil bo'lmay 100% issiqlik ajraladigan birinchi bosqich",
+        "Katta yoshli insonning bir sutkalik me'yoriy ozuqa ratsioni taxminan 3000 kkal energiya berishi kerak",
+        "Achitqi zamburug'i va ayrim o'simliklarda glukozaning kislorodsiz parchalanib etil spirti va CO2 (hamda 2 ATF) hosil qilishi",
+        "Sitoplazmada kechadigan, 1 mol glukoza 2 mol sut kislotaga parchalanib, 2 ATF (80 kJ) va 120 kJ issiqlik beradigan bosqich"
+      ],
+      "answer": 1,
+      "explain": "Katta yoshli odamning bir kunlik me'yoriy ozuqasi taxminan 3000 kkal ni tashkil etadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Moddalar almashinuvi (anabolizm, katabolizm) va energiya almashinuvi bosqichlari» mavzusida qaysi tushuncha «katta yoshli insonning bir sutkalik me'yoriy ozuqa ratsioni taxminan 3000 kkal energiya berishi kerak» mazmunini ifodalaydi?",
+      "options": [
+        "Bir kunlik inson ozuqasi",
+        "Spirtli achish",
+        "Glikoliz (kislorodsiz bosqich)",
+        "Tayyorgarlik bosqichi"
+      ],
+      "answer": 0,
+      "explain": "Katta yoshli odamning bir kunlik me'yoriy ozuqasi taxminan 3000 kkal ni tashkil etadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Glikoliz (kislorodsiz bosqich)», «Spirtli achish» yoki «Glikoliz energiya samaradorligi (200 kJ)»ga emas, balki «Tayyorgarlik bosqichi»ga tegishli?",
+      "options": [
+        "Sitoplazmada kechadigan, 1 mol glukoza 2 mol sut kislotaga parchalanib, 2 ATF (80 kJ) va 120 kJ issiqlik beradigan bosqich",
+        "Ajraladigan 200 kJ dan 80 kJ (40%) ikkita ATF da to'planishi, 120 kJ (60%) esa issiqlik sifatida tarqalishi",
+        "Ovqat hazm qilish yo'lida va lizosomalarda kechadigan, ATF hosil bo'lmay 100% issiqlik ajraladigan birinchi bosqich",
+        "Achitqi zamburug'i va ayrim o'simliklarda glukozaning kislorodsiz parchalanib etil spirti va CO2 (hamda 2 ATF) hosil qilishi"
+      ],
+      "answer": 2,
+      "explain": "Energiya almashinuvining tayyorgarlik bosqichida ATF hosil bo'lmaydi, energiya issiqlikda tarqaladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Moddalar almashinuvi (anabolizm, katabolizm) va energiya almashinuvi bosqichlari» mavzusida qaysi tushuncha «ovqat hazm qilish yo'lida va lizosomalarda kechadigan, ATF hosil bo'lmay 100% issiqlik ajraladigan birinchi bosqich» mazmunini ifodalaydi?",
+      "options": [
+        "Glikoliz energiya samaradorligi (200 kJ)",
+        "Tayyorgarlik bosqichi",
+        "Spirtli achish",
+        "Glikoliz (kislorodsiz bosqich)"
+      ],
+      "answer": 1,
+      "explain": "Energiya almashinuvining tayyorgarlik bosqichida ATF hosil bo'lmaydi, energiya issiqlikda tarqaladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Spirtli achish», «Glikoliz energiya samaradorligi (200 kJ)» yoki «Aerob bosqich (kislorodli)»ga emas, balki «Glikoliz (kislorodsiz bosqich)»ga tegishli?",
+      "options": [
+        "Achitqi zamburug'i va ayrim o'simliklarda glukozaning kislorodsiz parchalanib etil spirti va CO2 (hamda 2 ATF) hosil qilishi",
+        "Mitoxondriya kristalarida 2 mol sut kislota CO2 va H2O gacha oksidlanib, 36 ATF (1440 kJ) va jami 2600 kJ berishi",
+        "Ajraladigan 200 kJ dan 80 kJ (40%) ikkita ATF da to'planishi, 120 kJ (60%) esa issiqlik sifatida tarqalishi",
+        "Sitoplazmada kechadigan, 1 mol glukoza 2 mol sut kislotaga parchalanib, 2 ATF (80 kJ) va 120 kJ issiqlik beradigan bosqich"
+      ],
+      "answer": 3,
+      "explain": "Glikoliz sitoplazmada kislorodsiz kechib, 2 molekula ATF va 2 sut kislota beradi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Moddalar almashinuvi (anabolizm, katabolizm) va energiya almashinuvi bosqichlari» mavzusida qaysi tushuncha «sitoplazmada kechadigan, 1 mol glukoza 2 mol sut kislotaga parchalanib, 2 ATF (80 kJ) va 120 kJ issiqlik beradigan bosqich» mazmunini ifodalaydi?",
+      "options": [
+        "Glikoliz energiya samaradorligi (200 kJ)",
+        "Spirtli achish",
+        "Glikoliz (kislorodsiz bosqich)",
+        "Aerob bosqich (kislorodli)"
+      ],
+      "answer": 2,
+      "explain": "Glikoliz sitoplazmada kislorodsiz kechib, 2 molekula ATF va 2 sut kislota beradi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Glikoliz energiya samaradorligi (200 kJ)», «Aerob bosqich (kislorodli)» yoki «Aerob bosqich FIK (55,4%)»ga emas, balki «Spirtli achish»ga tegishli?",
+      "options": [
+        "Aerob bosqichda ajraladigan 2600 kJ ning 1440 kJ i (55,4%) 36 ta ATF da to'planib, 44,6% i (1160 kJ) issiqlikka ketishi",
+        "Ajraladigan 200 kJ dan 80 kJ (40%) ikkita ATF da to'planishi, 120 kJ (60%) esa issiqlik sifatida tarqalishi",
+        "Mitoxondriya kristalarida 2 mol sut kislota CO2 va H2O gacha oksidlanib, 36 ATF (1440 kJ) va jami 2600 kJ berishi",
+        "Achitqi zamburug'i va ayrim o'simliklarda glukozaning kislorodsiz parchalanib etil spirti va CO2 (hamda 2 ATF) hosil qilishi"
+      ],
+      "answer": 3,
+      "explain": "Spirtli achishda 1 mol glukozadan 2 mol etil spirt, 2 CO2 va 2 ATF hosil bo'ladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Moddalar almashinuvi (anabolizm, katabolizm) va energiya almashinuvi bosqichlari» mavzusida qaysi tushuncha «achitqi zamburug'i va ayrim o'simliklarda glukozaning kislorodsiz parchalanib etil spirti va CO2 (hamda 2 ATF) hosil qilishi» mazmunini ifodalaydi?",
+      "options": [
+        "Aerob bosqich (kislorodli)",
+        "Spirtli achish",
+        "Aerob bosqich FIK (55,4%)",
+        "Glikoliz energiya samaradorligi (200 kJ)"
+      ],
+      "answer": 1,
+      "explain": "Spirtli achishda 1 mol glukozadan 2 mol etil spirt, 2 CO2 va 2 ATF hosil bo'ladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Aerob bosqich (kislorodli)», «Aerob bosqich FIK (55,4%)» yoki «To'liq oksidlanish natijasi (38 ATF)»ga emas, balki «Glikoliz energiya samaradorligi (200 kJ)»ga tegishli?",
+      "options": [
+        "Ajraladigan 200 kJ dan 80 kJ (40%) ikkita ATF da to'planishi, 120 kJ (60%) esa issiqlik sifatida tarqalishi",
+        "Mitoxondriya kristalarida 2 mol sut kislota CO2 va H2O gacha oksidlanib, 36 ATF (1440 kJ) va jami 2600 kJ berishi",
+        "180 g (1 mol) glukoza to'liq oksidlanganda jami 38 ATF (1520 kJ) va 1280 kJ issiqlik (jami 2800 kJ) hosil bo'lishi",
+        "Aerob bosqichda ajraladigan 2600 kJ ning 1440 kJ i (55,4%) 36 ta ATF da to'planib, 44,6% i (1160 kJ) issiqlikka ketishi"
+      ],
+      "answer": 0,
+      "explain": "Glikolizda ajraladigan 200 kJ energiyaning 40 foizi (80 kJ) ATF da saqlanadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Moddalar almashinuvi (anabolizm, katabolizm) va energiya almashinuvi bosqichlari» mavzusida qaysi tushuncha «ajraladigan 200 kJ dan 80 kJ (40%) ikkita ATF da to'planishi, 120 kJ (60%) esa issiqlik sifatida tarqalishi» mazmunini ifodalaydi?",
+      "options": [
+        "Aerob bosqich FIK (55,4%)",
+        "Glikoliz energiya samaradorligi (200 kJ)",
+        "Aerob bosqich (kislorodli)",
+        "To'liq oksidlanish natijasi (38 ATF)"
+      ],
+      "answer": 1,
+      "explain": "Glikolizda ajraladigan 200 kJ energiyaning 40 foizi (80 kJ) ATF da saqlanadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Aerob bosqich FIK (55,4%)», «To'liq oksidlanish natijasi (38 ATF)» yoki «Aerob va anaerob samaradorlik farqi»ga emas, balki «Aerob bosqich (kislorodli)»ga tegishli?",
+      "options": [
+        "Mitoxondriya kristalarida 2 mol sut kislota CO2 va H2O gacha oksidlanib, 36 ATF (1440 kJ) va jami 2600 kJ berishi",
+        "Kislorod yetishmaganda hujayra ayni miqdorda ATF olish uchun 18–20 barobar ko'p glukoza sarflashga majbur bo'ladi",
+        "180 g (1 mol) glukoza to'liq oksidlanganda jami 38 ATF (1520 kJ) va 1280 kJ issiqlik (jami 2800 kJ) hosil bo'lishi",
+        "Aerob bosqichda ajraladigan 2600 kJ ning 1440 kJ i (55,4%) 36 ta ATF da to'planib, 44,6% i (1160 kJ) issiqlikka ketishi"
+      ],
+      "answer": 0,
+      "explain": "Mitoxondriyadagi aerob bosqichda 1 mol glukoza qoldig'idan 36 ta ATF hosil bo'ladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Moddalar almashinuvi (anabolizm, katabolizm) va energiya almashinuvi bosqichlari» mavzusida qaysi tushuncha «mitoxondriya kristalarida 2 mol sut kislota CO2 va H2O gacha oksidlanib, 36 ATF (1440 kJ) va jami 2600 kJ berishi» mazmunini ifodalaydi?",
+      "options": [
+        "Aerob bosqich FIK (55,4%)",
+        "Aerob va anaerob samaradorlik farqi",
+        "To'liq oksidlanish natijasi (38 ATF)",
+        "Aerob bosqich (kislorodli)"
+      ],
+      "answer": 3,
+      "explain": "Mitoxondriyadagi aerob bosqichda 1 mol glukoza qoldig'idan 36 ta ATF hosil bo'ladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «To'liq oksidlanish natijasi (38 ATF)», «Aerob va anaerob samaradorlik farqi» yoki «Hazm fermentlari gidrolizi»ga emas, balki «Aerob bosqich FIK (55,4%)»ga tegishli?",
+      "options": [
+        "Tayyorgarlik bosqichida oqsillar aminokislotalarga, kraxmal glukozaga, yog'lar glitserin va yog' kislotalarga parchalanadi",
+        "180 g (1 mol) glukoza to'liq oksidlanganda jami 38 ATF (1520 kJ) va 1280 kJ issiqlik (jami 2800 kJ) hosil bo'lishi",
+        "Aerob bosqichda ajraladigan 2600 kJ ning 1440 kJ i (55,4%) 36 ta ATF da to'planib, 44,6% i (1160 kJ) issiqlikka ketishi",
+        "Kislorod yetishmaganda hujayra ayni miqdorda ATF olish uchun 18–20 barobar ko'p glukoza sarflashga majbur bo'ladi"
+      ],
+      "answer": 2,
+      "explain": "Aerob bosqich energiyasining 55,4 foizi ATF bog'larida, 44,6 foizi issiqlikda bo'ladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Moddalar almashinuvi (anabolizm, katabolizm) va energiya almashinuvi bosqichlari» mavzusida qaysi tushuncha «aerob bosqichda ajraladigan 2600 kJ ning 1440 kJ i (55,4%) 36 ta ATF da to'planib, 44,6% i (1160 kJ) issiqlikka ketishi» mazmunini ifodalaydi?",
+      "options": [
+        "Hazm fermentlari gidrolizi",
+        "Aerob bosqich FIK (55,4%)",
+        "To'liq oksidlanish natijasi (38 ATF)",
+        "Aerob va anaerob samaradorlik farqi"
+      ],
+      "answer": 1,
+      "explain": "Aerob bosqich energiyasining 55,4 foizi ATF bog'larida, 44,6 foizi issiqlikda bo'ladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Aerob va anaerob samaradorlik farqi», «Hazm fermentlari gidrolizi» yoki «Sut kislota (C3H6O3)»ga emas, balki «To'liq oksidlanish natijasi (38 ATF)»ga tegishli?",
+      "options": [
+        "Tayyorgarlik bosqichida oqsillar aminokislotalarga, kraxmal glukozaga, yog'lar glitserin va yog' kislotalarga parchalanadi",
+        "Kislorod yetishmaganda hujayra ayni miqdorda ATF olish uchun 18–20 barobar ko'p glukoza sarflashga majbur bo'ladi",
+        "Glikoliz natijasida 1 mol glukozadan hosil bo'ladigan 2 mol uch uglerodli birikma; jismoniy zo'riqishda muskulda to'planadi",
+        "180 g (1 mol) glukoza to'liq oksidlanganda jami 38 ATF (1520 kJ) va 1280 kJ issiqlik (jami 2800 kJ) hosil bo'lishi"
+      ],
+      "answer": 3,
+      "explain": "1 mol glukoza to'liq oksidlanganda jami 38 ATF va 2800 kJ energiya ajraladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Moddalar almashinuvi (anabolizm, katabolizm) va energiya almashinuvi bosqichlari» mavzusida qaysi tushuncha «180 g (1 mol) glukoza to'liq oksidlanganda jami 38 ATF (1520 kJ) va 1280 kJ issiqlik (jami 2800 kJ) hosil bo'lishi» mazmunini ifodalaydi?",
+      "options": [
+        "To'liq oksidlanish natijasi (38 ATF)",
+        "Sut kislota (C3H6O3)",
+        "Hazm fermentlari gidrolizi",
+        "Aerob va anaerob samaradorlik farqi"
+      ],
+      "answer": 0,
+      "explain": "1 mol glukoza to'liq oksidlanganda jami 38 ATF va 2800 kJ energiya ajraladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Hazm fermentlari gidrolizi», «Sut kislota (C3H6O3)» yoki «Mitoxondriya kristalarida oksidlanish»ga emas, balki «Aerob va anaerob samaradorlik farqi»ga tegishli?",
+      "options": [
+        "Aerob bosqich mitoxondriya ichki membranasidagi kristalar sirtida joylashgan maxsus fermentlar ishtirokida kechadi",
+        "Glikoliz natijasida 1 mol glukozadan hosil bo'ladigan 2 mol uch uglerodli birikma; jismoniy zo'riqishda muskulda to'planadi",
+        "Kislorod yetishmaganda hujayra ayni miqdorda ATF olish uchun 18–20 barobar ko'p glukoza sarflashga majbur bo'ladi",
+        "Tayyorgarlik bosqichida oqsillar aminokislotalarga, kraxmal glukozaga, yog'lar glitserin va yog' kislotalarga parchalanadi"
+      ],
+      "answer": 2,
+      "explain": "Aerob bosqich bo'lmasa, ayni ATF uchun taxminan 20 barobar ko'p glukoza sarflanadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Moddalar almashinuvi (anabolizm, katabolizm) va energiya almashinuvi bosqichlari» mavzusida qaysi tushuncha «kislorod yetishmaganda hujayra ayni miqdorda ATF olish uchun 18–20 barobar ko'p glukoza sarflashga majbur bo'ladi» mazmunini ifodalaydi?",
+      "options": [
+        "Mitoxondriya kristalarida oksidlanish",
+        "Hazm fermentlari gidrolizi",
+        "Sut kislota (C3H6O3)",
+        "Aerob va anaerob samaradorlik farqi"
+      ],
+      "answer": 3,
+      "explain": "Aerob bosqich bo'lmasa, ayni ATF uchun taxminan 20 barobar ko'p glukoza sarflanadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Sut kislota (C3H6O3)», «Mitoxondriya kristalarida oksidlanish» yoki «Issiqlik energiyasi ahamiyati»ga emas, balki «Hazm fermentlari gidrolizi»ga tegishli?",
+      "options": [
+        "Glikoliz natijasida 1 mol glukozadan hosil bo'ladigan 2 mol uch uglerodli birikma; jismoniy zo'riqishda muskulda to'planadi",
+        "Tayyorgarlik bosqichida oqsillar aminokislotalarga, kraxmal glukozaga, yog'lar glitserin va yog' kislotalarga parchalanadi",
+        "Aerob bosqich mitoxondriya ichki membranasidagi kristalar sirtida joylashgan maxsus fermentlar ishtirokida kechadi",
+        "Katabolizm bosqichlarida issiqlik ko'rinishida tarqalgan energiya issiqqonli organizmlarda tana haroratini doimiy saqlashga xizmat qiladi"
+      ],
+      "answer": 1,
+      "explain": "Tayyorgarlik bosqichida biopolimerlar suv ishtirokida monomerlarga qadar gidrolizlanadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Moddalar almashinuvi (anabolizm, katabolizm) va energiya almashinuvi bosqichlari» mavzusida qaysi tushuncha «tayyorgarlik bosqichida oqsillar aminokislotalarga, kraxmal glukozaga, yog'lar glitserin va yog' kislotalarga parchalanadi» mazmunini ifodalaydi?",
+      "options": [
+        "Sut kislota (C3H6O3)",
+        "Issiqlik energiyasi ahamiyati",
+        "Hazm fermentlari gidrolizi",
+        "Mitoxondriya kristalarida oksidlanish"
+      ],
+      "answer": 2,
+      "explain": "Tayyorgarlik bosqichida biopolimerlar suv ishtirokida monomerlarga qadar gidrolizlanadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Mitoxondriya kristalarida oksidlanish», «Issiqlik energiyasi ahamiyati» yoki «Anaerob va aerob bog'liqligi»ga emas, balki «Sut kislota (C3H6O3)»ga tegishli?",
+      "options": [
+        "Glikoliz natijasida 1 mol glukozadan hosil bo'ladigan 2 mol uch uglerodli birikma; jismoniy zo'riqishda muskulda to'planadi",
+        "Katabolizm bosqichlarida issiqlik ko'rinishida tarqalgan energiya issiqqonli organizmlarda tana haroratini doimiy saqlashga xizmat qiladi",
+        "Aerob bosqich mitoxondriya ichki membranasidagi kristalar sirtida joylashgan maxsus fermentlar ishtirokida kechadi",
+        "Aerob organizmlarda glikolizda hosil bo'lgan sut kislota (pirouzum/sut) keyingi kislorodli bosqich uchun xomashyo bo'lib xizmat qiladi"
+      ],
+      "answer": 0,
+      "explain": "Anaerob glikolizda 1 molekula glukozadan 2 molekula sut kislota va 2 ATF hosil bo'ladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Moddalar almashinuvi (anabolizm, katabolizm) va energiya almashinuvi bosqichlari» mavzusida qaysi tushuncha «glikoliz natijasida 1 mol glukozadan hosil bo'ladigan 2 mol uch uglerodli birikma; jismoniy zo'riqishda muskulda to'planadi» mazmunini ifodalaydi?",
+      "options": [
+        "Anaerob va aerob bog'liqligi",
+        "Issiqlik energiyasi ahamiyati",
+        "Sut kislota (C3H6O3)",
+        "Mitoxondriya kristalarida oksidlanish"
+      ],
+      "answer": 2,
+      "explain": "Anaerob glikolizda 1 molekula glukozadan 2 molekula sut kislota va 2 ATF hosil bo'ladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Issiqlik energiyasi ahamiyati», «Anaerob va aerob bog'liqligi» yoki «1280 kJ issiqlik ulushi»ga emas, balki «Mitoxondriya kristalarida oksidlanish»ga tegishli?",
+      "options": [
+        "Aerob bosqich mitoxondriya ichki membranasidagi kristalar sirtida joylashgan maxsus fermentlar ishtirokida kechadi",
+        "1 mol glukoza to'liq oksidlanganda ajraladigan jami 2800 kJ dan 1520 kJ i 38 ATF da saqlanib, 1280 kJ i issiqlik bo'lib tarqaladi",
+        "Aerob organizmlarda glikolizda hosil bo'lgan sut kislota (pirouzum/sut) keyingi kislorodli bosqich uchun xomashyo bo'lib xizmat qiladi",
+        "Katabolizm bosqichlarida issiqlik ko'rinishida tarqalgan energiya issiqqonli organizmlarda tana haroratini doimiy saqlashga xizmat qiladi"
+      ],
+      "answer": 0,
+      "explain": "Energiya almashinuvining kislorodli aerob bosqichi mitoxondriya kristalarida amalga oshadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Moddalar almashinuvi (anabolizm, katabolizm) va energiya almashinuvi bosqichlari» mavzusida qaysi tushuncha «aerob bosqich mitoxondriya ichki membranasidagi kristalar sirtida joylashgan maxsus fermentlar ishtirokida kechadi» mazmunini ifodalaydi?",
+      "options": [
+        "1280 kJ issiqlik ulushi",
+        "Mitoxondriya kristalarida oksidlanish",
+        "Anaerob va aerob bog'liqligi",
+        "Issiqlik energiyasi ahamiyati"
+      ],
+      "answer": 1,
+      "explain": "Energiya almashinuvining kislorodli aerob bosqichi mitoxondriya kristalarida amalga oshadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Anaerob va aerob bog'liqligi», «1280 kJ issiqlik ulushi» yoki «Metabolizm»ga emas, balki «Issiqlik energiyasi ahamiyati»ga tegishli?",
+      "options": [
+        "Hujayrada kechadigan barcha kimyoviy reaksiyalar (anabolizm va katabolizm) majmuasi",
+        "Aerob organizmlarda glikolizda hosil bo'lgan sut kislota (pirouzum/sut) keyingi kislorodli bosqich uchun xomashyo bo'lib xizmat qiladi",
+        "1 mol glukoza to'liq oksidlanganda ajraladigan jami 2800 kJ dan 1520 kJ i 38 ATF da saqlanib, 1280 kJ i issiqlik bo'lib tarqaladi",
+        "Katabolizm bosqichlarida issiqlik ko'rinishida tarqalgan energiya issiqqonli organizmlarda tana haroratini doimiy saqlashga xizmat qiladi"
+      ],
+      "answer": 3,
+      "explain": "Katabolizmda ajralgan issiqlik issiqqonli hayvonlarda tana haroratini saqlashga sarflanadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Moddalar almashinuvi (anabolizm, katabolizm) va energiya almashinuvi bosqichlari» mavzusida qaysi tushuncha «katabolizm bosqichlarida issiqlik ko'rinishida tarqalgan energiya issiqqonli organizmlarda tana haroratini doimiy saqlashga xizmat qiladi» mazmunini ifodalaydi?",
+      "options": [
+        "1280 kJ issiqlik ulushi",
+        "Anaerob va aerob bog'liqligi",
+        "Metabolizm",
+        "Issiqlik energiyasi ahamiyati"
+      ],
+      "answer": 3,
+      "explain": "Katabolizmda ajralgan issiqlik issiqqonli hayvonlarda tana haroratini saqlashga sarflanadi.",
+      "difficulty": "medium"
+    }
+  ],
+  "cards": [
+    [
+      "Metabolizm",
+      "Hujayrada kechadigan barcha kimyoviy reaksiyalar"
+    ],
+    [
+      "Anabolizm",
+      "Oddiy moddalardan hujayraning o'ziga xos oqsil"
+    ],
+    [
+      "Katabolizm",
+      "Murakkab organik birikmalarning parchalanib, energiya"
+    ],
+    [
+      "3000 kkal",
+      "Katta yoshli insonning bir sutkalik me'yoriy ozuqa ratsioni taxminan"
+    ],
+    [
+      "Tayyorgarlik",
+      "Ovqat hazm qilish yo'lida va lizosomalarda kechadigan"
+    ],
+    [
+      "Glikoliz",
+      "Sitoplazmada kechadigan"
+    ],
+    [
+      "Spirtli achish",
+      "Achitqi zamburug'i va ayrim o'simliklarda glukozaning kislorodsiz"
+    ],
+    [
+      "80 kJ (40%)",
+      "Ajraladigan 200 kJ dan 80 kJ"
+    ],
+    [
+      "36 ATF",
+      "Mitoxondriya kristalarida 2 mol sut kislota CO2 va H2O gacha"
+    ],
+    [
+      "55,4%",
+      "Aerob bosqichda ajraladigan 2600 kJ ning 1440 kJ i"
+    ],
+    [
+      "38 ATF",
+      "180 g (1 mol) glukoza to'liq oksidlanganda jami 38 ATF (1520 kJ) va"
+    ],
+    [
+      "18–20 barobar",
+      "Kislorod yetishmaganda hujayra ayni miqdorda ATF olish uchun 18–20"
+    ],
+    [
+      "Gidroliz",
+      "Tayyorgarlik bosqichida oqsillar aminokislotalarga"
+    ],
+    [
+      "Sut kislota",
+      "Glikoliz natijasida 1 mol glukozadan hosil bo'ladigan 2 mol uch"
+    ],
+    [
+      "Kristalar",
+      "Aerob bosqich mitoxondriya ichki membranasidagi kristalar sirtida"
+    ],
+    [
+      "Tana harorati",
+      "Katabolizm bosqichlarida issiqlik ko'rinishida tarqalgan energiya"
+    ],
+    [
+      "Uch bosqich",
+      "Aerob organizmlarda glikolizda hosil bo'lgan sut kislota"
+    ],
+    [
+      "1280 kJ",
+      "1 mol glukoza to'liq oksidlanganda ajraladigan jami 2800 kJ dan 1520"
+    ],
+    [
+      "1 mol (180 g) glukoza to'liq oksidlanishi",
+      "2800 kJ"
+    ],
+    [
+      "38 ATF molekulasidagi energiya",
+      "1520 kJ"
+    ],
+    [
+      "2 ATF",
+      "Glikolizda hosil bo'ladigan ATF"
+    ],
+    [
+      "2800 kJ",
+      "1 mol glukozadan jami energiya"
+    ],
+    [
+      "1520 kJ",
+      "38 ta ATF dagi sof energiya"
+    ]
+  ]
+}

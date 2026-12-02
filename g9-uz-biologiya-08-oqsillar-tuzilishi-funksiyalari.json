@@ -1,0 +1,2614 @@
+{
+  "id": "g9-uz-biologiya-08-oqsillar-tuzilishi-funksiyalari",
+  "subjectId": "g9-uz-biologiya",
+  "grade": "9",
+  "lang": "uz",
+  "subjectName": "Biologiya",
+  "topicTitle": "24–27-§. Oqsillarning kimyoviy tarkibi, strukturasi, xossalari va funksiyalari",
+  "title": "24–27-§. Oqsillarning kimyoviy tarkibi, strukturasi, xossalari va funksiyalari",
+  "source": "Biologiya 9-sinf (2019), IV bob, 24–27-§, 63–72-betlar",
+  "questions": [
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Oqsillarning element tarkibi» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "C (50–54%), H (6,5–7,3%), O (21–23%), N (16%) va S (0,5%) dan tashkil topgan murakkab biopolimerlar",
+        "Asosan fosfor va kalsiy tuzlaridan tashkil topgan molekulalar",
+        "Hech qachon azot va oltingugurt saqlamaydigan polimerlar",
+        "Faqat C, H va O dan tuzilgan Cn(H2O)m formulali moddalar"
+      ],
+      "answer": 0,
+      "explain": "Oqsillar tarkibida C, H, O dan tashqari 16% azot va 0,5% oltingugurt bor.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «C (50–54%), H (6,5–7,3%), O (21–23%), N (16%) va S (0,5%) dan tashkil topgan murakkab biopolimerlar»?",
+      "options": [
+        "Magniy",
+        "Xlor",
+        "Yod",
+        "Azot (16%)"
+      ],
+      "answer": 3,
+      "explain": "Oqsillar tarkibida C, H, O dan tashqari 16% azot va 0,5% oltingugurt bor.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Oqsillar tarkibida C, H, O dan tashqari 16% azot va 0,5% oltingugurt bor.",
+      "answer": true,
+      "explain": "Oqsillar tarkibida C, H, O dan tashqari 16% azot va 0,5% oltingugurt bor.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Oqsillar ham uglevodlar singari faqat uglerod, vodorod va kisloroddan tuzilgan.",
+      "answer": false,
+      "explain": "Noto'g'ri: oqsillarda albatta azot (16%) va ko'pincha oltingugurt (0,5%) ham bo'ladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: C (50–54%), H (6,5–7,3%), O (21–23%), N (16%) va S (0,5%) dan tashkil topgan murakkab biopolimerlar — bu ____.",
+      "answer": "Azot (16%)",
+      "explain": "Oqsillar tarkibida C, H, O dan tashqari 16% azot va 0,5% oltingugurt bor.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «20 xil aminokislota» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "64 ta almashtirib bo'lmaydigan aminokislota borligi",
+        "Faqat 2 ta — glukoza va glitserin monomerlari",
+        "Oqsillar tarkibiga kiruvchi, 14 ta asiklik va 6 ta siklik turga ajraladigan umumiy monomerlar soni",
+        "Tabiatda atigi 4 ta aminokislota mavjudligi"
+      ],
+      "answer": 2,
+      "explain": "Tabiiy oqsillar tarkibida 20 xil aminokislota (14 asiklik, 6 siklik) uchraydi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Oqsillar tarkibiga kiruvchi, 14 ta asiklik va 6 ta siklik turga ajraladigan umumiy monomerlar soni»?",
+      "options": [
+        "50 ta",
+        "20 ta",
+        "4 ta",
+        "64 ta"
+      ],
+      "answer": 1,
+      "explain": "Tabiiy oqsillar tarkibida 20 xil aminokislota (14 asiklik, 6 siklik) uchraydi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Tabiiy oqsillar tarkibida 20 xil aminokislota (14 asiklik, 6 siklik) uchraydi.",
+      "answer": true,
+      "explain": "Tabiiy oqsillar tarkibida 20 xil aminokislota (14 asiklik, 6 siklik) uchraydi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Odam organizmidagi oqsillar atigi 4 xil nukleotid kabi 4 xil aminokislotadan tuzilgan.",
+      "answer": false,
+      "explain": "Noto'g'ri: oqsillar tarkibida 20 xil aminokislota monomer sifatida qatnashadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Oqsillar tarkibiga kiruvchi, 14 ta asiklik va 6 ta siklik turga ajraladigan umumiy monomerlar soni — bu ____.",
+      "answer": [
+        "20 ta",
+        "20",
+        "yigirma"
+      ],
+      "explain": "Tabiiy oqsillar tarkibida 20 xil aminokislota (14 asiklik, 6 siklik) uchraydi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Almashtirib bo'lmaydigan aminokislotalar» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Faqat o'simliklar ildizida hosil bo'lmaydigan uglevodlar",
+        "Odam va hayvon organizmida sintezlanmaydigan, faqat oziq orqali olinishi shart bo'lgan 10 ta aminokislota",
+        "Oqsillar tarkibiga kirmaydigan yog' kislotalar",
+        "Organizmda o'zi sintezlanadigan barcha 20 ta aminokislota"
+      ],
+      "answer": 1,
+      "explain": "20 aminokislotadan 10 tasi almashtirib bo'lmaydigan bo'lib, oziq bilan kiradi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Odam va hayvon organizmida sintezlanmaydigan, faqat oziq orqali olinishi shart bo'lgan 10 ta aminokislota»?",
+      "options": [
+        "64 ta",
+        "20 ta",
+        "3 ta",
+        "10 ta"
+      ],
+      "answer": 3,
+      "explain": "20 aminokislotadan 10 tasi almashtirib bo'lmaydigan bo'lib, oziq bilan kiradi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "20 aminokislotadan 10 tasi almashtirib bo'lmaydigan bo'lib, oziq bilan kiradi.",
+      "answer": true,
+      "explain": "20 aminokislotadan 10 tasi almashtirib bo'lmaydigan bo'lib, oziq bilan kiradi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Odam organizmi barcha 20 xil aminokislotaning hammasini mustaqil sintezlay oladi.",
+      "answer": false,
+      "explain": "Noto'g'ri: 10 ta almashtirib bo'lmaydigan aminokislota oziq tarkibida tayyor holda qabul qilinadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Odam va hayvon organizmida sintezlanmaydigan, faqat oziq orqali olinishi shart bo'lgan 10 ta aminokislota — bu ____.",
+      "answer": "10 ta",
+      "explain": "20 aminokislotadan 10 tasi almashtirib bo'lmaydigan bo'lib, oziq bilan kiradi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Peptid bog'» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Bir aminokislotaning karboksil (-COOH) va ikkinchisining amino (-NH2) guruhi orasida suv ajralib hosil bo'ladigan bog'",
+        "ATF dagi makroergik bog'",
+        "Suv molekulalari orasidagi kuchsiz vodorod bog'",
+        "DNK zanjiridagi A va T orasidagi uchta bog'"
+      ],
+      "answer": 0,
+      "explain": "Aminokislotalar o'zaro kovalent peptid bog'lar orqali birikib polipeptid hosil qiladi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Bir aminokislotaning karboksil (-COOH) va ikkinchisining amino (-NH2) guruhi orasida suv ajralib hosil bo'ladigan bog'»?",
+      "options": [
+        "Disulfid bog'",
+        "Vodorod bog'",
+        "Peptid bog'",
+        "Efir bog'"
+      ],
+      "answer": 2,
+      "explain": "Aminokislotalar o'zaro kovalent peptid bog'lar orqali birikib polipeptid hosil qiladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Aminokislotalar o'zaro kovalent peptid bog'lar orqali birikib polipeptid hosil qiladi.",
+      "answer": true,
+      "explain": "Aminokislotalar o'zaro kovalent peptid bog'lar orqali birikib polipeptid hosil qiladi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Aminokislotalar birlamchi strukturada o'zaro faqat ion bog'lari bilan bog'lanadi.",
+      "answer": false,
+      "explain": "Noto'g'ri: birlamchi strukturada aminokislotalar mustahkam peptid bog'lari bilan birikadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Bir aminokislotaning karboksil (-COOH) va ikkinchisining amino (-NH2) guruhi orasida suv ajralib hosil bo'ladigan bog' — bu ____.",
+      "answer": "Peptid bog'",
+      "explain": "Aminokislotalar o'zaro kovalent peptid bog'lar orqali birikib polipeptid hosil qiladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Polipeptid va oqsil chegarasi» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "500 dan kam aminokislotali modda uglevod hisoblanadi",
+        "10 tagacha bo'lsa oqsil, 100 dan ko'p bo'lsa polipeptid deyiladi",
+        "Polipeptidlar tarkibida umuman peptid bog' bo'lmaydi",
+        "50 tagacha aminokislota tutgan zanjir polipeptid, 50 dan ortiq aminokislotali molekula esa oqsil deb ataladi"
+      ],
+      "answer": 3,
+      "explain": "Tarkibida 50 dan ortiq aminokislota bo'lgan biopolimerlar oqsil deb ataladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «50 tagacha aminokislota tutgan zanjir polipeptid, 50 dan ortiq aminokislotali molekula esa oqsil deb ataladi»?",
+      "options": [
+        "50 dan ortiq",
+        "1000 dan ortiq",
+        "5 dan kam",
+        "10 dan kam"
+      ],
+      "answer": 0,
+      "explain": "Tarkibida 50 dan ortiq aminokislota bo'lgan biopolimerlar oqsil deb ataladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "Tarkibida 50 dan ortiq aminokislota bo'lgan biopolimerlar oqsil deb ataladi.",
+      "answer": true,
+      "explain": "Tarkibida 50 dan ortiq aminokislota bo'lgan biopolimerlar oqsil deb ataladi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Atigi 3–4 ta aminokislotadan tuzilgan qisqa zanjirlar ham haqiqiy oqsil deyiladi.",
+      "answer": false,
+      "explain": "Noto'g'ri: 50 tagacha aminokislotali zanjir polipeptid, 50 dan ortig'i esa oqsil deb nomlanadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: 50 tagacha aminokislota tutgan zanjir polipeptid, 50 dan ortiq aminokislotali molekula esa oqsil deb ataladi — bu ____.",
+      "answer": "50 dan ortiq",
+      "explain": "Tarkibida 50 dan ortiq aminokislota bo'lgan biopolimerlar oqsil deb ataladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Oqsilning birlamchi strukturasi» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Bir nechta globulalarning gemoglobin kabi birlashishi",
+        "Polipeptid zanjirida aminokislotalarning peptid bog'lar bilan ma'lum tartibda ketma-ket joylashishi",
+        "Zanjirning vodorod bog'lari orqali spiralga o'ralishi",
+        "Oqsilning qaynatilganda parchalanib cho'kishi"
+      ],
+      "answer": 1,
+      "explain": "Birlamchi struktura aminokislotalarning zanjirdagi qat'iy ketma-ketligidir.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Polipeptid zanjirida aminokislotalarning peptid bog'lar bilan ma'lum tartibda ketma-ket joylashishi»?",
+      "options": [
+        "Uchlamchi",
+        "To'rtlamchi",
+        "Birlamchi",
+        "Ikkilamchi"
+      ],
+      "answer": 2,
+      "explain": "Birlamchi struktura aminokislotalarning zanjirdagi qat'iy ketma-ketligidir.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Birlamchi struktura aminokislotalarning zanjirdagi qat'iy ketma-ketligidir.",
+      "answer": true,
+      "explain": "Birlamchi struktura aminokislotalarning zanjirdagi qat'iy ketma-ketligidir.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Oqsilning birlamchi strukturasi faqat kuchsiz gidrofob ta'sirlar bilan ushlanadi.",
+      "answer": false,
+      "explain": "Noto'g'ri: birlamchi struktura mustahkam kovalent peptid bog'lari bilan ta'minlanadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Polipeptid zanjirida aminokislotalarning peptid bog'lar bilan ma'lum tartibda ketma-ket joylashishi — bu ____.",
+      "answer": "Birlamchi",
+      "explain": "Birlamchi struktura aminokislotalarning zanjirdagi qat'iy ketma-ketligidir.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Ikkilamchi struktura (alfa-spiral)» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Polipeptid zanjirining vodorod bog'lari hisobiga spiralga o'ralishi (masalan, soch keratini va kollagen)",
+        "To'rtta zanjirning birlashib gemoglobin tuzishi",
+        "Oqsil zanjirining koptok (globula) shakliga kirishi",
+        "Aminokislotalarning tekis ketma-ket tizilishi"
+      ],
+      "answer": 0,
+      "explain": "Oqsilning ikkilamchi strukturasi vodorod bog'lari bilan mustahkamlangan spiraldir.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Polipeptid zanjirining vodorod bog'lari hisobiga spiralga o'ralishi (masalan, soch keratini va kollagen)»?",
+      "options": [
+        "To'rtlamchi",
+        "Ikkilamchi",
+        "Birlamchi",
+        "Uchlamchi"
+      ],
+      "answer": 1,
+      "explain": "Oqsilning ikkilamchi strukturasi vodorod bog'lari bilan mustahkamlangan spiraldir.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "Oqsilning ikkilamchi strukturasi vodorod bog'lari bilan mustahkamlangan spiraldir.",
+      "answer": true,
+      "explain": "Oqsilning ikkilamchi strukturasi vodorod bog'lari bilan mustahkamlangan spiraldir.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Oqsilning ikkilamchi strukturasi peptid bog'larining uzilishi natijasida yuzaga keladi.",
+      "answer": false,
+      "explain": "Noto'g'ri: ikkilamchi struktura spiralning qo'shni o'ramlari orasidagi vodorod bog'lar tufayli hosil bo'ladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Polipeptid zanjirining vodorod bog'lari hisobiga spiralga o'ralishi (masalan, soch keratini va kollagen) — bu ____.",
+      "answer": "Ikkilamchi",
+      "explain": "Oqsilning ikkilamchi strukturasi vodorod bog'lari bilan mustahkamlangan spiraldir.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Uchlamchi struktura (globula)» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Ikkita aminokislota orasidagi bitta peptid bog'",
+        "DNK molekulasining qo'sh spirali",
+        "Spiralning gidrofob, disulfid (-S-S-), ion va vodorod bog'lar yordamida uch o'lchamli koptokka o'ralishi (mioglobin)",
+        "Gemoglobinning to'rtta alohida zanjiri qo'shilishi"
+      ],
+      "answer": 2,
+      "explain": "Uchlamchi struktura disulfid va gidrofob bog'lar bilan ushlangan globula shaklidir.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Spiralning gidrofob, disulfid (-S-S-), ion va vodorod bog'lar yordamida uch o'lchamli koptokka o'ralishi (mioglobin)»?",
+      "options": [
+        "Ikkilamchi",
+        "Birlamchi",
+        "To'rtlamchi",
+        "Uchlamchi"
+      ],
+      "answer": 3,
+      "explain": "Uchlamchi struktura disulfid va gidrofob bog'lar bilan ushlangan globula shaklidir.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "Uchlamchi struktura disulfid va gidrofob bog'lar bilan ushlangan globula shaklidir.",
+      "answer": true,
+      "explain": "Uchlamchi struktura disulfid va gidrofob bog'lar bilan ushlangan globula shaklidir.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Mioglobin oqsili faqat to'rtlamchi strukturaga ega yirik kompleksdir.",
+      "answer": false,
+      "explain": "Noto'g'ri: mioglobin uchlamchi strukturaga ega bitta globula; to'rtta globulali kompleks gemoglobindir.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Spiralning gidrofob, disulfid (-S-S-), ion va vodorod bog'lar yordamida uch o'lchamli koptokka o'ralishi (mioglobin) — bu ____.",
+      "answer": "Uchlamchi",
+      "explain": "Uchlamchi struktura disulfid va gidrofob bog'lar bilan ushlangan globula shaklidir.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «To'rtlamchi struktura (gemoglobin)» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Bir nechta uchlamchi strukturali oqsil globulalarining yagona funksional kompleksga (masalan, gemoglobin) birlashishi",
+        "Oqsilning spirtda erib cho'kishi",
+        "Bitta polipeptid zanjirining oddiy ketma-ketligi",
+        "Aminokislotaning radikal guruhi tuzilishi"
+      ],
+      "answer": 0,
+      "explain": "Gemoglobin to'rtta polipeptid zanjiridan iborat to'rtlamchi strukturali oqsildir.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Bir nechta uchlamchi strukturali oqsil globulalarining yagona funksional kompleksga (masalan, gemoglobin) birlashishi»?",
+      "options": [
+        "Keratin",
+        "Insulin",
+        "Mioglobin",
+        "Gemoglobin"
+      ],
+      "answer": 3,
+      "explain": "Gemoglobin to'rtta polipeptid zanjiridan iborat to'rtlamchi strukturali oqsildir.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Gemoglobin to'rtta polipeptid zanjiridan iborat to'rtlamchi strukturali oqsildir.",
+      "answer": true,
+      "explain": "Gemoglobin to'rtta polipeptid zanjiridan iborat to'rtlamchi strukturali oqsildir.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Gemoglobin bitta qisqa chiziqli polipeptid bo'lib, uchlamchi va to'rtlamchi strukturaga ega emas.",
+      "answer": false,
+      "explain": "Noto'g'ri: gemoglobin 4 ta subbirlikdan tashkil topgan to'rtlamchi strukturali oqsildir.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Bir nechta uchlamchi strukturali oqsil globulalarining yagona funksional kompleksga (masalan, gemoglobin) birlashishi — bu ____.",
+      "answer": "Gemoglobin",
+      "explain": "Gemoglobin to'rtta polipeptid zanjiridan iborat to'rtlamchi strukturali oqsildir.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Denaturatsiya va renaturatsiya» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Oqsilning uglevodga aylanish reaksiyasi",
+        "Oqsillarning ribosomada yangidan sintezlanishi",
+        "Harorat, kislota yoki nurlanish ta'sirida oqsil tabiiy strukturasining buzilishi — denaturatsiya, tiklanishi — renaturatsiya",
+        "Suv ishtirokida peptid bog'larning uzilib aminokislotalarga parchalanishi"
+      ],
+      "answer": 2,
+      "explain": "Oqsilning tabiiy fazoviy strukturasini yo'qotishi denaturatsiya deyiladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Harorat, kislota yoki nurlanish ta'sirida oqsil tabiiy strukturasining buzilishi — denaturatsiya, tiklanishi — renaturatsiya»?",
+      "options": [
+        "Gidroliz",
+        "Denaturatsiya",
+        "Renaturatsiya",
+        "Translyatsiya"
+      ],
+      "answer": 1,
+      "explain": "Oqsilning tabiiy fazoviy strukturasini yo'qotishi denaturatsiya deyiladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "Oqsilning tabiiy fazoviy strukturasini yo'qotishi denaturatsiya deyiladi.",
+      "answer": true,
+      "explain": "Oqsilning tabiiy fazoviy strukturasini yo'qotishi denaturatsiya deyiladi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Denaturatsiyada hamisha dastlab eng mustahkam birlamchi strukturadagi peptid bog'lar uziladi.",
+      "answer": false,
+      "explain": "Noto'g'ri: denaturatsiyada avval kuchsiz bog'lar (to'rtlamchi, uchlamchi, ikkilamchi) buziladi, birlamchi struktura saqlanib qoladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Harorat, kislota yoki nurlanish ta'sirida oqsil tabiiy strukturasining buzilishi — denaturatsiya, tiklanishi — renaturatsiya — bu ____.",
+      "answer": "Denaturatsiya",
+      "explain": "Oqsilning tabiiy fazoviy strukturasini yo'qotishi denaturatsiya deyiladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «O'rtacha aminokislota o'lchami va og'irligi» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Uzunligi 10 mkm, massasi 17,6",
+        "Bitta aminokislotaning o'rtacha uzunligi 0,35–0,37 nm; erkin massasi 138, zanjir tarkibidagi massasi esa 120",
+        "Uzunligi 0,1 nm, massasi 1000",
+        "Uzunligi 2 nm, zanjirdagi massasi 345"
+      ],
+      "answer": 1,
+      "explain": "Polipeptid zanjiridagi bitta aminokislotaning o'rtacha molekular massasi 120 ga teng.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Bitta aminokislotaning o'rtacha uzunligi 0,35–0,37 nm; erkin massasi 138, zanjir tarkibidagi massasi esa 120»?",
+      "options": [
+        "38,9",
+        "345",
+        "1380",
+        "120"
+      ],
+      "answer": 3,
+      "explain": "Polipeptid zanjiridagi bitta aminokislotaning o'rtacha molekular massasi 120 ga teng.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Polipeptid zanjiridagi bitta aminokislotaning o'rtacha molekular massasi 120 ga teng.",
+      "answer": true,
+      "explain": "Polipeptid zanjiridagi bitta aminokislotaning o'rtacha molekular massasi 120 ga teng.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Oqsil zanjiridagi har bir aminokislota qoldig'ining o'rtacha massasi 345 ni tashkil etadi.",
+      "answer": false,
+      "explain": "Noto'g'ri: 345 — bitta nukleotidning o'rtacha massasi; zanjirdagi aminokislota massasi 120 dir.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Bitta aminokislotaning o'rtacha uzunligi 0,35–0,37 nm; erkin massasi 138, zanjir tarkibidagi massasi esa 120 — bu ____.",
+      "answer": "120",
+      "explain": "Polipeptid zanjiridagi bitta aminokislotaning o'rtacha molekular massasi 120 ga teng.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Oddiy va murakkab oqsillar» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Oddiy oqsillar (albumin, globulin) faqat aminokislotadan, murakkablari (xromoprotein, nukleoprotein) esa qo'shimcha guruhdan tuzilgan",
+        "Albumin va globulin suvda ham, tuzda ham mutlaqo erimaydi",
+        "Nukleoproteinlar faqat lipidlardan iborat",
+        "Xromoproteinlar tarkibida nuklein kislota bo'ladi"
+      ],
+      "answer": 0,
+      "explain": "Albumin suvda, globulin esa kuchsiz tuz eritmasida eriydigan oddiy oqsillardir.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Oddiy oqsillar (albumin, globulin) faqat aminokislotadan, murakkablari (xromoprotein, nukleoprotein) esa qo'shimcha guruhdan tuzilgan»?",
+      "options": [
+        "Steroid",
+        "Riboza",
+        "Albumin",
+        "Glikogen"
+      ],
+      "answer": 2,
+      "explain": "Albumin suvda, globulin esa kuchsiz tuz eritmasida eriydigan oddiy oqsillardir.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Albumin suvda, globulin esa kuchsiz tuz eritmasida eriydigan oddiy oqsillardir.",
+      "answer": true,
+      "explain": "Albumin suvda, globulin esa kuchsiz tuz eritmasida eriydigan oddiy oqsillardir.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Albuminlar va globulinlar murakkab nukleoproteinlar qatoriga kiradi.",
+      "answer": false,
+      "explain": "Noto'g'ri: albumin va globulin — oddiy oqsillar; nukleoprotein va xromoproteinlar — murakkab oqsillardir.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Oddiy oqsillar (albumin, globulin) faqat aminokislotadan, murakkablari (xromoprotein, nukleoprotein) esa qo'shimcha guruhdan tuzilgan — bu ____.",
+      "answer": "Albumin",
+      "explain": "Albumin suvda, globulin esa kuchsiz tuz eritmasida eriydigan oddiy oqsillardir.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Oqsillarning fermentativ funksiyasi» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Reaksiyalarni sekinlatuvchi mineral tuzlar",
+        "Hujayradagi barcha biokimyoviy reaksiyalarni millionlab marta tezlashtiruvchi biologik katalizatorlar (masalan, amilaza, pepsin)",
+        "Irsiy kodni saqlovchi DNK iplari",
+        "Faqat hujayra qobig'ini qurib turuvchi sellyuloza"
+      ],
+      "answer": 1,
+      "explain": "Fermentlar kimyoviy reaksiyalarni tezlashtiruvchi maxsus oqsil katalizatorlardir.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Hujayradagi barcha biokimyoviy reaksiyalarni millionlab marta tezlashtiruvchi biologik katalizatorlar (masalan, amilaza, pepsin)»?",
+      "options": [
+        "Hormon",
+        "Vitamin",
+        "Ferment",
+        "Monomer"
+      ],
+      "answer": 2,
+      "explain": "Fermentlar kimyoviy reaksiyalarni tezlashtiruvchi maxsus oqsil katalizatorlardir.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Fermentlar kimyoviy reaksiyalarni tezlashtiruvchi maxsus oqsil katalizatorlardir.",
+      "answer": true,
+      "explain": "Fermentlar kimyoviy reaksiyalarni tezlashtiruvchi maxsus oqsil katalizatorlardir.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Fermentlarning barchasi lipid va glikogendan tashkil topgan.",
+      "answer": false,
+      "explain": "Noto'g'ri: fermentlarning deyarli barchasi oqsil tabiatli biologik katalizatorlardir.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Hujayradagi barcha biokimyoviy reaksiyalarni millionlab marta tezlashtiruvchi biologik katalizatorlar (masalan, amilaza, pepsin) — bu ____.",
+      "answer": "Ferment",
+      "explain": "Fermentlar kimyoviy reaksiyalarni tezlashtiruvchi maxsus oqsil katalizatorlardir.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Signal funksiyasi (rodopsin)» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Qon ivishida ishtirok etuvchi fibrinogen",
+        "Sut tarkibidagi kazein oqsili",
+        "Muskullarni qisqartiruvchi aktin",
+        "Tashqi ta'sirni qabul qiluvchi membrana retseptor oqsillari va ko'z to'r pardasidagi yorug'lik sezuvchi rodopsin oqsili"
+      ],
+      "answer": 3,
+      "explain": "Ko'z to'r pardasidagi rodopsin oqsili yorug'lik signalini qabul qiladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Tashqi ta'sirni qabul qiluvchi membrana retseptor oqsillari va ko'z to'r pardasidagi yorug'lik sezuvchi rodopsin oqsili»?",
+      "options": [
+        "Rodopsin",
+        "Insulin",
+        "Gemoglobin",
+        "Keratin"
+      ],
+      "answer": 0,
+      "explain": "Ko'z to'r pardasidagi rodopsin oqsili yorug'lik signalini qabul qiladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "Ko'z to'r pardasidagi rodopsin oqsili yorug'lik signalini qabul qiladi.",
+      "answer": true,
+      "explain": "Ko'z to'r pardasidagi rodopsin oqsili yorug'lik signalini qabul qiladi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Rodopsin oqsili oshqozon shirasida oziq oqsillarini parchalovchi fermentdir.",
+      "answer": false,
+      "explain": "Noto'g'ri: rodopsin yorug'likni sezuvchi signal (retseptor) oqsili hisoblanadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Tashqi ta'sirni qabul qiluvchi membrana retseptor oqsillari va ko'z to'r pardasidagi yorug'lik sezuvchi rodopsin oqsili — bu ____.",
+      "answer": "Rodopsin",
+      "explain": "Ko'z to'r pardasidagi rodopsin oqsili yorug'lik signalini qabul qiladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Harakat va himoya oqsillari» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Aktin va miozin qonda kislorod tashiydi",
+        "Aktin va miozin muskul qisqarishini ta'minlasa, antitanalar (immunoglobulinlar) va interferon himoya vazifasini bajaradi",
+        "Antitanalar ko'zda ranglarni ajratishda qatnashadi",
+        "Interferon o'simlikda kraxmal zaxiralaydi"
+      ],
+      "answer": 1,
+      "explain": "Aktin va miozin harakatni, antitana va interferon esa himoya funksiyasini bajaradi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Aktin va miozin muskul qisqarishini ta'minlasa, antitanalar (immunoglobulinlar) va interferon himoya vazifasini bajaradi»?",
+      "options": [
+        "Kollagen",
+        "Rodopsin",
+        "Albumin",
+        "Aktin va miozin"
+      ],
+      "answer": 3,
+      "explain": "Aktin va miozin harakatni, antitana va interferon esa himoya funksiyasini bajaradi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Aktin va miozin harakatni, antitana va interferon esa himoya funksiyasini bajaradi.",
+      "answer": true,
+      "explain": "Aktin va miozin harakatni, antitana va interferon esa himoya funksiyasini bajaradi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Antitanalar muskul hujayralarida qisqarishni ta'minlaydigan harakat oqsillaridir.",
+      "answer": false,
+      "explain": "Noto'g'ri: harakat oqsillari — aktin va miozin; antitanalar esa immun himoya oqsillaridir.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Aktin va miozin muskul qisqarishini ta'minlasa, antitanalar (immunoglobulinlar) va interferon himoya vazifasini bajaradi — bu ____.",
+      "answer": "Aktin va miozin",
+      "explain": "Aktin va miozin harakatni, antitana va interferon esa himoya funksiyasini bajaradi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Gormonal va energetik funksiya» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "1 g oqsil parchalanganda 38,9 kJ energiya beradi",
+        "Oqsillar hech qachon energiya manbai bo'lmaydi",
+        "Qand miqdorini boshqaruvchi insulin kabi gormon oqsillar hamda 1 g parchalanganda 17,6 kJ energiya ajratishi",
+        "Insulin faqat suyak mustahkamligini ta'minlaydi"
+      ],
+      "answer": 2,
+      "explain": "Insulin modda almashinuvini boshqaradi, 1 g oqsil esa 17,6 kJ energiya beradi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Qand miqdorini boshqaruvchi insulin kabi gormon oqsillar hamda 1 g parchalanganda 17,6 kJ energiya ajratishi»?",
+      "options": [
+        "Insulin",
+        "Keratin",
+        "Aktin",
+        "Rodopsin"
+      ],
+      "answer": 0,
+      "explain": "Insulin modda almashinuvini boshqaradi, 1 g oqsil esa 17,6 kJ energiya beradi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "Insulin modda almashinuvini boshqaradi, 1 g oqsil esa 17,6 kJ energiya beradi.",
+      "answer": true,
+      "explain": "Insulin modda almashinuvini boshqaradi, 1 g oqsil esa 17,6 kJ energiya beradi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Oqsillar to'liq parchalanganda uglevodlarga qaraganda uch barobar ko'p energiya ajraladi.",
+      "answer": false,
+      "explain": "Noto'g'ri: 1 g oqsil ham 1 g uglevod kabi 17,6 kJ energiya beradi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Qand miqdorini boshqaruvchi insulin kabi gormon oqsillar hamda 1 g parchalanganda 17,6 kJ energiya ajratishi — bu ____.",
+      "answer": "Insulin",
+      "explain": "Insulin modda almashinuvini boshqaradi, 1 g oqsil esa 17,6 kJ energiya beradi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Qurilish va zaxira oqsillari» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Elastin suvo'tlarda fotosintez o'tkazadi",
+        "Kollagen va keratin qonda kislorod tashiydi",
+        "Kazein nerv tolalarida elektr impuls hosil qiladi",
+        "Kollagen, elastin va keratin qurilish (tirnoq, soch, pay); kazein va tuxum albumini esa zaxira funksiyasini bajaradi"
+      ],
+      "answer": 3,
+      "explain": "Keratin va kollagen qurilish, kazein esa zaxira oqsili hisoblanadi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Kollagen, elastin va keratin qurilish (tirnoq, soch, pay); kazein va tuxum albumini esa zaxira funksiyasini bajaradi»?",
+      "options": [
+        "Keratin",
+        "Insulin",
+        "Rodopsin",
+        "Gemoglobin"
+      ],
+      "answer": 0,
+      "explain": "Keratin va kollagen qurilish, kazein esa zaxira oqsili hisoblanadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Keratin va kollagen qurilish, kazein esa zaxira oqsili hisoblanadi.",
+      "answer": true,
+      "explain": "Keratin va kollagen qurilish, kazein esa zaxira oqsili hisoblanadi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Soch va tirnoqlarni tashkil qiluvchi keratin oqsili qonda kislorod tashiydi.",
+      "answer": false,
+      "explain": "Noto'g'ri: keratin qurilish oqsili, kislorodni esa gemoglobin tashiydi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Kollagen, elastin va keratin qurilish (tirnoq, soch, pay); kazein va tuxum albumini esa zaxira funksiyasini bajaradi — bu ____.",
+      "answer": "Keratin",
+      "explain": "Keratin va kollagen qurilish, kazein esa zaxira oqsili hisoblanadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Ribonukleaza (darslik misoli)» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "10 ta aminokislotali, massasi 3450 bo'lgan lipid",
+        "124 ta aminokislota qoldig'idan tuzilgan, molekular massasi 14880 (124×120) va 123 ta peptid bog'iga ega ferment",
+        "Faqat 4 ta globuladan iborat transport oqsili",
+        "124 ta peptid bog'li polisaxarid"
+      ],
+      "answer": 1,
+      "explain": "124 ta aminokislotali ribonukleaza massasi 14880 ga va peptid bog'i 123 taga teng.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «124 ta aminokislota qoldig'idan tuzilgan, molekular massasi 14880 (124×120) va 123 ta peptid bog'iga ega ferment»?",
+      "options": [
+        "14760",
+        "24900",
+        "14880",
+        "12400"
+      ],
+      "answer": 2,
+      "explain": "124 ta aminokislotali ribonukleaza massasi 14880 ga va peptid bog'i 123 taga teng.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "124 ta aminokislotali ribonukleaza massasi 14880 ga va peptid bog'i 123 taga teng.",
+      "answer": true,
+      "explain": "124 ta aminokislotali ribonukleaza massasi 14880 ga va peptid bog'i 123 taga teng.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "124 ta aminokislotadan tuzilgan oqsilda aynan 125 ta peptid bog'i mavjud bo'ladi.",
+      "answer": false,
+      "explain": "Noto'g'ri: chiziqli zanjirda peptid bog'lar soni aminokislotalar sonidan bitta kam (n - 1 = 123 ta) bo'ladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: 124 ta aminokislota qoldig'idan tuzilgan, molekular massasi 14880 (124×120) va 123 ta peptid bog'iga ega ferment — bu ____.",
+      "answer": "14880",
+      "explain": "124 ta aminokislotali ribonukleaza massasi 14880 ga va peptid bog'i 123 taga teng.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Amfoterlik (aminokislotalar)» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Faqat kuchli kislotalar bilan reaksiyaga kirmasligi",
+        "Faqat yog' kislotalari kabi suvda erimasligi",
+        "Zaryadsiz neytral tuz ekanligi",
+        "Bir molekulada ham asosiy -NH2, ham kislotali -COOH guruhi bo'lgani uchun aminokislotalarning amfoter xossasi"
+      ],
+      "answer": 3,
+      "explain": "Amino va karboksil guruhi borligi tufayli aminokislotalar amfoter xossaga ega.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Bir molekulada ham asosiy -NH2, ham kislotali -COOH guruhi bo'lgani uchun aminokislotalarning amfoter xossasi»?",
+      "options": [
+        "Kislotali",
+        "Gidrofob",
+        "Amfoter",
+        "Ishqoriy"
+      ],
+      "answer": 2,
+      "explain": "Amino va karboksil guruhi borligi tufayli aminokislotalar amfoter xossaga ega.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "Amino va karboksil guruhi borligi tufayli aminokislotalar amfoter xossaga ega.",
+      "answer": true,
+      "explain": "Amino va karboksil guruhi borligi tufayli aminokislotalar amfoter xossaga ega.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Aminokislotalar tarkibida karboksil (-COOH) guruhi mutlaqo uchramaydi.",
+      "answer": false,
+      "explain": "Noto'g'ri: aminokislotalarda ham amino (-NH2), ham karboksil (-COOH) guruhlari mavjud.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Bir molekulada ham asosiy -NH2, ham kislotali -COOH guruhi bo'lgani uchun aminokislotalarning amfoter xossasi — bu ____.",
+      "answer": "Amfoter",
+      "explain": "Amino va karboksil guruhi borligi tufayli aminokislotalar amfoter xossaga ega.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikka ko'ra, «Tolasimon va yumaloq oqsillar» tushunchasi yoki hodisasi nimani anglatadi?",
+      "options": [
+        "Fibrillar (tolasimon: kollagen, keratin, ipak) suvda erimaydi; globulyar (yumaloq: ferment, antitana) suvda eriydi",
+        "Fermentlarning barchasi qattiq tola ko'rinishida bo'ladi",
+        "Kollagen va keratin suvda bir zumda erib ketadi",
+        "Oqsillar shakliga ko'ra turlarga ajratilmaydi"
+      ],
+      "answer": 0,
+      "explain": "Tolasimon fibrillar oqsillar tayanch, yumaloq globulyar oqsillar esa faol vazifa bajaradi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'rif qaysi tushuncha yoki atamaga tegishli: «Fibrillar (tolasimon: kollagen, keratin, ipak) suvda erimaydi; globulyar (yumaloq: ferment, antitana) suvda eriydi»?",
+      "options": [
+        "Pentoza",
+        "Fibrillar",
+        "Siklik",
+        "Monomer"
+      ],
+      "answer": 1,
+      "explain": "Tolasimon fibrillar oqsillar tayanch, yumaloq globulyar oqsillar esa faol vazifa bajaradi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Tolasimon fibrillar oqsillar tayanch, yumaloq globulyar oqsillar esa faol vazifa bajaradi.",
+      "answer": true,
+      "explain": "Tolasimon fibrillar oqsillar tayanch, yumaloq globulyar oqsillar esa faol vazifa bajaradi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Soch va tirnoqdagi tolasimon keratin suvda osongina eriydigan globulyar oqsildir.",
+      "answer": false,
+      "explain": "Noto'g'ri: keratin suvda erimaydigan tolasimon (fibrillar) oqsilga kiradi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Bo'sh o'rinni to'ldiring: Fibrillar (tolasimon: kollagen, keratin, ipak) suvda erimaydi; globulyar (yumaloq: ferment, antitana) suvda eriydi — bu ____.",
+      "answer": "Fibrillar",
+      "explain": "Tolasimon fibrillar oqsillar tayanch, yumaloq globulyar oqsillar esa faol vazifa bajaradi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Oqsillarning element tarkibi» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Oqsillar ham uglevodlar singari faqat uglerod, vodorod va kisloroddan tuzilgan.",
+        "Aminokislotalar o'zaro kovalent peptid bog'lar orqali birikib polipeptid hosil qiladi.",
+        "Tabiiy oqsillar tarkibida 20 xil aminokislota (14 asiklik, 6 siklik) uchraydi.",
+        "20 aminokislotadan 10 tasi almashtirib bo'lmaydigan bo'lib, oziq bilan kiradi."
+      ],
+      "answer": 0,
+      "explain": "Noto'g'ri: oqsillarda albatta azot (16%) va ko'pincha oltingugurt (0,5%) ham bo'ladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Oqsillarning element tarkibi» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Oqsillar ham uglevodlar singari faqat uglerod, vodorod va kisloroddan tuzilgan.",
+        "Odam organizmidagi oqsillar atigi 4 xil nukleotid kabi 4 xil aminokislotadan tuzilgan.",
+        "Odam organizmi barcha 20 xil aminokislotaning hammasini mustaqil sintezlay oladi.",
+        "Oqsillar tarkibida C, H, O dan tashqari 16% azot va 0,5% oltingugurt bor."
+      ],
+      "answer": 3,
+      "explain": "Oqsillar tarkibida C, H, O dan tashqari 16% azot va 0,5% oltingugurt bor.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«20 xil aminokislota» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Aminokislotalar o'zaro kovalent peptid bog'lar orqali birikib polipeptid hosil qiladi.",
+        "Tarkibida 50 dan ortiq aminokislota bo'lgan biopolimerlar oqsil deb ataladi.",
+        "Odam organizmidagi oqsillar atigi 4 xil nukleotid kabi 4 xil aminokislotadan tuzilgan.",
+        "20 aminokislotadan 10 tasi almashtirib bo'lmaydigan bo'lib, oziq bilan kiradi."
+      ],
+      "answer": 2,
+      "explain": "Noto'g'ri: oqsillar tarkibida 20 xil aminokislota monomer sifatida qatnashadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«20 xil aminokislota» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Odam organizmidagi oqsillar atigi 4 xil nukleotid kabi 4 xil aminokislotadan tuzilgan.",
+        "Tabiiy oqsillar tarkibida 20 xil aminokislota (14 asiklik, 6 siklik) uchraydi.",
+        "Aminokislotalar birlamchi strukturada o'zaro faqat ion bog'lari bilan bog'lanadi.",
+        "Odam organizmi barcha 20 xil aminokislotaning hammasini mustaqil sintezlay oladi."
+      ],
+      "answer": 1,
+      "explain": "Tabiiy oqsillar tarkibida 20 xil aminokislota (14 asiklik, 6 siklik) uchraydi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Almashtirib bo'lmaydigan aminokislotalar» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Aminokislotalar o'zaro kovalent peptid bog'lar orqali birikib polipeptid hosil qiladi.",
+        "Birlamchi struktura aminokislotalarning zanjirdagi qat'iy ketma-ketligidir.",
+        "Odam organizmi barcha 20 xil aminokislotaning hammasini mustaqil sintezlay oladi.",
+        "Tarkibida 50 dan ortiq aminokislota bo'lgan biopolimerlar oqsil deb ataladi."
+      ],
+      "answer": 2,
+      "explain": "Noto'g'ri: 10 ta almashtirib bo'lmaydigan aminokislota oziq tarkibida tayyor holda qabul qilinadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Almashtirib bo'lmaydigan aminokislotalar» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "20 aminokislotadan 10 tasi almashtirib bo'lmaydigan bo'lib, oziq bilan kiradi.",
+        "Aminokislotalar birlamchi strukturada o'zaro faqat ion bog'lari bilan bog'lanadi.",
+        "Atigi 3–4 ta aminokislotadan tuzilgan qisqa zanjirlar ham haqiqiy oqsil deyiladi.",
+        "Odam organizmi barcha 20 xil aminokislotaning hammasini mustaqil sintezlay oladi."
+      ],
+      "answer": 0,
+      "explain": "20 aminokislotadan 10 tasi almashtirib bo'lmaydigan bo'lib, oziq bilan kiradi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Peptid bog'» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Tarkibida 50 dan ortiq aminokislota bo'lgan biopolimerlar oqsil deb ataladi.",
+        "Birlamchi struktura aminokislotalarning zanjirdagi qat'iy ketma-ketligidir.",
+        "Oqsilning ikkilamchi strukturasi vodorod bog'lari bilan mustahkamlangan spiraldir.",
+        "Aminokislotalar birlamchi strukturada o'zaro faqat ion bog'lari bilan bog'lanadi."
+      ],
+      "answer": 3,
+      "explain": "Noto'g'ri: birlamchi strukturada aminokislotalar mustahkam peptid bog'lari bilan birikadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Peptid bog'» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Aminokislotalar birlamchi strukturada o'zaro faqat ion bog'lari bilan bog'lanadi.",
+        "Aminokislotalar o'zaro kovalent peptid bog'lar orqali birikib polipeptid hosil qiladi.",
+        "Oqsilning birlamchi strukturasi faqat kuchsiz gidrofob ta'sirlar bilan ushlanadi.",
+        "Atigi 3–4 ta aminokislotadan tuzilgan qisqa zanjirlar ham haqiqiy oqsil deyiladi."
+      ],
+      "answer": 1,
+      "explain": "Aminokislotalar o'zaro kovalent peptid bog'lar orqali birikib polipeptid hosil qiladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Polipeptid va oqsil chegarasi» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Oqsilning ikkilamchi strukturasi vodorod bog'lari bilan mustahkamlangan spiraldir.",
+        "Birlamchi struktura aminokislotalarning zanjirdagi qat'iy ketma-ketligidir.",
+        "Atigi 3–4 ta aminokislotadan tuzilgan qisqa zanjirlar ham haqiqiy oqsil deyiladi.",
+        "Uchlamchi struktura disulfid va gidrofob bog'lar bilan ushlangan globula shaklidir."
+      ],
+      "answer": 2,
+      "explain": "Noto'g'ri: 50 tagacha aminokislotali zanjir polipeptid, 50 dan ortig'i esa oqsil deb nomlanadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Polipeptid va oqsil chegarasi» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Tarkibida 50 dan ortiq aminokislota bo'lgan biopolimerlar oqsil deb ataladi.",
+        "Oqsilning birlamchi strukturasi faqat kuchsiz gidrofob ta'sirlar bilan ushlanadi.",
+        "Oqsilning ikkilamchi strukturasi peptid bog'larining uzilishi natijasida yuzaga keladi.",
+        "Atigi 3–4 ta aminokislotadan tuzilgan qisqa zanjirlar ham haqiqiy oqsil deyiladi."
+      ],
+      "answer": 0,
+      "explain": "Tarkibida 50 dan ortiq aminokislota bo'lgan biopolimerlar oqsil deb ataladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Darslik jumlasini to'ldiring: Tarkibida ____ aminokislota bo'lgan biopolimerlar oqsil deb ataladi.",
+      "answer": "50 dan ortiq",
+      "explain": "Tarkibida 50 dan ortiq aminokislota bo'lgan biopolimerlar oqsil deb ataladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Oqsilning birlamchi strukturasi» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Gemoglobin to'rtta polipeptid zanjiridan iborat to'rtlamchi strukturali oqsildir.",
+        "Oqsilning birlamchi strukturasi faqat kuchsiz gidrofob ta'sirlar bilan ushlanadi.",
+        "Oqsilning ikkilamchi strukturasi vodorod bog'lari bilan mustahkamlangan spiraldir.",
+        "Uchlamchi struktura disulfid va gidrofob bog'lar bilan ushlangan globula shaklidir."
+      ],
+      "answer": 1,
+      "explain": "Noto'g'ri: birlamchi struktura mustahkam kovalent peptid bog'lari bilan ta'minlanadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Oqsilning birlamchi strukturasi» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Oqsilning ikkilamchi strukturasi peptid bog'larining uzilishi natijasida yuzaga keladi.",
+        "Mioglobin oqsili faqat to'rtlamchi strukturaga ega yirik kompleksdir.",
+        "Oqsilning birlamchi strukturasi faqat kuchsiz gidrofob ta'sirlar bilan ushlanadi.",
+        "Birlamchi struktura aminokislotalarning zanjirdagi qat'iy ketma-ketligidir."
+      ],
+      "answer": 3,
+      "explain": "Birlamchi struktura aminokislotalarning zanjirdagi qat'iy ketma-ketligidir.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Darslik jumlasini to'ldiring: ____ struktura aminokislotalarning zanjirdagi qat'iy ketma-ketligidir.",
+      "answer": "Birlamchi",
+      "explain": "Birlamchi struktura aminokislotalarning zanjirdagi qat'iy ketma-ketligidir.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Ikkilamchi struktura (alfa-spiral)» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Uchlamchi struktura disulfid va gidrofob bog'lar bilan ushlangan globula shaklidir.",
+        "Oqsilning ikkilamchi strukturasi peptid bog'larining uzilishi natijasida yuzaga keladi.",
+        "Oqsilning tabiiy fazoviy strukturasini yo'qotishi denaturatsiya deyiladi.",
+        "Gemoglobin to'rtta polipeptid zanjiridan iborat to'rtlamchi strukturali oqsildir."
+      ],
+      "answer": 1,
+      "explain": "Noto'g'ri: ikkilamchi struktura spiralning qo'shni o'ramlari orasidagi vodorod bog'lar tufayli hosil bo'ladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Ikkilamchi struktura (alfa-spiral)» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Oqsilning ikkilamchi strukturasi peptid bog'larining uzilishi natijasida yuzaga keladi.",
+        "Mioglobin oqsili faqat to'rtlamchi strukturaga ega yirik kompleksdir.",
+        "Gemoglobin bitta qisqa chiziqli polipeptid bo'lib, uchlamchi va to'rtlamchi strukturaga ega emas.",
+        "Oqsilning ikkilamchi strukturasi vodorod bog'lari bilan mustahkamlangan spiraldir."
+      ],
+      "answer": 3,
+      "explain": "Oqsilning ikkilamchi strukturasi vodorod bog'lari bilan mustahkamlangan spiraldir.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Darslik jumlasini to'ldiring: Oqsilning ____ strukturasi vodorod bog'lari bilan mustahkamlangan spiraldir.",
+      "answer": "Ikkilamchi",
+      "explain": "Oqsilning ikkilamchi strukturasi vodorod bog'lari bilan mustahkamlangan spiraldir.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Uchlamchi struktura (globula)» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Gemoglobin to'rtta polipeptid zanjiridan iborat to'rtlamchi strukturali oqsildir.",
+        "Polipeptid zanjiridagi bitta aminokislotaning o'rtacha molekular massasi 120 ga teng.",
+        "Mioglobin oqsili faqat to'rtlamchi strukturaga ega yirik kompleksdir.",
+        "Oqsilning tabiiy fazoviy strukturasini yo'qotishi denaturatsiya deyiladi."
+      ],
+      "answer": 2,
+      "explain": "Noto'g'ri: mioglobin uchlamchi strukturaga ega bitta globula; to'rtta globulali kompleks gemoglobindir.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Uchlamchi struktura (globula)» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Uchlamchi struktura disulfid va gidrofob bog'lar bilan ushlangan globula shaklidir.",
+        "Gemoglobin bitta qisqa chiziqli polipeptid bo'lib, uchlamchi va to'rtlamchi strukturaga ega emas.",
+        "Denaturatsiyada hamisha dastlab eng mustahkam birlamchi strukturadagi peptid bog'lar uziladi.",
+        "Mioglobin oqsili faqat to'rtlamchi strukturaga ega yirik kompleksdir."
+      ],
+      "answer": 0,
+      "explain": "Uchlamchi struktura disulfid va gidrofob bog'lar bilan ushlangan globula shaklidir.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Darslik jumlasini to'ldiring: ____ struktura disulfid va gidrofob bog'lar bilan ushlangan globula shaklidir.",
+      "answer": "Uchlamchi",
+      "explain": "Uchlamchi struktura disulfid va gidrofob bog'lar bilan ushlangan globula shaklidir.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«To'rtlamchi struktura (gemoglobin)» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Albumin suvda, globulin esa kuchsiz tuz eritmasida eriydigan oddiy oqsillardir.",
+        "Polipeptid zanjiridagi bitta aminokislotaning o'rtacha molekular massasi 120 ga teng.",
+        "Gemoglobin bitta qisqa chiziqli polipeptid bo'lib, uchlamchi va to'rtlamchi strukturaga ega emas.",
+        "Oqsilning tabiiy fazoviy strukturasini yo'qotishi denaturatsiya deyiladi."
+      ],
+      "answer": 2,
+      "explain": "Noto'g'ri: gemoglobin 4 ta subbirlikdan tashkil topgan to'rtlamchi strukturali oqsildir.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«To'rtlamchi struktura (gemoglobin)» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Gemoglobin bitta qisqa chiziqli polipeptid bo'lib, uchlamchi va to'rtlamchi strukturaga ega emas.",
+        "Denaturatsiyada hamisha dastlab eng mustahkam birlamchi strukturadagi peptid bog'lar uziladi.",
+        "Oqsil zanjiridagi har bir aminokislota qoldig'ining o'rtacha massasi 345 ni tashkil etadi.",
+        "Gemoglobin to'rtta polipeptid zanjiridan iborat to'rtlamchi strukturali oqsildir."
+      ],
+      "answer": 3,
+      "explain": "Gemoglobin to'rtta polipeptid zanjiridan iborat to'rtlamchi strukturali oqsildir.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Darslik jumlasini to'ldiring: ____ to'rtta polipeptid zanjiridan iborat to'rtlamchi strukturali oqsildir.",
+      "answer": "Gemoglobin",
+      "explain": "Gemoglobin to'rtta polipeptid zanjiridan iborat to'rtlamchi strukturali oqsildir.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Denaturatsiya va renaturatsiya» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Denaturatsiyada hamisha dastlab eng mustahkam birlamchi strukturadagi peptid bog'lar uziladi.",
+        "Polipeptid zanjiridagi bitta aminokislotaning o'rtacha molekular massasi 120 ga teng.",
+        "Fermentlar kimyoviy reaksiyalarni tezlashtiruvchi maxsus oqsil katalizatorlardir.",
+        "Albumin suvda, globulin esa kuchsiz tuz eritmasida eriydigan oddiy oqsillardir."
+      ],
+      "answer": 0,
+      "explain": "Noto'g'ri: denaturatsiyada avval kuchsiz bog'lar (to'rtlamchi, uchlamchi, ikkilamchi) buziladi, birlamchi struktura saqlanib qoladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Denaturatsiya va renaturatsiya» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Oqsil zanjiridagi har bir aminokislota qoldig'ining o'rtacha massasi 345 ni tashkil etadi.",
+        "Oqsilning tabiiy fazoviy strukturasini yo'qotishi denaturatsiya deyiladi.",
+        "Denaturatsiyada hamisha dastlab eng mustahkam birlamchi strukturadagi peptid bog'lar uziladi.",
+        "Albuminlar va globulinlar murakkab nukleoproteinlar qatoriga kiradi."
+      ],
+      "answer": 1,
+      "explain": "Oqsilning tabiiy fazoviy strukturasini yo'qotishi denaturatsiya deyiladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Darslik jumlasini to'ldiring: Oqsilning tabiiy fazoviy strukturasini yo'qotishi ____ deyiladi.",
+      "answer": "Denaturatsiya",
+      "explain": "Oqsilning tabiiy fazoviy strukturasini yo'qotishi denaturatsiya deyiladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«O'rtacha aminokislota o'lchami va og'irligi» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Ko'z to'r pardasidagi rodopsin oqsili yorug'lik signalini qabul qiladi.",
+        "Fermentlar kimyoviy reaksiyalarni tezlashtiruvchi maxsus oqsil katalizatorlardir.",
+        "Oqsil zanjiridagi har bir aminokislota qoldig'ining o'rtacha massasi 345 ni tashkil etadi.",
+        "Albumin suvda, globulin esa kuchsiz tuz eritmasida eriydigan oddiy oqsillardir."
+      ],
+      "answer": 2,
+      "explain": "Noto'g'ri: 345 — bitta nukleotidning o'rtacha massasi; zanjirdagi aminokislota massasi 120 dir.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«O'rtacha aminokislota o'lchami va og'irligi» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Oqsil zanjiridagi har bir aminokislota qoldig'ining o'rtacha massasi 345 ni tashkil etadi.",
+        "Albuminlar va globulinlar murakkab nukleoproteinlar qatoriga kiradi.",
+        "Fermentlarning barchasi lipid va glikogendan tashkil topgan.",
+        "Polipeptid zanjiridagi bitta aminokislotaning o'rtacha molekular massasi 120 ga teng."
+      ],
+      "answer": 3,
+      "explain": "Polipeptid zanjiridagi bitta aminokislotaning o'rtacha molekular massasi 120 ga teng.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Oddiy va murakkab oqsillar» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Albuminlar va globulinlar murakkab nukleoproteinlar qatoriga kiradi.",
+        "Fermentlar kimyoviy reaksiyalarni tezlashtiruvchi maxsus oqsil katalizatorlardir.",
+        "Ko'z to'r pardasidagi rodopsin oqsili yorug'lik signalini qabul qiladi.",
+        "Aktin va miozin harakatni, antitana va interferon esa himoya funksiyasini bajaradi."
+      ],
+      "answer": 0,
+      "explain": "Noto'g'ri: albumin va globulin — oddiy oqsillar; nukleoprotein va xromoproteinlar — murakkab oqsillardir.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Oddiy va murakkab oqsillar» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Rodopsin oqsili oshqozon shirasida oziq oqsillarini parchalovchi fermentdir.",
+        "Albumin suvda, globulin esa kuchsiz tuz eritmasida eriydigan oddiy oqsillardir.",
+        "Albuminlar va globulinlar murakkab nukleoproteinlar qatoriga kiradi.",
+        "Fermentlarning barchasi lipid va glikogendan tashkil topgan."
+      ],
+      "answer": 1,
+      "explain": "Albumin suvda, globulin esa kuchsiz tuz eritmasida eriydigan oddiy oqsillardir.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Darslik jumlasini to'ldiring: ____ suvda, globulin esa kuchsiz tuz eritmasida eriydigan oddiy oqsillardir.",
+      "answer": "Albumin",
+      "explain": "Albumin suvda, globulin esa kuchsiz tuz eritmasida eriydigan oddiy oqsillardir.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Oqsillarning fermentativ funksiyasi» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Insulin modda almashinuvini boshqaradi, 1 g oqsil esa 17,6 kJ energiya beradi.",
+        "Fermentlarning barchasi lipid va glikogendan tashkil topgan.",
+        "Aktin va miozin harakatni, antitana va interferon esa himoya funksiyasini bajaradi.",
+        "Ko'z to'r pardasidagi rodopsin oqsili yorug'lik signalini qabul qiladi."
+      ],
+      "answer": 1,
+      "explain": "Noto'g'ri: fermentlarning deyarli barchasi oqsil tabiatli biologik katalizatorlardir.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Oqsillarning fermentativ funksiyasi» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Rodopsin oqsili oshqozon shirasida oziq oqsillarini parchalovchi fermentdir.",
+        "Antitanalar muskul hujayralarida qisqarishni ta'minlaydigan harakat oqsillaridir.",
+        "Fermentlar kimyoviy reaksiyalarni tezlashtiruvchi maxsus oqsil katalizatorlardir.",
+        "Fermentlarning barchasi lipid va glikogendan tashkil topgan."
+      ],
+      "answer": 2,
+      "explain": "Fermentlar kimyoviy reaksiyalarni tezlashtiruvchi maxsus oqsil katalizatorlardir.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Signal funksiyasi (rodopsin)» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Keratin va kollagen qurilish, kazein esa zaxira oqsili hisoblanadi.",
+        "Insulin modda almashinuvini boshqaradi, 1 g oqsil esa 17,6 kJ energiya beradi.",
+        "Aktin va miozin harakatni, antitana va interferon esa himoya funksiyasini bajaradi.",
+        "Rodopsin oqsili oshqozon shirasida oziq oqsillarini parchalovchi fermentdir."
+      ],
+      "answer": 3,
+      "explain": "Noto'g'ri: rodopsin yorug'likni sezuvchi signal (retseptor) oqsili hisoblanadi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Signal funksiyasi (rodopsin)» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Ko'z to'r pardasidagi rodopsin oqsili yorug'lik signalini qabul qiladi.",
+        "Rodopsin oqsili oshqozon shirasida oziq oqsillarini parchalovchi fermentdir.",
+        "Antitanalar muskul hujayralarida qisqarishni ta'minlaydigan harakat oqsillaridir.",
+        "Oqsillar to'liq parchalanganda uglevodlarga qaraganda uch barobar ko'p energiya ajraladi."
+      ],
+      "answer": 0,
+      "explain": "Ko'z to'r pardasidagi rodopsin oqsili yorug'lik signalini qabul qiladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Darslik jumlasini to'ldiring: Ko'z to'r pardasidagi ____ oqsili yorug'lik signalini qabul qiladi.",
+      "answer": "Rodopsin",
+      "explain": "Ko'z to'r pardasidagi rodopsin oqsili yorug'lik signalini qabul qiladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Harakat va himoya oqsillari» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Antitanalar muskul hujayralarida qisqarishni ta'minlaydigan harakat oqsillaridir.",
+        "124 ta aminokislotali ribonukleaza massasi 14880 ga va peptid bog'i 123 taga teng.",
+        "Keratin va kollagen qurilish, kazein esa zaxira oqsili hisoblanadi.",
+        "Insulin modda almashinuvini boshqaradi, 1 g oqsil esa 17,6 kJ energiya beradi."
+      ],
+      "answer": 0,
+      "explain": "Noto'g'ri: harakat oqsillari — aktin va miozin; antitanalar esa immun himoya oqsillaridir.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Harakat va himoya oqsillari» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Oqsillar to'liq parchalanganda uglevodlarga qaraganda uch barobar ko'p energiya ajraladi.",
+        "Aktin va miozin harakatni, antitana va interferon esa himoya funksiyasini bajaradi.",
+        "Antitanalar muskul hujayralarida qisqarishni ta'minlaydigan harakat oqsillaridir.",
+        "Soch va tirnoqlarni tashkil qiluvchi keratin oqsili qonda kislorod tashiydi."
+      ],
+      "answer": 1,
+      "explain": "Aktin va miozin harakatni, antitana va interferon esa himoya funksiyasini bajaradi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Darslik jumlasini to'ldiring: ____ harakatni, antitana va interferon esa himoya funksiyasini bajaradi.",
+      "answer": "Aktin va miozin",
+      "explain": "Aktin va miozin harakatni, antitana va interferon esa himoya funksiyasini bajaradi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Gormonal va energetik funksiya» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Keratin va kollagen qurilish, kazein esa zaxira oqsili hisoblanadi.",
+        "124 ta aminokislotali ribonukleaza massasi 14880 ga va peptid bog'i 123 taga teng.",
+        "Amino va karboksil guruhi borligi tufayli aminokislotalar amfoter xossaga ega.",
+        "Oqsillar to'liq parchalanganda uglevodlarga qaraganda uch barobar ko'p energiya ajraladi."
+      ],
+      "answer": 3,
+      "explain": "Noto'g'ri: 1 g oqsil ham 1 g uglevod kabi 17,6 kJ energiya beradi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Gormonal va energetik funksiya» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "124 ta aminokislotadan tuzilgan oqsilda aynan 125 ta peptid bog'i mavjud bo'ladi.",
+        "Soch va tirnoqlarni tashkil qiluvchi keratin oqsili qonda kislorod tashiydi.",
+        "Insulin modda almashinuvini boshqaradi, 1 g oqsil esa 17,6 kJ energiya beradi.",
+        "Oqsillar to'liq parchalanganda uglevodlarga qaraganda uch barobar ko'p energiya ajraladi."
+      ],
+      "answer": 2,
+      "explain": "Insulin modda almashinuvini boshqaradi, 1 g oqsil esa 17,6 kJ energiya beradi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Darslik jumlasini to'ldiring: ____ modda almashinuvini boshqaradi, 1 g oqsil esa 17,6 kJ energiya beradi.",
+      "answer": "Insulin",
+      "explain": "Insulin modda almashinuvini boshqaradi, 1 g oqsil esa 17,6 kJ energiya beradi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Qurilish va zaxira oqsillari» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Tolasimon fibrillar oqsillar tayanch, yumaloq globulyar oqsillar esa faol vazifa bajaradi.",
+        "124 ta aminokislotali ribonukleaza massasi 14880 ga va peptid bog'i 123 taga teng.",
+        "Soch va tirnoqlarni tashkil qiluvchi keratin oqsili qonda kislorod tashiydi.",
+        "Amino va karboksil guruhi borligi tufayli aminokislotalar amfoter xossaga ega."
+      ],
+      "answer": 2,
+      "explain": "Noto'g'ri: keratin qurilish oqsili, kislorodni esa gemoglobin tashiydi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Qurilish va zaxira oqsillari» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Keratin va kollagen qurilish, kazein esa zaxira oqsili hisoblanadi.",
+        "Soch va tirnoqlarni tashkil qiluvchi keratin oqsili qonda kislorod tashiydi.",
+        "Aminokislotalar tarkibida karboksil (-COOH) guruhi mutlaqo uchramaydi.",
+        "124 ta aminokislotadan tuzilgan oqsilda aynan 125 ta peptid bog'i mavjud bo'ladi."
+      ],
+      "answer": 0,
+      "explain": "Keratin va kollagen qurilish, kazein esa zaxira oqsili hisoblanadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Darslik jumlasini to'ldiring: ____ va kollagen qurilish, kazein esa zaxira oqsili hisoblanadi.",
+      "answer": "Keratin",
+      "explain": "Keratin va kollagen qurilish, kazein esa zaxira oqsili hisoblanadi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Ribonukleaza (darslik misoli)» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Tolasimon fibrillar oqsillar tayanch, yumaloq globulyar oqsillar esa faol vazifa bajaradi.",
+        "Amino va karboksil guruhi borligi tufayli aminokislotalar amfoter xossaga ega.",
+        "Oqsillar tarkibida C, H, O dan tashqari 16% azot va 0,5% oltingugurt bor.",
+        "124 ta aminokislotadan tuzilgan oqsilda aynan 125 ta peptid bog'i mavjud bo'ladi."
+      ],
+      "answer": 3,
+      "explain": "Noto'g'ri: chiziqli zanjirda peptid bog'lar soni aminokislotalar sonidan bitta kam (n - 1 = 123 ta) bo'ladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Ribonukleaza (darslik misoli)» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "124 ta aminokislotadan tuzilgan oqsilda aynan 125 ta peptid bog'i mavjud bo'ladi.",
+        "124 ta aminokislotali ribonukleaza massasi 14880 ga va peptid bog'i 123 taga teng.",
+        "Soch va tirnoqdagi tolasimon keratin suvda osongina eriydigan globulyar oqsildir.",
+        "Aminokislotalar tarkibida karboksil (-COOH) guruhi mutlaqo uchramaydi."
+      ],
+      "answer": 1,
+      "explain": "124 ta aminokislotali ribonukleaza massasi 14880 ga va peptid bog'i 123 taga teng.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Darslik jumlasini to'ldiring: 124 ta aminokislotali ribonukleaza massasi ____ ga va peptid bog'i 123 taga teng.",
+      "answer": "14880",
+      "explain": "124 ta aminokislotali ribonukleaza massasi 14880 ga va peptid bog'i 123 taga teng.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Amfoterlik (aminokislotalar)» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "Oqsillar tarkibida C, H, O dan tashqari 16% azot va 0,5% oltingugurt bor.",
+        "Tolasimon fibrillar oqsillar tayanch, yumaloq globulyar oqsillar esa faol vazifa bajaradi.",
+        "Aminokislotalar tarkibida karboksil (-COOH) guruhi mutlaqo uchramaydi.",
+        "Tabiiy oqsillar tarkibida 20 xil aminokislota (14 asiklik, 6 siklik) uchraydi."
+      ],
+      "answer": 2,
+      "explain": "Noto'g'ri: aminokislotalarda ham amino (-NH2), ham karboksil (-COOH) guruhlari mavjud.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Amfoterlik (aminokislotalar)» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Soch va tirnoqdagi tolasimon keratin suvda osongina eriydigan globulyar oqsildir.",
+        "Oqsillar ham uglevodlar singari faqat uglerod, vodorod va kisloroddan tuzilgan.",
+        "Aminokislotalar tarkibida karboksil (-COOH) guruhi mutlaqo uchramaydi.",
+        "Amino va karboksil guruhi borligi tufayli aminokislotalar amfoter xossaga ega."
+      ],
+      "answer": 3,
+      "explain": "Amino va karboksil guruhi borligi tufayli aminokislotalar amfoter xossaga ega.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Darslik jumlasini to'ldiring: Amino va karboksil guruhi borligi tufayli aminokislotalar ____ xossaga ega.",
+      "answer": "Amfoter",
+      "explain": "Amino va karboksil guruhi borligi tufayli aminokislotalar amfoter xossaga ega.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Tolasimon va yumaloq oqsillar» mavzusiga oid quyidagi hukmlardan qaysi biri NOTO'G'RI?",
+      "options": [
+        "20 aminokislotadan 10 tasi almashtirib bo'lmaydigan bo'lib, oziq bilan kiradi.",
+        "Soch va tirnoqdagi tolasimon keratin suvda osongina eriydigan globulyar oqsildir.",
+        "Tabiiy oqsillar tarkibida 20 xil aminokislota (14 asiklik, 6 siklik) uchraydi.",
+        "Oqsillar tarkibida C, H, O dan tashqari 16% azot va 0,5% oltingugurt bor."
+      ],
+      "answer": 1,
+      "explain": "Noto'g'ri: keratin suvda erimaydigan tolasimon (fibrillar) oqsilga kiradi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Tolasimon va yumaloq oqsillar» bo'yicha quyidagi mulohazalardan qaysi biri darslikka ko'ra TO'G'RI?",
+      "options": [
+        "Tolasimon fibrillar oqsillar tayanch, yumaloq globulyar oqsillar esa faol vazifa bajaradi.",
+        "Oqsillar ham uglevodlar singari faqat uglerod, vodorod va kisloroddan tuzilgan.",
+        "Soch va tirnoqdagi tolasimon keratin suvda osongina eriydigan globulyar oqsildir.",
+        "Odam organizmidagi oqsillar atigi 4 xil nukleotid kabi 4 xil aminokislotadan tuzilgan."
+      ],
+      "answer": 0,
+      "explain": "Tolasimon fibrillar oqsillar tayanch, yumaloq globulyar oqsillar esa faol vazifa bajaradi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Darslik jumlasini to'ldiring: Tolasimon ____ oqsillar tayanch, yumaloq globulyar oqsillar esa faol vazifa bajaradi.",
+      "answer": "Fibrillar",
+      "explain": "Tolasimon fibrillar oqsillar tayanch, yumaloq globulyar oqsillar esa faol vazifa bajaradi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslik ma'lumotiga ko'ra, Ribonukleaza (124 ak)ning peptid bog'lar soni nechaga teng?",
+      "options": [
+        "123 ta",
+        "248 ta",
+        "125 ta",
+        "124 ta"
+      ],
+      "answer": 0,
+      "explain": "124 ta aminokislotadan tuzilgan ribonukleazada 123 ta peptid bog'i bo'ladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "Ribonukleaza (124 ak) uchun peptid bog'lar soni — ____.",
+      "answer": [
+        "123 ta",
+        "123"
+      ],
+      "explain": "124 ta aminokislotadan tuzilgan ribonukleazada 123 ta peptid bog'i bo'ladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "124 ta aminokislotadan tuzilgan ribonukleazada 123 ta peptid bog'i bo'ladi.",
+      "answer": true,
+      "explain": "124 ta aminokislotadan tuzilgan ribonukleazada 123 ta peptid bog'i bo'ladi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "250 ta aminokislotadan tuzilgan zanjirda 250 ta peptid bog'i mavjud.",
+      "answer": false,
+      "explain": "Noto'g'ri: chiziqli polipeptid zanjirida peptid bog'lar soni n − 1 ga teng (250 − 1 = 249 ta).",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Ribonukleaza (124 ak)» ko'rsatkichiga oid NOTO'G'RI raqamli ma'lumotni aniqlang:",
+      "options": [
+        "Oqsillar tarkibida C, H, O dan tashqari 16% azot va 0,5% oltingugurt bor.",
+        "Tabiiy oqsillar tarkibida 20 xil aminokislota (14 asiklik, 6 siklik) uchraydi.",
+        "20 aminokislotadan 10 tasi almashtirib bo'lmaydigan bo'lib, oziq bilan kiradi.",
+        "250 ta aminokislotadan tuzilgan zanjirda 250 ta peptid bog'i mavjud."
+      ],
+      "answer": 3,
+      "explain": "Noto'g'ri: chiziqli polipeptid zanjirida peptid bog'lar soni n − 1 ga teng (250 − 1 = 249 ta).",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslik ma'lumotiga ko'ra, 250 aminokislotali oqsil (darslik masalasi)ning peptid bog'lar soni nechaga teng?",
+      "options": [
+        "250 ta",
+        "249 ta",
+        "500 ta",
+        "251 ta"
+      ],
+      "answer": 1,
+      "explain": "250 ta aminokislotadan iborat oqsil zanjirida 249 ta peptid bog'i mavjud.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "fill",
+      "q": "250 aminokislotali oqsil (darslik masalasi) uchun peptid bog'lar soni — ____.",
+      "answer": [
+        "249 ta",
+        "249"
+      ],
+      "explain": "250 ta aminokislotadan iborat oqsil zanjirida 249 ta peptid bog'i mavjud.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "250 ta aminokislotadan iborat oqsil zanjirida 249 ta peptid bog'i mavjud.",
+      "answer": true,
+      "explain": "250 ta aminokislotadan iborat oqsil zanjirida 249 ta peptid bog'i mavjud.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "250 ta aminokislotali zanjirning massasi 250 × 345 ga teng bo'ladi.",
+      "answer": false,
+      "explain": "Noto'g'ri: aminokislota o'rtacha massasi 120 ga teng (250 × 120 = 30 000).",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«250 aminokislotali oqsil (darslik masalasi)» ko'rsatkichiga oid NOTO'G'RI raqamli ma'lumotni aniqlang:",
+      "options": [
+        "20 aminokislotadan 10 tasi almashtirib bo'lmaydigan bo'lib, oziq bilan kiradi.",
+        "Aminokislotalar o'zaro kovalent peptid bog'lar orqali birikib polipeptid hosil qiladi.",
+        "250 ta aminokislotali zanjirning massasi 250 × 345 ga teng bo'ladi.",
+        "Tabiiy oqsillar tarkibida 20 xil aminokislota (14 asiklik, 6 siklik) uchraydi."
+      ],
+      "answer": 2,
+      "explain": "Noto'g'ri: aminokislota o'rtacha massasi 120 ga teng (250 × 120 = 30 000).",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslik ma'lumotiga ko'ra, Aminokislota uzunligining o'rtacha o'lchami nechaga teng?",
+      "options": [
+        "0,2 mkm",
+        "15–35 nm",
+        "2 nm",
+        "0,35–0,37 nm"
+      ],
+      "answer": 3,
+      "explain": "Polipeptid zanjiridagi bitta aminokislotaning o'lchami 0,35–0,37 nanometrga teng.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "fill",
+      "q": "Aminokislota uzunligi uchun o'rtacha o'lchami — ____.",
+      "answer": [
+        "0,35–0,37 nm",
+        "0.35-0.37 nm",
+        "0,35 nm"
+      ],
+      "explain": "Polipeptid zanjiridagi bitta aminokislotaning o'lchami 0,35–0,37 nanometrga teng.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "Polipeptid zanjiridagi bitta aminokislotaning o'lchami 0,35–0,37 nanometrga teng.",
+      "answer": true,
+      "explain": "Polipeptid zanjiridagi bitta aminokislotaning o'lchami 0,35–0,37 nanometrga teng.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Bitta aminokislota qoldig'ining uzunligi DNK kengligidek 2 nanometrga teng.",
+      "answer": false,
+      "explain": "Noto'g'ri: 2 nm DNK qo'sh spiralining eni, bitta aminokislota esa 0,35–0,37 nm bo'ladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "«Aminokislota uzunligi» ko'rsatkichiga oid NOTO'G'RI raqamli ma'lumotni aniqlang:",
+      "options": [
+        "20 aminokislotadan 10 tasi almashtirib bo'lmaydigan bo'lib, oziq bilan kiradi.",
+        "Bitta aminokislota qoldig'ining uzunligi DNK kengligidek 2 nanometrga teng.",
+        "Aminokislotalar o'zaro kovalent peptid bog'lar orqali birikib polipeptid hosil qiladi.",
+        "Tarkibida 50 dan ortiq aminokislota bo'lgan biopolimerlar oqsil deb ataladi."
+      ],
+      "answer": 1,
+      "explain": "Noto'g'ri: 2 nm DNK qo'sh spiralining eni, bitta aminokislota esa 0,35–0,37 nm bo'ladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Birlamchi struktura va Uchlamchi struktura o'rtasidagi umumiy belgi qaysi?",
+      "options": [
+        "Faqat denaturatsiyada paydo bo'lishi",
+        "Suvda erimasligi",
+        "Bitta polipeptid zanjirining fazoviy va kimyoviy tashkil etilish bosqichi ekanligi",
+        "To'rtta zanjirning birlashishi"
+      ],
+      "answer": 2,
+      "explain": "Birlamchi struktura va Uchlamchi struktura uchun umumiy belgi: bitta polipeptid zanjirining fazoviy va kimyoviy tashkil etilish bosqichi ekanligi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagilardan qaysi belgi Uchlamchi strukturadan farqli ravishda aynan Birlamchi strukturaga xos?",
+      "options": [
+        "Aminokislotalarning peptid bog'lar bilan chiziqli ketma-ket joylashishi",
+        "Nukleotidlar bilan bog'lanishi",
+        "Spiralning disulfid, gidrofob va ion bog'lar bilan globulaga o'ralishi",
+        "Xlorofill atomini tutishi"
+      ],
+      "answer": 0,
+      "explain": "Birlamchi strukturaga xos xususiyat: aminokislotalarning peptid bog'lar bilan chiziqli ketma-ket joylashishi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagilardan qaysi xususiyat Birlamchi strukturadan farqli ravishda Uchlamchi strukturaga xos?",
+      "options": [
+        "Spiralning disulfid, gidrofob va ion bog'lar bilan globulaga o'ralishi",
+        "Aminokislotalarning peptid bog'lar bilan chiziqli ketma-ket joylashishi",
+        "Xlorofill atomini tutishi",
+        "Nukleotidlar bilan bog'lanishi"
+      ],
+      "answer": 0,
+      "explain": "Uchlamchi strukturaga xos xususiyat: spiralning disulfid, gidrofob va ion bog'lar bilan globulaga o'ralishi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Birlamchi struktura» va «Uchlamchi struktura» juftligiga TEGISHLI BO'LMAGAN fikr qaysi?",
+      "options": [
+        "Bitta polipeptid zanjirining fazoviy va kimyoviy tashkil etilish bosqichi ekanligi",
+        "To'rtta zanjirning birlashishi",
+        "Uchlamchi struktura: spiralning disulfid, gidrofob va ion bog'lar bilan globulaga o'ralishi",
+        "Birlamchi struktura: aminokislotalarning peptid bog'lar bilan chiziqli ketma-ket joylashishi"
+      ],
+      "answer": 1,
+      "explain": "Noto'g'ri fikr: «To'rtta zanjirning birlashishi» ularning hech biriga mos emas.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "Birlamchi struktura uchun xos xususiyat: aminokislotalarning peptid bog'lar bilan chiziqli ketma-ket joylashishi.",
+      "answer": true,
+      "explain": "Birlamchi struktura — aminokislotalarning peptid bog'lar bilan chiziqli ketma-ket joylashishi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Uchlamchi struktura uchun xos xususiyat: spiralning disulfid, gidrofob va ion bog'lar bilan globulaga o'ralishi.",
+      "answer": true,
+      "explain": "Uchlamchi struktura — spiralning disulfid, gidrofob va ion bog'lar bilan globulaga o'ralishi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Uchlamchi struktura uchun xos belgi aynan «aminokislotalarning peptid bog'lar bilan chiziqli ketma-ket joylashishi» hisoblanadi.",
+      "answer": false,
+      "explain": "Noto'g'ri: bu xususiyat Birlamchi strukturaga xos, Uchlamchi strukturaga esa «spiralning disulfid, gidrofob va ion bog'lar bilan globulaga o'ralishi» xos.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Denaturatsiya va Renaturatsiya o'rtasidagi umumiy belgi qaysi?",
+      "options": [
+        "Yangi aminokislota qo'shilishi",
+        "Peptid bog'larning to'liq uzilishi",
+        "Oqsillarning fazoviy strukturalari bilan bog'liq qaytar yoki qaytmas jarayonligi",
+        "Oqsilning uglevodga aylanishi"
+      ],
+      "answer": 2,
+      "explain": "Denaturatsiya va Renaturatsiya uchun umumiy belgi: oqsillarning fazoviy strukturalari bilan bog'liq qaytar yoki qaytmas jarayonligi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagilardan qaysi belgi Renaturatsiyadan farqli ravishda aynan Denaturatsiyaga xos?",
+      "options": [
+        "ATF sintezlanishi",
+        "Birlamchi struktura saqlanganda tabiiy strukturaning qayta tiklanishi",
+        "Metabolik suv ajralishi",
+        "Tashqi omillar ta'sirida tabiiy strukturaning buzilishi"
+      ],
+      "answer": 3,
+      "explain": "Denaturatsiyaga xos xususiyat: tashqi omillar ta'sirida tabiiy strukturaning buzilishi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagilardan qaysi xususiyat Denaturatsiyadan farqli ravishda Renaturatsiyaga xos?",
+      "options": [
+        "Birlamchi struktura saqlanganda tabiiy strukturaning qayta tiklanishi",
+        "Tashqi omillar ta'sirida tabiiy strukturaning buzilishi",
+        "Metabolik suv ajralishi",
+        "ATF sintezlanishi"
+      ],
+      "answer": 0,
+      "explain": "Renaturatsiyaga xos xususiyat: birlamchi struktura saqlanganda tabiiy strukturaning qayta tiklanishi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Denaturatsiya» va «Renaturatsiya» juftligiga TEGISHLI BO'LMAGAN fikr qaysi?",
+      "options": [
+        "Renaturatsiya: birlamchi struktura saqlanganda tabiiy strukturaning qayta tiklanishi",
+        "Oqsillarning fazoviy strukturalari bilan bog'liq qaytar yoki qaytmas jarayonligi",
+        "Peptid bog'larning to'liq uzilishi",
+        "Denaturatsiya: tashqi omillar ta'sirida tabiiy strukturaning buzilishi"
+      ],
+      "answer": 2,
+      "explain": "Noto'g'ri fikr: «Peptid bog'larning to'liq uzilishi» ularning hech biriga mos emas.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "truefalse",
+      "q": "Denaturatsiya uchun xos xususiyat: tashqi omillar ta'sirida tabiiy strukturaning buzilishi.",
+      "answer": true,
+      "explain": "Denaturatsiya — tashqi omillar ta'sirida tabiiy strukturaning buzilishi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Renaturatsiya uchun xos xususiyat: birlamchi struktura saqlanganda tabiiy strukturaning qayta tiklanishi.",
+      "answer": true,
+      "explain": "Renaturatsiya — birlamchi struktura saqlanganda tabiiy strukturaning qayta tiklanishi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "truefalse",
+      "q": "Renaturatsiya uchun xos belgi aynan «tashqi omillar ta'sirida tabiiy strukturaning buzilishi» hisoblanadi.",
+      "answer": false,
+      "explain": "Noto'g'ri: bu xususiyat Denaturatsiyaga xos, Renaturatsiyaga esa «birlamchi struktura saqlanganda tabiiy strukturaning qayta tiklanishi» xos.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "300 ta aminokislota qoldig'idan tuzilgan oqsil molekulasining o'rtacha molekular massasi va peptid bog'lari soni nechaga teng?",
+      "options": [
+        "Massasi 103 500, peptid bog'lari soni 299 ta",
+        "Massasi 36 000, peptid bog'lari soni 301 ta",
+        "Massasi 30 000, peptid bog'lari soni 300 ta",
+        "Massasi 36 000, peptid bog'lari soni 299 ta"
+      ],
+      "answer": 3,
+      "explain": "Massasi = 300 × 120 = 36 000; peptid bog'lari = 300 − 1 = 299 ta.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Agar 200 ta aminokislota qoldig'i o'zaro birikib bitta polipeptid zanjiri hosil qilsa, necha molekula suv ajralib chiqadi?",
+      "options": [
+        "200 molekula suv",
+        "199 molekula suv",
+        "100 molekula suv",
+        "400 molekula suv"
+      ],
+      "answer": 1,
+      "explain": "Har bir peptid bog'i hosil bo'lganda 1 ta suv molekulasi ajraladi; bog'lar soni esa 200 − 1 = 199 ta.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "100 ta aminokislota qoldig'idan iborat oqsil zanjirining uzunligi (1 ak ≈ 0,35 nm) taxminan qancha bo'ladi?",
+      "options": [
+        "12 nm",
+        "34 nm",
+        "200 nm",
+        "35 nm (yoki 35–37 nm)"
+      ],
+      "answer": 3,
+      "explain": "100 × 0,35 nm = 35 nm (0,37 nm bilan 37 nm).",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Darslikda sanab o'tilgan oqsillarning funksiyalari orasida qaysi javob XATO ko'rsatilgan?",
+      "options": [
+        "Fermentativ va gormonal boshqaruv funksiyasi",
+        "Irsiy axborotni avloddan avlodga bevosita saqlab uzatish (DNK vazifasi)",
+        "Qurilish, harakat va zaxira funksiyasi",
+        "Transport (gemoglobin) va himoya (antitana) funksiyasi"
+      ],
+      "answer": 1,
+      "explain": "Irsiy axborotni saqlash va uzatish oqsillarning emas, nuklein kislotalarning (DNK) asosiy vazifasidir.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Renaturatsiya qaysi shart bajarilgandagina sodir bo'lishi mumkin?",
+      "options": [
+        "Barcha peptid bog'lari gidrolizga uchragan bo'lsa",
+        "Aminokislotalar ketma-ketligi o'zgargan bo'lsa",
+        "Oqsilning birlamchi strukturasi (peptid bog'lari) buzilmagan bo'lsa",
+        "Oqsil 200 °C gacha qizdirilgan bo'lsa"
+      ],
+      "answer": 2,
+      "explain": "Agar kuchli ta'sirda birlamchi struktura saqlanib qolgan bo'lsa, sharoit tiklanganda oqsil renaturatsiyaga uchraydi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «20 xil» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "Oqsildagi aminokislotalar soni",
+        "Oqsilning uchlamchi strukturasi",
+        "To'rtlamchi strukturali transport oqsili",
+        "Aminokislotalarni bog'lovchi bog'"
+      ],
+      "answer": 0,
+      "explain": "20 xil — oqsildagi aminokislotalar soni.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«Oqsildagi aminokislotalar soni» izohi qaysi atama yoki ko'rsatkichga tegishli?",
+      "options": [
+        "20 xil",
+        "Peptid bog'",
+        "Gemoglobin",
+        "Globula"
+      ],
+      "answer": 0,
+      "explain": "20 xil — oqsildagi aminokislotalar soni.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «20 xil» — oqsildagi aminokislotalar soni.",
+      "answer": true,
+      "explain": "20 xil — oqsildagi aminokislotalar soni.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «Peptid bog'» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "Oqsilning uchlamchi strukturasi",
+        "Aminokislotalarni bog'lovchi bog'",
+        "To'rtlamchi strukturali transport oqsili",
+        "Oqsildagi aminokislotalar soni"
+      ],
+      "answer": 1,
+      "explain": "Peptid bog' — aminokislotalarni bog'lovchi bog'.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«Aminokislotalarni bog'lovchi bog'» izohi qaysi atama yoki ko'rsatkichga tegishli?",
+      "options": [
+        "Globula",
+        "Gemoglobin",
+        "Peptid bog'",
+        "20 xil"
+      ],
+      "answer": 2,
+      "explain": "Peptid bog' — aminokislotalarni bog'lovchi bog'.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Peptid bog'» — aminokislotalarni bog'lovchi bog'.",
+      "answer": true,
+      "explain": "Peptid bog' — aminokislotalarni bog'lovchi bog'.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «Globula» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "To'rtlamchi strukturali transport oqsili",
+        "Oqsildagi aminokislotalar soni",
+        "Aminokislotalarni bog'lovchi bog'",
+        "Oqsilning uchlamchi strukturasi"
+      ],
+      "answer": 3,
+      "explain": "Globula — oqsilning uchlamchi strukturasi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«Oqsilning uchlamchi strukturasi» izohi qaysi atama yoki ko'rsatkichga tegishli?",
+      "options": [
+        "20 xil",
+        "Peptid bog'",
+        "Gemoglobin",
+        "Globula"
+      ],
+      "answer": 3,
+      "explain": "Globula — oqsilning uchlamchi strukturasi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Globula» — oqsilning uchlamchi strukturasi.",
+      "answer": true,
+      "explain": "Globula — oqsilning uchlamchi strukturasi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «Gemoglobin» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "To'rtlamchi strukturali transport oqsili",
+        "Oqsildagi aminokislotalar soni",
+        "Aminokislotalarni bog'lovchi bog'",
+        "Oqsilning uchlamchi strukturasi"
+      ],
+      "answer": 0,
+      "explain": "Gemoglobin — to'rtlamchi strukturali transport oqsili.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«To'rtlamchi strukturali transport oqsili» izohi qaysi atama yoki ko'rsatkichga tegishli?",
+      "options": [
+        "20 xil",
+        "Peptid bog'",
+        "Gemoglobin",
+        "Globula"
+      ],
+      "answer": 2,
+      "explain": "Gemoglobin — to'rtlamchi strukturali transport oqsili.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Gemoglobin» — to'rtlamchi strukturali transport oqsili.",
+      "answer": true,
+      "explain": "Gemoglobin — to'rtlamchi strukturali transport oqsili.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «Denaturatsiya» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "Oqsilning uchlamchi strukturasi",
+        "Oqsil tabiiy strukturasining buzilishi",
+        "Oqsildagi aminokislotalar soni",
+        "Aminokislotalarni bog'lovchi bog'"
+      ],
+      "answer": 1,
+      "explain": "Denaturatsiya — oqsil tabiiy strukturasining buzilishi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«Oqsil tabiiy strukturasining buzilishi» izohi qaysi atama yoki ko'rsatkichga tegishli?",
+      "options": [
+        "Peptid bog'",
+        "20 xil",
+        "Globula",
+        "Denaturatsiya"
+      ],
+      "answer": 3,
+      "explain": "Denaturatsiya — oqsil tabiiy strukturasining buzilishi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Denaturatsiya» — oqsil tabiiy strukturasining buzilishi.",
+      "answer": true,
+      "explain": "Denaturatsiya — oqsil tabiiy strukturasining buzilishi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «Renaturatsiya» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "Oqsilning uchlamchi strukturasi",
+        "Aminokislotalarni bog'lovchi bog'",
+        "Oqsil strukturasining qayta tiklanishi",
+        "Oqsildagi aminokislotalar soni"
+      ],
+      "answer": 2,
+      "explain": "Renaturatsiya — oqsil strukturasining qayta tiklanishi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«Oqsil strukturasining qayta tiklanishi» izohi qaysi atama yoki ko'rsatkichga tegishli?",
+      "options": [
+        "Renaturatsiya",
+        "Peptid bog'",
+        "20 xil",
+        "Globula"
+      ],
+      "answer": 0,
+      "explain": "Renaturatsiya — oqsil strukturasining qayta tiklanishi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Renaturatsiya» — oqsil strukturasining qayta tiklanishi.",
+      "answer": true,
+      "explain": "Renaturatsiya — oqsil strukturasining qayta tiklanishi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «Rodopsin» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "Oqsildagi aminokislotalar soni",
+        "Ko'zdagi yorug'lik sezuvchi oqsil",
+        "Aminokislotalarni bog'lovchi bog'",
+        "Oqsilning uchlamchi strukturasi"
+      ],
+      "answer": 1,
+      "explain": "Rodopsin — ko'zdagi yorug'lik sezuvchi oqsil.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«Ko'zdagi yorug'lik sezuvchi oqsil» izohi qaysi atama yoki ko'rsatkichga tegishli?",
+      "options": [
+        "Rodopsin",
+        "Globula",
+        "20 xil",
+        "Peptid bog'"
+      ],
+      "answer": 0,
+      "explain": "Rodopsin — ko'zdagi yorug'lik sezuvchi oqsil.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Rodopsin» — ko'zdagi yorug'lik sezuvchi oqsil.",
+      "answer": true,
+      "explain": "Rodopsin — ko'zdagi yorug'lik sezuvchi oqsil.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «Aktin» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "Aminokislotalarni bog'lovchi bog'",
+        "Muskul harakat oqsili",
+        "Oqsilning uchlamchi strukturasi",
+        "Oqsildagi aminokislotalar soni"
+      ],
+      "answer": 1,
+      "explain": "Aktin — muskul harakat oqsili.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«Muskul harakat oqsili» izohi qaysi atama yoki ko'rsatkichga tegishli?",
+      "options": [
+        "Peptid bog'",
+        "20 xil",
+        "Aktin",
+        "Globula"
+      ],
+      "answer": 2,
+      "explain": "Aktin — muskul harakat oqsili.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Aktin» — muskul harakat oqsili.",
+      "answer": true,
+      "explain": "Aktin — muskul harakat oqsili.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «Kollagen» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "Oqsildagi aminokislotalar soni",
+        "Aminokislotalarni bog'lovchi bog'",
+        "Oqsilning uchlamchi strukturasi",
+        "Tayanch va biriktiruvchi to'qima oqsili"
+      ],
+      "answer": 3,
+      "explain": "Kollagen — tayanch va biriktiruvchi to'qima oqsili.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«Tayanch va biriktiruvchi to'qima oqsili» izohi qaysi atama yoki ko'rsatkichga tegishli?",
+      "options": [
+        "Globula",
+        "20 xil",
+        "Kollagen",
+        "Peptid bog'"
+      ],
+      "answer": 2,
+      "explain": "Kollagen — tayanch va biriktiruvchi to'qima oqsili.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «Kollagen» — tayanch va biriktiruvchi to'qima oqsili.",
+      "answer": true,
+      "explain": "Kollagen — tayanch va biriktiruvchi to'qima oqsili.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Qisqa atamalar: «120» tushunchasi qaysi izohga mos keladi?",
+      "options": [
+        "Oqsildagi aminokislotalar soni",
+        "Aminokislotalarni bog'lovchi bog'",
+        "Oqsilning uchlamchi strukturasi",
+        "Zanjirdagi aminokislota o'rtacha massasi"
+      ],
+      "answer": 3,
+      "explain": "120 — zanjirdagi aminokislota o'rtacha massasi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "«Zanjirdagi aminokislota o'rtacha massasi» izohi qaysi atama yoki ko'rsatkichga tegishli?",
+      "options": [
+        "120",
+        "Peptid bog'",
+        "Globula",
+        "20 xil"
+      ],
+      "answer": 0,
+      "explain": "120 — zanjirdagi aminokislota o'rtacha massasi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "truefalse",
+      "q": "Darslik atamasi: «120» — zanjirdagi aminokislota o'rtacha massasi.",
+      "answer": true,
+      "explain": "120 — zanjirdagi aminokislota o'rtacha massasi.",
+      "difficulty": "easy"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «20 xil aminokislota», «Almashtirib bo'lmaydigan aminokislotalar» yoki «Peptid bog'»ga emas, balki «Oqsillarning element tarkibi»ga tegishli?",
+      "options": [
+        "Bir aminokislotaning karboksil (-COOH) va ikkinchisining amino (-NH2) guruhi orasida suv ajralib hosil bo'ladigan bog'",
+        "C (50–54%), H (6,5–7,3%), O (21–23%), N (16%) va S (0,5%) dan tashkil topgan murakkab biopolimerlar",
+        "Odam va hayvon organizmida sintezlanmaydigan, faqat oziq orqali olinishi shart bo'lgan 10 ta aminokislota",
+        "Oqsillar tarkibiga kiruvchi, 14 ta asiklik va 6 ta siklik turga ajraladigan umumiy monomerlar soni"
+      ],
+      "answer": 1,
+      "explain": "Oqsillar tarkibida C, H, O dan tashqari 16% azot va 0,5% oltingugurt bor.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Oqsillarning kimyoviy tarkibi, strukturasi, xossalari va funksiyalari» mavzusida qaysi tushuncha «c (50–54%), H (6,5–7,3%), O (21–23%), N (16%) va S (0,5%) dan tashkil topgan murakkab biopolimerlar» mazmunini ifodalaydi?",
+      "options": [
+        "Peptid bog'",
+        "20 xil aminokislota",
+        "Almashtirib bo'lmaydigan aminokislotalar",
+        "Oqsillarning element tarkibi"
+      ],
+      "answer": 3,
+      "explain": "Oqsillar tarkibida C, H, O dan tashqari 16% azot va 0,5% oltingugurt bor.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Almashtirib bo'lmaydigan aminokislotalar», «Peptid bog'» yoki «Polipeptid va oqsil chegarasi»ga emas, balki «20 xil aminokislota»ga tegishli?",
+      "options": [
+        "Odam va hayvon organizmida sintezlanmaydigan, faqat oziq orqali olinishi shart bo'lgan 10 ta aminokislota",
+        "Oqsillar tarkibiga kiruvchi, 14 ta asiklik va 6 ta siklik turga ajraladigan umumiy monomerlar soni",
+        "Bir aminokislotaning karboksil (-COOH) va ikkinchisining amino (-NH2) guruhi orasida suv ajralib hosil bo'ladigan bog'",
+        "50 tagacha aminokislota tutgan zanjir polipeptid, 50 dan ortiq aminokislotali molekula esa oqsil deb ataladi"
+      ],
+      "answer": 1,
+      "explain": "Tabiiy oqsillar tarkibida 20 xil aminokislota (14 asiklik, 6 siklik) uchraydi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Oqsillarning kimyoviy tarkibi, strukturasi, xossalari va funksiyalari» mavzusida qaysi tushuncha «oqsillar tarkibiga kiruvchi, 14 ta asiklik va 6 ta siklik turga ajraladigan umumiy monomerlar soni» mazmunini ifodalaydi?",
+      "options": [
+        "20 xil aminokislota",
+        "Almashtirib bo'lmaydigan aminokislotalar",
+        "Peptid bog'",
+        "Polipeptid va oqsil chegarasi"
+      ],
+      "answer": 0,
+      "explain": "Tabiiy oqsillar tarkibida 20 xil aminokislota (14 asiklik, 6 siklik) uchraydi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Peptid bog'», «Polipeptid va oqsil chegarasi» yoki «Oqsilning birlamchi strukturasi»ga emas, balki «Almashtirib bo'lmaydigan aminokislotalar»ga tegishli?",
+      "options": [
+        "Polipeptid zanjirida aminokislotalarning peptid bog'lar bilan ma'lum tartibda ketma-ket joylashishi",
+        "Bir aminokislotaning karboksil (-COOH) va ikkinchisining amino (-NH2) guruhi orasida suv ajralib hosil bo'ladigan bog'",
+        "Odam va hayvon organizmida sintezlanmaydigan, faqat oziq orqali olinishi shart bo'lgan 10 ta aminokislota",
+        "50 tagacha aminokislota tutgan zanjir polipeptid, 50 dan ortiq aminokislotali molekula esa oqsil deb ataladi"
+      ],
+      "answer": 2,
+      "explain": "20 aminokislotadan 10 tasi almashtirib bo'lmaydigan bo'lib, oziq bilan kiradi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Oqsillarning kimyoviy tarkibi, strukturasi, xossalari va funksiyalari» mavzusida qaysi tushuncha «odam va hayvon organizmida sintezlanmaydigan, faqat oziq orqali olinishi shart bo'lgan 10 ta aminokislota» mazmunini ifodalaydi?",
+      "options": [
+        "Peptid bog'",
+        "Polipeptid va oqsil chegarasi",
+        "Almashtirib bo'lmaydigan aminokislotalar",
+        "Oqsilning birlamchi strukturasi"
+      ],
+      "answer": 2,
+      "explain": "20 aminokislotadan 10 tasi almashtirib bo'lmaydigan bo'lib, oziq bilan kiradi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Polipeptid va oqsil chegarasi», «Oqsilning birlamchi strukturasi» yoki «Ikkilamchi struktura (alfa-spiral)»ga emas, balki «Peptid bog'»ga tegishli?",
+      "options": [
+        "Polipeptid zanjirining vodorod bog'lari hisobiga spiralga o'ralishi (masalan, soch keratini va kollagen)",
+        "50 tagacha aminokislota tutgan zanjir polipeptid, 50 dan ortiq aminokislotali molekula esa oqsil deb ataladi",
+        "Polipeptid zanjirida aminokislotalarning peptid bog'lar bilan ma'lum tartibda ketma-ket joylashishi",
+        "Bir aminokislotaning karboksil (-COOH) va ikkinchisining amino (-NH2) guruhi orasida suv ajralib hosil bo'ladigan bog'"
+      ],
+      "answer": 3,
+      "explain": "Aminokislotalar o'zaro kovalent peptid bog'lar orqali birikib polipeptid hosil qiladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Oqsillarning kimyoviy tarkibi, strukturasi, xossalari va funksiyalari» mavzusida qaysi tushuncha «bir aminokislotaning karboksil (-COOH) va ikkinchisining amino (-NH2) guruhi orasida suv ajralib hosil bo'ladigan bog'» mazmunini ifodalaydi?",
+      "options": [
+        "Ikkilamchi struktura (alfa-spiral)",
+        "Peptid bog'",
+        "Oqsilning birlamchi strukturasi",
+        "Polipeptid va oqsil chegarasi"
+      ],
+      "answer": 1,
+      "explain": "Aminokislotalar o'zaro kovalent peptid bog'lar orqali birikib polipeptid hosil qiladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Oqsilning birlamchi strukturasi», «Ikkilamchi struktura (alfa-spiral)» yoki «Uchlamchi struktura (globula)»ga emas, balki «Polipeptid va oqsil chegarasi»ga tegishli?",
+      "options": [
+        "50 tagacha aminokislota tutgan zanjir polipeptid, 50 dan ortiq aminokislotali molekula esa oqsil deb ataladi",
+        "Spiralning gidrofob, disulfid (-S-S-), ion va vodorod bog'lar yordamida uch o'lchamli koptokka o'ralishi (mioglobin)",
+        "Polipeptid zanjirining vodorod bog'lari hisobiga spiralga o'ralishi (masalan, soch keratini va kollagen)",
+        "Polipeptid zanjirida aminokislotalarning peptid bog'lar bilan ma'lum tartibda ketma-ket joylashishi"
+      ],
+      "answer": 0,
+      "explain": "Tarkibida 50 dan ortiq aminokislota bo'lgan biopolimerlar oqsil deb ataladi.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Oqsillarning kimyoviy tarkibi, strukturasi, xossalari va funksiyalari» mavzusida qaysi tushuncha «50 tagacha aminokislota tutgan zanjir polipeptid, 50 dan ortiq aminokislotali molekula esa oqsil deb ataladi» mazmunini ifodalaydi?",
+      "options": [
+        "Uchlamchi struktura (globula)",
+        "Polipeptid va oqsil chegarasi",
+        "Ikkilamchi struktura (alfa-spiral)",
+        "Oqsilning birlamchi strukturasi"
+      ],
+      "answer": 1,
+      "explain": "Tarkibida 50 dan ortiq aminokislota bo'lgan biopolimerlar oqsil deb ataladi.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Ikkilamchi struktura (alfa-spiral)», «Uchlamchi struktura (globula)» yoki «To'rtlamchi struktura (gemoglobin)»ga emas, balki «Oqsilning birlamchi strukturasi»ga tegishli?",
+      "options": [
+        "Spiralning gidrofob, disulfid (-S-S-), ion va vodorod bog'lar yordamida uch o'lchamli koptokka o'ralishi (mioglobin)",
+        "Polipeptid zanjirining vodorod bog'lari hisobiga spiralga o'ralishi (masalan, soch keratini va kollagen)",
+        "Polipeptid zanjirida aminokislotalarning peptid bog'lar bilan ma'lum tartibda ketma-ket joylashishi",
+        "Bir nechta uchlamchi strukturali oqsil globulalarining yagona funksional kompleksga (masalan, gemoglobin) birlashishi"
+      ],
+      "answer": 2,
+      "explain": "Birlamchi struktura aminokislotalarning zanjirdagi qat'iy ketma-ketligidir.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Oqsillarning kimyoviy tarkibi, strukturasi, xossalari va funksiyalari» mavzusida qaysi tushuncha «polipeptid zanjirida aminokislotalarning peptid bog'lar bilan ma'lum tartibda ketma-ket joylashishi» mazmunini ifodalaydi?",
+      "options": [
+        "Oqsilning birlamchi strukturasi",
+        "Ikkilamchi struktura (alfa-spiral)",
+        "To'rtlamchi struktura (gemoglobin)",
+        "Uchlamchi struktura (globula)"
+      ],
+      "answer": 0,
+      "explain": "Birlamchi struktura aminokislotalarning zanjirdagi qat'iy ketma-ketligidir.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Uchlamchi struktura (globula)», «To'rtlamchi struktura (gemoglobin)» yoki «Denaturatsiya va renaturatsiya»ga emas, balki «Ikkilamchi struktura (alfa-spiral)»ga tegishli?",
+      "options": [
+        "Harorat, kislota yoki nurlanish ta'sirida oqsil tabiiy strukturasining buzilishi — denaturatsiya, tiklanishi — renaturatsiya",
+        "Spiralning gidrofob, disulfid (-S-S-), ion va vodorod bog'lar yordamida uch o'lchamli koptokka o'ralishi (mioglobin)",
+        "Bir nechta uchlamchi strukturali oqsil globulalarining yagona funksional kompleksga (masalan, gemoglobin) birlashishi",
+        "Polipeptid zanjirining vodorod bog'lari hisobiga spiralga o'ralishi (masalan, soch keratini va kollagen)"
+      ],
+      "answer": 3,
+      "explain": "Oqsilning ikkilamchi strukturasi vodorod bog'lari bilan mustahkamlangan spiraldir.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Oqsillarning kimyoviy tarkibi, strukturasi, xossalari va funksiyalari» mavzusida qaysi tushuncha «polipeptid zanjirining vodorod bog'lari hisobiga spiralga o'ralishi (masalan, soch keratini va kollagen)» mazmunini ifodalaydi?",
+      "options": [
+        "Denaturatsiya va renaturatsiya",
+        "Ikkilamchi struktura (alfa-spiral)",
+        "To'rtlamchi struktura (gemoglobin)",
+        "Uchlamchi struktura (globula)"
+      ],
+      "answer": 1,
+      "explain": "Oqsilning ikkilamchi strukturasi vodorod bog'lari bilan mustahkamlangan spiraldir.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «To'rtlamchi struktura (gemoglobin)», «Denaturatsiya va renaturatsiya» yoki «O'rtacha aminokislota o'lchami va og'irligi»ga emas, balki «Uchlamchi struktura (globula)»ga tegishli?",
+      "options": [
+        "Spiralning gidrofob, disulfid (-S-S-), ion va vodorod bog'lar yordamida uch o'lchamli koptokka o'ralishi (mioglobin)",
+        "Harorat, kislota yoki nurlanish ta'sirida oqsil tabiiy strukturasining buzilishi — denaturatsiya, tiklanishi — renaturatsiya",
+        "Bitta aminokislotaning o'rtacha uzunligi 0,35–0,37 nm; erkin massasi 138, zanjir tarkibidagi massasi esa 120",
+        "Bir nechta uchlamchi strukturali oqsil globulalarining yagona funksional kompleksga (masalan, gemoglobin) birlashishi"
+      ],
+      "answer": 0,
+      "explain": "Uchlamchi struktura disulfid va gidrofob bog'lar bilan ushlangan globula shaklidir.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Oqsillarning kimyoviy tarkibi, strukturasi, xossalari va funksiyalari» mavzusida qaysi tushuncha «spiralning gidrofob, disulfid (-S-S-), ion va vodorod bog'lar yordamida uch o'lchamli koptokka o'ralishi (mioglobin)» mazmunini ifodalaydi?",
+      "options": [
+        "To'rtlamchi struktura (gemoglobin)",
+        "O'rtacha aminokislota o'lchami va og'irligi",
+        "Denaturatsiya va renaturatsiya",
+        "Uchlamchi struktura (globula)"
+      ],
+      "answer": 3,
+      "explain": "Uchlamchi struktura disulfid va gidrofob bog'lar bilan ushlangan globula shaklidir.",
+      "difficulty": "medium"
+    },
+    {
+      "type": "choice",
+      "q": "Quyidagi ta'riflardan qaysi biri «Denaturatsiya va renaturatsiya», «O'rtacha aminokislota o'lchami va og'irligi» yoki «Oddiy va murakkab oqsillar»ga emas, balki «To'rtlamchi struktura (gemoglobin)»ga tegishli?",
+      "options": [
+        "Oddiy oqsillar (albumin, globulin) faqat aminokislotadan, murakkablari (xromoprotein, nukleoprotein) esa qo'shimcha guruhdan tuzilgan",
+        "Harorat, kislota yoki nurlanish ta'sirida oqsil tabiiy strukturasining buzilishi — denaturatsiya, tiklanishi — renaturatsiya",
+        "Bir nechta uchlamchi strukturali oqsil globulalarining yagona funksional kompleksga (masalan, gemoglobin) birlashishi",
+        "Bitta aminokislotaning o'rtacha uzunligi 0,35–0,37 nm; erkin massasi 138, zanjir tarkibidagi massasi esa 120"
+      ],
+      "answer": 2,
+      "explain": "Gemoglobin to'rtta polipeptid zanjiridan iborat to'rtlamchi strukturali oqsildir.",
+      "difficulty": "hard"
+    },
+    {
+      "type": "choice",
+      "q": "«Oqsillarning kimyoviy tarkibi, strukturasi, xossalari va funksiyalari» mavzusida qaysi tushuncha «bir nechta uchlamchi strukturali oqsil globulalarining yagona funksional kompleksga (masalan, gemoglobin) birlashishi» mazmunini ifodalaydi?",
+      "options": [
+        "Oddiy va murakkab oqsillar",
+        "To'rtlamchi struktura (gemoglobin)",
+        "Denaturatsiya va renaturatsiya",
+        "O'rtacha aminokislota o'lchami va og'irligi"
+      ],
+      "answer": 1,
+      "explain": "Gemoglobin to'rtta polipeptid zanjiridan iborat to'rtlamchi strukturali oqsildir.",
+      "difficulty": "medium"
+    }
+  ],
+  "cards": [
+    [
+      "Azot (16%)",
+      "C (50–54%), H (6,5–7,3%), O (21–23%), N (16%) va S (0,5%) dan tashkil"
+    ],
+    [
+      "20 ta",
+      "Oqsillar tarkibiga kiruvchi"
+    ],
+    [
+      "10 ta",
+      "Odam va hayvon organizmida sintezlanmaydigan"
+    ],
+    [
+      "Peptid bog'",
+      "Bir aminokislotaning karboksil"
+    ],
+    [
+      "50 dan ortiq",
+      "50 tagacha aminokislota tutgan zanjir polipeptid"
+    ],
+    [
+      "Birlamchi",
+      "Polipeptid zanjirida aminokislotalarning peptid bog'lar bilan ma'lum"
+    ],
+    [
+      "Ikkilamchi",
+      "Polipeptid zanjirining vodorod bog'lari hisobiga spiralga o'ralishi"
+    ],
+    [
+      "Uchlamchi",
+      "Spiralning gidrofob, disulfid"
+    ],
+    [
+      "Gemoglobin",
+      "Bir nechta uchlamchi strukturali oqsil globulalarining yagona"
+    ],
+    [
+      "Denaturatsiya",
+      "Harorat, kislota yoki nurlanish ta'sirida oqsil tabiiy strukturasining"
+    ],
+    [
+      "120",
+      "Bitta aminokislotaning o'rtacha uzunligi 0,35–0,37 nm"
+    ],
+    [
+      "Albumin",
+      "Oddiy oqsillar"
+    ],
+    [
+      "Ferment",
+      "Hujayradagi barcha biokimyoviy reaksiyalarni millionlab marta"
+    ],
+    [
+      "Rodopsin",
+      "Tashqi ta'sirni qabul qiluvchi membrana retseptor oqsillari va ko'z"
+    ],
+    [
+      "Aktin va miozin",
+      "Aktin va miozin muskul qisqarishini ta'minlasa, antitanalar"
+    ],
+    [
+      "Insulin",
+      "Qand miqdorini boshqaruvchi insulin kabi gormon oqsillar hamda 1 g"
+    ],
+    [
+      "Keratin",
+      "Keratin va kollagen qurilish, kazein esa zaxira oqsili hisoblanadi."
+    ],
+    [
+      "14880",
+      "124 ta aminokislota qoldig'idan tuzilgan, molekular massasi 14880"
+    ],
+    [
+      "Amfoter",
+      "Bir molekulada ham asosiy -NH2"
+    ],
+    [
+      "Fibrillar",
+      "Fibrillar (tolasimon: kollagen"
+    ],
+    [
+      "Ribonukleaza (124 ak)",
+      "123 ta"
+    ],
+    [
+      "250 aminokislotali oqsil (darslik masalasi)",
+      "249 ta"
+    ],
+    [
+      "Aminokislota uzunligi",
+      "0,35–0,37 nm"
+    ],
+    [
+      "20 xil",
+      "Oqsildagi aminokislotalar soni"
+    ],
+    [
+      "Globula",
+      "Oqsilning uchlamchi strukturasi"
+    ],
+    [
+      "Renaturatsiya",
+      "Oqsil strukturasining qayta tiklanishi"
+    ],
+    [
+      "Aktin",
+      "Muskul harakat oqsili"
+    ],
+    [
+      "Kollagen",
+      "Tayanch va biriktiruvchi to'qima oqsili"
+    ]
+  ]
+}
