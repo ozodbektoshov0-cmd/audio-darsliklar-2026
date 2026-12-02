@@ -4,6 +4,8 @@ import { QUIZZES } from "../quiz";
 import type { Quiz } from "../quiz/types";
 import { buildCrosswordGrid, extractWordPuzzles, generateWordSearch, buildMathDuelProblems } from "../quiz/gameEngines";
 import { GENERAL_INTELLECTUAL_QUIZ } from "../quiz/generalGamesPack";
+import { shuffleOptions } from "../quiz/util";
+import { normalizeUzbekCompare } from "./uzbekScript";
 
 export type SearchScope = "all" | "lessons" | "books" | "topics" | "games" | "materials" | "audio";
 
@@ -128,16 +130,7 @@ export interface UnifiedSearchHit {
 }
 
 export function normalizeSearchText(s: string): string {
-  return s
-    .toLowerCase()
-    .replace(/[ʻʼ’‘`´']/g, "")
-    .replace(/ў/g, "o")
-    .replace(/қ/g, "q")
-    .replace(/ғ/g, "g")
-    .replace(/ҳ/g, "h")
-    .replace(/[^\p{L}\p{N}\s]/gu, " ")
-    .replace(/\s+/g, " ")
-    .trim();
+  return normalizeUzbekCompare(s);
 }
 
 export function levenshteinDistance(a: string, b: string): number {
@@ -472,7 +465,8 @@ export function generateDeterministicMaterial(opts: {
       subject,
       topic: displayTopic,
       instructions: "Nazorat ishi 3 bo'limdan iborat (jami 25 ball). Har bir topshiriqqa aniq javob yozing.",
-      blocks: qs.map((q, idx) => {
+      blocks: qs.map((rawQ, idx) => {
+        const q = rawQ.type === "choice" ? shuffleOptions(rawQ) : rawQ;
         const pts = idx < 4 ? 2 : idx < 6 ? 3 : 5;
         const ans =
           q.type === "choice"
@@ -534,7 +528,8 @@ export function generateDeterministicMaterial(opts: {
       typeId === "cloze"
         ? "Nuqtalar o'rniga mos atama yoki faktlarni yozing."
         : "Har bir savol uchun to'g'ri variantni belgilang.",
-    blocks: qs.map((q, idx) => {
+    blocks: qs.map((rawQ, idx) => {
+      const q = rawQ.type === "choice" ? shuffleOptions(rawQ) : rawQ;
       const ans =
         q.type === "choice"
           ? q.options[q.answer]

@@ -5,8 +5,8 @@ import { ALL_SUBJECTS } from "../data";
 import { useLanguage } from "../context/LanguageContext";
 import { useReader } from "../context/ReaderContext";
 import { getQuiz, getQuizzesBySubject } from "../quiz";
-import type { GameId } from "../quiz";
-import { buildBookQuiz, useQuizResults } from "../quiz/util";
+import type { GameId, QuestionTypeFilter } from "../quiz";
+import { buildBookQuiz, summarizeQuestionTypes, useQuizResults } from "../quiz/util";
 import { useCloudCustomQuizzes } from "../quiz/useCustomQuizzes";
 import { CardsGame, MatchGame, QuizGame, TimedGame } from "../quiz/games";
 
@@ -29,6 +29,7 @@ export default function TestDetail() {
   }
 
   const [game, setGame] = useState<GameId>("quiz");
+  const [questionType, setQuestionType] = useState<QuestionTypeFilter>("all");
   const [round, setRound] = useState(0);
 
   const restart = useCallback(() => setRound((r) => r + 1), []);
@@ -169,8 +170,43 @@ export default function TestDetail() {
           })}
         </div>
 
-        <div key={`${quiz.id}-${game}-${round}`}>
-          {game === "quiz" && <QuizGame {...props} />}
+        {game === "quiz" && (() => {
+          const typeCounts = summarizeQuestionTypes(quiz.questions);
+          const typeOptions: { id: QuestionTypeFilter; label: string; count: number }[] = [
+            { id: "all", label: uz ? "Aralash" : "Все", count: typeCounts.total },
+            { id: "choice", label: uz ? "Variantli" : "Варианты", count: typeCounts.choice },
+            { id: "truefalse", label: uz ? "To'g'ri / Noto'g'ri" : "Правда / Ложь", count: typeCounts.truefalse },
+            { id: "fill", label: uz ? "Javob yoziladigan" : "Письменный", count: typeCounts.fill },
+          ];
+          return (
+            <div className="mb-4 flex flex-wrap items-center gap-1.5">
+              <span className="text-xs font-bold text-slate-500 dark:text-slate-400 mr-1">
+                {uz ? "Test turi:" : "Тип теста:"}
+              </span>
+              {typeOptions.map((opt) => (
+                <button
+                  key={opt.id}
+                  type="button"
+                  disabled={opt.count === 0}
+                  onClick={() => {
+                    setQuestionType(opt.id);
+                    setRound((n) => n + 1);
+                  }}
+                  className={`px-3 py-1.5 rounded-xl text-xs font-bold border transition-colors tabular-nums disabled:opacity-40 disabled:cursor-not-allowed ${
+                    questionType === opt.id
+                      ? "bg-brand-primary border-brand-primary text-white"
+                      : "bg-white dark:bg-slate-900 border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-300 hover:border-brand-primary"
+                  }`}
+                >
+                  {opt.label} ({opt.count})
+                </button>
+              ))}
+            </div>
+          );
+        })()}
+
+        <div key={`${quiz.id}-${game}-${questionType}-${round}`}>
+          {game === "quiz" && <QuizGame {...props} initialQuestionType={questionType} />}
           {game === "timed" && <TimedGame {...props} />}
           {game === "cards" && <CardsGame {...props} />}
           {game === "match" && <MatchGame {...props} />}

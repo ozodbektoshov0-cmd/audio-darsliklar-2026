@@ -40,9 +40,23 @@ export default function Navbar() {
   const location = useLocation();
   const { profile } = useStudent();
   const { theme, toggleTheme } = useTheme();
-  const { language, setLanguage, t } = useLanguage();
+  const { language, uzScript, locale, setLocale, t } = useLanguage();
   const { user, authBusy, loginWithGoogle, logout } = useAuth();
   const uz = language === "uz";
+
+  const LOCALE_OPTIONS = [
+    { id: "uz-latn" as const, short: "Lotin", label: "Lotin (1995)" },
+    { id: "uz-2026" as const, short: "2026", label: "Yangi 2026" },
+    { id: "uz-cyrl" as const, short: "Кирилл", label: "Кирилл" },
+    { id: "ru" as const, short: "RU", label: "Русский" },
+  ];
+
+  const cycleUzMobile = () => {
+    if (language === "ru") setLocale("uz-latn");
+    else if (uzScript === "latn") setLocale("uz-2026");
+    else if (uzScript === "latn2026") setLocale("uz-cyrl");
+    else setLocale("uz-latn");
+  };
 
   useEffect(() => {
     const handleScroll = () => setIsScrolled(window.scrollY > 12);
@@ -119,7 +133,7 @@ export default function Navbar() {
           </Link>
 
           {/* Desktop 5-Link Navigation (strict single line) */}
-          <div className="hidden lg:flex items-center gap-1">
+          <div className="hidden lg:flex items-center gap-0.5 xl:gap-1">
             {topNavLinks.map((item) => {
               const isActive =
                 item.activeMatch === "/tests"
@@ -129,7 +143,7 @@ export default function Navbar() {
                 <Link
                   key={item.key}
                   to={item.href}
-                  className={`px-3 py-1.5 rounded-lg text-sm font-semibold whitespace-nowrap transition-colors ${
+                  className={`px-2.5 xl:px-3 py-1.5 rounded-lg text-sm font-semibold whitespace-nowrap transition-colors ${
                     isActive
                       ? "bg-blue-50 dark:bg-blue-950/60 text-brand-primary dark:text-blue-300"
                       : "text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white hover:bg-slate-100 dark:hover:bg-slate-900"
@@ -145,7 +159,7 @@ export default function Navbar() {
           <div className="flex items-center gap-1.5 sm:gap-2 shrink-0">
             <Link
               to="/tests?create=1"
-              className="hidden sm:inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-900 hover:border-brand-primary text-slate-800 dark:text-slate-200 text-xs font-bold whitespace-nowrap transition-colors"
+              className="hidden xl:inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-900 hover:border-brand-primary text-slate-800 dark:text-slate-200 text-xs font-bold whitespace-nowrap transition-colors"
             >
               <Plus size={14} className="text-brand-primary" />
               <span>{uz ? "Yaratish" : "Создать"}</span>
@@ -190,23 +204,50 @@ export default function Navbar() {
               </button>
             )}
 
-            {/* Language Switcher */}
-            <div className="inline-flex p-0.5 bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-lg">
+            {/* Desktop 4-way Language & Script Switcher: Lotin | 2026 | Кирилл | RU */}
+            <div
+              data-script-ignore="true"
+              role="group"
+              aria-label="Til va alifbo"
+              className="hidden sm:inline-flex p-0.5 bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-lg"
+            >
+              {LOCALE_OPTIONS.map((opt) => (
+                <button
+                  key={opt.id}
+                  type="button"
+                  onClick={() => setLocale(opt.id)}
+                  title={opt.label}
+                  className={`px-2 py-1 rounded-md text-[11px] font-bold whitespace-nowrap transition-colors ${
+                    locale === opt.id
+                      ? "bg-white dark:bg-slate-800 text-brand-primary dark:text-blue-300 shadow-xs"
+                      : "text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white"
+                  }`}
+                >
+                  {opt.short}
+                </button>
+              ))}
+            </div>
+
+            {/* Mobile compact switcher (Lotin/2026/Кир + RU) */}
+            <div
+              data-script-ignore="true"
+              className="inline-flex sm:hidden p-0.5 bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-lg"
+            >
               <button
                 type="button"
-                onClick={() => setLanguage("uz")}
-                className={`px-1.5 sm:px-2 py-1 rounded-md text-[11px] sm:text-xs font-bold transition-colors ${
-                  language === "uz"
+                onClick={cycleUzMobile}
+                className={`px-1.5 py-1 rounded-md text-[11px] font-bold whitespace-nowrap transition-colors ${
+                  uz
                     ? "bg-white dark:bg-slate-800 text-brand-primary dark:text-blue-300 shadow-xs"
                     : "text-slate-500 dark:text-slate-400"
                 }`}
               >
-                UZ
+                {uzScript === "latn2026" ? "2026" : uzScript === "cyrl" ? "Кир" : "Lotin"}
               </button>
               <button
                 type="button"
-                onClick={() => setLanguage("ru")}
-                className={`px-1.5 sm:px-2 py-1 rounded-md text-[11px] sm:text-xs font-bold transition-colors ${
+                onClick={() => setLocale("ru")}
+                className={`px-1.5 py-1 rounded-md text-[11px] font-bold whitespace-nowrap transition-colors ${
                   language === "ru"
                     ? "bg-white dark:bg-slate-800 text-brand-primary dark:text-blue-300 shadow-xs"
                     : "text-slate-500 dark:text-slate-400"
@@ -308,6 +349,31 @@ export default function Navbar() {
                     </div>
                     <ChevronRight size={16} className="text-slate-400" />
                   </Link>
+
+                  <div
+                    data-script-ignore="true"
+                    className="p-2.5 rounded-2xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200 dark:border-slate-700"
+                  >
+                    <p className="text-[11px] font-bold uppercase tracking-wider text-slate-400 mb-2 px-1">
+                      {uz ? "Til va alifbo" : "Язык и алфавит"}
+                    </p>
+                    <div className="grid grid-cols-2 gap-1.5">
+                      {LOCALE_OPTIONS.map((opt) => (
+                        <button
+                          key={opt.id}
+                          type="button"
+                          onClick={() => setLocale(opt.id)}
+                          className={`px-2.5 py-2 rounded-xl text-xs font-bold transition-colors whitespace-nowrap ${
+                            locale === opt.id
+                              ? "bg-brand-primary text-white shadow-xs"
+                              : "bg-white dark:bg-slate-900 text-slate-700 dark:text-slate-300 border border-slate-200 dark:border-slate-700 hover:border-brand-primary"
+                          }`}
+                        >
+                          {opt.label}
+                        </button>
+                      ))}
+                    </div>
+                  </div>
 
                   <div className="space-y-1">
                     {drawerLinks.map((link) => {

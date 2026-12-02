@@ -31,8 +31,15 @@ import { useLanguage } from "../context/LanguageContext";
 import { useReader } from "../context/ReaderContext";
 import { useAuth } from "../context/AuthContext";
 import { QUIZZES, getQuizzesBySubject } from "../quiz";
-import type { IntellectualGameId, PlayMode, Quiz, TestDifficulty } from "../quiz/types";
-import { buildBookQuiz, shuffle, summarizeQuizDifficulties, useQuizResults } from "../quiz/util";
+import type { IntellectualGameId, PlayMode, QuestionTypeFilter, Quiz, TestDifficulty } from "../quiz/types";
+import {
+  buildBookQuiz,
+  filterQuestionsByType,
+  shuffle,
+  summarizeQuestionTypes,
+  summarizeQuizDifficulties,
+  useQuizResults,
+} from "../quiz/util";
 import { useCloudCustomQuizzes } from "../quiz/useCustomQuizzes";
 import { GENERAL_INTELLECTUAL_CATEGORIES, GENERAL_INTELLECTUAL_QUIZ } from "../quiz/generalGamesPack";
 import { QuizGame } from "../quiz/games";
@@ -92,7 +99,7 @@ function getQuestionCountOptions(total: number): (number | "all")[] {
 }
 
 export default function Tests() {
-  const { language } = useLanguage();
+  const { language, uzScript } = useLanguage();
   const uz = language === "uz";
   const { openReader } = useReader();
   const { results, record } = useQuizResults();
@@ -123,6 +130,9 @@ export default function Tests() {
   const [testSubject, setTestSubject] = useState<SubjectItem | null>(null);
   const [selectedTestQuiz, setSelectedTestQuiz] = useState<Quiz | null>(
     initialModeParam === "attestatsiya" ? buildAttestatsiyaQuiz(uz) : null,
+  );
+  const [questionType, setQuestionType] = useState<QuestionTypeFilter | null>(
+    initialModeParam === "attestatsiya" ? "all" : null,
   );
   const [questionLimit, setQuestionLimit] = useState<number | "all" | null>(
     initialModeParam === "attestatsiya" ? 30 : null,
@@ -188,9 +198,19 @@ export default function Tests() {
     return customQuizzes.filter((q) => (!q.grade || q.grade === testGrade) && (!q.lang || q.lang === testLang));
   }, [customQuizzes, testGrade, testLang]);
 
-  const selectedDifficultySummary = useMemo(
-    () => (selectedTestQuiz ? summarizeQuizDifficulties(selectedTestQuiz.questions) : null),
+  const selectedTypeSummary = useMemo(
+    () => (selectedTestQuiz ? summarizeQuestionTypes(selectedTestQuiz.questions) : null),
     [selectedTestQuiz],
+  );
+
+  const filteredTestQuestions = useMemo(
+    () => (selectedTestQuiz ? filterQuestionsByType(selectedTestQuiz.questions, questionType ?? "all") : []),
+    [selectedTestQuiz, questionType],
+  );
+
+  const selectedDifficultySummary = useMemo(
+    () => (selectedTestQuiz ? summarizeQuizDifficulties(filteredTestQuestions) : null),
+    [selectedTestQuiz, filteredTestQuestions],
   );
 
   // ---- O'YINLAR UCHUN MANBA HISOBLASH ----
@@ -226,13 +246,16 @@ export default function Tests() {
     };
   }, [gameScope, customQuizzes, customSelectedId, gameSubjectQuizzes, gameSubjectId, gameTopicId, uz]);
 
-  const resetTestStepsTo = (step: "entry" | "grade" | "lang" | "subject" | "topic" | "count" | "difficulty") => {
+  const resetTestStepsTo = (
+    step: "entry" | "grade" | "lang" | "subject" | "topic" | "type" | "count" | "difficulty",
+  ) => {
     if (step === "entry") {
       setSection("entry");
       setTestGrade(null);
       setTestLang(null);
       setTestSubject(null);
       setSelectedTestQuiz(null);
+      setQuestionType(null);
       setQuestionLimit(null);
       setTestDifficulty(null);
     } else if (step === "grade") {
@@ -240,21 +263,29 @@ export default function Tests() {
       setTestLang(null);
       setTestSubject(null);
       setSelectedTestQuiz(null);
+      setQuestionType(null);
       setQuestionLimit(null);
       setTestDifficulty(null);
     } else if (step === "lang") {
       setTestLang(null);
       setTestSubject(null);
       setSelectedTestQuiz(null);
+      setQuestionType(null);
       setQuestionLimit(null);
       setTestDifficulty(null);
     } else if (step === "subject") {
       setTestSubject(null);
       setSelectedTestQuiz(null);
+      setQuestionType(null);
       setQuestionLimit(null);
       setTestDifficulty(null);
     } else if (step === "topic") {
       setSelectedTestQuiz(null);
+      setQuestionType(null);
+      setQuestionLimit(null);
+      setTestDifficulty(null);
+    } else if (step === "type") {
+      setQuestionType(null);
       setQuestionLimit(null);
       setTestDifficulty(null);
     } else if (step === "count") {
@@ -277,6 +308,7 @@ export default function Tests() {
         if (subj) setTestSubject(subj);
       }
       setSelectedTestQuiz(saved);
+      setQuestionType(null);
       setQuestionLimit(null);
       setTestDifficulty(null);
     } else {
@@ -295,6 +327,7 @@ export default function Tests() {
     setTestLang(uz ? "uz" : "ru");
     setTestSubject(null);
     setSelectedTestQuiz(att);
+    setQuestionType("all");
     setQuestionLimit(30);
     setTestDifficulty("progressive");
     setTestRound((r) => r + 1);
@@ -576,9 +609,9 @@ export default function Tests() {
                   <ChevronRight size={14} className="text-slate-400" />
                   <button
                     type="button"
-                    onClick={() => resetTestStepsTo("count")}
+                    onClick={() => resetTestStepsTo("type")}
                     className={`px-2.5 py-1 rounded-lg max-w-[220px] truncate transition-colors ${
-                      questionLimit === null
+                      questionType === null
                         ? "bg-brand-primary text-white"
                         : "bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-200 hover:border-brand-primary"
                     }`}
@@ -588,7 +621,38 @@ export default function Tests() {
                 </>
               )}
 
-              {selectedTestQuiz && questionLimit !== null && (
+              {selectedTestQuiz && questionType !== null && (
+                <>
+                  <ChevronRight size={14} className="text-slate-400" />
+                  <button
+                    type="button"
+                    onClick={() => resetTestStepsTo("count")}
+                    className={`px-2.5 py-1 rounded-lg transition-colors ${
+                      questionLimit === null
+                        ? "bg-brand-primary text-white"
+                        : "bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-200 hover:border-brand-primary"
+                    }`}
+                  >
+                    {questionType === "choice"
+                      ? uz
+                        ? "Variantli"
+                        : "Варианты"
+                      : questionType === "truefalse"
+                        ? uz
+                          ? "To'g'ri/Noto'g'ri"
+                          : "Правда/Ложь"
+                        : questionType === "fill"
+                          ? uz
+                            ? "Yozma"
+                            : "Письменный"
+                          : uz
+                            ? "Aralash"
+                            : "Смешанный"}
+                  </button>
+                </>
+              )}
+
+              {selectedTestQuiz && questionType !== null && questionLimit !== null && (
                 <>
                   <ChevronRight size={14} className="text-slate-400" />
                   <button
@@ -602,8 +666,8 @@ export default function Tests() {
                   >
                     {questionLimit === "all"
                       ? uz
-                        ? `Barchasi (${selectedTestQuiz.questions.length})`
-                        : `Все (${selectedTestQuiz.questions.length})`
+                        ? `Barchasi (${filteredTestQuestions.length})`
+                        : `Все (${filteredTestQuestions.length})`
                       : `${questionLimit} ${uz ? "ta savol" : "вопр."}`}
                   </button>
                 </>
@@ -661,6 +725,7 @@ export default function Tests() {
                               setTestGrade(cq.grade ?? "9");
                               setTestLang(cq.lang ?? "uz");
                               setSelectedTestQuiz(cq);
+                              setQuestionType(null);
                               setQuestionLimit(null);
                               setTestDifficulty(null);
                             }}
@@ -948,8 +1013,8 @@ export default function Tests() {
               </div>
             )}
 
-            {/* STEP 5: TEST SONI NECHTA BO'LISHINI TANLASH */}
-            {selectedTestQuiz !== null && questionLimit === null && (
+            {/* STEP 5: TEST TURINI TANLASH */}
+            {selectedTestQuiz !== null && questionType === null && selectedTypeSummary && (
               <div className="p-6 sm:p-8 rounded-3xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 max-w-2xl mx-auto">
                 <button
                   type="button"
@@ -957,6 +1022,100 @@ export default function Tests() {
                   className="inline-flex items-center gap-1.5 text-xs font-bold text-slate-500 hover:text-brand-primary mb-4"
                 >
                   <ArrowLeft size={14} /> {uz ? "Mavzuni o'zgartirish" : "Сменить тему"}
+                </button>
+                <p className="text-xs font-bold text-brand-primary dark:text-blue-300 mb-1">{selectedTestQuiz.title}</p>
+                <h2 className="text-xl sm:text-2xl font-serif font-black text-slate-900 dark:text-white mb-2">
+                  {uz ? "Test turini tanlang" : "Выберите тип теста"}
+                </h2>
+                <p className="text-sm text-slate-600 dark:text-slate-300 mb-6">
+                  {uz
+                    ? "Savollarni qaysi formatda yechishni tanlaganingizdan so'ng savollar sonini belgilaysiz."
+                    : "Выберите формат заданий перед выбором количества вопросов."}
+                </p>
+
+                <div className="grid sm:grid-cols-2 gap-3.5">
+                  {(
+                    [
+                      {
+                        id: "all" as const,
+                        title: uz ? "Aralash (Barcha turlar)" : "Смешанный (Все типы)",
+                        desc: uz
+                          ? "Variantli, to'g'ri/noto'g'ri va yozma savollar birgalikda"
+                          : "Все форматы заданий в одном тесте",
+                        count: selectedTypeSummary.total,
+                        accent: "hover:border-brand-primary hover:bg-blue-50/80 dark:hover:bg-slate-700",
+                        badgeColor: "text-brand-primary dark:text-blue-300",
+                      },
+                      {
+                        id: "choice" as const,
+                        title: uz ? "Variantli test (A/B/C/D)" : "С вариантами (A/B/C/D)",
+                        desc: uz
+                          ? "4 ta variant orasidan to'g'ri javobni belgilash"
+                          : "Выбор одного верного варианта из 4",
+                        count: selectedTypeSummary.choice,
+                        accent: "hover:border-emerald-500 hover:bg-emerald-50/70 dark:hover:bg-emerald-950/30",
+                        badgeColor: "text-emerald-700 dark:text-emerald-300",
+                      },
+                      {
+                        id: "truefalse" as const,
+                        title: uz ? "To'g'ri / Noto'g'ri" : "Правда / Ложь",
+                        desc: uz
+                          ? "Berilgan fikrning to'g'ri yoki noto'g'riligini aniqlash"
+                          : "Оценка утверждений: верно или неверно",
+                        count: selectedTypeSummary.truefalse,
+                        accent: "hover:border-amber-500 hover:bg-amber-50/70 dark:hover:bg-amber-950/30",
+                        badgeColor: "text-amber-700 dark:text-amber-300",
+                      },
+                      {
+                        id: "fill" as const,
+                        title: uz ? "Javob yoziladigan test" : "Письменный ответ",
+                        desc: uz
+                          ? "Atama yoki qisqa javobni o'zingiz klaviaturada yozasiz"
+                          : "Ввод точного термина или ответа вручную",
+                        count: selectedTypeSummary.fill,
+                        accent: "hover:border-violet-500 hover:bg-violet-50/70 dark:hover:bg-violet-950/30",
+                        badgeColor: "text-violet-700 dark:text-violet-300",
+                      },
+                    ]
+                  ).map((item) => {
+                    const disabled = item.count === 0;
+                    return (
+                      <button
+                        key={item.id}
+                        type="button"
+                        disabled={disabled}
+                        onClick={() => {
+                          setQuestionType(item.id);
+                          setQuestionLimit(null);
+                          setTestDifficulty(null);
+                        }}
+                        className={`p-5 rounded-2xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 text-left transition-colors flex flex-col justify-between gap-2 disabled:opacity-45 disabled:cursor-not-allowed ${
+                          disabled ? "" : item.accent
+                        }`}
+                      >
+                        <div>
+                          <p className="text-lg font-black text-slate-900 dark:text-white mb-1">{item.title}</p>
+                          <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-300">{item.desc}</p>
+                        </div>
+                        <p className={`text-xs font-bold tabular-nums ${disabled ? "text-slate-400" : item.badgeColor}`}>
+                          {item.count} {uz ? "ta savol" : "вопр."}
+                        </p>
+                      </button>
+                    );
+                  })}
+                </div>
+              </div>
+            )}
+
+            {/* STEP 6: TEST SONI NECHTA BO'LISHINI TANLASH */}
+            {selectedTestQuiz !== null && questionType !== null && questionLimit === null && (
+              <div className="p-6 sm:p-8 rounded-3xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 max-w-2xl mx-auto">
+                <button
+                  type="button"
+                  onClick={() => resetTestStepsTo("type")}
+                  className="inline-flex items-center gap-1.5 text-xs font-bold text-slate-500 hover:text-brand-primary mb-4"
+                >
+                  <ArrowLeft size={14} /> {uz ? "Test turini o'zgartirish" : "Сменить тип теста"}
                 </button>
                 <p className="text-xs font-bold text-brand-primary dark:text-blue-300 mb-1">{selectedTestQuiz.title}</p>
                 <h2 className="text-xl sm:text-2xl font-serif font-black text-slate-900 dark:text-white mb-2">
@@ -969,7 +1128,7 @@ export default function Tests() {
                 </p>
 
                 <div className="grid grid-cols-2 sm:grid-cols-3 gap-3">
-                  {getQuestionCountOptions(selectedTestQuiz.questions.length).map((opt) => (
+                  {getQuestionCountOptions(filteredTestQuestions.length).map((opt) => (
                     <button
                       key={String(opt)}
                       type="button"
@@ -981,8 +1140,8 @@ export default function Tests() {
                     >
                       {opt === "all"
                         ? uz
-                          ? `Barchasi (${selectedTestQuiz.questions.length})`
-                          : `Все (${selectedTestQuiz.questions.length})`
+                          ? `Barchasi (${filteredTestQuestions.length})`
+                          : `Все (${filteredTestQuestions.length})`
                         : `${opt} ${uz ? "ta savol" : "вопр."}`}
                     </button>
                   ))}
@@ -990,8 +1149,8 @@ export default function Tests() {
               </div>
             )}
 
-            {/* STEP 6: TEST DARAJASINI TANLASH */}
-            {selectedTestQuiz !== null && questionLimit !== null && testDifficulty === null && (
+            {/* STEP 7: TEST DARAJASINI TANLASH */}
+            {selectedTestQuiz !== null && questionType !== null && questionLimit !== null && testDifficulty === null && (
               <div className="p-6 sm:p-8 rounded-3xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 max-w-2xl mx-auto">
                 <button
                   type="button"
@@ -1004,8 +1163,8 @@ export default function Tests() {
                   {selectedTestQuiz.title} ·{" "}
                   {questionLimit === "all"
                     ? uz
-                      ? `Barchasi (${selectedTestQuiz.questions.length} ta savol)`
-                      : `Все (${selectedTestQuiz.questions.length} вопр.)`
+                      ? `Barchasi (${filteredTestQuestions.length} ta savol)`
+                      : `Все (${filteredTestQuestions.length} вопр.)`
                     : `${questionLimit} ${uz ? "ta savol" : "вопр."}`}
                 </p>
                 <h2 className="text-xl sm:text-2xl font-serif font-black text-slate-900 dark:text-white mb-2">
@@ -1090,8 +1249,8 @@ export default function Tests() {
               </div>
             )}
 
-            {/* STEP 7: FAOL TEST JARAYONI */}
-            {selectedTestQuiz !== null && questionLimit !== null && testDifficulty !== null && (
+            {/* STEP 8: FAOL TEST JARAYONI */}
+            {selectedTestQuiz !== null && questionType !== null && questionLimit !== null && testDifficulty !== null && (
               <div className="max-w-3xl mx-auto">
                 <div className="flex flex-wrap items-center justify-between gap-2 mb-4">
                   <div>
@@ -1127,11 +1286,12 @@ export default function Tests() {
                 </div>
 
                 <QuizGame
-                  key={`${selectedTestQuiz.id}-${questionLimit}-${testDifficulty}-${testRound}`}
+                  key={`${selectedTestQuiz.id}-${questionType}-${questionLimit}-${testDifficulty}-${testRound}`}
                   quiz={selectedTestQuiz}
                   uz={uz}
                   initialLimit={questionLimit}
                   initialDifficulty={testDifficulty}
+                  initialQuestionType={questionType}
                   onFinish={(score, sec) => record(selectedTestQuiz.id, "quiz", score, sec)}
                   onRestart={() => setTestRound((r) => r + 1)}
                 />
@@ -1487,7 +1647,7 @@ export default function Tests() {
                   </div>
                 </div>
 
-                <div key={`${activeGameId}-${activeGameData.quiz.id}-${playMode}-${gameRound}`}>
+                <div key={`${activeGameId}-${activeGameData.quiz.id}-${playMode}-${uzScript}-${gameRound}`}>
                   {activeGameId === "mystery-box" && (
                     <MysteryBoxGame
                       quiz={activeGameData.quiz}

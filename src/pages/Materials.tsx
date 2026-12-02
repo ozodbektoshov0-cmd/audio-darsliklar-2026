@@ -158,7 +158,7 @@ export default function Materials() {
         if (typeId === "crossword" || typeId === "word-search") {
           const wordPairs = blocks
             .map((b: any) => ({
-              word: b.answer.replace(/[^a-zA-Z0-9\u0400-\u04FF]/g, "").toUpperCase(),
+              word: b.answer.toUpperCase().replace(/[^A-Z0-9\u0400-\u04FFŞÇÖĞЎҚҒҲ]/g, ""),
               displayWord: b.answer,
               hint: b.prompt,
             }))

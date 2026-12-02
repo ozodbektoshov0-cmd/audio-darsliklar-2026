@@ -2,6 +2,7 @@ import { useEffect } from "react";
 import { useLocation } from "react-router-dom";
 import { useLanguage } from "../context/LanguageContext";
 import { getQuiz } from "../quiz";
+import { convertUzbekScript } from "../utils/uzbekScript";
 
 const SITE_URL = "https://audio-darsliklar-2026.vercel.app";
 const SITE_IMAGE = `${SITE_URL}/logo.jpg`;
@@ -173,31 +174,33 @@ function upsertMeta(selector: string, attrs: Record<string, string>) {
 
 export default function RouteSeo() {
   const location = useLocation();
-  const { language } = useLanguage();
+  const { language, uzScript } = useLanguage();
 
   useEffect(() => {
-    const seo = resolveRouteSeo(location.pathname, location.search, language);
+    const raw = resolveRouteSeo(location.pathname, location.search, language);
+    const title = language === "uz" ? convertUzbekScript(raw.title, uzScript) : raw.title;
+    const description = language === "uz" ? convertUzbekScript(raw.description, uzScript) : raw.description;
     const canonicalUrl = `${SITE_URL}${location.pathname}`;
 
-    document.documentElement.lang = language;
-    document.title = seo.title;
+    document.documentElement.lang = language === "ru" ? "ru" : uzScript === "cyrl" ? "uz-Cyrl" : "uz";
+    document.title = title;
 
-    upsertMeta('meta[name="description"]', { name: "description", content: seo.description });
-    upsertMeta('meta[property="og:title"]', { property: "og:title", content: seo.title });
-    upsertMeta('meta[property="og:description"]', { property: "og:description", content: seo.description });
+    upsertMeta('meta[name="description"]', { name: "description", content: description });
+    upsertMeta('meta[property="og:title"]', { property: "og:title", content: title });
+    upsertMeta('meta[property="og:description"]', { property: "og:description", content: description });
     upsertMeta('meta[property="og:url"]', { property: "og:url", content: canonicalUrl });
     upsertMeta('meta[property="og:image"]', { property: "og:image", content: SITE_IMAGE });
-    upsertMeta('meta[name="twitter:title"]', { name: "twitter:title", content: seo.title });
-    upsertMeta('meta[name="twitter:description"]', { name: "twitter:description", content: seo.description });
+    upsertMeta('meta[name="twitter:title"]', { name: "twitter:title", content: title });
+    upsertMeta('meta[name="twitter:description"]', { name: "twitter:description", content: description });
     upsertMeta('link[rel="canonical"]', { rel: "canonical", href: canonicalUrl });
 
     const jsonLd = {
       "@context": "https://schema.org",
-      "@type": seo.schemaType || "WebPage",
-      name: seo.title,
-      description: seo.description,
+      "@type": raw.schemaType || "WebPage",
+      name: title,
+      description,
       url: canonicalUrl,
-      inLanguage: language === "uz" ? "uz-UZ" : "ru-RU",
+      inLanguage: language === "uz" ? (uzScript === "cyrl" ? "uz-Cyrl-UZ" : "uz-UZ") : "ru-RU",
       isAccessibleForFree: true,
       publisher: {
         "@type": "EducationalOrganization",
@@ -214,7 +217,7 @@ export default function RouteSeo() {
       document.head.appendChild(script);
     }
     script.textContent = JSON.stringify(jsonLd);
-  }, [location.pathname, location.search, language]);
+  }, [location.pathname, location.search, language, uzScript]);
 
   return null;
 }

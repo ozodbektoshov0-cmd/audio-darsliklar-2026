@@ -25,6 +25,7 @@ import { useLanguage } from "../context/LanguageContext";
 import { Link, useSearchParams } from "react-router-dom";
 import { useReader } from "../context/ReaderContext";
 import { getQuizHref } from "../quiz";
+import { normalizeUzbekCompare } from "../utils/uzbekScript";
 
 const CATEGORY_NAMES: Record<SubjectCategory, { uz: string; ru: string }> = {
   "Boshlang'ich": { uz: "Boshlang'ich", ru: "Начальные классы" },
@@ -107,9 +108,12 @@ export default function TextbookSection() {
 
   // Filtered Curated Textbooks (Adabiyot/Main list)
   const filteredCurated = useMemo(() => {
+    const normTerm = normalizeUzbekCompare(searchTerm);
     return TEXTBOOKS.filter((item) => {
       const matchesSearch =
+        !normTerm ||
         item.title.toLowerCase().includes(searchTerm.toLowerCase()) ||
+        normalizeUzbekCompare(item.title).includes(normTerm) ||
         item.grade.includes(searchTerm) ||
         item.books.some((b) => b.year.includes(searchTerm));
       const matchesFilter = activeGradeFilter === "all" || item.grade === activeGradeFilter;
@@ -125,14 +129,22 @@ export default function TextbookSection() {
 
   // Filtered Full Catalog (ALL_SUBJECTS)
   const filteredCatalog = useMemo(() => {
+    const normTerm = normalizeUzbekCompare(searchTerm);
     return ALL_SUBJECTS.filter((subj) => {
       const hasAudio = Boolean(subj.hasAudio || subj.resources.some((r) => Boolean(r.audioUrl)));
       if (audioOnly && !hasAudio) return false;
       const matchesSearch =
+        !normTerm ||
         subj.name.toLowerCase().includes(searchTerm.toLowerCase()) ||
+        normalizeUzbekCompare(subj.name).includes(normTerm) ||
         subj.grade.includes(searchTerm) ||
         subj.category.toLowerCase().includes(searchTerm.toLowerCase()) ||
-        subj.resources.some((r) => r.title.toLowerCase().includes(searchTerm.toLowerCase()));
+        normalizeUzbekCompare(subj.category).includes(normTerm) ||
+        subj.resources.some(
+          (r) =>
+            r.title.toLowerCase().includes(searchTerm.toLowerCase()) ||
+            normalizeUzbekCompare(r.title).includes(normTerm),
+        );
       
       const matchesGrade = activeGradeFilter === "all" || subj.grade === activeGradeFilter;
       const matchesCategory = activeCategoryFilter === "all" || subj.category === activeCategoryFilter;
@@ -179,7 +191,22 @@ export default function TextbookSection() {
               type="text" 
               placeholder={t("searchPlaceholder")}
               value={searchTerm}
-              onChange={(e) => setSearchTerm(e.target.value)}
+              onChange={(e) => {
+                const nextVal = e.target.value;
+                setSearchTerm(nextVal);
+                const norm = normalizeUzbekCompare(nextVal);
+                if (norm && viewMode === "curated") {
+                  const hasCuratedMatch = TEXTBOOKS.some(
+                    (item) =>
+                      item.title.toLowerCase().includes(nextVal.toLowerCase()) ||
+                      normalizeUzbekCompare(item.title).includes(norm) ||
+                      item.grade.includes(nextVal),
+                  );
+                  if (!hasCuratedMatch) {
+                    setViewMode("all_subjects");
+                  }
+                }
+              }}
               className="w-full pl-12 pr-4 py-3.5 bg-white dark:bg-slate-900 border-2 border-slate-200 dark:border-slate-800 rounded-2xl focus:border-brand-primary dark:focus:border-brand-primary outline-none transition-all font-medium text-slate-800 dark:text-slate-100 shadow-sm text-sm"
             />
           </div>
